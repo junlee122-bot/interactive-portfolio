@@ -1,0 +1,346 @@
+[
+  {
+    "asset": "assets/b313e56f3f26.jpg",
+    "sourcePath": "work\\final-release\\gui\\ssp-guide-menu.jpg",
+    "sha256": "b313e56f3f26197e5b353bebfe70e6c3dd8e0ae829d5fdbe71fc4e2e209d8f9c",
+    "caption": "기존 SSP 작업 캡처의 말풍선·캐릭터 영역 확대. 원본 전체 화면은 웹 열람본에서 확인할 수 있다.",
+    "url": "",
+    "type": "기존 작업 중 실제 SSP 캡처"
+  },
+  {
+    "asset": "assets/f29c24fd31f9.png",
+    "sourcePath": "work\\portfolio\\captures\\ssp-reproduction-look-mayura.png",
+    "sha256": "f29c24fd31f917656d1c2be45b9c7cb7ac1c175b2554b6aafd57ca9857fff0d4",
+    "caption": "마유라의 게임 메시지식 보기 응답. 실제 SSP 재현 캡처.",
+    "url": "",
+    "type": "2026-10-17 기존 1.2 검수본의 실제 SSP 말풍선"
+  },
+  {
+    "asset": "assets/d14c2acb483f.png",
+    "sourcePath": "work\\portfolio\\captures\\ssp-reproduction-look-unyu.png",
+    "sha256": "d14c2acb483f900e35d6c8c266fade44a4767d0aa59d1a4957dcfdc8475556b9",
+    "caption": "같은 장면에서 우뉴가 짧게 되받는 응답. 두 창을 별도 캡처했다.",
+    "url": "",
+    "type": "2026-10-17 기존 1.2 검수본의 실제 SSP 말풍선"
+  },
+  {
+    "asset": "assets/271a5ef48887.jpg",
+    "sourcePath": "work\\release-1.3\\research-images\\thexder-screen-official.jpg",
+    "sha256": "271a5ef488875084f47d18133f8a54c51ac58488da13929cc7c78121735c48bd",
+    "caption": "Game Arts 공식 제품 페이지의 THEXDER 타이틀 이미지. 제공 이미지 자체가 저해상도이며 이번 SSP 실행 캡처가 아니다.",
+    "url": "https://www.gamearts.co.jp/ja/products/pc-thexder.html",
+    "type": "공식 제품 페이지의 게임 화면"
+  },
+  {
+    "asset": "assets/00fea25deb9d.png",
+    "sourcePath": "work\\portfolio\\captures\\ssp-reproduction-reading-menu.png",
+    "sha256": "00fea25deb9d097df27b23e693fc1fad1d20f6c575f8337fc17bbe6aa021542e",
+    "caption": "실제 읽기 메뉴. 원래 읽을거리와 한국어판 안내·출처 항목을 볼 수 있다.",
+    "url": "",
+    "type": "2026-10-17 기존 1.2 검수본의 실제 SSP 말풍선"
+  },
+  {
+    "asset": "assets/4b1f2f171323.png",
+    "sourcePath": "work\\portfolio\\captures\\ssp-reproduction-tips.png",
+    "sha256": "4b1f2f17132343979411dfdf817755c7d2adbcd0bea3e9bfba846c761bd18684",
+    "caption": "TIPS를 눌러 표시한 첫 화면. 보이는 출력과 줄바꿈을 직접 확인했다.",
+    "url": "",
+    "type": "2026-10-17 기존 1.2 검수본의 실제 SSP 말풍선"
+  },
+  {
+    "asset": "assets/05bc60665b1c.png",
+    "sourcePath": "work\\portfolio\\captures\\ssp-reproduction-maze-mayura.png",
+    "sha256": "05bc60665b1cefe220061b5cc5f3630443e89c1d03dbed7da0c64d598f170c3b",
+    "caption": "미궁 도입부: 마유라 말풍선의 실제 한글 출력.",
+    "url": "",
+    "type": "포트폴리오 작성 시점 재현 · 격리 SSP의 실제 말풍선 창 캡처"
+  },
+  {
+    "asset": "assets/c1778d5344ba.png",
+    "sourcePath": "work\\portfolio\\captures\\ssp-reproduction-maze-unyu.png",
+    "sha256": "c1778d5344ba88933808fc333f2245ec137882610f7cd3bfaedec1969316c10b",
+    "caption": "같은 도입부: 우뉴 말풍선의 실제 응답. 전체 바탕화면 합성은 하지 않았다.",
+    "url": "",
+    "type": "포트폴리오 작성 시점 재현 · 격리 SSP의 실제 말풍선 창 캡처"
+  },
+  {
+    "asset": "assets/5ffcbacea14a.jpg",
+    "sourcePath": "work\\final-release\\research\\siteoku\\page-282.jpg",
+    "sha256": "5ffcbacea14acad8315c57d98eee6b73be33ba8dbbba744429e2924771e33008",
+    "caption": "BASIC 매거진 1992년 2월호 인쇄 307쪽 우측 하단 확대. 독자 그림과 시테오쿠에 관한 장난스러운 설명을 함께 대조했다.",
+    "url": "https://archive.org/details/basic-1992-02/page/n282/mode/1up",
+    "type": "당대 잡지 원지면"
+  },
+  {
+    "asset": "assets/c49a9f419992.png",
+    "sourcePath": "work\\research\\round3-1-sources\\equites-p11.png",
+    "sha256": "c49a9f4199923cd726f74f7dd7f7d83a11687787ae95d901ba2f61851e2f0db3",
+    "caption": "Game Machine 제245호 인쇄 21쪽 광고 확대. EQUITES / エクイテス 표기와 세가 광고라는 문맥을 확인했다.",
+    "url": "https://onitama.tv/gamemachine/pdf/19841001p.pdf",
+    "type": "당대 제작사 광고"
+  },
+  {
+    "asset": "assets/add35aa5d9d2.png",
+    "sourcePath": "work\\research\\round3-1-sources\\finalfurlong-last.png",
+    "sha256": "add35aa5d9d24a7aacf44e37ec195293e43a7e303cb454a364a26467f63832de",
+    "caption": "Game Machine 1997-07-15 인쇄 24쪽 Namco 광고 하단. 기체 로고의 FINAL FURLONG과 일본어 ファイナルハロン을 대조했다.",
+    "url": "https://onitama.tv/gamemachine/pdf/19970715p.pdf",
+    "type": "당대 제작사 광고"
+  },
+  {
+    "asset": "assets/19c5f0edefa0.jpg",
+    "sourcePath": "work\\research\\round4\\sources-1\\basic-1989-10-leaf254.jpg",
+    "sha256": "19c5f0edefa069354d670cf61e1a2e31942e254f531de5cf9676a2ba779962bc",
+    "caption": "BASIC 매거진 인쇄 299쪽 가운데 투고 확대. PC-9801판 사크, KAX, No.2 디스크의 디렉터리라는 연결을 확인했다.",
+    "url": "https://archive.org/details/basic-1989-10/page/n254/mode/1up",
+    "type": "당대 독자 투고 원지면"
+  },
+  {
+    "asset": "assets/7e3a89f3816e.png",
+    "sourcePath": "work\\research\\round4\\mrpac-198407-p184.png",
+    "sha256": "7e3a89f3816ec46146bd596f2992b4ee8c20b2bd963bc9d7a0a9fa319cad93e1",
+    "caption": "1984년 7월 제조사 광고의 MR.PAC! 부분 확대. 로고·일본어 독음·X1 기종·가격을 같은 영역에서 읽었다.",
+    "url": "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-07.pdf#page=184",
+    "type": "당대 제조사 광고"
+  },
+  {
+    "asset": "assets/a787c1cf3bb2.png",
+    "sourcePath": "work\\research\\round4\\mrpac-198410-p123.png",
+    "sha256": "a787c1cf3bb2287f49c1e8f6fe2429f3b2c92abbaa358851a10349c7cad43c28",
+    "caption": "1984년 10월 리뷰 하단의 사양란과 실제 게임 사진. 광고에서 식별한 제품과 내용이 이어지는지 확인했다.",
+    "url": "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-10.pdf#page=125",
+    "type": "당대 리뷰와 게임 화면"
+  },
+  {
+    "asset": "assets/2da09c565d71.png",
+    "sourcePath": "work\\research\\round4\\scop-table-crop.png",
+    "sha256": "2da09c565d71d3c4c1381f9321ef0513a99a2630bddc7110f8a16c54d10cc959",
+    "caption": "LOGiN 소매점 광고의 판매표 발췌. スコップ・SCOP 옆의 WIN 표기를 Macintosh로 읽지 않도록 열을 대조했다.",
+    "url": "https://archive.org/details/login-december-2nd-1994/page/n353/mode/1up",
+    "type": "당대 판매 광고 발췌"
+  },
+  {
+    "asset": "assets/7c219b6c21fc.jpg",
+    "sourcePath": "work\\research\\round4\\sources-2\\scop-cd.jpg",
+    "sha256": "7c219b6c21fc76ce39e75ce3a53e0970bc26a016ad0963eaba359e316d313c94",
+    "caption": "후대 보존 사이트에 공개된 원제품 CD 사진. Macintosh판 실재를 확인하지만 일본어 독음이나 연도까지 이 사진에서 읽을 수는 없다.",
+    "url": "https://www.macintoshrepository.org/27044-scop",
+    "type": "후대에 보존된 원제품 사진"
+  },
+  {
+    "asset": "assets/4716873b812a.jpg",
+    "sourcePath": "work\\research\\round4\\login-december-2nd-1994-p11.jpg",
+    "sha256": "4716873b812a928ca5f85571742caf90ce71aa70acabfaaa7378e991e93ae0ca",
+    "caption": "발매 예정표의 오른쪽 Windows 구획. Macintosh 구획과 분리되어 있으며 SCOP는 11월 하순 예정으로 적혀 있다.",
+    "url": "https://archive.org/details/login-december-2nd-1994/page/n10/mode/1up",
+    "type": "당대 발매 예정표 원지면"
+  },
+  {
+    "asset": "assets/bbb04bb6b80b.png",
+    "sourcePath": "work\\research-v9\\b-sources\\lovely-flyer-0.png",
+    "sha256": "bbb04bb6b80b312ba89d6c4c11694b974a0a875d2ecdc17117ea4b0cec0ee070",
+    "caption": "일본물산 원전단. 일본어·영어 제목, 별자리 화면 두 장, 테이블 기체와 ©1984 표기가 한 면에 있다.",
+    "url": "https://archive.org/details/arcadeflyer_itazura-tenshi_JP",
+    "type": "당대 원전단"
+  },
+  {
+    "asset": "assets/d49f2e1e375b.jpg",
+    "sourcePath": "work\\research-v7\\b-sources\\shingen-jan1989-final-n29.jpg",
+    "sha256": "d49f2e1e375b9ebb69225900daf87d47619aeb13ffded36a80fdc02b4884c001",
+    "caption": "LOGiN 인쇄 30쪽 상단 확대. 信玄이라는 단독 표제와 소프트플랜·PC-9801·가격·발매 중을 함께 확인했다.",
+    "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n29/mode/1up",
+    "type": "당대 게임 소개 원지면"
+  },
+  {
+    "asset": "assets/b1996a723467.jpg",
+    "sourcePath": "work\\research-v7\\b-sources\\shingen-jan1989-final-n28.jpg",
+    "sha256": "b1996a72346747d9bd9f85a3f186fe75c913fe6d78cda58e4faa72465d126ca7",
+    "caption": "신겐 소개 바로 앞의 인쇄 29쪽. 버블검 크라이시스라는 항목의 선후 관계를 원사전 815→816과 비교했다.",
+    "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n28/mode/1up",
+    "type": "당대 게임 소개 원지면"
+  },
+  {
+    "asset": "assets/10c39188eb2d.jpg",
+    "sourcePath": "work\\research-v7\\b-sources\\shingen-jan1989-final-n113.jpg",
+    "sha256": "10c39188eb2d0ac2995f5d8c3f9eb259530beb9f7b16e25940886a6f2b83b4f0",
+    "caption": "같은 호의 소프트플랜 원광고 상단. 신겐 로고와 PC98 디스크 두 장, 7,800엔을 직접 확인했다.",
+    "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n113/mode/1up",
+    "type": "당대 제작사 광고"
+  },
+  {
+    "asset": "assets/5b54a626d428.jpg",
+    "sourcePath": "work\\research-v8\\agent-a\\msxbook-leaf115.jpg",
+    "sha256": "5b54a626d42868f0cdd3bc87cf74f8596b7a155a50ff205aa79e9e7f0bc1baac",
+    "caption": "MSX GAME BOOK 인쇄 112쪽 상용 ROM판 소개 상자 확대. Episode IV 표기와 상품·게임 화면을 직접 확인했다.",
+    "url": "https://archive.org/details/bessatsu-login-1-msx-game-book/page/n115/mode/1up",
+    "type": "당대 공략집 원지면"
+  },
+  {
+    "asset": "assets/16e9baec1461.png",
+    "sourcePath": "work\\research-v9\\agent-a\\micro-string-left.png",
+    "sha256": "16e9baec14610259d74f7562dc11d0f4400bc718e722470fc872ca16c7c35fb1",
+    "caption": "인쇄 170쪽/leaf 173의 리스팅 확대. B480 이후 바이트를 읽은 결과이며 게임 화면이 아니다.",
+    "url": "https://archive.org/details/bessatsu-login-1-msx-game-book/page/n173/mode/1up",
+    "type": "당대 프로그램 리스팅 확대"
+  },
+  {
+    "asset": "assets/4baaff4b27ce.png",
+    "sourcePath": "work\\research-v9\\b-sources\\msx198601-main-pdf177.png",
+    "sha256": "4baaff4b27ce893de339fe65a91b0698c323e79f99be9fd691d618775838a584",
+    "caption": "MSX Magazine 인쇄 143쪽의 크루세이더 항목 확대. 본문과 도입·타이틀·필드 화면 세 장을 대조했다.",
+    "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Magazine/MSX%20Magazine%20(1986-01).pdf#page=177",
+    "type": "당대 소개와 실제 게임 화면"
+  },
+  {
+    "asset": "assets/7305255951b5.jpg",
+    "sourcePath": "work\\research-v9\\b-sources\\crusader-7284b4dc.jpg",
+    "sha256": "7305255951b5af64a4493f734b45a66850ae22195e71741269474950f6ef3ba1",
+    "caption": "초판 패키지 뒷면. 줄거리·인물·아이템과 85.12 표기를 판독했으며 해설서 내지가 아니다.",
+    "url": "https://generation-msx.nl/software/compile-corporation/crusader/release/456",
+    "type": "당대 원제품의 후대 보존 사진"
+  },
+  {
+    "asset": "assets/1c0fa9b30412.jpg",
+    "sourcePath": "work\\research-v9\\b-sources\\worldcup-basic198601-leaf240.jpg",
+    "sha256": "1c0fa9b304126ef6a9bfff12cb72e13b157122de59711cd4206031e1da193072",
+    "caption": "BASIC 매거진 1986년 1월호의 공략과 연속 플레이 사진. Archive leaf 240이며 이미지에서 인쇄 쪽 번호는 확인되지 않는다.",
+    "url": "https://archive.org/details/basic-1986-01/page/n240/mode/1up",
+    "type": "당대 공략과 실제 게임 화면"
+  },
+  {
+    "asset": "assets/db432e8835be.jpg",
+    "sourcePath": "work\\research-v9\\agent-a\\crusaders2-leaf28.jpg",
+    "sha256": "db432e8835be3ed51933b173ae73547e37a529ecea7c4606e8ba263a1c3f98db",
+    "caption": "게임 십자군 Vol.2 인쇄 29쪽. 제목 아래의 MSX 기종 표기와 게임 소개가 판본을 식별하는 단서다.",
+    "url": "https://archive.org/details/game-crusaders-vol-2/page/n28/mode/1up",
+    "type": "조사 원자료 이미지"
+  },
+  {
+    "asset": "assets/b6bdf6845ac3.jpg",
+    "sourcePath": "work\\research-v9\\agent-a\\crusaders2-leaf79.jpg",
+    "sha256": "b6bdf6845ac3278879e8a501696f8b05d8398fdac3e6d6fff0be5a572a0ab1bd",
+    "caption": "게임 십자군 Vol.2 인쇄 80쪽 왼쪽의 공략 항목. 조작·아이템 정보와 원저자의 지칭은 별도로 판단한다.",
+    "url": "https://archive.org/details/game-crusaders-vol-2/page/n79/mode/1up",
+    "type": "당대 공략집 원지면"
+  },
+  {
+    "asset": "assets/9ff31dff6b19.jpg",
+    "sourcePath": "work\\research-v9\\agent-a\\necro-guide-mozuma.jpg",
+    "sha256": "9ff31dff6b19c6d46a07665ce054eff6d0a5cc2026f9e78ca032fa8397225960",
+    "caption": "공략집의 モズマ 항목 사진. 현대 게시물에 수록된 원지면이며 페이지 번호는 사진 밖에 있다.",
+    "url": "https://tuji-kiryuu.hatenablog.com/entry/2020/12/16/214924",
+    "type": "조사 원자료 이미지"
+  },
+  {
+    "asset": "assets/a3dd049c2b2e.jpg",
+    "sourcePath": "work\\research-v7\\agent-a\\sengoku.jpg",
+    "sha256": "a3dd049c2b2edc504207e51725271f6bdf620e0df01c980935d4d5ab8d2746a2",
+    "caption": "PC-98판 보존 타이틀 화면. 단독 SENGOKU와 하단 권리 표기를 확인했다.",
+    "url": "https://pc-9801.com/jpg/03395.jpg",
+    "type": "기존 조사 원자료 재판독"
+  },
+  {
+    "asset": "assets/a872a2538c5d.jpg",
+    "sourcePath": "work\\research-v7\\agent-a\\sengoku-03396.jpg",
+    "sha256": "a872a2538c5d3640f049b61b1b3d6b43f02524b65ff52e12748086464fd70f3f",
+    "caption": "PC-98판 지도·인물 정보 화면. 역사 전략이라는 장르 단서를 대조했다.",
+    "url": "https://pc-9801.com/jpg/03396.jpg",
+    "type": "기존 조사 원자료 재판독"
+  },
+  {
+    "asset": "assets/4f2d9cc3afd8.png",
+    "sourcePath": "work\\research-v8\\agent-a\\oil-book-toc-detail.png",
+    "sha256": "4f2d9cc3afd82e4c9dcc533972ff03ff78ef6304ab7b5fc6d4d8568dcc8fa3ee",
+    "caption": "실물 목차 사진의 OIL FIELD 행. 田中 博·201쪽을 확인한 상세 영역이다.",
+    "url": "https://paypayfleamarket.yahoo.co.jp/item/g1086277307",
+    "type": "기존 조사 원자료 재판독"
+  },
+  {
+    "asset": "assets/1f9c84fa4af6.png",
+    "sourcePath": "work\\research-v7\\agent-a\\oil-game.png",
+    "sha256": "1f9c84fa4af618c1725dde26882e37657fb3c07e9da701c266ba53f37c4beabe",
+    "caption": "FM-7 보존 화면. 국가 명령과 경제·군사 수치가 있어 MZ 시추 게임과 구별된다.",
+    "url": "https://fm-7.com/museum/products/ogw7y6tz/",
+    "type": "기존 조사 원자료 재판독"
+  },
+  {
+    "asset": "assets/b6617afc8817.jpg",
+    "sourcePath": "work\\research-v7\\agent-a\\micom-1984-03-leaf546.jpg",
+    "sha256": "b6617afc8817bea218a9b732cd6bd057917feb71657e28013a48c91260008753",
+    "caption": "Cypress JR-200 광고 하단의 스타파이터. 제품번호·설정과 광고 삽화를 구별했다.",
+    "url": "https://archive.org/details/micom-1984-03/page/n546/mode/1up",
+    "type": "기존 조사 원자료 재판독"
+  },
+  {
+    "asset": "assets/cfed35a4e72a.jpg",
+    "sourcePath": "work\\research-v7\\b-sources\\darkhorse-ohmz198409-n157.jpg",
+    "sha256": "cfed35a4e72a8a933428d86a4d50aa6de0e88c2413ce0cba7bd9223c8219b0e5",
+    "caption": "Oh!MZ 목록의 14–16행. 제조사 반복부호를 위로 추적하여 Champion Soft와 연결했다.",
+    "url": "https://archive.org/details/oh_mz_issue_28_september_1984/page/n157/mode/1up",
+    "type": "기존 조사 원자료 재판독"
+  },
+  {
+    "asset": "assets/2b45bab8c8ac.png",
+    "sourcePath": "work\\research-v8\\b-sources\\gm19770801-deadheat-rules.png",
+    "sha256": "2b45bab8c8acfc8f11f1475f5ca5416f294d6d0df044964b84e0ee9a2bdc3d0f",
+    "caption": "1977년 광고의 상세 규칙 부분. 색 선택·경품·페이아웃 구조를 직접 읽었다.",
+    "url": "https://onitama.tv/gamemachine/pdf/19770801p.pdf#page=13",
+    "type": "기존 조사 원자료 재판독"
+  },
+  {
+    "asset": "assets/e783c5b5be42.png",
+    "sourcePath": "work\\research-v7\\b-sources\\gm19790201-p1.png",
+    "sha256": "e783c5b5be42479bda9a9b336c9c21752352a1577f92feccf135e57b63ccf76e",
+    "caption": "당시 인기기종 표의 アクロバット 행. 통칭과 회사 열을 대조한 부분이다.",
+    "url": "https://onitama.tv/gamemachine/pdf/19790201p.pdf#page=2",
+    "type": "기존 조사 원자료 재판독"
+  },
+  {
+    "asset": "assets/004de5bf56ef.jpg",
+    "sourcePath": "work\\research-v8\\root-sources\\msx_kaisoku_games-leaf9.jpg",
+    "sha256": "004de5bf56ef61efb5c40a329668447cb742b67fe1ea2e03b8cb1efa25377e11",
+    "caption": "조사 범위에 포함된 MSX快速マシン語ゲーム集의 목차. 위의 직소 퍼즐은 미확인 두 게임의 화면이 아니다.",
+    "url": "https://archive.org/details/msx_kaisoku_games/page/n9/mode/1up",
+    "type": "기존 조사 원자료 재판독"
+  },
+  {
+    "asset": "assets/0d4f658d5430.png",
+    "sourcePath": "work\\research-v9\\quote-sources\\saga-leaf30.png",
+    "sha256": "0d4f658d5430299320a85b2577e291e5c621ca4aaccb1ae6259293c86b3680bc",
+    "caption": "NTT 인쇄 p29. PS I–III의 성장 화면은 조사 대상과 일치하지 않는다.",
+    "url": "",
+    "type": "당시 일본 공략집 지면"
+  },
+  {
+    "asset": "assets/3b0ee923138b.png",
+    "sourcePath": "work\\research-v9\\quote-sources\\wiz5-p17.png",
+    "sha256": "3b0ee923138b8cfc0e80a9c76f4a0f819036dd6bc1ea27ead5ecdb710730e6bb",
+    "caption": "Popcom 부록 p17 벽 낙서 목록. 실제 조사 지면이며 그울 자기소개를 찾은 화면은 아니다.",
+    "url": "",
+    "type": "당시 일본 공략 부록 지면"
+  },
+  {
+    "asset": "assets/6be230fa9dbd.png",
+    "sourcePath": "work\\research-v9\\quote-sources\\dq2-ameblo-13.png",
+    "sha256": "6be230fa9dbd7362fbc2262295d46c8fe8168022df945a364ac0ec93e3f68254",
+    "caption": "FC판 DQII 1등 골드 카드 결과. 이 분기의 문장은 조사 대상과 다르다.",
+    "url": "",
+    "type": "외부 플레이 기록의 원게임 캡처"
+  },
+  {
+    "asset": "assets/203a52767f07.png",
+    "sourcePath": "work\\research-v9\\quote-sources\\dq2-ameblo-12.png",
+    "sha256": "203a52767f077fb8da3b6d50e802bb577a7e8335fdc65e062a818577532a8e76",
+    "caption": "복권소 근처 NPC의 주의 문구. 당첨 처리 결과와 다른 발화다.",
+    "url": "",
+    "type": "외부 플레이 기록의 원게임 캡처"
+  },
+  {
+    "asset": "assets/1bdf2f4dcf1d.jpg",
+    "sourcePath": "work\\research-v9\\quote-sources\\gunfrontier-booklet-0.jpg",
+    "sha256": "1bdf2f4dcf1d6891eed1f1223dde3e7cd3757902226a8bf6a3cafc6a2db98a34",
+    "caption": "1997 No.02 GAMEST GEARS 표지. 서지 확인 증거이며 내부 대사를 읽은 증거는 아니다.",
+    "url": "",
+    "type": "후대 공개 사진 속 당시 소책자 실물"
+  }
+]

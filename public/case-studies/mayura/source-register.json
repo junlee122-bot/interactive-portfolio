@@ -1,0 +1,833 @@
+[
+  {
+    "title": "최종 엔진 검증",
+    "path": "work/final-release/validation-final.json",
+    "id": 1,
+    "asset": "evidence/validation-final-d7d9d409.json",
+    "sha256": "d7d9d409f1af2c1d42f2ca5f1d181f028decba22981d38d0a24007d58b6bcf6c"
+  },
+  {
+    "title": "9차 게임명 데이터",
+    "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+    "id": 2,
+    "asset": "evidence/game-research-3ee772e0.json",
+    "sha256": "3ee772e00391ab8973b9eaa496d54608c29f2e400d0f259ec8fe6174bd724a24"
+  },
+  {
+    "title": "1.3 재검수와 새 실행 검증",
+    "path": "work/release-1.3/release-validation.json",
+    "id": 3,
+    "asset": "evidence/release-validation-e3adf778.json",
+    "sha256": "e3adf7789fc89e859c257b2b16e5a154a67c68deb6b14100b0ff801fe4225a3a"
+  },
+  {
+    "title": "SSP GUI 검수 기록",
+    "path": "work/final-release/gui-validation.json",
+    "id": 4,
+    "asset": "evidence/gui-validation-76190215.json",
+    "sha256": "76190215d6845d3f9223fdbdd369938fa2c453db899706a5c8ee2cec95259090"
+  },
+  {
+    "title": "1.3 SSP 확인 시도와 미완료 범위",
+    "path": "work/release-1.3/gui-validation.json",
+    "id": 5,
+    "asset": "evidence/gui-validation-e207d5e8.json",
+    "sha256": "e207d5e8245bf5d475987a8af3825d13d0ed71d18bebd15eba403a3a4e81b6db"
+  },
+  {
+    "title": "최종 배포 안내",
+    "path": "outputs/Mayura-Korean-1.2-Final-README.txt",
+    "id": 6,
+    "asset": "evidence/Mayura-Korean-1.2-Final-README-d8dc068c.txt",
+    "sha256": "d8dc068c167e6f9c2451883f836fc9c71a0c38f8fba0a4850ae5f7bf729ed2d5"
+  },
+  {
+    "title": "9차 배포 검증",
+    "path": "work/research-v9/release-validation.json",
+    "id": 7,
+    "asset": "evidence/release-validation-58bfeacf.json",
+    "sha256": "58bfeacf0486a793243ecc668c1e94e71e3b56ff04139bc6f88edb6a9c46f177"
+  },
+  {
+    "title": "대사 교정 기록",
+    "path": "work/final-release/dialogue-review.json",
+    "locator": "timemes.sub1 / 교정 67건",
+    "id": 8,
+    "asset": "evidence/dialogue-review-c70462d2.json",
+    "sha256": "c70462d2c91d12107a82e4934aa860f40eee2d09aeadcb37c660c8be23df1e8b"
+  },
+  {
+    "title": "미궁 교정 기록",
+    "path": "work/final-release/maze-final-changes.json",
+    "id": 9,
+    "asset": "evidence/maze-final-changes-9de20057.json",
+    "sha256": "9de20057c9744b4c2d40c41118b41fbe715c0d463d82175cb7df0e753748c623"
+  },
+  {
+    "title": "1.3 난수 조사 교정의 실제 전후",
+    "path": "work/release-1.3/corrections-applied.json",
+    "id": 10,
+    "asset": "evidence/corrections-applied-e7fa745e.json",
+    "sha256": "0acd3a17703ac5f46c8ef290910b2b312d38891e9d47f6a0a127b95077170579"
+  },
+  {
+    "title": "제공 NAR에서 해독한 일본어 이벤트 사전",
+    "path": "work/decoded/ghost-mayura.dat",
+    "scope": "42행 firstboot1, 161행 timemes.sub1의 전체 장면 및 menu.look 직접 대조.",
+    "locator": "42행 firstboot1, 161행 timemes.sub1의 전체 장면 및 menu.look 직접 대조.",
+    "id": 11,
+    "asset": "evidence/ghost-mayura-879c3722.dat",
+    "sha256": "879c3722f2d9ffad3c6df2cd0bdebf44455d9ca3b061b16f022569acc43b2f64"
+  },
+  {
+    "title": "2026-10-17 SSP 재현 기록",
+    "path": "work/portfolio/capture-log.json",
+    "id": 12,
+    "asset": "evidence/capture-log-f1c40c03.json",
+    "sha256": "3a9438825f8335f0e55b96117f735d2e568873bef6994684c83cccb7ad6e6fad"
+  },
+  {
+    "title": "일본어 조사 해설·판독 위치·검색어 원고",
+    "path": "work/portfolio/advanced-language.json",
+    "locator": "language-register",
+    "id": 13,
+    "asset": "evidence/advanced-language-2746d93a.json",
+    "sha256": "4ca33c2fef27e6a53edcbfacfc41e101c7f204d78eddd77b06f84a12b5be8c82"
+  },
+  {
+    "title": "일본어 일상 대사",
+    "path": "work/decoded/sentence-mayura.dat",
+    "scope": "494행 SIMM 대화",
+    "locator": "494행 SIMM 대화",
+    "id": 14,
+    "asset": "evidence/sentence-mayura-23d558d3.dat",
+    "sha256": "23d558d36776830548ea3a1a7593b268009a32f4531a67aa64804860146988c5"
+  },
+  {
+    "title": "集英社 imidas — 足を向けて寝られない",
+    "url": "https://imidas.jp/idiom/detail/X-05-X-01-3-0026.html",
+    "scope": "2026-10-17 본문 69–72행 직접 열람. 관용 의미 요약; 예문 미인용.",
+    "locator": "2026-10-17 본문 69–72행 직접 열람. 관용 의미 요약; 예문 미인용.",
+    "id": 15
+  },
+  {
+    "title": "小学館 デジタル大辞泉 — 堪らない (コトバンク掲載)",
+    "url": "https://kotobank.jp/word/堪らない-562946",
+    "scope": "2026-10-17 의미 항목 1–4 직접 열람. 긍정 평가와 강도 표현 대조.",
+    "locator": "2026-10-17 의미 항목 1–4 직접 열람. 긍정 평가와 강도 표현 대조.",
+    "id": 16
+  },
+  {
+    "title": "심화판 재대조: 원본·소스·배포 사전의 게임명 불일치",
+    "path": "work/portfolio/review-discovery.json",
+    "id": 17,
+    "asset": "evidence/review-discovery-5a1e8cfd.json",
+    "sha256": "23e653a3572d1c726e076d0d4e36ee1675a9df906150cde9f6874e9b7ed60211"
+  },
+  {
+    "title": "고유명 원문·공식 표제·편집 통일 판정",
+    "path": "work/release-1.3/audit-names.json",
+    "id": 18,
+    "asset": "evidence/audit-names-d24631b6.json",
+    "sha256": "d24631b676ff0168c272dc460bab628f511c0c3bd8aa68adbb99728ccae8693a"
+  },
+  {
+    "title": "Game Arts 공식: テグザー (THEXDER)",
+    "url": "https://www.gamearts.co.jp/ja/products/pc-thexder.html",
+    "id": 19
+  },
+  {
+    "title": "본문·문법의 확정 교정",
+    "path": "work/release-1.3/audit-dialogue.json",
+    "id": 20,
+    "asset": "evidence/audit-dialogue-0c8813d7.json",
+    "sha256": "0c8813d719cf1c28bee59633b42b398425473a89533a6eddce7c45c5eb702f99"
+  },
+  {
+    "title": "일상·미궁 원문 전수 독해와 교정",
+    "path": "work/release-1.3/audit-sentences-maze.json",
+    "id": 21,
+    "asset": "evidence/audit-sentences-maze-69ee625e.json",
+    "sha256": "d1a0ee57f40254b514b54f2fa82aefc44480195e772915eb5bdde40abc7b451d"
+  },
+  {
+    "title": "문법 보존·컴파일 검사 구현",
+    "path": "work/release-1.3/compile-reviewed.py",
+    "id": 22,
+    "asset": "evidence/compile-reviewed-468b0820.py",
+    "sha256": "468b0820fcc3f314c4a8cc591e0810308ea598876e3cd2f50131ec7d3e0a315d"
+  },
+  {
+    "title": "수정 행 실제 엔진 검증",
+    "path": "work/release-1.3/target-validation.json",
+    "id": 23,
+    "asset": "evidence/target-validation-fd337349.json",
+    "sha256": "fd337349c619c7599636fdb33c526d567f17eef23ca500cf5432b4a0e884890d"
+  },
+  {
+    "title": "최종 한국어 일상 대사",
+    "path": "work/final-release/source/sentence-mayura.dat",
+    "scope": "506행 적용 문장",
+    "locator": "506행 적용 문장",
+    "id": 24,
+    "asset": "evidence/sentence-mayura-a27a8f96.dat",
+    "sha256": "a27a8f969e4eeae22340a9f5db1cdf6f96355fc6d74630ab1653f2d0df338aa8"
+  },
+  {
+    "title": "최종 한국어 이벤트 사전",
+    "path": "work/final-release/source/ghost-mayura.dat",
+    "scope": "menu.read의 원래 기능과 추가 안내 항목 구분",
+    "locator": "menu.read의 원래 기능과 추가 안내 항목 구분",
+    "id": 25,
+    "asset": "evidence/ghost-mayura-7d57ed94.dat",
+    "sha256": "7d57ed94b796dda15ec952c8ff9a5c8579a17df481fe0c6dd01b8971323857c7"
+  },
+  {
+    "title": "UTF-8 브리지 소스",
+    "path": "work/proxy/shiori-utf8.c",
+    "id": 26,
+    "asset": "evidence/shiori-utf8-3bf8d227.c",
+    "sha256": "3bf8d2271fdaf4421d7ec788275fbc34ba7f308cba86ab3d10127327bb5aee80"
+  },
+  {
+    "title": "브리지 빌드와 검증 설명",
+    "path": "work/proxy/README-build.txt",
+    "id": 27,
+    "asset": "evidence/README-build-f28c253f.txt",
+    "sha256": "f28c253f1cb08ab072bc6d29d1f8203a7fabbf0cd07863ee10b973194b2a03d3"
+  },
+  {
+    "title": "기존 결말까지의 엔진 실행 로그",
+    "path": "work/final-release/playthrough-log.json",
+    "id": 28,
+    "asset": "evidence/playthrough-log-58c30d5d.json",
+    "sha256": "58c30d5d2cad8aed4d2033baef00a20898d2ed19e8e9d7583e3f373f4ace6488"
+  },
+  {
+    "title": "연속 진행 검증",
+    "path": "work/final-release/playthrough-result.json",
+    "id": 29,
+    "asset": "evidence/playthrough-result-9006b418.json",
+    "sha256": "9006b4186cf3dd92ee48fdb6650d8607508a05daf4c6d8af82eeda236f130fe3"
+  },
+  {
+    "title": "미궁 지선 결과",
+    "path": "work/final-release/sidepaths-result.json",
+    "id": 30,
+    "asset": "evidence/sidepaths-result-c17f749e.json",
+    "sha256": "c17f749e3dbd6a1dd241a85587dd600b30533795e1f6e40d263be8fd808f1c72"
+  },
+  {
+    "title": "1.3 기본 엔진 회귀",
+    "path": "work/release-1.3/validation-final.json",
+    "id": 31,
+    "asset": "evidence/validation-final-dcfeb3cc.json",
+    "sha256": "dcfeb3ccc02f5d6529cf830d9e7f6fd94a9a6687deb806df0a29b93853b2d03d"
+  },
+  {
+    "title": "1.3 미궁 연속 진행",
+    "path": "work/release-1.3/playthrough-result.json",
+    "id": 32,
+    "asset": "evidence/playthrough-result-7d6c6e74.json",
+    "sha256": "7d6c6e748f12f5c321fda997f5db2baf430076f4395ef73bb036687b7ca1ccc6"
+  },
+  {
+    "title": "1.3 지선·조건부 획득",
+    "path": "work/release-1.3/sidepaths-result.json",
+    "id": 33,
+    "asset": "evidence/sidepaths-result-c17f749e.json",
+    "sha256": "c17f749e3dbd6a1dd241a85587dd600b30533795e1f6e40d263be8fd808f1c72"
+  },
+  {
+    "title": "최종 NAR 독립 감사 17개 검사",
+    "path": "work/release-1.3/final-archive-audit.json",
+    "id": 34,
+    "asset": "evidence/final-archive-audit-9a544842.json",
+    "sha256": "036bcefbf79292f5c9cb31040e02748711997e5dadbc65d4c3bba1c2d26bcd70"
+  },
+  {
+    "title": "131개 교정 독립 재적용·구문 감사",
+    "path": "work/release-1.3/final-text-audit.json",
+    "id": 35,
+    "asset": "evidence/final-text-audit-ee073c9c.json",
+    "sha256": "d64d9a5fd72076f7a299d63c197d6b10928c9b3d12e1d2abe5af9a32e113c99e"
+  },
+  {
+    "title": "2차 전체 데이터",
+    "path": "outputs/Mayura-Game-Research-v2/Mayura-Game-Research-v2.json",
+    "id": 36,
+    "asset": "evidence/Mayura-Game-Research-v2-10277664.json",
+    "sha256": "102776642469e6ac5ef5578e31188b4d6710649e103a8bd9468d2fd52faac201"
+  },
+  {
+    "title": "3차 전체 데이터",
+    "path": "outputs/Mayura-Game-Research-v3/Mayura-Game-Research-v3.json",
+    "id": 37,
+    "asset": "evidence/Mayura-Game-Research-v3-96f621b4.json",
+    "sha256": "96f621b4d1b668736db27bfcd1e90d758c8c8ce376f371b6d1e5f249ac52ee08"
+  },
+  {
+    "title": "4차 전체 데이터",
+    "path": "outputs/Mayura-Game-Research-v4/Mayura-Game-Research-v4.json",
+    "id": 38,
+    "asset": "evidence/Mayura-Game-Research-v4-79c9cf6e.json",
+    "sha256": "79c9cf6e9c0f7a46e6cfa79031787324e4d4a0aa735057ecb04b2889c2a7dcab"
+  },
+  {
+    "title": "5차 전체 데이터",
+    "path": "outputs/Mayura-Game-Research-v5/Mayura-Game-Research-v5.json",
+    "id": 39,
+    "asset": "evidence/Mayura-Game-Research-v5-433e43cb.json",
+    "sha256": "433e43cb41d597c5c615f1b54334dc05a34d571ec96f72bd574c47505d1cef72"
+  },
+  {
+    "title": "Final 전체 데이터",
+    "path": "outputs/Mayura-Korean-Final-Guide/game-research.json",
+    "id": 40,
+    "asset": "evidence/game-research-8d440cf0.json",
+    "sha256": "8d440cf0aae7524015a057b00cb3d887ecc961443fd945dab1734100e6c174ec"
+  },
+  {
+    "title": "7차 전체 데이터",
+    "path": "outputs/Mayura-Korean-Research7-Guide/game-research.json",
+    "id": 41,
+    "asset": "evidence/game-research-b5bbae05.json",
+    "sha256": "b5bbae05e5d2a4f9d495b39ef77e832ab7b45b32d18b6e7baec200a1b84ab24c"
+  },
+  {
+    "title": "3차 조사 범위",
+    "path": "outputs/Mayura-Game-Research-v3/README-KO.txt",
+    "id": 42,
+    "asset": "evidence/README-KO-ca4a9529.txt",
+    "sha256": "ca4a9529608179553d226c580e48b7e081248e2fbbad691d35abfa5d6ea769d2"
+  },
+  {
+    "title": "4차 자료 조회·검색 기록",
+    "path": "outputs/Mayura-Game-Research-v4/period-corpus-audit.json",
+    "id": 43,
+    "asset": "evidence/period-corpus-audit-1aec7f92.json",
+    "sha256": "1aec7f9290babe0b62ed956d7ec13608bc8486dc83be77127685b5de8d5facfb"
+  },
+  {
+    "title": "5차 추가 검색 기록",
+    "path": "outputs/Mayura-Game-Research-v5/additional-corpus-audit.json",
+    "id": 44,
+    "asset": "evidence/additional-corpus-audit-36ce9dcb.json",
+    "sha256": "36ce9dcb1a68835ec8a6e89201c6d872c2a8aa652dc53c9a8887f8d84e416f50"
+  },
+  {
+    "title": "マイコンBASICマガジン 1992-02 なにわ通信",
+    "url": "https://archive.org/details/basic-1992-02/page/n282/mode/1up",
+    "locator": "인쇄 307쪽 / 스캔 leaf 282",
+    "id": 45
+  },
+  {
+    "title": "시테오쿠 원자료 판독 기록",
+    "path": "work/final-release/siteoku-evidence.json",
+    "id": 46,
+    "asset": "evidence/siteoku-evidence-0a51b0f4.json",
+    "sha256": "0a51b0f4faaf99ec9523ab20a321516bcff3a2ccbb839c4a9ad6665776aaa4c9"
+  },
+  {
+    "title": "일본어 조사 해설·판독 위치·검색어 원고",
+    "path": "work/portfolio/advanced-research-a.json",
+    "locator": "siteoku",
+    "id": 47,
+    "asset": "evidence/advanced-research-a-bed5c13f.json",
+    "sha256": "bed5c13f5f9e8999cf99ee1216f22645f2b71b343cae861d71cf0935389de6d5"
+  },
+  {
+    "title": "Game Machine 1984-10-01 EQUITES 광고",
+    "url": "https://onitama.tv/gamemachine/pdf/19841001p.pdf",
+    "locator": "인쇄 21쪽 / PDF 11쪽",
+    "id": 48
+  },
+  {
+    "title": "Game Machine 1997-07-15 Final Furlong 광고",
+    "url": "https://onitama.tv/gamemachine/pdf/19970715p.pdf",
+    "locator": "인쇄 24쪽 / PDF 13쪽",
+    "id": 49
+  },
+  {
+    "title": "Namco 당시 ファイナルハロン 발매 발표",
+    "url": "https://www.bandainamcoent.co.jp/corporate/press/namco/1997/1997_july/news_july08.html",
+    "locator": "1997년 7월 보도자료",
+    "id": 50
+  },
+  {
+    "title": "マイコンBASICマガジン 1989-10 KAX 투고",
+    "url": "https://archive.org/details/basic-1989-10/page/n254/mode/1up",
+    "locator": "인쇄 299쪽 / leaf 254",
+    "id": 51
+  },
+  {
+    "title": "게임음악 일본어 위키: サーク",
+    "url": "https://w.atwiki.jp/gamemusicbest100/pages/348.html",
+    "locator": "후대의 긴 부제 표기",
+    "id": 52
+  },
+  {
+    "title": "Oh!MZ 1984-07 タスクフォーツ高知 광고",
+    "url": "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-07.pdf#page=184",
+    "locator": "PDF 184쪽 / 인쇄 쪽수 미표시",
+    "id": 53
+  },
+  {
+    "title": "Oh!MZ 1984-10 Mr. Pac! 리뷰",
+    "url": "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-10.pdf#page=125",
+    "locator": "인쇄 123쪽 / PDF 125쪽",
+    "id": 54
+  },
+  {
+    "title": "LOGiN 1994-12-02 BROS! 광고",
+    "url": "https://archive.org/details/login-december-2nd-1994/page/n353/mode/1up",
+    "locator": "PDF 354쪽 / 인쇄 쪽수 미표시",
+    "id": 55
+  },
+  {
+    "title": "SCOP Macintosh CD-ROM 실물",
+    "url": "https://www.macintoshrepository.org/27044-scop",
+    "locator": "SPR-304 레이블",
+    "id": 56
+  },
+  {
+    "title": "LOGiN 1994-12-02 발매 예정표",
+    "url": "https://archive.org/details/login-december-2nd-1994/page/n10/mode/1up",
+    "locator": "인쇄 11쪽",
+    "id": 57
+  },
+  {
+    "title": "日本物産 悪戯天使 / LOVELY ANGEL 전단",
+    "url": "https://archive.org/details/arcadeflyer_itazura-tenshi_JP",
+    "locator": "page_000.png 한 면",
+    "id": 58
+  },
+  {
+    "title": "三重県公報 第178号",
+    "url": "https://www.pref.mie.lg.jp/common/content/000340159.pdf#page=14",
+    "locator": "1990-09-28 / 인쇄 27쪽 / PDF 14쪽",
+    "id": 59
+  },
+  {
+    "title": "러블리 엔젤 9차 상세 대조",
+    "path": "work/research-v9/candidates-b.json",
+    "id": 60,
+    "asset": "evidence/candidates-b-bf8a58f0.json",
+    "sha256": "bf8a58f02f755ebca0079f313b8ff54688cc9d26ad8940fd47cf1cace4fc52cf"
+  },
+  {
+    "title": "러블리 엔젤 공식 화면 대조",
+    "path": "work/research-v7/candidates-b.json",
+    "id": 61,
+    "asset": "evidence/candidates-b-8a606ff8.json",
+    "sha256": "8a606ff886f75d4739bd373af5d56e9d9088501fd73c2c298c6b11b3831e2fbf"
+  },
+  {
+    "title": "見城こうじのアケアカ千夜一夜 第49夜 悪戯天使",
+    "url": "https://igcc.jp/senya-049/",
+    "locator": "2025-11-28 후대 플레이 글과 실제 게임 화면; 당대 문헌 아님",
+    "id": 62
+  },
+  {
+    "title": "러블리 엔젤 8차 화면 판독",
+    "path": "work/research-v8/candidates-b.json",
+    "id": 63,
+    "asset": "evidence/candidates-b-54d5f1eb.json",
+    "sha256": "54d5f1eb5a0302c7f61aa21974cbd481a8616649e0c8a2bbe8bbab30fb6e574b"
+  },
+  {
+    "title": "일본어 조사 해설·판독 위치·검색어 원고",
+    "path": "work/portfolio/advanced-research-b.json",
+    "locator": "lovely-angel",
+    "id": 64,
+    "asset": "evidence/advanced-research-b-cd1f4819.json",
+    "sha256": "cd1f4819c5d9bd164050f72aefd8076542323f1d18b1ff881f544750d1b12db6"
+  },
+  {
+    "title": "LOGiN 1989 No.1·2 新作紹介 信玄",
+    "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n29/mode/1up",
+    "locator": "인쇄 30쪽 / 정확 파일 leaf 29",
+    "id": 65
+  },
+  {
+    "title": "직전 지면: バブルガム・クライシス",
+    "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n28/mode/1up",
+    "locator": "인쇄 29쪽",
+    "id": 66
+  },
+  {
+    "title": "LOGiN 1989 No.1·2 소프트플랜 광고",
+    "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n113/mode/1up",
+    "locator": "leaf 113 / 인쇄 쪽수 미표시",
+    "id": 67
+  },
+  {
+    "title": "別冊LOGiN 1 MSX GAME BOOK",
+    "url": "https://archive.org/details/bessatsu-login-1-msx-game-book/page/n115/mode/1up",
+    "locator": "1985-08-01 / 인쇄 112쪽 / leaf 115",
+    "id": 68
+  },
+  {
+    "title": "MSX GAME BOOK Micro Ilygas 리스팅",
+    "url": "https://archive.org/details/bessatsu-login-1-msx-game-book/page/n173/mode/1up",
+    "locator": "인쇄 170쪽 / leaf 173 / B480 이후",
+    "id": 69
+  },
+  {
+    "title": "8차 판본·공략 대조",
+    "path": "work/research-v8/candidates-a.json",
+    "id": 70,
+    "asset": "evidence/candidates-a-a3972763.json",
+    "sha256": "a39727633ad3e50aa86ec131c87608d3b61f9413b91e5deb2c8400a82efaae89"
+  },
+  {
+    "title": "9차 기계어와 제작자 문자열 대조",
+    "path": "work/research-v9/candidates-a.json",
+    "id": 71,
+    "asset": "evidence/candidates-a-d089fe9d.json",
+    "sha256": "d089fe9da40b9d60322cfcfed28066f783cd10e98bae5faa7a788812bc1365f7"
+  },
+  {
+    "title": "MSX MAGAZINE 1986-01 SOFT INFORMATION",
+    "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Magazine/MSX%20Magazine%20(1986-01).pdf#page=177",
+    "locator": "인쇄 143쪽 / PDF 177쪽",
+    "id": 72
+  },
+  {
+    "title": "PONYCA CRUSADER 초판 상자 뒷면",
+    "url": "https://generation-msx.nl/software/compile-corporation/crusader/release/456",
+    "locator": "85.12 / R49X5083 / 이미지 7284b4dc.jpg",
+    "id": 73
+  },
+  {
+    "title": "COMPILE Disc Station #10 USER’S MANUAL",
+    "url": "https://download.file-hunter.com/Manuals/Disc%20Station%20Manuals/DS_10.pdf#page=25",
+    "locator": "1990-03 / 인쇄 25쪽 / PDF 25쪽; 초판 매뉴얼 아님",
+    "id": 74
+  },
+  {
+    "title": "マイコンBASICマガジン 1986-01 ワールドカップ 공략",
+    "url": "https://archive.org/details/basic-1986-01/page/n240/mode/1up",
+    "locator": "leaf 240 / 인쇄 쪽수 미확인",
+    "id": 75
+  },
+  {
+    "title": "TEHKAN WORLD CUP 일본어 인스트럭션 카드",
+    "url": "https://cdn.suruga-ya.jp/database/pics_webp/game/180804568.jpg.webp",
+    "locator": "T-0A0380 / 카드 ©1986",
+    "id": 76
+  },
+  {
+    "title": "게임 십자군 Vol.2 인쇄 29쪽. 제목 아래의 MSX 기종 표기와 게임 소개가 판본을 식별하는 단서다.",
+    "url": "https://archive.org/details/game-crusaders-vol-2/page/n28/mode/1up",
+    "locator": "",
+    "id": 77
+  },
+  {
+    "title": "ゲーム十字軍 Vol.2 공략 항목",
+    "url": "https://archive.org/details/game-crusaders-vol-2/page/n79/mode/1up",
+    "locator": "인쇄 80쪽 / leaf 79",
+    "id": 78
+  },
+  {
+    "title": "ゴーファーの野望 EPISODE II MSX取扱説明書 RC764",
+    "url": "https://archive.org/details/MSXGRADIUSIIUM",
+    "locator": "인쇄 2–6·12·14–17·20쪽 판독 / 8차",
+    "id": 79
+  },
+  {
+    "title": "GRADIUS II PCエンジン取扱説明書",
+    "url": "https://dds.konami.com/games/manual/pcemini/jp_Gradius2.pdf",
+    "locator": "공식 보존 일본어 원매뉴얼 / 기존 비교 근거",
+    "id": 80
+  },
+  {
+    "title": "공략집의 モズマ 항목 사진. 현대 게시물에 수록된 원지면이며 페이지 번호는 사진 밖에 있다.",
+    "url": "https://tuji-kiryuu.hatenablog.com/entry/2020/12/16/214924",
+    "locator": "",
+    "id": 81
+  },
+  {
+    "title": "双葉社 邪聖剣ネクロマンサー必勝攻略法 실물 사진",
+    "url": "https://paypayfleamarket.yahoo.co.jp/item/z633101464",
+    "locator": "표지·판권 / 1988-05-01 초판 제1쇄",
+    "id": 82
+  },
+  {
+    "title": "PC-98판 보존 타이틀 화면. 단독 SENGOKU와 하단 권리 표기를 확인했다.",
+    "url": "https://pc-9801.com/jpg/03395.jpg",
+    "locator": "후대 보존 사이트의 원게임 화면",
+    "id": 83
+  },
+  {
+    "title": "PC-98판 지도·인물 정보 화면. 역사 전략이라는 장르 단서를 대조했다.",
+    "url": "https://pc-9801.com/jpg/03396.jpg",
+    "locator": "보존 화면 / 자체 실행 캡처 아님",
+    "id": 84
+  },
+  {
+    "title": "戦国伝承 日本語AES説明書 NGH-017",
+    "url": "https://archive.org/details/sengoku-denshou-manual-japanese-ngh-017",
+    "locator": "이야기 면 및 인쇄 4–8쪽",
+    "id": 85
+  },
+  {
+    "title": "SNK 공식 SENGOKU 소개",
+    "url": "https://www.snk-corp.co.jp/us/games/acaneogeo/sengoku/",
+    "locator": "원작 1991년; 복각 출시일과 구별",
+    "id": 86
+  },
+  {
+    "title": "일본어 조사 해설·판독 위치·검색어 원고",
+    "path": "work/portfolio/advanced-research-root.json",
+    "locator": "sengoku-detail",
+    "id": 87,
+    "asset": "evidence/advanced-research-root-4b387efa.json",
+    "sha256": "4b387efa718161124838bcaa71bcae2292345984eafd8ff9a32fe4850d7f6bf6"
+  },
+  {
+    "title": "실물 목차 사진의 OIL FIELD 행. 田中 博·201쪽을 확인한 상세 영역이다.",
+    "url": "https://paypayfleamarket.yahoo.co.jp/item/g1086277307",
+    "locator": "I/O別冊11 マイコンゲームの本1 목차 / 본문 201쪽 미확보",
+    "id": 88
+  },
+  {
+    "title": "FM-7 보존 화면. 국가 명령과 경제·군사 수치가 있어 MZ 시추 게임과 구별된다.",
+    "url": "https://fm-7.com/museum/products/ogw7y6tz/",
+    "locator": "국가 명령 화면 / 후대 보존 이미지",
+    "id": 89
+  },
+  {
+    "title": "OIL FIELD 복원자 기록",
+    "url": "https://keigox68000.hatenablog.com/entry/20140511/p1",
+    "locator": "책명을 추적한 후대 복원 기록",
+    "id": 90
+  },
+  {
+    "title": "Cypress JR-200 광고 하단의 스타파이터. 제품번호·설정과 광고 삽화를 구별했다.",
+    "url": "https://archive.org/details/micom-1984-03/page/n546/mode/1up",
+    "locator": "MICOM 1984-03 인쇄 571쪽 / leaf 546",
+    "id": 91
+  },
+  {
+    "title": "Technopolis 가격표 원지면",
+    "url": "https://archive.org/details/technopolis-volume-6-january-1983/page/n15/mode/1up",
+    "locator": "1983-01 인쇄 14쪽 / leaf 15",
+    "id": 92
+  },
+  {
+    "title": "스타파이터 원지면 오독 정정",
+    "path": "work/research-v7/candidates-a.json",
+    "id": 93,
+    "asset": "evidence/candidates-a-e4934398.json",
+    "sha256": "e493439819dae3940ead34dd1e11e2c2402b1ee82967100ba5ad690b291af966"
+  },
+  {
+    "title": "Oh!MZ 목록의 14–16행. 제조사 반복부호를 위로 추적하여 Champion Soft와 연결했다.",
+    "url": "https://archive.org/details/oh_mz_issue_28_september_1984/page/n157/mode/1up",
+    "locator": "1984-09 인쇄 156쪽 / leaf 157",
+    "id": 94
+  },
+  {
+    "title": "1977년 광고의 상세 규칙 부분. 색 선택·경품·페이아웃 구조를 직접 읽었다.",
+    "url": "https://onitama.tv/gamemachine/pdf/19770801p.pdf#page=13",
+    "locator": "1977-08-01 제77호 / 인쇄 25쪽 / PDF 13쪽 왼쪽",
+    "id": 95
+  },
+  {
+    "title": "1975년 타이토 두 메달 제품 소개",
+    "url": "https://onitama.tv/gamemachine/pdf/19750228p.pdf#page=2",
+    "locator": "인쇄 3쪽 / PDF 2쪽 왼쪽",
+    "id": 96
+  },
+  {
+    "title": "당시 인기기종 표의 アクロバット 행. 통칭과 회사 열을 대조한 부분이다.",
+    "url": "https://onitama.tv/gamemachine/pdf/19790201p.pdf#page=2",
+    "locator": "제113호 인쇄 2쪽 / 머리말 1979-02-15; URL 날짜와 다름",
+    "id": 97
+  },
+  {
+    "title": "조사 범위에 포함된 MSX快速マシン語ゲーム集의 목차. 위의 직소 퍼즐은 미확인 두 게임의 화면이 아니다.",
+    "url": "https://archive.org/details/msx_kaisoku_games/page/n9/mode/1up",
+    "locator": "leaf 9 목차 / 두 대상 표제 미검출",
+    "id": 98
+  },
+  {
+    "title": "미확인 두 제목의 9차 조사",
+    "path": "work/research-v9/unresolved.json",
+    "id": 99,
+    "asset": "evidence/unresolved-1a0c99e5.json",
+    "sha256": "1a0c99e51ca4a2228aece0215974074bb5079aa74c3cdac2a3d4eaa300052820"
+  },
+  {
+    "title": "프로그램집 목차·OCR 범위",
+    "path": "work/research-v8/unresolved.json",
+    "id": 100,
+    "asset": "evidence/unresolved-9b6c1a1e.json",
+    "sha256": "9b6c1a1ecc4aad4ccaefca74784b5b7eb0e47c89748a59f26f3438cf115afaa5"
+  },
+  {
+    "title": "원본 인용구 사전",
+    "path": "work/decoded/dict-oldgame.dat",
+    "scope": "o.word 31행과 사용처 확인. branch는 조사 식별자이며 목록 순번이 아니다.",
+    "locator": "o.word 31행과 사용처 확인. branch는 조사 식별자이며 목록 순번이 아니다.",
+    "id": 101,
+    "asset": "evidence/dict-oldgame-8fdbdc9a.dat",
+    "sha256": "8fdbdc9add2fa874e1b8f59e8e566cdbb9c3dddde9431efa930c2ce423684830"
+  },
+  {
+    "title": "9차 인용 조사",
+    "path": "work/research-v9/quotes.json",
+    "id": 102,
+    "asset": "evidence/quotes-12e5ada3.json",
+    "sha256": "12e5ada3141f45956b7c5c7f8a44e140278124daba8bacf142b56acad5880083"
+  },
+  {
+    "title": "9차 실제 열람 범위",
+    "path": "work/research-v9/source-coverage-quotes.json",
+    "id": 103,
+    "asset": "evidence/source-coverage-quotes-4c164c0b.json",
+    "sha256": "4c164c0b393dc59fcef93f8f0f69a2664a240a262676f217b9f5a3f585ff8829"
+  },
+  {
+    "title": "ウィザードリィ リルガミン サーガ 完全攻略ガイド — NTT出版",
+    "url": "https://archive.org/details/ntt_20230401",
+    "scope": "이번에는 인쇄 p29 재판독. 전 열람 범위와 실제 판권은 v9 기록 참조.",
+    "locator": "이번에는 인쇄 p29 재판독. 전 열람 범위와 실제 판권은 v9 기록 참조.",
+    "id": 104
+  },
+  {
+    "title": "Wizardry V SOS Book — Popcom 1990年10月号付録",
+    "url": "https://archive.org/details/wizardry-v-sos-book",
+    "scope": "이번에는 p17 픽셀 재확인. v9 직접 판독은 p4–17.",
+    "locator": "이번에는 p17 픽셀 재확인. v9 직접 판독은 p4–17.",
+    "id": 105
+  },
+  {
+    "title": "FC版DQ2 NPCおもしろ会話集 — らんらん",
+    "url": "https://ameblo.jp/fr980055/entry-12683389374.html",
+    "scope": "2021-06-29 게시. v9에서 이미지 12·13 직접 판독; 이번에는 13 재확인.",
+    "locator": "2021-06-29 게시. v9에서 이미지 12·13 직접 판독; 이번에는 13 재확인.",
+    "id": 106
+  },
+  {
+    "title": "DQII 공개 전사본 전체성 검토",
+    "path": "work/research-v9/root-script-review.json",
+    "id": 107,
+    "asset": "evidence/root-script-review-c1a33cfa.json",
+    "sha256": "c1a33cfa12eccbd985f3b931b6cf678418eb2a5088af669f44104a122e6c5b84"
+  },
+  {
+    "title": "Dragon Warrior II Japanese Game Script v3.02 — x_loto",
+    "url": "https://www.neoseeker.com/dragon-warriorii/faqs/162699-dragon-warrior-ii-script-jp.html",
+    "scope": "2008-08-05. 검색 공개 본문 일부를 읽은 기록 사용. 정상 open 403; 전체 대본 확보 아님.",
+    "locator": "2008-08-05. 검색 공개 본문 일부를 읽은 기록 사용. 정상 open 403; 전체 대본 확보 아님.",
+    "id": 108
+  },
+  {
+    "title": "8차 전사·광고 대조 기록",
+    "path": "work/research-v8/quotes.json",
+    "id": 109,
+    "asset": "evidence/quotes-973e99a3.json",
+    "sha256": "973e99a33f5ccf4af33a03d7ff38741de36690f874825975b177739156069fba"
+  },
+  {
+    "title": "GAME KOMMANDER メタルギア MSX2 シナリオ",
+    "url": "https://www.ne.jp/asahi/hzk/kommander/mg1scr1.html",
+    "scope": "8차에 공개 전사 1쪽 비교. 이번에는 기존 기록 재검토.",
+    "locator": "8차에 공개 전사 1쪽 비교. 이번에는 기존 기록 재검토.",
+    "id": 110
+  },
+  {
+    "title": "GAME KOMMANDER メタルギア2 シナリオ",
+    "url": "https://www.ne.jp/asahi/hzk/kommander/mg2scr1.html",
+    "scope": "8차에 mg2scr1–3의 공개 전사 3쪽 비교.",
+    "locator": "8차에 mg2scr1–3의 공개 전사 3쪽 비교.",
+    "id": 111
+  },
+  {
+    "title": "GAMEST GEARS 1997 No.02 ガンフロンティア 실물 사진",
+    "url": "https://paypayfleamarket.yahoo.co.jp/item/z654423304",
+    "scope": "1997년 소책자 앞뒤 사진. 이번에는 앞표지 재판독; 내부 미열람.",
+    "locator": "1997년 소책자 앞뒤 사진. 이번에는 앞표지 재판독; 내부 미열람.",
+    "id": 112
+  },
+  {
+    "title": "저장 보호 설계",
+    "path": "work/final-release/save-protection.json",
+    "id": 113,
+    "asset": "evidence/save-protection-fe254b60.json",
+    "sha256": "fe254b6050520759c0d851675fcc369e7f3752b4c5bbceea22cbeff95a3c75fc"
+  },
+  {
+    "title": "신규 설치 검사",
+    "path": "work/final-release/fresh-install-result.json",
+    "id": 114,
+    "asset": "evidence/fresh-install-result-b176c28c.json",
+    "sha256": "b176c28c8896ebaafaaf1bb984bab5092ec9c7c751684e541c3802aff9f73124"
+  },
+  {
+    "title": "배포 검증",
+    "path": "work/final-release/package-validation.json",
+    "id": 115,
+    "asset": "evidence/package-validation-edf5b35b.json",
+    "sha256": "edf5b35b98b734aab2f0ff0feae57fee0ecb843a22156d3209bbac858e57e2fc"
+  },
+  {
+    "title": "보고서 검색 검증",
+    "path": "work/research-v9/validate-report.cjs",
+    "id": 116,
+    "asset": "evidence/validate-report-3dadd117.cjs",
+    "sha256": "3dadd117c1f5cdeb069e4bea34b2b6b18d9a231d757a3a79c4aa03093a1d04d1"
+  },
+  {
+    "title": "전각 정규화와 내부 링크 검증",
+    "path": "work/final-release/html-validation.json",
+    "id": 117,
+    "asset": "evidence/html-validation-8f428c5f.json",
+    "sha256": "8f428c5fe2ab2e84c2521fc3c3bba99f7a3eb72541da25faf20949d004346f5f"
+  },
+  {
+    "title": "9차 빌드와 문서 반영",
+    "path": "work/research-v9/build-release.py",
+    "id": 118,
+    "asset": "evidence/build-release-c61315b1.py",
+    "sha256": "c61315b1b6fda58e4e15ea602c73f349289155022f24ad79521c78972ca33ac2"
+  },
+  {
+    "title": "현행 카탈로그 1,562슬롯과 1.3 사전 대조",
+    "path": "work/release-1.3/catalogue-validation.json",
+    "id": 119,
+    "asset": "evidence/catalogue-validation-926dc18b.json",
+    "sha256": "926dc18bc264f2b78a27863aac715a46ca5d0a15e504715412d49d2e45ce04a7"
+  },
+  {
+    "title": "1.1 검증",
+    "path": "work/release-1.1/validation.json",
+    "id": 120,
+    "asset": "evidence/validation-66158eb1.json",
+    "sha256": "66158eb192345f3bde8074909e799de6581cd5261b4360e92fa9f9cf9a82df61"
+  },
+  {
+    "title": "중단한 월페이퍼 시안 기록",
+    "path": "work/wallpaper/ART-PROMPT-V2.txt",
+    "id": 121,
+    "asset": "evidence/ART-PROMPT-V2-46698e13.txt",
+    "sha256": "46698e138c13522210304c926e1d643b2cdb6e082dd632351905302278e86d35"
+  },
+  {
+    "title": "9차 조사 요약",
+    "path": "work/research-v9/summary.json",
+    "id": 122,
+    "asset": "evidence/summary-50c0bc77.json",
+    "sha256": "50c0bc77168f2844e5db997dec561980da86d21885e31fea7d1ac34161911ee7"
+  },
+  {
+    "title": "제공된 일본어 원본 권리 표기",
+    "path": "work/original/readme.txt",
+    "locator": "CP932로 판독한 제목·Copyright",
+    "id": 123,
+    "asset": "evidence/readme-64b22400.txt",
+    "sha256": "64b2240061c8bcf1b5e719668a39f2f24124c80488a59ad6e5a6c6717e7a48b4"
+  }
+]

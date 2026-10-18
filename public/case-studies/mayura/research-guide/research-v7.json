@@ -1,0 +1,4180 @@
+{
+  "version": 7,
+  "date": "2026-10-17",
+  "games": [
+    {
+      "japanese": "ＳＥＮＧＯＫＵ",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "PC-98판 실제 타이틀 화면에 SENGOKU 단독 표기가 확인되어 우선 후보 근거가 강해졌다. SNK의 공식 동명 영문 표제와 원문 지칭은 여전히 구별되지 않는다.",
+      "recommendedKorean": "SENGOKU",
+      "originalLocation": "o.game.etc:48",
+      "newFindings": [
+        "이전 회차에는 당시 LOGiN 기사와 기술 보존 목록으로 확인했던 PC-98판의 실제 타이틀 화면 및 플레이 화면 2장을 새로 직접 판독했다.",
+        "타이틀 화면은 SENGOKU를 단독으로 표시하며 ©山科けいすけ/竹書房 및 ©1992 ファミリーソフト/フィルインカフェ를 함께 표시한다. 따라서 원문의 로마자 단독 표기는 PC-98판에서도 실제 게임 내에 쓰인 표기다.",
+        "플레이 화면에 1560년 봄의 일본 지도와 덕천 세력, 인물 카드·군량·영토 등의 수치가 보인다. 다른 화면은 인물과 카드가 배치된 회의/정책 UI다. SNK의 액션 게임과 같은 작품의 이식 관계로 합칠 수 없다.",
+        "화면의 ©1992는 저작권 연도다. 이전 잡지의 10월30일 발매 예정과 후대 데이터베이스의 발매일을 이 화면만으로 확정하지 않았다."
+      ],
+      "sources": [
+        {
+          "title": "PC-9801.com: 山科けいすけのSENGOKU 타이틀 화면",
+          "url": "https://pc-9801.com/jpg/03395.jpg",
+          "sourceType": "preserved-game-screen",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "원본 이미지 픽셀 직접 판독. 보존 사이트 제공 화면이며 이번에 게임을 실행한 것은 아님.",
+          "findings": "SENGOKU 단독 제목과 FamilySoft/Fill-in-Cafe/원작자 저작권 표시.",
+          "localCache": "work/research-v7/agent-a/sengoku.jpg",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "PC-9801.com: 山科けいすけのSENGOKU 지도 화면",
+          "url": "https://pc-9801.com/jpg/03396.jpg",
+          "sourceType": "preserved-game-screen",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "원본 이미지 픽셀 직접 판독.",
+          "findings": "1560년 봄, 일본 세력 지도 및 덕천 정보와 인물 카드.",
+          "localCache": "work/research-v7/agent-a/sengoku-03396.jpg",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "PC-9801.com: 山科けいすけのSENGOKU 정책 화면",
+          "url": "https://pc-9801.com/jpg/03397.jpg",
+          "sourceType": "preserved-game-screen",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "원본 이미지 픽셀 직접 판독.",
+          "findings": "회의/정책 선택 화면과 카드·인물 능력치를 확인.",
+          "localCache": "work/research-v7/agent-a/sengoku-03397.jpg",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "LOGiN: 山科けいすけのSENGOKU 소개",
+          "url": "https://archive.org/details/login-october-16th-1992-hiresscans/page/n23/mode/1up",
+          "sourceType": "contemporary-magazine",
+          "issue": "1992-10-16",
+          "printedPage": "24",
+          "scanPage": "0기준 leaf23 / PDF24",
+          "accessScope": "v6 이전 판독 기록 재사용. 이번에는 새 자료로 세지 않음.",
+          "findings": "PC-9801 카드 전략 게임, 최대 4인, 합전·내정·외교.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        },
+        {
+          "title": "SNK: ACA NEOGEO SENGOKU",
+          "url": "https://www.snk-corp.co.jp/us/games/acaneogeo/sengoku/",
+          "sourceType": "official-publisher",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "기존에 직접 열람한 공식 표제·게임 소개를 반대 후보 검토에 재사용.",
+          "findings": "1991년 SNK 액션 게임의 공식 영문 제목도 SENGOKU. 늑대·사무라이·닌자 변신과 망령 전투.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "candidate": "山科けいすけのSENGOKU / PC-9801",
+          "evidence": "타이틀 및 플레이 스크린샷 3장",
+          "observed": "영토 지도·인물 카드·내정/정책 UI",
+          "playedByAgent": false,
+          "identityEffect": "PC-98 후보의 정확한 단독 제목과 카드 전략 게임의 실체 확인. 원문의 기종 미지정 문제는 남음."
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "山科けいすけのSENGOKU",
+          "platform": "PC-9801",
+          "publisher": "ファミリーソフト",
+          "rank": "우선 검토할 강한 후보",
+          "reason": "일본 당시 기사와 실제 원게임 타이틀 양쪽에서 SENGOKU 단독 표기 확인."
+        },
+        {
+          "title": "戦国伝承 / SENGOKU",
+          "platform": "NEOGEO MVS/AES/CD 및 이식판",
+          "publisher": "SNK",
+          "rank": "배제 불가",
+          "reason": "공식 영문 표제가 완전히 일치. 원문은 로마자 한 단어뿐이다."
+        }
+      ],
+      "remainingLimits": [
+        "원문에는 카드·전국무장·변신 액션 등 어느 게임인지 고를 단서가 없다.",
+        "사전의 인접 항목들은 독립 무작위 선택지다. 그 순서만으로 PC-98·NEOGEO를 지정할 수 없다.",
+        "마유라 제작자가 해당 항목을 설명한 공개 발언은 새로 찾지 못했다."
+      ],
+      "searchQueries": [
+        "\"山科けいすけのSENGOKU\" 画面",
+        "\"SENGOKU\" ファミリーソフト タイトル",
+        "site:pc-9801.com SENGOKU",
+        "\"まゆら\" \"ＳＥＮＧＯＫＵ\""
+      ],
+      "reviewDate": "2026-10-17",
+      "reviewVersion": 7,
+      "verificationScope": "일본어 사전 원문과 기존 판정을 대조한 뒤 새 웹 검색·보존 원지면/원제품 화면·원매뉴얼 추가 면을 직접 판독. 실제 게임을 실행하거나 전체 대본·전체 잡지를 전수 검수한 것은 아님.",
+      "authorContext": "마유라의 o.game.etc는 독립 무작위 게임명 선택지다. 이 항목을 특정 기종/작품으로 연결하는 제작자 직접 설명은 찾지 못했다.",
+      "priorFilesRead": [
+        "work/final-release/research/result-a.json",
+        "outputs/Mayura-Korean-Final-Guide/game-research.json"
+      ],
+      "corpusAccounting": "MICOM 기존 OCR 재탐색과 원지면 이번 첫 판독을 구분. 같은 파일의 새 다운로드·이름 변경을 신규 조사 자료로 세지 않음."
+    },
+    {
+      "japanese": "ゴーファーの野望",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "MSX판 원게임 제목 화면을 새로 확인했다. 그러나 PC Engine판 원설명서에서도 같은 가타카나 부제를 사용하므로 MSX EPISODE II로 한정할 수 없다.",
+      "recommendedKorean": "고퍼의 야망",
+      "originalLocation": "o.game.etc:244",
+      "newFindings": [
+        "보존된 MSX 원게임 타이틀 화면에 ゴーファーの野望 EPISODE II, 1PLAYER/2PLAYERS 및 ©KONAMI 1988이 실제로 표시된다.",
+        "추가 플레이 화면에서는 가로 슈팅과 무기 파워업 바, 8-01 구간 표기를 확인했다. 이 이미지는 원게임 화면의 보존본이며 내가 직접 플레이한 결과가 아니다.",
+        "저작권 1988 표기를 발매일로 바꾸어 적지 않았다. 해외명 Nemesis 3와 일본명 ゴーファーの野望 EPISODE II의 대응은 보존 사이트 설명 및 기존 공식 재발매 자료로 교차 대조했다.",
+        "기존에 확인한 PC Engine 『グラディウスII』 원설명서에도 ゴーファーの野望가 가타카나로 적혀 있다. 따라서 한자/로마자 표기의 차이만으로 AC/PCE 후보를 배제하는 논법은 사용하지 않는다."
+      ],
+      "sources": [
+        {
+          "title": "Generation MSX 보존: ゴーファーの野望 EPISODE II 타이틀 화면",
+          "url": "https://images.generation-msx.nl/software_title/c32b97b5.png",
+          "sourceType": "preserved-game-screen",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "원본 이미지 픽셀 직접 판독.",
+          "findings": "일본어 표제·EPISODE II·©KONAMI 1988 확인.",
+          "localCache": "work/research-v7/agent-a/gofer-title.png",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "Generation MSX 보존: ゴーファーの野望 EPISODE II 플레이 화면",
+          "url": "https://images.generation-msx.nl/software_game/2416fec3.png",
+          "sourceType": "preserved-game-screen",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "원본 이미지 픽셀 직접 판독.",
+          "findings": "가로 슈팅, 8-01 및 무기 파워업 UI.",
+          "localCache": "work/research-v7/agent-a/gofer-game.png",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "Generation MSX: Nemesis 3 - The Eve of Destruction",
+          "url": "https://generation-msx.nl/software/konami/nemesis-3---the-eve-of-destruction/1254",
+          "sourceType": "preservation-catalogue",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "웹 HTML에서 위 두 게임 화면 링크·해당 작품 항목을 대조.",
+          "findings": "MSX 일본판과 해외 표제의 대응. 발매일은 이번 화면 확인만으로 확정하지 않음.",
+          "localCache": "work/research-v7/agent-a/gofer.html",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "KONAMI: ゴーファーの野望・EPISODE II (Project EGG)",
+          "url": "https://www.konami.com/games/jp/ja/products/dl_win_gofernoyabou_egg/",
+          "sourceType": "official-publisher",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "기존 직접 열람 결과 재사용.",
+          "findings": "MSX판 및 Vixen의 모험·10스테이지 소개.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        },
+        {
+          "title": "KONAMI 보존: PC Engine グラディウスII 원설명서",
+          "url": "https://dds.konami.com/games/manual/pcemini/jp_Gradius2.pdf",
+          "sourceType": "original-manual-official-scan",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": "PDF2–3",
+          "accessScope": "이전 회차 직접 판독한 PDF2–3면을 반대 후보 검토에 재사용.",
+          "findings": "PC Engine판도 ゴーファーの野望 표기를 사용하며 Vic Viper·9스테이지 구성.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "candidate": "MSX ゴーファーの野望 EPISODE II",
+          "observed": "타이틀 화면 및 8-01 플레이 화면",
+          "playedByAgent": false,
+          "identityEffect": "MSX 일본어 전체 표제는 확인되지만 원문에서 빠진 EPISODE II를 복원할 독점적 단서는 없음."
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "ゴーファーの野望 EPISODE II",
+          "platform": "MSX",
+          "publisher": "KONAMI",
+          "reason": "원문과 일치하는 제목 본체. 실제 타이틀 화면 확인."
+        },
+        {
+          "title": "グラディウスII -GOFERの野望-",
+          "platform": "아케이드·PC Engine 및 이식판",
+          "publisher": "KONAMI",
+          "reason": "원설명서의 일본어 부제가 원문과 일치. MSX판과 별개 게임 구성."
+        }
+      ],
+      "remainingLimits": [
+        "일반적인 グラディウス 1면 구조 대사는 어느 후속작을 가리키는지 결정하지 못한다.",
+        "마유라 사전 원문에는 EPISODE II, 그라디우스II, 기종, 주인공 기체가 없다.",
+        "실제 전체 스테이지 플레이·엔딩 대본을 검수했다고 주장하지 않는다."
+      ],
+      "searchQueries": [
+        "ゴーファーの野望 EPISODE II title screen manual",
+        "MSX ゴーファーの野望 説明書",
+        "MSXFAN 1989 02 ゴーファーの野望",
+        "グラディウスII ゴーファーの野望 説明書"
+      ],
+      "reviewDate": "2026-10-17",
+      "reviewVersion": 7,
+      "verificationScope": "일본어 사전 원문과 기존 판정을 대조한 뒤 새 웹 검색·보존 원지면/원제품 화면·원매뉴얼 추가 면을 직접 판독. 실제 게임을 실행하거나 전체 대본·전체 잡지를 전수 검수한 것은 아님.",
+      "authorContext": "마유라의 o.game.etc는 독립 무작위 게임명 선택지다. 이 항목을 특정 기종/작품으로 연결하는 제작자 직접 설명은 찾지 못했다.",
+      "priorFilesRead": [
+        "work/final-release/research/result-a.json",
+        "outputs/Mayura-Korean-Final-Guide/game-research.json"
+      ],
+      "corpusAccounting": "MICOM 기존 OCR 재탐색과 원지면 이번 첫 판독을 구분. 같은 파일의 새 다운로드·이름 변경을 신규 조사 자료로 세지 않음."
+    },
+    {
+      "japanese": "ネクロマンサー",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "일본 당대 약칭 사용이 있는 Hudson의 邪聖剣ネクロマンサー를 우선 후보로 유지한다. 서양 Synapse 동명작과는 게임 내용이 명백히 다르지만, 원문의 의도까지 확정할 새 자료는 확보하지 못했다.",
+      "recommendedKorean": "네크로맨서",
+      "originalLocation": "o.game.etc:275",
+      "newFindings": [
+        "원제품 매뉴얼의 이전 미열람 부분을 추가 판독했다. PCE판은 이슈메리아 세계 지도, 마을·동굴·사당·늪·다리, 상점·병원·숙박 및 주문별 INT/MP·사용 가능 인물 표가 나온다.",
+        "Synapse 원매뉴얼 PDF4–6에서는 나무를 기르는 첫 막 이후 나무를 금고 구멍 위에 심어 거미 유충을 부수는 두 번째 막, 묘비를 밟아 없애며 네크로맨서와 싸우는 세 번째 막을 설명한다. PCE RPG의 이식판이나 같은 시리즈로 합칠 수 없는 별도 작품이다.",
+        "이번 일본어 검색과 MICOM OCR 재탐색에서 Synapse NECROMANCER의 일본 당시 판매명·수입 광고·마유라 제작자의 언급은 확인하지 못했다. 영어 동명작의 실재 증거가 일본어 원문의 의도 증거와 같지는 않다.",
+        "사전에는 邪聖剣ネクロマンサー도 별도 항목으로 있지만 이 사전에는 정확히 같은 제목의 중복도 56종 존재한다. 중복 수록만으로 PCE 후보를 제거하지 않았다."
+      ],
+      "sources": [
+        {
+          "title": "KONAMI 보존: 邪聖剣ネクロマンサー 원설명서",
+          "url": "https://dds.konami.com/games/manual/pcemini/jp_Necromancer.pdf",
+          "sourceType": "original-manual-official-scan",
+          "issue": null,
+          "printedPage": "7–10",
+          "scanPage": "PDF5–6 / 0기준 p4–5",
+          "accessScope": "이번에는 PDF5–6면(인쇄 p7–10)을 새로 렌더링해 픽셀 직접 판독. PDF3–4는 이전 조사.",
+          "findings": "이슈메리아 지도, 마을 서비스, 주문 사용 가능 인물과 INT/MP 표.",
+          "localCache": "work/research-v7/agent-a/necromancer-pce-manual-p4.png; work/research-v7/agent-a/necromancer-pce-manual-p5.png",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "Museum of Computer Adventure Game History 보존: Synapse NECROMANCER 원매뉴얼",
+          "url": "https://www.mocagh.org/miscgame/necromancer-manual.pdf",
+          "sourceType": "original-manual-preservation-scan",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": "PDF4–6 / 0기준 p3–5; 인쇄쪽 번호 표시 없음",
+          "accessScope": "기존 내려받은 원PDF의 미열람 PDF4–6면을 이번에 렌더링해 직접 판독. 이번 웹 열기는 타임아웃이었으며 기존 캐시를 사용.",
+          "findings": "나무·거미·금고와 묘지의 3막 액션 규칙. PCE RPG와 별개.",
+          "localCache": "work/research-v7/agent-a/necromancer-synapse-manual-p3.png; work/research-v7/agent-a/necromancer-synapse-manual-p4.png; work/research-v7/agent-a/necromancer-synapse-manual-p5.png",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "BASICマガジン 1988年3月号 판매 광고",
+          "url": "https://archive.org/details/BASIC19883/page/n71/mode/1up",
+          "sourceType": "contemporary-magazine",
+          "issue": "1988-03",
+          "printedPage": null,
+          "scanPage": "0기준 leaf71",
+          "accessScope": "이전 회차에 직접 판독한 원지면 근거 재사용.",
+          "findings": "HuCard/PCE 관련 판매목록에서 邪聖剣을 생략한 ネクロマンサー가 쓰임.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "candidate": "Hudson 邪聖剣ネクロマンサー / PCE",
+          "observed": "지도·마을과 마법 시스템 원설명서 및 수록 게임 화면",
+          "playedByAgent": false
+        },
+        {
+          "candidate": "Synapse NECROMANCER / Atari 8-bit",
+          "observed": "원설명서의 세 막 구조·나무/거미/묘비 상호작용",
+          "playedByAgent": false
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "邪聖剣ネクロマンサー",
+          "platform": "PC Engine",
+          "publisher": "Hudson",
+          "rank": "일본어 근거가 더 강한 우선 후보",
+          "reason": "당시 일본 판매표가 원문과 같은 축약명을 실제로 사용한다."
+        },
+        {
+          "title": "NECROMANCER",
+          "platform": "Atari 8-bit, 후속 C64판",
+          "publisher": "Synapse",
+          "rank": "원게임 실재 확인, 일본어 원문 연결은 약함",
+          "reason": "원매뉴얼로 별개 게임임은 확인했으나 당시 일본 수입·호칭을 이번에 입증하지 못함."
+        }
+      ],
+      "remainingLimits": [
+        "검색 실패는 일본에 수입되지 않았다는 증명이 아니다.",
+        "후대 자동 번역 위키의 일본어 제목을 당대 일본 사용례로 세지 않았다.",
+        "메뉴형 RPG와 액션의 차이는 원문 네 글자 제목만으로 어느 쪽인지 고르는 근거가 되지 않는다."
+      ],
+      "searchQueries": [
+        "\"ネクロマンサー\" \"シナプス\" 雑誌",
+        "\"ネクロマンサー\" \"Atari\" \"ログイン\"",
+        "\"NECROMANCER\" \"ログイン\" Synapse",
+        "\"ネクロマンサー\" \"アタリ\" 1983",
+        "\"NECROMANCER\" \"アタリ\" 雑誌",
+        "\"Necromancer\" \"マイコン\" ゲーム",
+        "\"ネクロマンサー\" \"1983\" \"輸入\"",
+        "MICOM既存OCR全件: 空白除去後NECROMANCER/ネクロマンサー検索"
+      ],
+      "reviewDate": "2026-10-17",
+      "reviewVersion": 7,
+      "verificationScope": "일본어 사전 원문과 기존 판정을 대조한 뒤 새 웹 검색·보존 원지면/원제품 화면·원매뉴얼 추가 면을 직접 판독. 실제 게임을 실행하거나 전체 대본·전체 잡지를 전수 검수한 것은 아님.",
+      "authorContext": "마유라의 o.game.etc는 독립 무작위 게임명 선택지다. 이 항목을 특정 기종/작품으로 연결하는 제작자 직접 설명은 찾지 못했다.",
+      "priorFilesRead": [
+        "work/final-release/research/result-a.json",
+        "outputs/Mayura-Korean-Final-Guide/game-research.json"
+      ],
+      "corpusAccounting": "MICOM 기존 OCR 재탐색과 원지면 이번 첫 판독을 구분. 같은 파일의 새 다운로드·이름 변경을 신규 조사 자료로 세지 않음."
+    },
+    {
+      "japanese": "イリーガス エピソード５",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "MSX イリーガス Episode IV가 대응 작품군이라는 증거를 강화했다. Episode V 실재 또는 마유라 원문의 숫자5가 오기라는 저자 증언은 없으므로 원문 숫자를 몰래4로 고치지 않는다.",
+      "recommendedKorean": "이리거스 에피소드 5",
+      "originalLocation": "o.game.etc:479",
+      "newFindings": [
+        "Technopolis 1984년10월호의 滝口(프로필 표기 たきぐち・あきら) 인터뷰 원지면을 직접 읽었다. 개발자가 이리거스를 MSX 3D 미로로 설명하며 면으로 채운 벽, 초당10장 정도의 실시간 화면, 22.5도 회전, 정오에서 밤으로 변하는 시간을 직접 말한다.",
+        "MSX Magazine 1984년2월호 p26에는 낮·밤·적 로봇의 실제 게임 화면 3장과 레벨0 정답 미로 지도, 적외선 뷰어·출구·통로가 표시되어 있다. 전체 미로가 10면이라고 설명한다.",
+        "MSX Magazine 1985년1월호 부록의 소프트 카탈로그 p60을 직접 확인했다. OCR이 Episode V로 읽은 부분은 원지면에서 Episode IV다. 이 적중은 Episode5 실재 근거가 아니므로 명시적으로 배제했다.",
+        "1984년 제작자 인터뷰도 제목을 이리거스라고만 부르며 Episode5나 속편의 존재를 말하지 않는다. 인터뷰의 다음 신작은 테세우스이므로 그 문맥을 Episode5 발표로 읽지 않았다."
+      ],
+      "sources": [
+        {
+          "title": "Technopolis: HOT ACCESS to Techno Man — 滝口 인터뷰",
+          "url": "https://archive.org/details/technopolis-volume-27-october-1984/page/n104/mode/1up",
+          "sourceType": "contemporary-developer-interview",
+          "issue": "1984-10",
+          "printedPage": "102–104; 핵심103",
+          "scanPage": "0기준 leaf103–105",
+          "accessScope": "인쇄 p102–104 / leaf103–105 원지면 직접 판독. 이리거스 개발 설명은 p103.",
+          "findings": "개발자가 MSX 3D 미로·실시간·22.5도 회전·낮밤 전환을 직접 설명. 프로필에는 이름 읽기 たきぐち・あきら.",
+          "localCache": "work/research-v7/agent-a/technopolis-volume-27-october-1984-leaf103.jpg; work/research-v7/agent-a/technopolis-volume-27-october-1984-leaf104.jpg; work/research-v7/agent-a/technopolis-volume-27-october-1984-leaf105.jpg",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "MSX Magazine: イリーガス 공략 및 레벨0 지도",
+          "url": "https://archive.org/details/msx-magazine-1984-02-ascii-jp/page/n27/mode/1up",
+          "sourceType": "contemporary-game-review-and-screens",
+          "issue": "1984-02",
+          "printedPage": "26",
+          "scanPage": "0기준 leaf27 / PDF28",
+          "accessScope": "원지면 픽셀 직접 판독.",
+          "findings": "낮/밤/로봇 게임 화면 3장, 적외선 뷰어와 출구를 포함한 레벨0 지도, 총10면.",
+          "localCache": "work/research-v7/agent-a/msx-magazine-1984-02-ascii-jp-leaf27.jpg",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "MSX Magazine 1985년1월 부록 MSX Soft Catalog: イリーガス Episode IV",
+          "url": "https://archive.org/download/msx-magazine-1985-01-ascii-jp_2/MSX%20Magazine%20%281985-01%29%20%28ASCII%29%20%28JP%29_MsxSoftCatalog.pdf#page=60",
+          "sourceType": "contemporary-catalogue",
+          "issue": "1985-01 부록",
+          "printedPage": "60",
+          "scanPage": "부록 0기준 leaf59 / PDF60",
+          "accessScope": "본지와 다른 부록 PDF/JP2의 leaf59 원지면 직접 판독. 본지 leaf59로 대체하면 잘못된 페이지가 된다.",
+          "findings": "제목과 패키지의 Episode IV 및 미로 스크린샷. OCR Episode V는 오독.",
+          "localCache": "work/research-v7/agent-a/msx-magazine-1985-01-ascii-jp_2-cat-leaf59.jpg",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "D4 Enterprise: イリーガス Episode IV 배포 공지",
+          "url": "https://www.d4e.co.jp/info/media/20240924_d4e_newsrelease.pdf",
+          "sourceType": "official-reissue",
+          "issue": "2024-09-24",
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "이전 회차 직접 판독한 공식 재발매 표제 근거 재사용.",
+          "findings": "정식 재발매명은 Episode IV. 이를 Mayura 원문 Episode5의 저자 정정으로 해석할 수 없음.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "candidate": "MSX イリーガス Episode IV",
+          "observed": "당시 잡지의 실제 화면3장·레벨0 정답 지도·개발자 인터뷰",
+          "mechanics": "실시간 3D 미로, 낮밤 전환, 적외선 뷰어, 레이저로 로봇 공격, 시간/식량 제약",
+          "playedByAgent": false,
+          "identityEffect": "작품군과 플레이 특징은 구체화됨. 원문 숫자5의 출처는 해결하지 못함."
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "イリーガス Episode IV",
+          "platform": "MSX",
+          "publisher": "ASCII",
+          "rank": "대응 작품군이 매우 유력",
+          "reason": "일치하는 고유 제목, 당대 카탈로그·개발자·화면 자료."
+        },
+        {
+          "title": "イリーガス Episode V / エピソード5",
+          "rank": "이번 범위에서 실재 미확인",
+          "reason": "발견한 OCR V 적중은 원지면 IV. 없다고 단정할 만큼 모든 당대 자료를 전수 조사한 것은 아님."
+        }
+      ],
+      "remainingLimits": [
+        "원작자의 오타라는 직접 증언·수정 이력이나 실재 Episode5 원제품 자료를 찾지 못했다.",
+        "일리거스의 실제 게임 실행·10면 완주를 한 것은 아니다. 공개된 레벨0 지도를 직접 읽은 범위다.",
+        "2024년 공식 공지는 1980년대 제작자 의도나 2001년 마유라 사전의 숫자5를 해명하지 않는다."
+      ],
+      "searchQueries": [
+        "\"イリーガス\" \"Episode V\"",
+        "\"イリーガス\" \"エピソード５\"",
+        "\"イリーガス\" \"エピソード5\"",
+        "\"イリーガス\" \"滝口\"",
+        "\"イリーガス\" \"竹内あきら\"",
+        "\"まゆら\" \"イリーガス\"",
+        "MSX Magazine 1984-02/1985-01 OCR→原画像、Technopolis 1984-10 interview"
+      ],
+      "reviewDate": "2026-10-17",
+      "reviewVersion": 7,
+      "verificationScope": "일본어 사전 원문과 기존 판정을 대조한 뒤 새 웹 검색·보존 원지면/원제품 화면·원매뉴얼 추가 면을 직접 판독. 실제 게임을 실행하거나 전체 대본·전체 잡지를 전수 검수한 것은 아님.",
+      "authorContext": "마유라의 o.game.etc는 독립 무작위 게임명 선택지다. 이 항목을 특정 기종/작품으로 연결하는 제작자 직접 설명은 찾지 못했다.",
+      "priorFilesRead": [
+        "work/final-release/research/result-a.json",
+        "outputs/Mayura-Korean-Final-Guide/game-research.json"
+      ],
+      "corpusAccounting": "MICOM 기존 OCR 재탐색과 원지면 이번 첫 판독을 구분. 같은 파일의 새 다운로드·이름 변경을 신규 조사 자료로 세지 않음."
+    },
+    {
+      "japanese": "オイルフィールド",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "FM-7판의 실제 게임 화면으로 국가 개발·전쟁 전략 게임임을 확인했다. MZ판 석유 시추 게임과 다른 내용이며, 둘 중 원문이 어느 작품을 뜻하는지는 결정할 수 없다.",
+      "recommendedKorean": "오일 필드",
+      "originalLocation": "o.game.etc:585",
+      "newFindings": [
+        "FM-7.com에 보존된 원게임 화면2장을 새로 직접 판독했다. THE OIL FIELD, AUTUMN 1984와 4개 국가의 세계지도, 자원 가격이 표시된다.",
+        "국가별 화면은 격자 지도와 재정·석유·생산물·군사력 및 개발·투자·거래·공격·세금·군사·첩보·조사 명령을 보여 준다. 따라서 국가간 경제/전쟁 전략 게임이라는 기존 서지 설명을 실제 UI로 보강했다.",
+        "이 화면의 AUTUMN 1984는 게임 내부 시점이다. 발매일이나 카세트 발행일로 사용하지 않았다.",
+        "이미 확인한 MZ판의 BORING 시추 격자 화면과 목적·조작이 다르다. 같은 이름이라는 이유로 두 계열을 이식판으로 합칠 수 없다."
+      ],
+      "sources": [
+        {
+          "title": "FM-7.com 보존: THE OIL FIELD 세계지도 화면",
+          "url": "https://fm-7.com/museum/products/ogw7y6tz/ogw7y6tz-01-02-1-0001.png",
+          "sourceType": "preserved-game-screen",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "원본 PNG 픽셀 직접 판독.",
+          "findings": "THE OIL FIELD 표제, AUTUMN1984, 국가 지도와 자원 시세.",
+          "localCache": "work/research-v7/agent-a/oil-title.png",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "FM-7.com 보존: THE OIL FIELD 국가 명령 화면",
+          "url": "https://fm-7.com/museum/products/ogw7y6tz/ogw7y6tz-01-02-1-0002.png",
+          "sourceType": "preserved-game-screen",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "원본 PNG 픽셀 직접 판독.",
+          "findings": "개발·투자·무역·공격·세금·군사·첩보·조사 명령과 자원/군사 수치.",
+          "localCache": "work/research-v7/agent-a/oil-game.png",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "FM-7.com: オイルフィールド 상품 보존 항목",
+          "url": "https://fm-7.com/museum/products/ogw7y6tz/",
+          "sourceType": "preservation-catalogue",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "페이지 HTML·그 안의 원화면 링크 대조. 저자/이식자 정보는 보존목록의 주장으로 분리.",
+          "findings": "PC-8001 원작/藤原敏樹의 FM-7 이식, TAPE ASCII 1984-11이라는 서지. 이번에 원프로그램 소스·테이프 라벨 자체를 확인한 것은 아님.",
+          "localCache": "work/research-v7/agent-a/oil.html",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "Oh!MZ 1982년11월 SHARP 광고",
+          "url": "https://archive.org/download/oh-mz-1982-11/Oh%21MZ_1982-11.pdf#page=7",
+          "sourceType": "contemporary-publisher-ad",
+          "issue": "1982-11",
+          "printedPage": null,
+          "scanPage": "PDF7",
+          "accessScope": "이전 회차 판독한 MZ 제품 표 근거 재사용.",
+          "findings": "MZ-1200용 オイルフィールド MZ-80T30P.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        },
+        {
+          "title": "MZ-1200 복원 작업기: オイルフィールド 실제 화면",
+          "url": "https://keigox68000.hatenablog.com/entry/20140514/p1",
+          "sourceType": "owner-preservation-screen-and-log",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": null,
+          "accessScope": "이전 회차 직접 판독한 보존 화면과 작업 기록 재사용.",
+          "findings": "SHARP 표제와 BORING/격자 시추 화면. FM-7 국가 전략과 내용이 다름.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        },
+        {
+          "title": "MSX Magazine 1984년11월 TAPE ASCII 광고",
+          "url": "https://archive.org/details/msx-magazine-1984-11-ascii-jp/page/n45/mode/1up",
+          "sourceType": "contemporary-ad",
+          "issue": "1984-11",
+          "printedPage": null,
+          "scanPage": "0기준 leaf45",
+          "accessScope": "이전 회차 원지면 판독 결과 재사용.",
+          "findings": "TAPE ASCII 수록 제품군의 당대 판매 맥락.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "candidate": "ASCII THE OIL FIELD / FM-7",
+          "observed": "세계지도·국가 상세 원게임 화면2장",
+          "playedByAgent": false,
+          "identityEffect": "전쟁·자원 전략 게임. 시추형 MZ판과 별개인 점을 시각적으로 뒷받침."
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "オイルフィールド",
+          "platform": "MZ-80/MZ-1200 계열",
+          "publisher": "SHARP MZ-80T30P / COM PAC 관련 판매 기록",
+          "reason": "당대 제품명과 시추 게임 화면이 확인됨. 유통 관계·판본은 각각 구분."
+        },
+        {
+          "title": "THE OIL FIELD / オイルフィールド",
+          "platform": "PC-8001 원작·FM-7 이식",
+          "publisher": "ASCII/TAPE ASCII",
+          "reason": "국가 개발·무역·전쟁 전략. 실제 화면과 보존 서지가 대응."
+        }
+      ],
+      "remainingLimits": [
+        "마유라 제목에는 시추·국가·무역·기종 등의 구별 단서가 없다.",
+        "MZ80, MZ1200, COM PAC, SHARP의 유통/개정 관계를 동일 제목만으로 단정하지 않았다.",
+        "실제 FM-7 게임 실행·승리 조건까지 플레이한 것은 아니다."
+      ],
+      "searchQueries": [
+        "\"オイルフィールド\" \"池柳\"",
+        "\"オイルフィールド\" \"藤原敏樹\"",
+        "\"オイルフィールド\" \"PC-8001\"",
+        "\"オイルフィールド\" \"MZ-80T30P\"",
+        "\"TAPE ASCII\" \"1984\" \"オイルフィールド\"",
+        "ASCII 1984 November Oil Field screenshots"
+      ],
+      "reviewDate": "2026-10-17",
+      "reviewVersion": 7,
+      "verificationScope": "일본어 사전 원문과 기존 판정을 대조한 뒤 새 웹 검색·보존 원지면/원제품 화면·원매뉴얼 추가 면을 직접 판독. 실제 게임을 실행하거나 전체 대본·전체 잡지를 전수 검수한 것은 아님.",
+      "authorContext": "마유라의 o.game.etc는 독립 무작위 게임명 선택지다. 이 항목을 특정 기종/작품으로 연결하는 제작자 직접 설명은 찾지 못했다.",
+      "priorFilesRead": [
+        "work/final-release/research/result-a.json",
+        "outputs/Mayura-Korean-Final-Guide/game-research.json"
+      ],
+      "corpusAccounting": "MICOM 기존 OCR 재탐색과 원지면 이번 첫 판독을 구분. 같은 파일의 새 다운로드·이름 변경을 신규 조사 자료로 세지 않음."
+    },
+    {
+      "japanese": "スターファイター",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "이전 PC-6001/SystemSoft 후보는 スターファイヤー의 오독이므로 제거해야 한다. 대신 같은 표의 Cypress/MB-6885와 새로 읽은 Cypress/JR-200 S-128을 정확히 확인했다. Hudson HC-20·MZ700·MSX-LD 후보가 남아 한 작품으로 확정되지는 않는다.",
+      "recommendedKorean": "스타 파이터",
+      "originalLocation": "o.game.etc:646",
+      "newFindings": [
+        "중요 정오: Technopolis 1983년1월 인쇄p14 / leaf15의 PC-6001 SystemSoft 9,800엔 행은 スターファイヤー(Star Fire)다. 앞선 조사에서 スターファイター로 적은 것은 오류다. 같은 면의 MB-6885 / サイプレス 표에는 실제 スターファイター 2,800엔이 따로 있다.",
+        "MICOM 1984년3월 인쇄p571 / leaf546의 サイプレス 원광고를 새로 직접 읽었다. National JR-200용 スターファイター는 제품번호 S-128, 가격2,800엔. 플레이어가 연방군 우주선 Falcon을 조종하며 아군의 급유를 받고 Broder군 UFO를 파괴한다는 설정을 명시한다.",
+        "JR-200 광고에는 게임 삽화가 실려 있다. 이를 실제 게임 실행 화면으로 오인하지 않는다. MB-6885 표와 제조사가 같더라도 원코드나 이식 설명 없이 동일판이라고 합치지 않았다.",
+        "MICOM 1982년12월 leaf24의 Epson 공식 광고에도 スターファイター가 나온다. 정확히는 エプソンソフト・ライブラリー의 취미 목록이고, 아래의 HC-20専用ソフト集(アスキー・ソフトウェアバンクより)는 별도 목록이다. OCR을 이어 읽어 스타파이터를 ASCII 제품으로 잘못 귀속시키지 않았다.",
+        "이 Epson 광고만으로 Hudson H2-A603과 동일 상품임을 확정할 수 없다. 기존 Hudson 광고와 원매뉴얼로 확인한 MSX-LD STARFIGHTERS는 별도의 살아 있는 후보다."
+      ],
+      "sources": [
+        {
+          "title": "Technopolis 1983년1월호 기종별 가격표 — 이전 조사 오류 정정",
+          "url": "https://archive.org/details/technopolis-volume-6-january-1983/page/n15/mode/1up",
+          "sourceType": "contemporary-price-list",
+          "issue": "1983-01",
+          "printedPage": "14",
+          "scanPage": "0기준 leaf15 / PDF16",
+          "accessScope": "이전 회차 사용한 원지면을 이번에 다시 시각 판독하여 오독 교정. 새 잡지 발견으로 세지 않음.",
+          "findings": "PC-6001/SystemSoft는 スターファイヤー 9,800엔. MB-6885/サイプレス는 スターファイター 2,800엔.",
+          "localCache": "work/research/round3-2-sources/technopolis-volume-6-january-1983-leaf15.jpg",
+          "newlyInspectedInV7": false
+        },
+        {
+          "title": "月刊マイコン 1984년3월 サイプレス JR-200 광고",
+          "url": "https://archive.org/details/micom-1984-03/page/n546/mode/1up",
+          "sourceType": "contemporary-publisher-ad",
+          "issue": "1984-03",
+          "printedPage": "571",
+          "scanPage": "0기준 leaf546 / 디지털547",
+          "accessScope": "기존 OCR 코퍼스를 재탐색해 이번에 해당 원지면을 처음 직접 판독. 광고 삽화와 제품 설명이며 실제 게임 화면은 아님.",
+          "findings": "JR-200 スターファイター S-128, 2,800엔. Falcon·아군 급유·Broder군 UFO 설정.",
+          "localCache": "work/research-v7/agent-a/micom-1984-03-leaf546.jpg",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "月刊マイコン 1982년12월 Epson 광고",
+          "url": "https://archive.org/details/micom-1982-12/page/n24/mode/1up",
+          "sourceType": "contemporary-manufacturer-ad",
+          "issue": "1982-12",
+          "printedPage": null,
+          "scanPage": "0기준 leaf24 / 디지털25; 인쇄쪽수 없음",
+          "accessScope": "기존 OCR 코퍼스에서 찾아 이번에 해당 원지면 픽셀 직접 판독.",
+          "findings": "Epson Software Library 취미 목록에 スターファイター. 바로 아래 ASCII Software Bank 목록과는 분리된 제목.",
+          "localCache": "work/research-v7/agent-a/micom-1982-12-leaf24.jpg",
+          "newlyInspectedInV7": true
+        },
+        {
+          "title": "Oh!MZ 1982년9월 Hudson 광고",
+          "url": "https://archive.org/details/oh-mz-1982-09/page/n69/mode/1up",
+          "sourceType": "contemporary-publisher-ad",
+          "issue": "1982-09",
+          "printedPage": null,
+          "scanPage": "0기준 leaf69",
+          "accessScope": "이전 회차의 원지면 판독 결과를 유효 후보 검토에 재사용.",
+          "findings": "HC-20 スターファイター H2-A603, 3,000엔.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        },
+        {
+          "title": "月刊マイコン 1983년6월 MZ-700 소프트 가격표",
+          "url": "https://archive.org/details/19836/page/n445/mode/1up",
+          "sourceType": "contemporary-price-list",
+          "issue": "1983-06",
+          "printedPage": null,
+          "scanPage": "0기준 leaf445",
+          "accessScope": "이전 회차 원지면 판독 결과 재사용. 이번 Archive.org metadata는 표제 _月刊マイコン 1983 06, 발행자 電波新聞社로 확인. 이전 메모 중 I/O라는 표기는 바로잡음.",
+          "findings": "MZ-700 スターファイター, 제품3562, 2,800엔. 제작사 및 타기종 관계는 미정.",
+          "localCache": null,
+          "newlyInspectedInV7": false,
+          "bibliographicCheck": "https://archive.org/metadata/19836"
+        },
+        {
+          "title": "MSX Magazine 1985년1월: LD 음악담당 大森俊之 인터뷰",
+          "url": "https://archive.org/details/msx-magazine-1985-01-ascii-jp_2/page/n94/mode/1up",
+          "sourceType": "contemporary-production-interview",
+          "issue": "1985-01",
+          "printedPage": "93",
+          "scanPage": "0기준 leaf94",
+          "accessScope": "이전 회차 직접 판독한 원지면 근거 재사용.",
+          "findings": "MSX-LD 작품을 당시 スターファイター 단수로도 표기한다.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        },
+        {
+          "title": "STARFIGHTERS 1984 ASCII 일본 원매뉴얼",
+          "url": "https://archive.org/details/Starfighters_1984_ASCII_JP",
+          "sourceType": "original-manual-preservation-scan",
+          "issue": null,
+          "printedPage": null,
+          "scanPage": "PDF2–4,9",
+          "accessScope": "이전 회차 PDF2–4·9면 직접 판독 결과 재사용.",
+          "findings": "MSX/Pioneer LD, Horizon/SWACS/F/A-9/Orphe 설정과 조작 설명.",
+          "localCache": null,
+          "newlyInspectedInV7": false
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "candidate": "Cypress / JR-200 S-128",
+          "observed": "당시 제조사 광고의 조작 목적·세계 설정",
+          "mechanics": "Falcon 우주선 조종, 아군 급유, Broder군 UFO 격파",
+          "evidenceType": "광고 설명과 삽화; 실제 플레이 화면은 아님",
+          "playedByAgent": false
+        },
+        {
+          "candidate": "ASCII MSX-LD STARFIGHTERS",
+          "observed": "이전 원매뉴얼 판독",
+          "mechanics": "Horizon·SWACS·F/A-9·Orphe의 탐지/전자전/무장 선택",
+          "playedByAgent": false
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "スターファイター",
+          "platform": "MB-6885",
+          "publisher": "サイプレス / Cypress",
+          "status": "실재 표제 확인",
+          "reason": "1983년1월 기종별 가격표."
+        },
+        {
+          "title": "スターファイター",
+          "platform": "National JR-200",
+          "publisher": "サイプレス / Cypress",
+          "product": "S-128",
+          "status": "실재 표제·내용 확인",
+          "reason": "1984년3월 제조사 광고. MB판과 이식 관계는 미정."
+        },
+        {
+          "title": "スターファイター",
+          "platform": "EPSON HC-20",
+          "publisher": "Hudson",
+          "product": "H2-A603",
+          "status": "기존 실재 후보 유지",
+          "reason": "1982년9월 Hudson 광고."
+        },
+        {
+          "title": "スターファイター",
+          "platform": "MZ-700",
+          "product": "3562",
+          "status": "기존 실재 후보 유지; 제작사 미정"
+        },
+        {
+          "title": "STARFIGHTERS / スターファイターズ",
+          "platform": "MSX + LaserDisc",
+          "publisher": "ASCII / LaserDisc社",
+          "status": "기존 실재 후보 유지",
+          "reason": "당시 제작 참여자 인터뷰에서 단수 スターファイター 사용."
+        }
+      ],
+      "rejectedAlternatives": [
+        {
+          "title": "スターファイヤー / STAR FIRE",
+          "platform": "PC-6001",
+          "publisher": "SystemSoft",
+          "reason": "Technopolis의 실제 표제가 スターファイヤー. 원문의 スターファイター와 다른 이름이며 앞선 연구의 오독이다."
+        }
+      ],
+      "correctionsToPriorResearch": [
+        {
+          "field": "SystemSoft PC-6001 スターファイター 9,800円",
+          "correction": "삭제: 실제 지면은 スターファイヤー. MB-6885/サイプレス의 スターファイター 2,800円과 혼동하지 말 것."
+        },
+        {
+          "field": "HC-20 スターファイター를 MICOM 1982-12에서 ASCII Software Bank에 귀속",
+          "correction": "금지: 지면의 해당 항목은 Epson Software Library 목록이며 ASCII 목록은 그 아래 따로 시작한다."
+        },
+        {
+          "field": "19836 잡지 항목을 I/O 1983년6월이라고 한 중간 메모",
+          "correction": "Archive.org 서지는 _月刊マイコン 1983 06 / 電波新聞社. 동일 leaf445를 I/O 지면이라고 소개하지 말 것."
+        }
+      ],
+      "remainingLimits": [
+        "Cypress MB-6885판과 JR-200판이 동일 설계인지, Hudson HC-20판과 Epson library 항목이 동일 상품인지 추가 원제품·코드·이식 설명이 필요하다.",
+        "게임 이름만 있는 마유라 원문에는 Falcon·Orphe·기종 등 식별 단서가 없다.",
+        "이전 연구의 오독을 제거해도 실제로 같은 이름으로 팔린 여러 작품이 남는다."
+      ],
+      "searchQueries": [
+        "\"スターファイター\" \"サイプレス\"",
+        "\"スターファイター\" \"JR-200\"",
+        "\"スターファイター\" \"MB-6885\"",
+        "\"スターファイター\" \"H2-A603\"",
+        "\"スターファイヤー\" \"システムソフト\"",
+        "\"まゆら\" \"スターファイター\"",
+        "MICOM 1984-03 OCR→leaf546; MICOM 1982-12 OCR→leaf24"
+      ],
+      "reviewDate": "2026-10-17",
+      "reviewVersion": 7,
+      "verificationScope": "일본어 사전 원문과 기존 판정을 대조한 뒤 새 웹 검색·보존 원지면/원제품 화면·원매뉴얼 추가 면을 직접 판독. 실제 게임을 실행하거나 전체 대본·전체 잡지를 전수 검수한 것은 아님.",
+      "authorContext": "마유라의 o.game.etc는 독립 무작위 게임명 선택지다. 이 항목을 특정 기종/작품으로 연결하는 제작자 직접 설명은 찾지 못했다.",
+      "priorFilesRead": [
+        "work/final-release/research/result-a.json",
+        "outputs/Mayura-Korean-Final-Guide/game-research.json"
+      ],
+      "corpusAccounting": "MICOM 기존 OCR 재탐색과 원지면 이번 첫 판독을 구분. 같은 파일의 새 다운로드·이름 변경을 신규 조사 자료로 세지 않음."
+    },
+    {
+      "japanese": "クルセイダー",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "우선 해석 유지; 원저자의 지칭 작품까지 단일 확정하지 않음",
+      "preferredIdentity": "クルセーダー / CRUSADER (Pony·Compile의 MSX 작품)을 문맥상 우선; クルセイダー：ノーリモース(Origin/EA)의 축약 가능성은 남음",
+      "recommendedKorean": "크루세이더",
+      "newFindings": [
+        "MSX Magazine 1986년 2월호의 PONY 원광고에서 CRUSADER/クルセーダー, MSX, R49X5083, 4,900엔 및 세 장의 게임 화면을 새로 직접 판독했다. 후대 복각 공지만으로 존재를 확인했던 단계를 보강한다.",
+        "광고는 공주 구출·마왕·무기와 다층 횡방향 플랫폼을 보여 준다. 원문 주변 PC/MSX 타이틀과 어울리는 후보이지만, 원문에는 이 줄거리나 화면을 가리키는 설명이 없다.",
+        "1980년대 원광고에 단독 제목이 확인되어도 1997년 EA 일본판의 실제 クルセイダー 표기와 당대 기사 내 표기 변이를 없애지는 못한다. 이/장음 차이로 어느 한쪽을 배제하지 않는다."
+      ],
+      "sources": [
+        {
+          "id": "crusader-msxm-198602",
+          "title": "MSX Magazine 1986-02 PONY 원광고: CRUSADER / ALCAZAR",
+          "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Magazine/MSX%20Magazine%20%281986-02%29.pdf#page=46",
+          "issue": "1986-02",
+          "printedPage": null,
+          "scanPage": {
+            "pdfOneBased": 46,
+            "pdfIndexZeroBased": 45
+          },
+          "directVerificationScope": "광고 전체 이미지 직접 판독. 광고에 인쇄 쪽 번호는 보이지 않는다. 후대 색인은 44쪽이라 하나 실제 PDF 위치 46과 분리해 기록.",
+          "finding": "표제·MSX 표기·판매코드·가격·게임 사진·구출 이야기 확인.",
+          "novelty": "새 원지면 직접 판독; 누적 JSON/보고서의 URL 대조에서도 앞선 채택 기록 없음.",
+          "localEvidence": "work/research-v7/b-sources/msx198602-p45.png",
+          "imageURL": null
+        },
+        {
+          "id": "crusader-egga",
+          "title": "D4 공식 MSX판 배포 공지",
+          "url": "https://d4e.co.jp/20240702/4529",
+          "issue": "2024-07-02",
+          "printedPage": null,
+          "scanPage": null,
+          "directVerificationScope": "이전 회차 직접 열람 기록 대조",
+          "finding": "Compile MSX 작품의 권리사 공식 식별.",
+          "novelty": "기존 근거; 새 출처로 세지 않음.",
+          "localEvidence": null,
+          "imageURL": null
+        },
+        {
+          "id": "crusader-pcwatch",
+          "title": "PC Watch クルセイダー 일본판 리뷰",
+          "url": "https://pc.watch.impress.co.jp/docs/article/970509/game.htm",
+          "issue": "1997-05-09",
+          "printedPage": null,
+          "scanPage": null,
+          "directVerificationScope": "이전 회차 본문 열람 기록 대조",
+          "finding": "EA/Origin의 근미래 쿼터뷰 액션은 별개 작품이고 기사에 クルセーダー/クルセイダー 변이가 함께 나온다.",
+          "novelty": "기존 근거; 새 출처로 세지 않음.",
+          "localEvidence": null,
+          "imageURL": null
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "sourceId": "crusader-msxm-198602",
+          "observed": "세 장의 화면은 층이 나뉜 가로 플랫폼과 아이템/적 배치를 보여 준다. 활자와 캐릭터 삽화는 무기를 써 공주를 구출하는 모험을 설명한다.",
+          "limit": "이미지에서 확인한 구조와 광고 설명이다. 전체 플레이·엔딩·MSX판 설명서 전문 검증을 주장하지 않는다."
+        }
+      ],
+      "alternatives": [
+        {
+          "identity": "クルセーダー / CRUSADER — PONY·Compile MSX",
+          "assessment": "단독 기본 제목과 인접 PC/MSX 맥락이 맞아 우선."
+        },
+        {
+          "identity": "クルセイダー：ノーリモース — Origin/EA Windows95",
+          "assessment": "일본 체험판 원표지와 1997년 기사에서 실제 존재. 부제 생략 가능성을 원문만으로 배제할 수 없음."
+        },
+        {
+          "identity": "フライングクルセイダー / クルセーダー作戦",
+          "assessment": "MICOM OCR에서 찾은 자작게임의 헬리콥터명·별도 전쟁 시나리오명은 단어가 겹친다는 이유만으로 추가 후보로 삼지 않음. 이번 원이미지 판독 근거는 아님."
+        }
+      ],
+      "remainingLimits": [
+        "원문 o.game.etc:672에는 플랫폼·주인공·부제·플레이 묘사가 없다. 새 광고가 저자 의도를 직접 설명하지 않는다.",
+        "1985/1986 자료의 연도 차이만으로 발매일을 다시 확정하지 않는다.",
+        "정식 MSX 매뉴얼·EA 일본판 대본을 새로 확보하지 못했다."
+      ],
+      "searchQueries": [
+        "クルセーダー MSX 説明書",
+        "クルセイダー MSX 雑誌",
+        "MSX Magazine 1986 02 Crusader Pony",
+        "クルセイダー ノーリモース 日本語 マニュアル",
+        "MICOM corpus クルセイダー / クルセーダー"
+      ],
+      "originalContext": {
+        "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+        "originalLocations": [
+          "o.game.etc:672"
+        ],
+        "localContext": [
+          {
+            "index": 664,
+            "japanese": "ウットイ"
+          },
+          {
+            "index": 665,
+            "japanese": "ザイオン"
+          },
+          {
+            "index": 666,
+            "japanese": "バグ・アタック"
+          },
+          {
+            "index": 667,
+            "japanese": "指輪物語"
+          },
+          {
+            "index": 668,
+            "japanese": "うっでぃぽこ"
+          },
+          {
+            "index": 669,
+            "japanese": "ナイトフライト"
+          },
+          {
+            "index": 670,
+            "japanese": "ディスクウォーリア"
+          },
+          {
+            "index": 671,
+            "japanese": "サラダの国のトマト姫"
+          },
+          {
+            "index": 672,
+            "japanese": "クルセイダー"
+          },
+          {
+            "index": 673,
+            "japanese": "キングスナイト"
+          },
+          {
+            "index": 674,
+            "japanese": "パワードナイト"
+          },
+          {
+            "index": 675,
+            "japanese": "ワニワニパニック"
+          },
+          {
+            "index": 676,
+            "japanese": "クリスタルチェイサー"
+          },
+          {
+            "index": 677,
+            "japanese": "魔法使いの妹子"
+          },
+          {
+            "index": 678,
+            "japanese": "冒険浪漫"
+          },
+          {
+            "index": 679,
+            "japanese": "ラビアン"
+          },
+          {
+            "index": 680,
+            "japanese": "タイムトレック"
+          }
+        ],
+        "interpretation": [
+          "672 앞뒤는 ディスクウォーリア／サラダの国のトマト姫／キングスナイト／パワードナイト. 고전 PC/MSX 연상을 보강하지만 675에는 ワニワニパニック, 676에는 クリスタルチェイサー도 있어 단일 기종 목록은 아니다.",
+          "627 ウイングコマンダー도 같은 풀에 있어 Origin 계열이 목록 범위 밖이라고 할 수 없다. 원문에 ノーリモース의 별도 슬롯은 발견하지 못했다."
+        ],
+        "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+        "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+      },
+      "method": "당대 원지면·원광고·공식 게임 화면의 이미지 판독과 기존 기록 대조. 상업 게임을 직접 실행·조작한 기록은 아님.",
+      "checkedDate": "2026-10-17"
+    },
+    {
+      "japanese": "ラブリーエンジェル",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "우선 해석 유지; 원저자의 지칭 작품까지 단일 확정하지 않음",
+      "preferredIdentity": "悪戯天使 / LOVELY ANGEL (日本物産, 1984 아케이드)을 우선; CASIO CG-128 LOVELY ANGEL이라는 별개 LCD 제품 존재",
+      "recommendedKorean": "러블리 엔젤",
+      "newFindings": [
+        "HAMSTER 공식 제품 페이지의 실게임 이미지 3장을 새로 픽셀 판독했다. 별·날개 달린 천사·완성된 별자리, 백조 별자리와 ハクチョウ 2700 표기가 보인다.",
+        "이 화면은 기존 1984년 판매광고의 별자리 게임 설명과 일치한다. 아케이드 悪戯天使/LOVELY ANGEL 쪽의 실제 놀이 내용은 명료해졌다.",
+        "CASIO CG-128의 소장품 페이지와 매뉴얼 탐색에서는 일본 당시 카타카나명·연도·설명서를 새로 확인하지 못했다. 같은 영문명 상자는 존재하나 아케이드와의 관계나 일본어 호칭은 별도 문제다."
+      ],
+      "sources": [
+        {
+          "id": "lovely-official-shots",
+          "title": "HAMSTER アーケードアーカイブス 悪戯天使 공식 실게임 화면",
+          "url": "https://www.arcadearchives.com/title/aca-230/",
+          "issue": "현재 공식 복각 페이지; 원작 1984",
+          "printedPage": null,
+          "scanPage": null,
+          "directVerificationScope": "본문은 기존 열람. 이번에는 공식 정지화면 ss01,ss02,ss03 세 장을 직접 열어 픽셀 판독.",
+          "finding": "별 연결 화면, 천사, 백조 완성 상태 및 일본어 점수 표시 확인.",
+          "novelty": "기존 페이지의 새 화면 판독. 독립 신규 잡지 출처로 세지 않음.",
+          "localEvidence": "work/research-v7/b-sources/lovely-screen03.png",
+          "imageURL": "https://www.arcadearchives.com/wp/wp-content/uploads/2024/12/aca-c3yakhsj-ss03.png",
+          "additionalImageURLs": [
+            "https://www.arcadearchives.com/wp/wp-content/uploads/2024/12/aca-c3yakhsj-ss01.png",
+            "https://www.arcadearchives.com/wp/wp-content/uploads/2024/12/aca-c3yakhsj-ss02.png"
+          ]
+        },
+        {
+          "id": "lovely-gm19841201",
+          "title": "カワクス 판매광고 悪戯天使 / LOVELY ANGEL",
+          "url": "https://onitama.tv/gamemachine/pdf/19841201p.pdf#page=6",
+          "issue": "1984-12-01",
+          "printedPage": 11,
+          "scanPage": {
+            "pdfOneBased": 6,
+            "side": "left"
+          },
+          "directVerificationScope": "이전 회차 원지면 직접 판독 기록 대조",
+          "finding": "별자리를 그리는 게임. 광고주는 カワクス이며 일본물산 자체광고라는 표현을 쓰지 않음.",
+          "novelty": "기존 근거.",
+          "localEvidence": null,
+          "imageURL": null
+        },
+        {
+          "id": "lovely-casio",
+          "title": "CASIO CG-128 원상자 앞면",
+          "url": "https://handheldempire.com/game_images/464_1256470270576_Casio_Lovely_Angel.jpg",
+          "issue": "제품 연도 미확인",
+          "printedPage": null,
+          "scanPage": null,
+          "directVerificationScope": "앞선 회차 직접 판독 사진 및 이번 소장품 페이지 대조",
+          "finding": "CASIO / CG-128 / LOVELY ANGEL의 영문명 확인.",
+          "novelty": "기존 근거. 일본 발매명·연도의 신규 확인 없음.",
+          "localEvidence": null,
+          "imageURL": null
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "sourceId": "lovely-official-shots",
+          "observed": "우주 배경에서 별을 연결해 별자리를 만들며, 완성된 백조의 윤곽과 가타카나 표제를 직접 확인했다. 적을 활로 물리치는 설명과 란/람 보너스 규칙은 기존 공식 본문에서 확인된 내용이다.",
+          "limit": "정지화면을 확인했으며 직접 조작이나 전체 스테이지 완주는 하지 않았다. 신설 대본을 확보했다고 쓰지 않는다."
+        }
+      ],
+      "alternatives": [
+        {
+          "identity": "悪戯天使 / Lovely Angel — Nichibutsu 아케이드",
+          "assessment": "일본 당대 일영 제목 대응과 이번 공식 실게임 화면이 있어 우선."
+        },
+        {
+          "identity": "CASIO CG-128 LOVELY ANGEL LCD",
+          "assessment": "동일 영문명을 가진 별개 실물제품. 당시 일본어 표제를 못 찾았으므로 아케이드와 동등한 강도라고 하지 않지만 존재 자체는 배제 불가."
+        }
+      ],
+      "remainingLimits": [
+        "원문 o.game.etc:773에는 별자리·활·CASIO 등 식별 단서가 없다.",
+        "CASIO 게임의 설명서/일본 당시 광고를 새로 확보하지 못했다.",
+        "정확한 한국어 표기는 원문 러블리 엔젤을 유지하며 별명 장난꾸러기 천사로 임의 변경하지 않는다."
+      ],
+      "searchQueries": [
+        "ラブリーエンジェル 日本物産 雑誌",
+        "ラブリーエンジェル カシオ",
+        "CASIO Lovely Angel CG-128 manual instructions",
+        "CG-128 Lovely Angel Japan",
+        "悪戯天使 アーケードアーカイブス スクリーンショット"
+      ],
+      "originalContext": {
+        "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+        "originalLocations": [
+          "o.game.etc:773"
+        ],
+        "localContext": [
+          {
+            "index": 765,
+            "japanese": "エボリューション"
+          },
+          {
+            "index": 766,
+            "japanese": "ザ・ブラックバス"
+          },
+          {
+            "index": 767,
+            "japanese": "マカダム"
+          },
+          {
+            "index": 768,
+            "japanese": "バトルシップクラプトン"
+          },
+          {
+            "index": 769,
+            "japanese": "ＥＭＭＹ"
+          },
+          {
+            "index": 770,
+            "japanese": "ファイナルロリータ"
+          },
+          {
+            "index": 771,
+            "japanese": "ソード オブ レジェンド"
+          },
+          {
+            "index": 772,
+            "japanese": "天使たちの午後"
+          },
+          {
+            "index": 773,
+            "japanese": "ラブリーエンジェル"
+          },
+          {
+            "index": 774,
+            "japanese": "ロストパワー"
+          },
+          {
+            "index": 775,
+            "japanese": "ＣＯＳＭＩＣ ＣＨＡＳＭ"
+          },
+          {
+            "index": 776,
+            "japanese": "ライナス"
+          },
+          {
+            "index": 777,
+            "japanese": "マリオブラザーズ"
+          },
+          {
+            "index": 778,
+            "japanese": "マンハッタン"
+          },
+          {
+            "index": 779,
+            "japanese": "ライレーン"
+          },
+          {
+            "index": 780,
+            "japanese": "カラテカ"
+          },
+          {
+            "index": 781,
+            "japanese": "インビテーション"
+          }
+        ],
+        "interpretation": [
+          "773은 天使たちの午後 뒤, ロストパワー 앞. PC 성인물·고전 아케이드가 함께 들어 있어 이름 속 ‘천사’ 연상으로 모였을 가능성도 있으나 작성 의도는 확인되지 않았다.",
+          "다른 사전에 러블리 엔젤의 게임방식을 특정하는 대사는 없었다. 悪戯天使의 별도 게임 슬롯도 발견하지 못했지만 중복 허용 목록이므로 부재를 결정 근거로 삼지 않는다."
+        ],
+        "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+        "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+      },
+      "method": "당대 원지면·원광고·공식 게임 화면의 이미지 판독과 기존 기록 대조. 상업 게임을 직접 실행·조작한 기록은 아님.",
+      "checkedDate": "2026-10-17"
+    },
+    {
+      "japanese": "ダークホース",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "타이토 초기 메달 경마 우선 해석 유지; 새 독립 원자료의 식별 단서는 추가 확보하지 못함",
+      "preferredIdentity": "タイトー DARK HORSE / ダーク・ホース(1975 메달 경마)를 우선; 東和物産 판매 소형 동명기 및 Champion Soft PC 경마 소프트웨어는 별개 비교 대상",
+      "recommendedKorean": "다크 호스",
+      "newFindings": [
+        "Oh!MZ 1984-09 인쇄156쪽 목록을 다시 직접 읽어 ダークホース/チャンピオンソフト/T 3,800엔을 재확인했다. 누적 round4 기록과 같은 지면이므로 신규 발견으로 세지 않는다.",
+        "PC 후보를 단순 경마 시뮬레이션 게임으로 확정하는 설명은 피한다. 보존 DB는 실용 소프트로 분류하며, 후대 전재 목록의 경마 예측 설명은 원광고 이미지까지 연결되지 않았다. 이번 지면 자체에는 예측 기능의 상세 설명이 없다.",
+        "MICOM 103개 OCR 파일의 명칭 변형 검색에서도 직접 읽을 새 광고를 얻지 못했다. 103개 파일 중 대부분은 기존 코퍼스 재활용이며 검색 실패를 제품 부재 증명으로 삼지 않는다."
+      ],
+      "sources": [
+        {
+          "id": "dark-ohmz",
+          "title": "Oh!MZ 1984-09 ホビー 소프트웨어 목록",
+          "url": "https://archive.org/details/oh_mz_issue_28_september_1984/page/n157/mode/1up",
+          "issue": "1984-09",
+          "printedPage": 156,
+          "scanPage": {
+            "scanLeafZeroBased": 157,
+            "scanOneBased": 158
+          },
+          "directVerificationScope": "목록 14~16행과 제조사 반복부호를 이미지로 직접 재판독.",
+          "finding": "16행 ダークホース, Champion Soft, 테이프 3,800엔. ザ・ 없는 표기가 PC 제품에도 실제 존재.",
+          "novelty": "round4에서 이미 이미지 판독한 지면의 재열람. 새 원자료로 세지 않음.",
+          "localEvidence": "work/research-v7/b-sources/darkhorse-ohmz198409-n157.jpg",
+          "imageURL": null
+        },
+        {
+          "id": "dark-gm-launch",
+          "title": "Game Machine 타이토 Dark Horse / Dead Heat 소개",
+          "url": "https://onitama.tv/gamemachine/pdf/19750228p.pdf#page=2",
+          "issue": "1975-02-28",
+          "printedPage": 3,
+          "scanPage": {
+            "pdfOneBased": 2,
+            "side": "left"
+          },
+          "directVerificationScope": "이전 원지면 판독 기록 대조",
+          "finding": "타이토의 두 초기 메달제품이 함께 소개됨.",
+          "novelty": "기존 근거.",
+          "localEvidence": null,
+          "imageURL": null
+        },
+        {
+          "id": "dark-towa",
+          "title": "Game Machine 東和物産 ダークホース 광고",
+          "url": "https://onitama.tv/gamemachine/pdf/19750410p.pdf#page=2",
+          "issue": "1975-04-10",
+          "printedPage": 3,
+          "scanPage": {
+            "pdfOneBased": 2,
+            "side": "left"
+          },
+          "directVerificationScope": "이전 원지면 판독 기록 대조",
+          "finding": "타이토 대형기와 구별되는 판매사·소형기 사진.",
+          "novelty": "기존 근거.",
+          "localEvidence": null,
+          "imageURL": null
+        },
+        {
+          "id": "dark-fm7",
+          "title": "Oh!FM-7 ザ・ダークホース 보존 DB",
+          "url": "https://fm-7.com/museum/products/1f4cwocj/",
+          "issue": "현대 보존 DB",
+          "printedPage": null,
+          "scanPage": null,
+          "directVerificationScope": "DB의 분류를 대조. 프로그램 내부나 당시 매뉴얼 열람 아님.",
+          "finding": "실용 분류를 확인하는 후대 서지이며 플레이의 1차 근거와 구분.",
+          "novelty": "기존 DB의 기능 설명 재점검.",
+          "localEvidence": null,
+          "imageURL": null
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "sourceId": "dark-gm-launch",
+          "observed": "타이토 후보는 말 경주 결과에 메달을 거는 기계라는 기존 원광고/제품 소개를 유지한다.",
+          "limit": "이번에는 새로운 타이토 조작 영상·대본·실행 화면을 확보하지 못함."
+        },
+        {
+          "sourceId": "dark-ohmz",
+          "observed": "PC 후보의 매체와 가격만 확인 가능.",
+          "limit": "이 판매표로 실시간 경주 게임이나 실제 경마 예측 알고리즘을 관찰했다고 쓰지 않는다."
+        }
+      ],
+      "alternatives": [
+        {
+          "identity": "Taito DARK HORSE / ダーク・ホース 1975",
+          "assessment": "원문 793ナンバーマッチ→794ダークホース→795デッドヒート의 초기 타이토 메달제품 묶음이 강한 맥락 보조. 우선 해석 유지."
+        },
+        {
+          "identity": "東和物産 판매 ダークホース",
+          "assessment": "실재 소형 동명기. 제조사/판매사와 기체를 타이토에 합치지 않음."
+        },
+        {
+          "identity": "Champion Soft ザ・ダークホース / ダークホース",
+          "assessment": "당대 무접두어 제목도 실재. 게임으로서의 성격 및 원저자가 포함했는지는 따로 미확인."
+        }
+      ],
+      "remainingLimits": [
+        "마유라 원문에는 회사명·경주 방식·기종이 없다.",
+        "PC 예측 기능을 입증할 당시 원광고/설명서를 확보하지 못했다. 후대 블로그 전재는 원전 추적용 단서에 그친다.",
+        "두 동명 기계의 독립 존재를 명확히 확인할 수 있어 제목 일치만으로 하나를 강제 확정하지 않는다."
+      ],
+      "searchQueries": [
+        "ザ・ダークホース チャンピオンソフト 雑誌",
+        "ザ・ダークホース ビックスマイコ",
+        "ダークホース 競馬 穴馬 1983",
+        "ダーク・ホース タイトー1975",
+        "MICOM corpus NFKC: ダークホース / ダーク・ホース / ザ・ダークホース",
+        "Internet Archive title Oh!PC 1983 / Oh!PC 1983.4 원광고 추적"
+      ],
+      "originalContext": {
+        "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+        "originalLocations": [
+          "o.game.etc:794"
+        ],
+        "localContext": [
+          {
+            "index": 786,
+            "japanese": "デビルワールド"
+          },
+          {
+            "index": 787,
+            "japanese": "スタートリングオデッセィ"
+          },
+          {
+            "index": 788,
+            "japanese": "エキサイトバイク"
+          },
+          {
+            "index": 789,
+            "japanese": "未来戦史ライオス"
+          },
+          {
+            "index": 790,
+            "japanese": "ディスコナンバーワン"
+          },
+          {
+            "index": 791,
+            "japanese": "Ｆ１レース"
+          },
+          {
+            "index": 792,
+            "japanese": "サムライメック"
+          },
+          {
+            "index": 793,
+            "japanese": "ナンバーマッチ"
+          },
+          {
+            "index": 794,
+            "japanese": "ダークホース"
+          },
+          {
+            "index": 795,
+            "japanese": "デッドヒート"
+          },
+          {
+            "index": 796,
+            "japanese": "東海道五十三次"
+          },
+          {
+            "index": 797,
+            "japanese": "ベトナム1968"
+          },
+          {
+            "index": 798,
+            "japanese": "シルフィア"
+          },
+          {
+            "index": 799,
+            "japanese": "アルビオン"
+          },
+          {
+            "index": 800,
+            "japanese": "ワイルドガンマン"
+          },
+          {
+            "index": 801,
+            "japanese": "ホーガンズアレイ"
+          },
+          {
+            "index": 802,
+            "japanese": "東京ナンパストリート"
+          }
+        ],
+        "interpretation": [
+          "793~795의 세 제목은 실제 타이토 초기 메달제품에 대응하는 작은 묶음이다. 이 연결은 이번에 전체 원문 슬롯과 대조해 명시한 문맥상의 추론이다.",
+          "앞뒤의 サムライメック／東海道五十三次／ベトナム1968／シルフィア는 혼합 목록이다. 세 제목을 근거로 더 넓은 구간까지 타이토나1975년으로 묶지 않는다.",
+          "Number Match의 새 제품기사는1976년이다. 세 항목 모두1975년이라는 연대 주장은 하지 않는다."
+        ],
+        "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+        "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다.",
+        "newObservation": "ナンバーマッチ→ダークホース→デッドヒート 연속. 타이토가 세 제품 모두를 취급했다는 이전 원자료와 대조하면 타이토 우선 해석을 보강한다. 이는 저자 의도를 직접 증명한 외부 원자료가 아니라 문맥 추론이다.",
+        "sourceFile": "work/decoded/dict-oldgame.dat, o.game.etc의793~795"
+      },
+      "method": "당대 원지면·원광고·공식 게임 화면의 이미지 판독과 기존 기록 대조. 상업 게임을 직접 실행·조작한 기록은 아님.",
+      "checkedDate": "2026-10-17"
+    },
+    {
+      "japanese": "デッドヒート",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "우선 해석 유지; 원저자의 지칭 작품까지 단일 확정하지 않음",
+      "preferredIdentity": "タイトー DEAD HEAT / デット・ヒート(1975의6인용 비디오 메달 레이스)를 우선; 日本物産의1977 동명 경품기를 구별",
+      "recommendedKorean": "데드 히트",
+      "newFindings": [
+        "Game Machine 1977-09-15 제80호 인쇄11쪽의 신제품 기사와 기체 사진을 새로 직접 판독했다. 해당 지면은 デッド・ヒート를 日本ベンディング 출시 제품이라고 명시한다.",
+        "이 1977 제품은 슈퍼카 장식의 피처와 적·청·녹 색 맞히기 요소가 있는 기계이며 가격 22만 엔이다. 1975 타이토 영상 메달 경주와 같은 규칙의 게임이라고 합칠 수 없다.",
+        "기존 1977-10-15 日本物産 광고와 이번 日本ベンディング 기사 사이의 제조·유통 관계는 미확인이다. 회사명이 닮았다고 같은 회사로 취급하거나, 확증 없이 완전히 별개 제3제품으로 늘리지 않는다."
+      ],
+      "sources": [
+        {
+          "id": "dead-gm19770915",
+          "title": "Game Machine: 日本ベンディングより2機種 / デッド・ヒート",
+          "url": "https://onitama.tv/gamemachine/pdf/19770915p.pdf#page=6",
+          "issue": "1977-09-15 No.80",
+          "printedPage": 11,
+          "scanPage": {
+            "pdfOneBased": 6,
+            "pdfIndexZeroBased": 5,
+            "side": "left"
+          },
+          "directVerificationScope": "원지면 왼쪽 전체와 해당 기사 고해상도 렌더를 직접 판독. 상단 호수·날짜·쪽 번호 확인.",
+          "finding": "회사명 日本ベンディング, 표제, 기체 사진, 슈퍼카 피처, 색 맞히기, 정가22만 엔.",
+          "novelty": "새 당대 원지면 직접 판독; 이전 누적 JSON/보고서에 해당 URL 없음.",
+          "localEvidence": "work/research-v7/b-sources/deadheat-19770915-left-hi.png",
+          "imageURL": null
+        },
+        {
+          "id": "dead-taito1975",
+          "title": "Game Machine 타이토 Dark Horse / Dead Heat 발표",
+          "url": "https://onitama.tv/gamemachine/pdf/19750228p.pdf#page=2",
+          "issue": "1975-02-28",
+          "printedPage": 3,
+          "scanPage": {
+            "pdfOneBased": 2,
+            "side": "left"
+          },
+          "directVerificationScope": "이전 직접 판독 자료 대조",
+          "finding": "6인용 타이토 메달 경주의 기존 식별 근거.",
+          "novelty": "기존 근거.",
+          "localEvidence": null,
+          "imageURL": null
+        },
+        {
+          "id": "dead-nichibutsu1977",
+          "title": "Game Machine 日本物産 광고",
+          "url": "https://onitama.tv/gamemachine/pdf/19771015p.pdf#page=13",
+          "issue": "1977-10-15",
+          "printedPage": 25,
+          "scanPage": {
+            "pdfOneBased": 13,
+            "side": "left"
+          },
+          "directVerificationScope": "이전 회차 원광고 판독 기록 대조",
+          "finding": "日本物産의 デッドヒート 표제/기체 광고 기록.",
+          "novelty": "기존 근거; 이번 새 회사와 관계 미확정.",
+          "localEvidence": null,
+          "imageURL": null
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "sourceId": "dead-gm19770915",
+          "observed": "기사에서는 중앙 구멍에 입상하면 자동차가 튀어나오는 피처, 다음 게임의 컬러 찬스에서 빨강·파랑·초록을 맞히는 내용을 설명한다. 사진은 직립형 기계의 실제 전면이다.",
+          "limit": "기계 작동을 직접 관찰한 영상이나 플레이가 아니다. 일본물산 광고의 기체와 완전히 같은 내부 구조라는 결론도 내리지 않는다."
+        }
+      ],
+      "alternatives": [
+        {
+          "identity": "Taito DEAD HEAT / デット・ヒート 1975 메달 경주",
+          "assessment": "원문에서 Number Match·Dark Horse와 연속된 점 때문에 우선."
+        },
+        {
+          "identity": "1977 デッド・ヒート — 日本ベンディング 소개 / 日本物産 광고 계열",
+          "assessment": "비디오 경주와 다른 피처 기계라는 사실을 강화. 양 회사 사이의 제조·판매 관계는 미확인."
+        },
+        {
+          "identity": "スーパー・デッドヒート 1985",
+          "assessment": "원문에 スーパー가 없으며 별개 접두어를 임의 삭제했다는 근거가 없어 동등 후보로 추가하지 않음."
+        }
+      ],
+      "remainingLimits": [
+        "1977년 기사와 기존 원광고의 제조·판매 관계를 입증할 계약/매뉴얼을 확보하지 못했다.",
+        "원문 o.game.etc:795에 비디오·메달·색 맞히기 등 규칙 단서가 없다.",
+        "デッド/デット 표기 차이만으로 타이토 후보를 배제하지 않는다."
+      ],
+      "searchQueries": [
+        "デッドヒート 日本ベンディング",
+        "デッド・ヒート 日本物産 1977",
+        "デッドヒート Game Machine 1977 September",
+        "デッドヒート タイトー 1975 遊び方",
+        "スーパー デッドヒート インスト"
+      ],
+      "originalContext": {
+        "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+        "originalLocations": [
+          "o.game.etc:795"
+        ],
+        "localContext": [
+          {
+            "index": 787,
+            "japanese": "スタートリングオデッセィ"
+          },
+          {
+            "index": 788,
+            "japanese": "エキサイトバイク"
+          },
+          {
+            "index": 789,
+            "japanese": "未来戦史ライオス"
+          },
+          {
+            "index": 790,
+            "japanese": "ディスコナンバーワン"
+          },
+          {
+            "index": 791,
+            "japanese": "Ｆ１レース"
+          },
+          {
+            "index": 792,
+            "japanese": "サムライメック"
+          },
+          {
+            "index": 793,
+            "japanese": "ナンバーマッチ"
+          },
+          {
+            "index": 794,
+            "japanese": "ダークホース"
+          },
+          {
+            "index": 795,
+            "japanese": "デッドヒート"
+          },
+          {
+            "index": 796,
+            "japanese": "東海道五十三次"
+          },
+          {
+            "index": 797,
+            "japanese": "ベトナム1968"
+          },
+          {
+            "index": 798,
+            "japanese": "シルフィア"
+          },
+          {
+            "index": 799,
+            "japanese": "アルビオン"
+          },
+          {
+            "index": 800,
+            "japanese": "ワイルドガンマン"
+          },
+          {
+            "index": 801,
+            "japanese": "ホーガンズアレイ"
+          },
+          {
+            "index": 802,
+            "japanese": "東京ナンパストリート"
+          },
+          {
+            "index": 803,
+            "japanese": "ウィンズオブサンダー"
+          }
+        ],
+        "interpretation": [
+          "794 ダークホース 바로 뒤795 デッドヒート. 1975-02-28 Game Machine 인쇄3쪽은 두 타이토 제품을 같은 신제품 발표 기사 안에서 설명한다.",
+          "원문 표제 デッドヒート와 타이토 원전단 デット・ヒート에는 탁점 차이가 있으나 영문 DEAD HEAT·기체·동시 기사로 타이토 제품 자체의 대응이 확인된다."
+        ],
+        "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+        "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+      },
+      "method": "당대 원지면·원광고·공식 게임 화면의 이미지 판독과 기존 기록 대조. 상업 게임을 직접 실행·조작한 기록은 아님.",
+      "checkedDate": "2026-10-17"
+    },
+    {
+      "japanese": "信玄",
+      "previousCategory": "candidate",
+      "category": "documented",
+      "verdict": "소프트플랜 PC-9801 信玄으로 작품 식별을 권고. 완전 제목 일치·당대 원광고·인접 제목 순서가 결합된 근거에 따른 판단이며 저자의 직접 확인은 아님.",
+      "preferredIdentity": "信玄 / 戦国最強軍団 信玄 — ソフト・プラン, PC-9801 전략 시뮬레이션",
+      "recommendedKorean": "신겐",
+      "newFindings": [
+        "LOGiN 1989년 1/6·1/20 No.1·2 합병호 인쇄30쪽은 큰 단독 제목 信玄과 ソフトプラン/PC-9801/7,800엔/発売中을 함께 명시한다. 전투·내정 화면 5장이 있어 실제 작품을 특정할 수 있다.",
+        "직전 인쇄29쪽은 バブルガム・クライシス이다. 마유라 원문 o.game.etc:815 バブルガムクライシス → 816 信玄과 인접 순서가 일치한다. 이것은 독립적으로 보강되는 맥락 증거이며 저자가 이 잡지를 베꼈다는 직접 증명은 아니다.",
+        "같은 호의 소프트플랜 원광고는 戦国最強軍団 信玄이라는 로고와 PC98 디스크 2장/7,800엔을 제시한다. 해당 PC 작품이 단지 후대 데이터베이스가 만든 후보가 아니라 당시 단독 信玄으로 소개된 제품임을 확인했다.",
+        "HOT・B FC 및 Jaleco/Aicom 아케이드·PCE 武田信玄 계열은 독립 동명 인물 소재 작품으로 구별했다. 이들보다 원문 완전명 및 잡지의 인접순서가 PC-9801 작품과 구체적으로 맞는다. 정확 발매월은 여전히 이 지면만으로 정하지 않는다."
+      ],
+      "sources": [
+        {
+          "id": "shingen-login-30",
+          "title": "LOGiN 新作紹介 信玄",
+          "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n29/mode/1up",
+          "issue": "1989 1/6・1/20 No.1・2 合併号",
+          "printedPage": 30,
+          "scanPage": {
+            "scanLeafZeroBased": 29,
+            "scanOneBased": 30,
+            "exactFile": "LOGIN_JANUARY_1989_jp2.zip / LOGIN_JANUARY_1989_0029.jp2"
+          },
+          "directVerificationScope": "제목·발매 정보·기사 본문·플레이 화면 5장과 인쇄30을 직접 이미지 판독.",
+          "finding": "소프트플랜 PC-9801 전략게임의 단독 信玄 표제와 실제 화면.",
+          "novelty": "기존 코퍼스에 같은 호 OCR은 있었으나 해당 항목의 새 원이미지 판독 및 새로운 연결 증거. 잡지 전체를 신규 추가했다고 세지 않음.",
+          "localEvidence": "work/research-v7/b-sources/shingen-jan1989-final-n29.jpg",
+          "imageURL": "https://ia601505.us.archive.org/BookReader/BookReaderImages.php?zip=%2F13%2Fitems%2Flogin-january-1989%2FLOGIN_JANUARY_1989_jp2.zip&file=LOGIN_JANUARY_1989_jp2%2FLOGIN_JANUARY_1989_0029.jp2&id=login-january-1989&scale=3&rotate=0"
+        },
+        {
+          "id": "shingen-login-29",
+          "title": "LOGiN 新作紹介 バブルガム・クライシス",
+          "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n28/mode/1up",
+          "issue": "1989 1/6・1/20 No.1・2 合併号",
+          "printedPage": 29,
+          "scanPage": {
+            "scanLeafZeroBased": 28,
+            "scanOneBased": 29,
+            "exactFile": "LOGIN_JANUARY_1989_jp2.zip / LOGIN_JANUARY_1989_0028.jp2"
+          },
+          "directVerificationScope": "표제·PC-8801SR 정보·인쇄29를 직접 판독. 다른 IA 중복본의 leaf를 혼용하지 않음.",
+          "finding": "마유라 신겐 직전 슬롯과 일치하는 게임이 실제 잡지에서도 바로 앞쪽에 배치.",
+          "novelty": "새 원이미지 판독과 원문 순서 대조.",
+          "localEvidence": "work/research-v7/b-sources/shingen-jan1989-final-n28.jpg",
+          "imageURL": "https://ia601505.us.archive.org/BookReader/BookReaderImages.php?zip=%2F13%2Fitems%2Flogin-january-1989%2FLOGIN_JANUARY_1989_jp2.zip&file=LOGIN_JANUARY_1989_jp2%2FLOGIN_JANUARY_1989_0028.jp2&id=login-january-1989&scale=3&rotate=0"
+        },
+        {
+          "id": "shingen-softplan-ad",
+          "title": "LOGiN ソフト・プラン 信玄 원광고",
+          "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n113/mode/1up",
+          "issue": "1989 1/6・1/20 No.1・2 合併号",
+          "printedPage": null,
+          "scanPage": {
+            "scanLeafZeroBased": 113,
+            "scanOneBased": 114,
+            "exactFile": "LOGIN_JANUARY_1989_jp2.zip / LOGIN_JANUARY_1989_0113.jp2"
+          },
+          "directVerificationScope": "광고 원이미지 직접 판독. 광고면에 인쇄 쪽 번호는 확인되지 않아 leaf114를 인쇄114로 쓰지 않음.",
+          "finding": "戦国最強軍団 信玄 로고, ソフト・プラン株式会社, PC98 디스크2장 및 가격.",
+          "novelty": "새 원광고 이미지 판독.",
+          "localEvidence": "work/research-v7/b-sources/shingen-jan1989-final-n113.jpg",
+          "imageURL": "https://ia601505.us.archive.org/BookReader/BookReaderImages.php?zip=%2F13%2Fitems%2Flogin-january-1989%2FLOGIN_JANUARY_1989_jp2.zip&file=LOGIN_JANUARY_1989_jp2%2FLOGIN_JANUARY_1989_0113.jp2&id=login-january-1989&scale=3&rotate=0"
+        },
+        {
+          "id": "shingen-login-cover",
+          "title": "LOGiN 표지와 발행표기",
+          "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n0/mode/1up",
+          "issue": "1989 1/6・1/20 No.1・2 合併号",
+          "printedPage": null,
+          "scanPage": {
+            "scanLeafZeroBased": 0,
+            "scanOneBased": 1
+          },
+          "directVerificationScope": "표지 이미지 직접 판독. 표면에 1989 1/6,1/20 No.1,2; 상단은 昭和64年1月20日発行.",
+          "finding": "IA item의 January/February라는 포괄 제목 대신 실제 원표지 호수로 특정.",
+          "novelty": "새 표지 판독.",
+          "localEvidence": "work/research-v7/b-sources/shingen-jan1989-final-n0.jpg",
+          "imageURL": "https://ia601505.us.archive.org/BookReader/BookReaderImages.php?zip=%2F13%2Fitems%2Flogin-january-1989%2FLOGIN_JANUARY_1989_jp2.zip&file=LOGIN_JANUARY_1989_jp2%2FLOGIN_JANUARY_1989_0000.jp2&id=login-january-1989&scale=3&rotate=0"
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "sourceId": "shingen-login-30",
+          "observed": "1561년에서 시작하는 성 단위 전략게임. 73개 성 중 8개를 소유하며 시작하고, 교토 확보·37개 이상 성 확보·오다 노부나가 격파 중 하나로 승리한다. 기사와 화면은 육각형 야전/농성전 및 봄의 연간방침·계절 명령을 보여 준다.",
+          "limit": "기사에서 설명한 규칙과 잡지의 실제 게임 화면을 확인했다. 소프트웨어 설치·직접 조작·엔딩을 확인한 것은 아니다."
+        }
+      ],
+      "alternatives": [
+        {
+          "identity": "信玄 / 戦国最強軍団 信玄 — ソフト・プラン PC-9801",
+          "assessment": "당시 단독 표제가 원문과 완전히 일치하고 독립 제조사 광고와 실제 화면이 확인됨. Bubblegum→Shingen 인접 순서도 추가로 부합. 작품 식별 대상으로 채택."
+        },
+        {
+          "identity": "武田信玄 — HOT・B 패미컴 전략게임",
+          "assessment": "별개 게임은 실재하나 원문과 일치하려면 武田를 생략해야 한다. 이번 PC 작품의 표제·인접 순서 증거를 함께 만족하지 않음."
+        },
+        {
+          "identity": "武田信玄 — Jaleco/Aicom 아케이드·PCE 액션",
+          "assessment": "기존 원설명서로 별개 액션 계열임을 확인. 단독 信玄이라는 저자 의도를 뒷받침할 추가 연결 증거 없음."
+        }
+      ],
+      "remainingLimits": [
+        "이 식별은 원전과 문맥에 따른 판단이며 마유라 제작자의 명시적 답변이나 인용 출전 표시는 없다.",
+        "잡지 페이지의 순서 일치만으로 저자가 해당 호를 직접 참고했다고 단정하지 않는다.",
+        "1988년12월이라는 정확 발매월은 이번 광고의 発売中으로 역산하지 않는다.",
+        "한국어 대사는 신겐을 유지하며 플랫폼·홍보문구·다케다를 덧붙이지 않는다."
+      ],
+      "searchQueries": [
+        "信玄 ソフトプラン 1988 雑誌",
+        "戦国最強軍団 信玄 PC9801",
+        "LOGiN 1989 信玄 バブルガム クライシス",
+        "login-january-1989 all DjVu XML 信玄 ソフトプラン",
+        "ソフトプラン 信玄 73 108",
+        "武田信玄 HOT B ジャレコ マニュアル 비교"
+      ],
+      "originalContext": {
+        "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+        "originalLocations": [
+          "o.game.etc:816"
+        ],
+        "localContext": [
+          {
+            "index": 808,
+            "japanese": "バーガータイム"
+          },
+          {
+            "index": 809,
+            "japanese": "ダイナミックスキー"
+          },
+          {
+            "index": 810,
+            "japanese": "ビックリマンワールド"
+          },
+          {
+            "index": 811,
+            "japanese": "死体置き場で夕食を"
+          },
+          {
+            "index": 812,
+            "japanese": "頭脳４９８９"
+          },
+          {
+            "index": 813,
+            "japanese": "ブラウンズラン"
+          },
+          {
+            "index": 814,
+            "japanese": "スカイスクレーパー"
+          },
+          {
+            "index": 815,
+            "japanese": "バブルガムクライシス"
+          },
+          {
+            "index": 816,
+            "japanese": "信玄"
+          },
+          {
+            "index": 817,
+            "japanese": "ドラゴン"
+          },
+          {
+            "index": 818,
+            "japanese": "ポップバルーン"
+          },
+          {
+            "index": 819,
+            "japanese": "ルーサイト"
+          },
+          {
+            "index": 820,
+            "japanese": "レリクス"
+          },
+          {
+            "index": 821,
+            "japanese": "ファイナルソルジャー"
+          },
+          {
+            "index": 822,
+            "japanese": "バルダーダッシュ"
+          },
+          {
+            "index": 823,
+            "japanese": "パズルパニック"
+          },
+          {
+            "index": 824,
+            "japanese": "ＴＮＴバンバン"
+          }
+        ],
+        "interpretation": [
+          "816 앞뒤는 バブルガムクライシス／ドラゴン／ポップバルーン 등이다. 같은 구간에 PC·PCE가 섞여 원문 배치로FC나PCE를 특정할 수 없다.",
+          "다른 사전 대사에 信玄의 조작·플랫폼·시나리오 설명이 없다. 따라서 인물명이 겹친다는 이유로 모든 다케다 신겐 등장 게임을 후보로 추가하지 않는다. 실제 주표제/통상 제목에 신겐이 있는 세 계열만 비교한다."
+        ],
+        "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+        "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+      },
+      "method": "당대 원지면·원광고·공식 게임 화면의 이미지 판독과 기존 기록 대조. 상업 게임을 직접 실행·조작한 기록은 아님.",
+      "checkedDate": "2026-10-17"
+    },
+    {
+      "japanese": "アクロバット",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "우선 해석 유지; 원저자의 지칭 작품까지 단일 확정하지 않음",
+      "preferredIdentity": "タイトー アクロバットTV/TTアクロバット(Circus 계열)을 우선; 三共의 기계식 동명기와 富士音響RAM Basic Master JR 소프트웨어는 구별",
+      "recommendedKorean": "아크로뱃",
+      "newFindings": [
+        "Game Machine 1977-01-01 제63호 인쇄5쪽 삼공 원광고에서 ⑦アクロバット와 직립 기계 사진을 재판독했다. 이는 누적 round3/4 기록에 이미 있는 지면이므로 신규 발견으로 세지 않는다.",
+        "Game Machine 제113호 인쇄2쪽의 アクロバット 各種（タイトー ほか） 표기도 재확인했다. URL 날짜는19790201이나 지면 머리말은1979-02-15이다. 기존 조사와 동일한 직접 판독이며 새로운 식별 진전으로 과장하지 않는다.",
+        "당시 업계가 타이토 계열도 TV 없이 통칭한 점, 삼공이 별개 물리 기계를 실제 판매한 점은 양립한다. 단독 アクロバット라는 글자만으로 비디오게임/물리기계를 가를 수 없다.",
+        "MICOM1979-08/09의 スペースアクロバット는 허드슨 MZ-80K 프로그램이라는 OCR 단서가 있으나, 별개 접두어 작품을 원문의 확정 후보로 추가하지 않았다. 그 페이지 이미지를 이번에 직접 판독했다고 주장하지 않는다."
+      ],
+      "sources": [
+        {
+          "id": "acrobat-sankyo1977",
+          "title": "Game Machine 三共 8종 원광고",
+          "url": "https://onitama.tv/gamemachine/pdf/19770101p.pdf#page=3",
+          "issue": "1977-01-01 No.63",
+          "printedPage": 5,
+          "scanPage": {
+            "pdfOneBased": 3,
+            "pdfIndexZeroBased": 2,
+            "side": "left"
+          },
+          "directVerificationScope": "하단 광고 및 별도 상단 날짜/인쇄쪽 고해상도 이미지 직접 재판독.",
+          "finding": "제품 ⑦アクロバット, 대응 기체 사진, 株式会社三共 표기.",
+          "novelty": "기존 원지면 재열람. 새 원자료로 세지 않음.",
+          "localEvidence": "work/research-v7/b-sources/sankyo-19770101-p5-ad.png",
+          "imageURL": null
+        },
+        {
+          "id": "acrobat-pop1979",
+          "title": "Game Machine 年間の人気機種 표",
+          "url": "https://onitama.tv/gamemachine/pdf/19790201p.pdf#page=2",
+          "issue": "제113호; 지면 인쇄일 1979-02-15",
+          "printedPage": 2,
+          "scanPage": {
+            "pdfOneBased": 2,
+            "pdfIndexZeroBased": 1,
+            "side": "right"
+          },
+          "directVerificationScope": "원지면 이미지의 표제와 행 및 머리말 날짜를 직접 재판독.",
+          "finding": "TV 없는 アクロバット 各種（タイトー ほか） 용례.",
+          "novelty": "round4에서 같은 원이미지 판독. 신규 근거로 세지 않음.",
+          "localEvidence": "work/research-v7/b-sources/gm19790201-p1.png",
+          "imageURL": null
+        },
+        {
+          "id": "acrobat-taito1978",
+          "title": "Game Machine TTアクロバット 제품 소개",
+          "url": "https://onitama.tv/gamemachine/pdf/19780301p.pdf#page=8",
+          "issue": "1978-03-01",
+          "printedPage": 15,
+          "scanPage": {
+            "pdfOneBased": 8,
+            "side": "left"
+          },
+          "directVerificationScope": "기존 원지면 판독 기록 대조",
+          "finding": "시소로 곡예사를 날려 풍선을 터뜨리는 TV게임의 테이블형 소개.",
+          "novelty": "기존 근거.",
+          "localEvidence": null,
+          "imageURL": null
+        },
+        {
+          "id": "acrobat-ram",
+          "title": "I/O RAM 베이직마스터JR 광고",
+          "url": "https://archive.org/details/io-198203/page/n88/mode/1up",
+          "issue": "1982-03",
+          "printedPage": 87,
+          "scanPage": {
+            "scanLeafZeroBased": 88
+          },
+          "directVerificationScope": "round4 누적 원지면 판독 기록 대조; 이번에 직접 재렌더하지 않음.",
+          "finding": "RAM JR용 동명 판매제품의 존재.",
+          "novelty": "기존 근거.",
+          "localEvidence": null,
+          "imageURL": null
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "sourceId": "acrobat-sankyo1977",
+          "observed": "삼공 광고의 직립 기계는 TV 화면 게임의 기체와 다르다. 전면 사진·제품 명칭의 일치만 재확인했다.",
+          "limit": "광고는 상세 조작규칙을 제시하지 않아 실물사진만으로 공의 정확한 작동 순서를 새로 해석하지 않는다."
+        },
+        {
+          "sourceId": "acrobat-taito1978",
+          "observed": "타이토 TV/TT는 시소로 곡예사를 받쳐 풍선을 터뜨리는 동일 계열.",
+          "limit": "기존 기사 확인을 재사용한 것이며 이번 새 플레이 검증이 아니다."
+        }
+      ],
+      "alternatives": [
+        {
+          "identity": "Taito アクロバットTV / TTアクロバット",
+          "assessment": "당대 통칭 표제와 실제 놀이방식은 확인. TV/TT를 서로 다른 동명작으로 세지 않음."
+        },
+        {
+          "identity": "三共 アクロバット 물리 기계",
+          "assessment": "원제조사 광고로 독립 기체 존재 확인. 타이토 화면의 판형 차이로 합치지 않음."
+        },
+        {
+          "identity": "RAM 富士音響 ベーシックマスターJR アクロバット",
+          "assessment": "판매명·기종은 실재. 실행 화면/설명서가 없어 타이토 게임의 이식인지 독립 규칙인지 미확인."
+        }
+      ],
+      "remainingLimits": [
+        "원문 o.game.etc:938 주변은 PC와 아케이드가 혼합되어 어느 기종으로 제한되지 않는다.",
+        "RAM JR판 실게임 화면·설명서를 새로 확보하지 못했다.",
+        "새 단어가 들어 있는 합성 제목을 계속 늘려 미확인 수를 부풀리지 않는다."
+      ],
+      "searchQueries": [
+        "アクロバット RAM JR 富士音響",
+        "アクロバット 三共 ゲームマシン",
+        "アクロバット 1977 三共",
+        "アクロバットTV 取扱説明書",
+        "MICOM1979 スペースアクロバット MZ80K"
+      ],
+      "originalContext": {
+        "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+        "originalLocations": [
+          "o.game.etc:938"
+        ],
+        "localContext": [
+          {
+            "index": 930,
+            "japanese": "ハイドライド３"
+          },
+          {
+            "index": 931,
+            "japanese": "夢幻の心臓"
+          },
+          {
+            "index": 932,
+            "japanese": "ファンタジアン"
+          },
+          {
+            "index": 933,
+            "japanese": "ブラックオニキス"
+          },
+          {
+            "index": 934,
+            "japanese": "ファイヤークリスタル"
+          },
+          {
+            "index": 935,
+            "japanese": "アニマルランド殺人事件"
+          },
+          {
+            "index": 936,
+            "japanese": "ポートマン"
+          },
+          {
+            "index": 937,
+            "japanese": "ウルティマ"
+          },
+          {
+            "index": 938,
+            "japanese": "アクロバット"
+          },
+          {
+            "index": 939,
+            "japanese": "ベリコーサ"
+          },
+          {
+            "index": 940,
+            "japanese": "蒼き狼と白き牝鹿"
+          },
+          {
+            "index": 941,
+            "japanese": "信長の野望"
+          },
+          {
+            "index": 942,
+            "japanese": "現代大戦略"
+          },
+          {
+            "index": 943,
+            "japanese": "南海の標的"
+          },
+          {
+            "index": 944,
+            "japanese": "サンダーストーム"
+          },
+          {
+            "index": 945,
+            "japanese": "水道管パニック"
+          },
+          {
+            "index": 946,
+            "japanese": "ＭＩＮＥ ＳＴＯＲＭ"
+          }
+        ],
+        "interpretation": [
+          "938 앞뒤는 ウルティマ／ベリコーサ／蒼き狼と白き牝鹿. PC 작품 맥락은 있으나 바로936 ポートマン과944 サンダーストーム,946 MINE STORM 등도 섞인다. RAM JR로의 단정도 타이토로의 단정도 배열만으로는 부족하다.",
+          "o.game.ac:200에는 アクロバットミッション이 별도로 있다. 같은 기본 단어가 있다는 이유로 이 슈팅을 アクロバット의 유력 후보로 추가하지 않는다."
+        ],
+        "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+        "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+      },
+      "method": "당대 원지면·원광고·공식 게임 화면의 이미지 판독과 기존 기록 대조. 상업 게임을 직접 실행·조작한 기록은 아님.",
+      "checkedDate": "2026-10-17"
+    },
+    {
+      "japanese": "ワールド・カップ",
+      "previousCategory": "candidate",
+      "category": "candidate",
+      "verdict": "우선 해석 유지; 원저자의 지칭 작품까지 단일 확정하지 않음",
+      "preferredIdentity": "テーカン／テクモ World Cup(1985–1986)을 우선; SEGA World Cup(1978)도 실제 아케이드 동명작으로 남음",
+      "recommendedKorean": "월드컵",
+      "newFindings": [
+        "Technopolis1986-04 Vol.45의 기존 OCR 적중 지면을 이번에 실제 이미지로 판독했다. 인쇄71쪽과 fromテクモ라는 표제, 게임 화면 안의 tehkan WORLD CUP이 직접 보인다. 기존 조사에 남아 있던 회사 미확인·인쇄쪽 미확인을 해소한다.",
+        "실제 경기 화면 및 1인 토너먼트/2인 대전, 트랙볼과 KICK 버튼 설명을 확인했다. 이는 테칸/테크모 작품을 같은 게임으로 연결하는 당대 플레이 근거다.",
+        "세가1978 동명작도 별개 방향 노브를 가진 축구게임이므로 트랙볼이라는 한 단어만으로 저자 의도를 결정하지 않는다. 원문 o.game.ac에 들어 있어 아케이드 밖의 FIFA/FC작들을 동등 후보로 추가하지 않는다."
+      ],
+      "sources": [
+        {
+          "id": "world-technopolis",
+          "title": "Technopolis Gaming World 비디오게임 리뷰 ワールドカップ",
+          "url": "https://archive.org/details/technopolis-volume-45-april-1986/page/n72/mode/1up",
+          "issue": "1986-04 Vol.45",
+          "printedPage": 71,
+          "scanPage": {
+            "scanLeafZeroBased": 72,
+            "scanOneBased": 73
+          },
+          "directVerificationScope": "페이지 전체 원이미지 직접 판독. 왼쪽 ワールドカップ 기사·실게임 사진 두 장·fromテクモ·인쇄71 확인.",
+          "finding": "당시 회사 표기와 실제 Tehkan 화면, KICK/트랙볼 규칙의 연결 확인.",
+          "novelty": "기존 OCR 출처의 첫 원이미지 판독. 독립 신규 잡지로 세지 않음.",
+          "localEvidence": "work/research-v7/b-sources/worldcup-technopolis198604-n72.jpg",
+          "imageURL": "https://iiif.archive.org/iiif/technopolis-volume-45-april-1986$72/full/1600,/0/default.jpg"
+        },
+        {
+          "id": "world-gm19860915",
+          "title": "Game Machine Best Hit Games25",
+          "url": "https://onitama.tv/gamemachine/pdf/19860915p.pdf#page=11",
+          "issue": "1986-09-15 No.292",
+          "printedPage": 21,
+          "scanPage": {
+            "pdfOneBased": 11,
+            "side": "left"
+          },
+          "directVerificationScope": "이전 회차 원지면 직접 판독 기록 대조",
+          "finding": "ワールド・カップ（テクモ）/World Cup(Tecmo) 병기로 원문 표기와 일치.",
+          "novelty": "기존 근거.",
+          "localEvidence": null,
+          "imageURL": null
+        },
+        {
+          "id": "world-sega-flyer",
+          "title": "SEGA World Cup 제조사 양면 전단",
+          "url": "https://segaretro.org/images/d/dc/WorldCup_DiscreteLogic_US_Flyer.pdf",
+          "issue": "전단에 날짜 미표시; 별도 공식 연혁1978/03",
+          "printedPage": null,
+          "scanPage": {
+            "pdfOneBased": [
+              1,
+              2
+            ]
+          },
+          "directVerificationScope": "이전 원전단 직접 판독 기록 대조",
+          "finding": "선수 이동 볼과 별도 방향 노브, 눌러 패스/슛하는 기체.",
+          "novelty": "기존 근거.",
+          "localEvidence": null,
+          "imageURL": null
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "sourceId": "world-technopolis",
+          "observed": "KICK 버튼을 누르며 트랙볼을 굴려 공의 방향을 정한다. 혼자서는 7개 컴퓨터 팀을 이기면 우승, 2인 대전은 코인 수로 시간을 정하고 경기 중 추가 가능하다. 선수 소개 화면과 위에서 내려다본 경기장 화면을 직접 판독했다.",
+          "limit": "기사에서 설명한 조작이며 직접 게임을 실행한 것은 아니다. 세가판 역시 볼 조작이 있어 트랙볼 유무만으로 구별하지 않는다."
+        }
+      ],
+      "alternatives": [
+        {
+          "identity": "Tehkan / Tecmo World Cup 1985–1986 아케이드",
+          "assessment": "당대 일본어 표제·회사·원화면 연결이 가장 구체적이어서 우선."
+        },
+        {
+          "identity": "SEGA World Cup 1978 아케이드",
+          "assessment": "실재하는 독립 동명작. 원문에 기체 조작이나 연도가 없어 완전히 배제하지 못함."
+        }
+      ],
+      "remainingLimits": [
+        "원문에는 시점·화면·방향 노브·KICK 버튼 같은 규칙 단서가 없다.",
+        "세가와 테크모는 모두 실제 아케이드 축구 작품이며 일반명사 월드컵의 일치만으로 유일해지지 않는다.",
+        "테칸/테크모는 회사명 변경과 같은 작품의 표제 차이로 다루고 후보 수를 둘로 늘리지 않는다."
+      ],
+      "searchQueries": [
+        "ワールドカップ テクモ テクノポリス1986",
+        "ワールド・カップ セガ1978 インスト",
+        "テーカン ワールドカップ 操作 説明書",
+        "Technopolis volume45 April1986 WorldCup",
+        "ワールドカップ テクモ インストラクションカード"
+      ],
+      "originalContext": {
+        "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+        "originalLocations": [
+          "o.game.ac:225"
+        ],
+        "localContext": [
+          {
+            "index": 217,
+            "japanese": "べんべろべえ"
+          },
+          {
+            "index": 218,
+            "japanese": "スクランブル"
+          },
+          {
+            "index": 219,
+            "japanese": "エイリアンシンドローム"
+          },
+          {
+            "index": 220,
+            "japanese": "ヴォルフィード"
+          },
+          {
+            "index": 221,
+            "japanese": "キャメルトライ"
+          },
+          {
+            "index": 222,
+            "japanese": "ジャイロダイン"
+          },
+          {
+            "index": 223,
+            "japanese": "ミズバク大冒険"
+          },
+          {
+            "index": 224,
+            "japanese": "リターンオブインベーダー"
+          },
+          {
+            "index": 225,
+            "japanese": "ワールド・カップ"
+          },
+          {
+            "index": 226,
+            "japanese": "スラップファイト"
+          },
+          {
+            "index": 227,
+            "japanese": "Ｐ－４７"
+          },
+          {
+            "index": 228,
+            "japanese": "ダブルドラゴン"
+          },
+          {
+            "index": 229,
+            "japanese": "ジェミニウイング"
+          },
+          {
+            "index": 230,
+            "japanese": "アクトフェンサー"
+          },
+          {
+            "index": 231,
+            "japanese": "ファイターズヒストリー"
+          },
+          {
+            "index": 232,
+            "japanese": "シルクワーム"
+          },
+          {
+            "index": 233,
+            "japanese": "ワンダーモモ"
+          }
+        ],
+        "interpretation": [
+          "o.game.ac:225는 아케이드 범주가 직접 주어진다. FC의 테크모 월드컵 사커나 현대 FIFA 콘솔작을 동등 후보로 추가하지 않는다.",
+          "224 リターンオブインベーダー→225 ワールド・カップ→226 スラップファイト처럼 타이토 타이틀이 인접하지만 227 P-47·228 ダブルドラゴン·229 ジェミニウイング 등도 있어 회사별 목록이 아니다.",
+          "テーカン과 Tecmo는 회사명 변경 및 같은 작품의 제품 형태 차이로 묶고 별개의 동명작으로 세지 않는다."
+        ],
+        "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+        "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+      },
+      "method": "당대 원지면·원광고·공식 게임 화면의 이미지 판독과 기존 기록 대조. 상업 게임을 직접 실행·조작한 기록은 아님.",
+      "checkedDate": "2026-10-17"
+    },
+    {
+      "japanese": "プレス・クラブ",
+      "patchKorean": "프레스 클럽",
+      "originalLocations": [
+        "o.game.etc:34"
+      ],
+      "contextualEvidence": {
+        "file": "work/decoded/dict-oldgame.dat",
+        "line": 76,
+        "dictionaryKey": "o.game.etc",
+        "zeroBasedIndex": 34,
+        "before": [
+          "ボンバーマン",
+          "ラビリンスランナー",
+          "コンストラクターズ･グランプリ"
+        ],
+        "after": [
+          "オーサム",
+          "セブンカラーズ",
+          "レミングス"
+        ],
+        "exactOccurrencesInEtc": 1,
+        "otherDialogueMentions": [],
+        "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+        "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+        "duplicateAudit": {
+          "slots": 1076,
+          "exactDuplicateNames": 56,
+          "extraDuplicateSlots": 57,
+          "examples": {
+            "ボンバーマン": 2,
+            "ザ・スキーム": 2,
+            "マデリーン": 2,
+            "オルゴール": 2
+          }
+        }
+      },
+      "category": "unresolved",
+      "beforeCategory": "unresolved",
+      "checkedDate": "2026-10-17",
+      "researchRound": 7,
+      "status": "108호 OCR 재검색과 표기·주변 제목 조사 후에도 상품 자료 미확보",
+      "identity": "プレス・クラブ — 작품 식별 불가",
+      "reason": "원문에 회사·기종·등장인물·조작 설명이 없고 정확한 제목의 제품 자료도 확보하지 못했다. 기자클럽·잡지 코너라는 용례를 게임의 증거로 사용할 수 없다.",
+      "newEvidence": [],
+      "gameplayEvidence": [],
+      "searchQueries": [
+        "\"プレス・クラブ\" ゲーム マイコン",
+        "\"プレスクラブ\" ゲーム パソコン",
+        "\"プレス\" \"クラブ\" \"ゲーム\" \"X1\"",
+        "\"プレスクラブ\" \"ソフト\"",
+        "\"PRESS CLUB\" videogame computer 1983",
+        "\"プレス・クラブ\" \"ソフトウェア\"",
+        "\"プレスクラブ\" アドベンチャー",
+        "\"プレス\" \"クラブ\" \"テクノポリス\"",
+        "\"まゆら\" \"古いゲーム\" 辞書",
+        "\"まゆら\" \"プレス\" ゲーム",
+        "\"プレスクラブ\" \"ボンバーマン\"",
+        "\"プレスクラブ\" \"レミングス\"",
+        "\"プレスクラブ\" X68000",
+        "\"プレス・クラブ\" パソコン",
+        "\"プレスクラブ\" アダルト",
+        "\"コンストラクターズグランプリ\" \"セブンカラーズ\"",
+        "\"プレス\" \"クラブ\" \"X68000\" ゲーム",
+        "\"プレスクラブ\" \"LOGIN\""
+      ],
+      "remainingLimits": [
+        "이번에도 원작의 표제 화면·설명서·대본을 식별하지 못했다.",
+        "인접한 콘스트럭터즈 그랑프리·오섬·세븐 컬러즈의 기종을 이 표제로 옮길 근거가 없다.",
+        "제목 오기나 비게임 코너명 혼입이라는 가설은 가능하지만 직접 근거가 없어 확정하지 않는다."
+      ],
+      "changes": [
+        "새 작품을 확인했다는 주장을 추가하지 않음.",
+        "초기 코퍼스 중복 집계 오류를 SHA256으로 정정하고 신규3호·기존105호 재검색으로 기록."
+      ],
+      "corpusAudit": "corpus-audit.json"
+    },
+    {
+      "japanese": "グラフィック野球拳",
+      "patchKorean": "그래픽 야구권",
+      "originalLocations": [
+        "o.game.etc:133"
+      ],
+      "contextualEvidence": {
+        "file": "work/decoded/dict-oldgame.dat",
+        "line": 76,
+        "dictionaryKey": "o.game.etc",
+        "zeroBasedIndex": 133,
+        "before": [
+          "ファンタジー",
+          "スカイデストロイヤー",
+          "ＤＯＭＥ"
+        ],
+        "after": [
+          "維新の嵐",
+          "パルテナの鏡",
+          "アンジェラス"
+        ],
+        "exactOccurrencesInEtc": 1,
+        "otherDialogueMentions": [],
+        "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+        "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+        "duplicateAudit": {
+          "slots": 1076,
+          "exactDuplicateNames": 56,
+          "extraDuplicateSlots": 57,
+          "examples": {
+            "ボンバーマン": 2,
+            "ザ・スキーム": 2,
+            "マデリーン": 2,
+            "オルゴール": 2
+          }
+        }
+      },
+      "category": "unresolved",
+      "beforeCategory": "unresolved",
+      "checkedDate": "2026-10-17",
+      "researchRound": 7,
+      "status": "허드슨 당대 광고·실물·원화면을 추가 확인했지만 전체 표제 연결 미확보",
+      "identity": "グラフィック野球拳 — 정확한 상품 표제 미확인",
+      "reason": "허드슨·츠쿠모의 여러 野球拳 제품과는 단어 일부만 일치한다. 새로 찾은 グラフィック野球ゲーム은 실제 야구 시뮬레이션이므로 다른 작품이다. 전체 제목 또는 별칭 관계를 입증하는 자료가 필요하다.",
+      "newEvidence": [
+        {
+          "title": "月刊マイコン 1979년 11월호 — 허드슨 MZ-80K 원광고",
+          "url": "https://archive.org/details/micom-1979-11/page/n188/mode/1up",
+          "locator": "인쇄183쪽 / MICOM_1979_11 파일 leaf188",
+          "supports": "MZ-80K용 목록의 野球拳을 2,800엔으로 제시한다. グラフィック이라는 단어는 해당 표제에 없다.",
+          "accessScope": "OCR에서 찾은 뒤 원지면 전체를 직접 판독. 이전 코퍼스와 같은 호이므로 신규 호 확보로 세지 않음.",
+          "newThisRound": true
+        },
+        {
+          "title": "月刊マイコン 1983년 8월호 — 허드슨 X1·PC-8001mkII·FM-7 목록",
+          "url": "https://archive.org/details/micom-1983-08/page/n205/mode/1up",
+          "locator": "인쇄202쪽 / MICOM_1983_08 파일 leaf205",
+          "supports": "野球拳의 X1 제품코드는 X-1048-G, FM-7은 LA-1021, 각각 3,200엔. 위 행의 グラフィック 설명은 4人マージャン에 붙는다. 두 행을 합쳐 グラフィック野球拳이라는 제목으로 만들 수 없다.",
+          "accessScope": "표의 행·제품코드·기종 열을 원지면으로 판독. 기존 호의 신규 지면 판독.",
+          "newThisRound": true
+        },
+        {
+          "title": "BEEP — MZ-700 HuPACK #2 실물 및 구동 사진",
+          "url": "https://www.beep-shop.com/blog/5921/",
+          "locator": "2015-10-07 공개. 카세트 사진, 제목/초기 설정 화면, 메구미 첫 인사 화면",
+          "supports": "테이프는 ローディボール・野球拳 묶음이며 MZ-700 표기. 게임 초기 화면은 やきゅうけん으로 표시하고 플레이어 의복 수를 묻는다. 이름이 グラフィック野球拳이라는 증거는 없다.",
+          "accessScope": "이전 회차에 확보하지 못했던 실물·초기 화면을 이번에 직접 열람. 후대의 실기 구동 사진이며 내가 직접 실행한 것은 아님.",
+          "newThisRound": true
+        },
+        {
+          "title": "Oh!FM-7 — グラフィック野球ゲーム 보존 화면",
+          "url": "https://fm-7.com/museum/products/1v0q8wul/gallery",
+          "locator": "표제 화면과 투구 화면 2장",
+          "supports": "표제 화면은 SUPER BASEBALL SIMULATION, GIANTS vs TIGERS를 표시한다. 경기장은 투구·타격·스트라이크/볼/아웃 표시가 있는 실제 야구 경기다. 野球拳와 다른 野球ゲーム이므로 비슷한 검색 결과를 배제한다.",
+          "accessScope": "두 보존 스크린샷을 직접 판독. DB의 1983년·ComPac 발매 정보는 후대 분류이며 원화면 자체의 발행일로 주장하지 않음.",
+          "newThisRound": true
+        },
+        {
+          "title": "8BITS — 美少女ひっぱがしゲーム 첫 화면",
+          "url": "https://www.8-bits.info/gamelist/PC88/info/info_zXQWzggq9ivDHmij.php",
+          "locator": "이미지 No.0, Input 1–2 Key / Midori / Mayumi 선택 화면",
+          "supports": "선택 화면에 Midori와 Mayumi가 보인다. 이 화면에는 グラフィック野球拳이라는 표제가 없고, 상세한 3인 가위바위보 설명은 별도의 후대 DB 본문에 있다.",
+          "accessScope": "지난 회차는 검색 결과 설명만 읽었으나 이번에는 연결된 첫 이미지를 직접 열람. 전체 게임 대본이나 엔딩은 보지 않음.",
+          "newThisRound": true
+        }
+      ],
+      "gameplayEvidence": [
+        {
+          "title": "BEEP — MZ-700 HuPACK #2 실물 및 구동 사진",
+          "url": "https://www.beep-shop.com/blog/5921/",
+          "locator": "2015-10-07 공개. 카세트 사진, 제목/초기 설정 화면, 메구미 첫 인사 화면",
+          "supports": "테이프는 ローディボール・野球拳 묶음이며 MZ-700 표기. 게임 초기 화면은 やきゅうけん으로 표시하고 플레이어 의복 수를 묻는다. 이름이 グラフィック野球拳이라는 증거는 없다.",
+          "accessScope": "이전 회차에 확보하지 못했던 실물·초기 화면을 이번에 직접 열람. 후대의 실기 구동 사진이며 내가 직접 실행한 것은 아님.",
+          "newThisRound": true
+        },
+        {
+          "title": "Oh!FM-7 — グラフィック野球ゲーム 보존 화면",
+          "url": "https://fm-7.com/museum/products/1v0q8wul/gallery",
+          "locator": "표제 화면과 투구 화면 2장",
+          "supports": "표제 화면은 SUPER BASEBALL SIMULATION, GIANTS vs TIGERS를 표시한다. 경기장은 투구·타격·스트라이크/볼/아웃 표시가 있는 실제 야구 경기다. 野球拳와 다른 野球ゲーム이므로 비슷한 검색 결과를 배제한다.",
+          "accessScope": "두 보존 스크린샷을 직접 판독. DB의 1983년·ComPac 발매 정보는 후대 분류이며 원화면 자체의 발행일로 주장하지 않음.",
+          "newThisRound": true
+        },
+        {
+          "title": "8BITS — 美少女ひっぱがしゲーム 첫 화면",
+          "url": "https://www.8-bits.info/gamelist/PC88/info/info_zXQWzggq9ivDHmij.php",
+          "locator": "이미지 No.0, Input 1–2 Key / Midori / Mayumi 선택 화면",
+          "supports": "선택 화면에 Midori와 Mayumi가 보인다. 이 화면에는 グラフィック野球拳이라는 표제가 없고, 상세한 3인 가위바위보 설명은 별도의 후대 DB 본문에 있다.",
+          "accessScope": "지난 회차는 검색 결과 설명만 읽었으나 이번에는 연결된 첫 이미지를 직접 열람. 전체 게임 대본이나 엔딩은 보지 않음.",
+          "newThisRound": true
+        }
+      ],
+      "searchQueries": [
+        "\"グラフィック野球拳\"",
+        "\"GRAPHIC\" \"野球拳\"",
+        "\"グラフィック\" \"野球拳\" \"MZ\"",
+        "\"グラフィック\" \"野球拳\" \"PC-8001\"",
+        "\"グラフィック野球\" ゲーム",
+        "\"グラフィック\" \"野球拳\" \"1982\"",
+        "\"グラフィック\" \"野球拳\" \"1981\"",
+        "\"グラフィック野球拳\" \"まゆら\"",
+        "\"グラフィック\" \"野球拳\" \"ハドソン\"",
+        "\"グラフィック\" \"野球拳\" \"ツクモ\"",
+        "\"野球拳\" \"グラフィック版\"",
+        "\"野球拳\" \"グラフィック・\"",
+        "\"グラフィックヤキュウケン\"",
+        "\"野球拳\" \"ポニー\" ゲーム",
+        "\"野球拳\" \"グラフィック\" \"I/O\""
+      ],
+      "remainingLimits": [
+        "그림이 있는 가위바위보라는 장르 공통점만으로 한 제품에 귀속하지 않는다.",
+        "이번 확인은 광고·보존된 초기 화면 열람이며 게임을 직접 실행하거나 전체 대본을 읽었다는 뜻이 아니다."
+      ],
+      "changes": [
+        "MZ-700 HuPACK #2의 실물과 초기 화면을 이번에는 실제로 판독했다.",
+        "비슷한 표제 グラフィック野球ゲーム을 경기 화면으로 배제했다.",
+        "1983년 광고에서 그래픽 설명이 붙은 행은 야구권이 아니라 4인 마작임을 확인했다."
+      ],
+      "corpusAudit": "corpus-audit.json"
+    }
+  ],
+  "quotations": {
+    "researchDate": "2026-10-17",
+    "scope": "미확인 인용 대사 5개: 일본어 원문·게임 대사 전사·실제 게임 화면·당시 광고 지면 대조",
+    "summary": {
+      "reviewed": 5,
+      "newlyAttributed": 0,
+      "stillUnattributed": 5
+    },
+    "method": "기존 quotes-final.json을 기준으로 문장 완전 일치 검색 이외에 게임별 대사 전사, 원 광고 스캔, 원 게임 화면을 조사했다. 제목·몬스터 이름·장르가 닮았다는 이유만으로 새 후보를 채택하지 않았다. 직접 본 범위와 검색 결과에만 나타난 범위를 구분했다. 이 작업은 원 게임을 직접 실행한 플레이 검증이 아니다.",
+    "globalLimits": [
+      "검색 결과가 없거나 특정 화면에 문장이 없다는 것은 작품 전체에 문장이 없다는 증명이 아니다.",
+      "잡지 광고의 표어는 검색 색인·OCR에서 누락될 수 있다. 확인한 광고만 제한적으로 비교했다.",
+      "출전이 없는 자체 농담이라고 확정할 근거도 없다. 5개를 일반 대화로 재분류하여 미확인 수를 줄이지 않았다.",
+      "현대 게임·후대 동인지·의미가 비슷한 문장은 출전으로 사용하지 않았다."
+    ],
+    "originalContext": {
+      "files": [
+        "work/decoded/ghost-mayura.dat:66",
+        "work/decoded/dict-oldgame.dat:31"
+      ],
+      "finding": "5개 모두 bootup.etc의 독립 분기에 있고 dict-oldgame의 o.word 목록에도 들어 있다. 16번과 22번은 lword 목록에도 재등장한다. 고전 게임 인용 목록에 들어 있다는 내부 정황은 있으나, 개별 출전을 특정하지는 못한다.",
+      "translationOrNarModified": false
+    },
+    "entries": [
+      {
+        "branch": 6,
+        "japanese": "気をつけな、レベルはＲＥＤだ。",
+        "previousStatus": "미확인",
+        "status": "미확인",
+        "verdict": "RED를 특정 게임명으로 해석할 근거를 확보하지 못했다. 경계 단계 RED라는 뜻과 거친 경고 어조만 유지하며 출전 주석은 붙이지 않는다.",
+        "newFindings": [
+          "PC엔진 『レッドアラート』 일본어 대사 전사 ACT 0–8을 열람·대조했다. 제목의 RED와 군사 통신 분위기는 닮지만 조사한 전사에서 해당 문장은 확인되지 않았다.",
+          "ACT 3-2에는 Red라는 적과 상대의 말버릇을 경고하는 대사가 있지만, 경계 레벨 RED를 말하는 문장이 아니다. 이 부분의 우연한 단어 겹침을 출전 근거로 채택하지 않았다.",
+          "아케이드 광고 표어라는 경로로도 탐색했으나, 현재 확보한 실제 광고에는 문장 일치가 없다."
+        ],
+        "sources": [
+          {
+            "title": "レッドアラート / ACT 0–8 일본어 대사 전사",
+            "url": "https://www.ne.jp/asahi/hzk/kommander/redalt.html",
+            "date": "게임 1989-12-28; 전사 작성일 미표시",
+            "page": "redaltk0.html–redaltk8.html, 총 9개 ACT 페이지",
+            "type": "개인 플레이 기반 대사 전사·화면 자료",
+            "directViewingScope": "ACT 0–5·7은 웹 본문, ACT 6·8은 원 HTML을 CP932로 해독해 본문 확인. 일본어 대사 텍스트 비교. 게임 실행·원 음성 청취·삽입 화면 전체의 별도 시각 검수는 하지 않음.",
+            "supports": "해당 전사 범위에서 직접 일치 문장을 확인하지 못했다는 제한된 음성·대사 비교 결과만 뒷받침함"
+          },
+          {
+            "title": "レッドアラート ACT 3",
+            "url": "https://www.ne.jp/asahi/hzk/kommander/redaltk3.html",
+            "date": "게시일 미표시",
+            "page": "ACT 3-2",
+            "type": "개인 대사 전사",
+            "directViewingScope": "일본어 본문 열람",
+            "supports": "Red라는 적의 존재만으로 마유라의 RED 경계 문장과 연결할 수 없음"
+          }
+        ],
+        "candidateComparison": [
+          {
+            "work": "レッドアラート",
+            "disposition": "연상으로 검토했으나 후보 채택 안 함",
+            "reason": "제목 RED·군사 분위기 외 직접 일치 증거가 없고 ACT 0–8 전사에서도 확인되지 않음"
+          },
+          {
+            "work": "スナッチャー / ファイナルゾーン / 기타 SF·슈팅게임",
+            "disposition": "미채택",
+            "reason": "문장·화면·당시 표어가 일치하는 자료 없음. 인접 분기와 장르 유사성은 출전 증거가 아님"
+          }
+        ],
+        "searchQueries": [
+          "\"ゲーム\" \"レベルは\" \"RED\"",
+          "\"レベルはＲＥＤだ\"",
+          "\"レベル\" \"RED\" \"キャッチコピー\"",
+          "ゲーム名言 レッド 気をつけな",
+          "レッドアラート PCエンジン 台詞 オープニング",
+          "アーケード キャッチコピー レベル RED",
+          "ゲーム キャッチコピー RED レッド 1980",
+          "\"気をつけな\" アーケード",
+          "Red level arcade flyer Japanese 1985",
+          "\"レベル\" \"ＲＥＤ\" チラシ",
+          "\"レイメイズ\" \"レッド\"",
+          "\"ナイトストライカー\" \"RED\"",
+          "\"level is red\" arcade"
+        ],
+        "remainingLimits": [
+          "팬 전사는 공식 완전 대본이 아니므로 누락 가능성이 있음",
+          "마유라가 문장을 변형했거나 광고 문구를 인용했을 가능성을 배제하지 못함",
+          "당시 광고 전체·게임 전체를 검수한 것은 아님"
+        ]
+      },
+      {
+        "branch": 12,
+        "japanese": "スコシ ツヨクナッタヨウナキガスル。",
+        "previousStatus": "미확인",
+        "status": "미확인",
+        "verdict": "가타카나로 옛 RPG 메시지 느낌을 내는 문장이다. 특정 RPG의 레벨 상승 메시지라는 근거는 여전히 없다. ‘조금 강해진 것 같은 기분’이라는 유보 표현을 보존한다.",
+        "newFindings": [
+          "『The BLACK ONYX』 SG-1000/SC-3000판의 실제 레벨 상승 화면을 확대 확인했다. 화면은 캐릭터 이름 뒤에 ‘2レベルになった!’라고 표시하므로 대상 문장과 일치하지 않는다.",
+          "이 화면 한 장은 해당 판본의 레벨 상승 표현을 비교하는 증거이며 PC-8801판·타 기종판·아이템 효과 대사를 함께 배제하는 증거는 아니다.",
+          "초기 PC RPG, Rogue, 夢幻の心臓 관련 레벨·능력치 메시지 방향으로 탐색했으나 정확한 문장과 게임명을 연결하는 원 화면이나 대본은 확보하지 못했다."
+        ],
+        "sources": [
+          {
+            "title": "Game Report♪ Report5 The BLACK ONYX",
+            "url": "https://oretic.lsv.jp/Kurofuchan_Room-005.html",
+            "date": "게시일 미표시",
+            "page": "제2부 地下迷宮B1–B5, レベルアップ 이미지",
+            "type": "개인 플레이 기록과 게임 원 화면",
+            "directViewingScope": "본문 레벨 상승 설명과 링크된 원 PNG https://oretic.lsv.jp/blackonyx-21.png를 직접 시각 확인. 캡처 한 장이며 직접 실행하지 않음.",
+            "supports": "SG판의 확인된 레벨 상승 메시지가 대상 문장과 다름",
+            "localEvidence": "work/research-v7/quote-sources/blackonyx-sg-level.png"
+          }
+        ],
+        "candidateComparison": [
+          {
+            "work": "The BLACK ONYX (SG-1000/SC-3000)",
+            "disposition": "확인한 레벨 상승 화면은 불일치",
+            "reason": "화면의 메시지는 레벨 수치를 직접 알리는 형식. ‘조금/그런 기분’이 없음"
+          },
+          {
+            "work": "The BLACK ONYX PC판, Rogue, 夢幻の心臓 등 초기 RPG",
+            "disposition": "출전 후보로 채택 안 함",
+            "reason": "시대·문체 연상 외에 해당 문장을 보여 주는 자료 없음"
+          }
+        ],
+        "searchQueries": [
+          "\"強くなった\" \"ブラックオニキス\"",
+          "\"ツヨク\" \"キガスル\"",
+          "\"少し強く\" ゲーム メッセージ",
+          "\"スコシ\" RPG レベルアップ PC88",
+          "\"スコシ\" \"ツヨクナッタ\" -競馬",
+          "\"スコシツヨク\" ゲーム",
+          "\"少し強くなったよう\" ブラックオニキス",
+          "\"ツヨクナッタヨウナ\"",
+          "The Black Onyx Japanese level up message",
+          "\"ローグ\" \"キガスル\"",
+          "ローグ レベルアップ メッセージ カタカナ",
+          "rogue-clone Japanese message strength",
+          "\"少し強く\" \"夢幻の心臓\""
+        ],
+        "remainingLimits": [
+          "PC판을 포함한 모든 이식판의 문자열을 대조하지 못함",
+          "레벨 상승 외에 장비·물약·상태 확인 메시지일 가능성은 남음",
+          "카타카나와 띄어쓰기는 마유라가 재현한 스타일일 수 있어 그대로 원 게임의 출력이라고 단정하지 않음"
+        ]
+      },
+      {
+        "branch": 16,
+        "japanese": "ぐーるちゃんでーーーーす！！",
+        "previousStatus": "미확인",
+        "status": "미확인",
+        "verdict": "ぐーる가 누구인지, ghoul 종족인지, 잡지의 별칭인지 확정하지 못했다. 발음과 과장된 자기소개 말투를 살린 잠정 음역을 유지한다.",
+        "newFindings": [
+          "Wizardry IV New Age of Llylgamyn Arrange 인용이 같은 원문 목록의 다른 분기에 실제 존재하므로, 기존에 확보한 得物屋 모험가·파티 전사 15페이지를 UTF-8로 읽어 グール·ぐーる·ちゃん·でーー 부분 문자열을 재검색했다. 이 범위에서는 관련 일치 항목이 없다.",
+          "해당 15페이지는 모험가와 파티 자료이며 모든 몬스터·이벤트·미디어를 포함하는 완전 대본은 아니다. Wizardry 전체에서 문장이 없다고 판정하지 않았다.",
+          "그 밖의 고전 RPG·슈팅의 구울 이름, 베이직 매거진·로그인 별칭, 마유라 원작자 관련 검색에서도 자기소개 문장과 연결되는 자료를 찾지 못했다. 단지 몬스터 이름이 그루라는 결과는 귀속 근거에서 제외했다."
+        ],
+        "sources": [
+          {
+            "title": "得物屋 — Windows版ニューエイジオブリルガミン #4 Arrange ADVENTURERS",
+            "url": "https://www.emonoya.net/monster/4a/wna4aa_01.html",
+            "date": "자료 게시일 미표시; 재검사 2026-10-17",
+            "page": "wna4aa_01.html–wna4aa_15.html",
+            "type": "게임 이미지·파티 소개와 대사 전사 데이터베이스",
+            "directViewingScope": "기존 로컬 HTML 15개 전체 문자열 재검색(UTF-8). 15개 전체의 모든 게임 이미지를 눈으로 재검사하거나 게임 본편을 실행한 것은 아님.",
+            "supports": "조사한 모험가·파티 전사 범위에서 대상 자기소개와 관련 부분 문자열 일치가 없음",
+            "localEvidence": "work/research/wiz4-quotes/"
+          }
+        ],
+        "candidateComparison": [
+          {
+            "work": "Wizardry IV Arrange",
+            "disposition": "현재 조사 범위에서 채택 안 함",
+            "reason": "같은 원문에 별도 인용이 있더라도 16번의 대사 일치를 입증하지 못함"
+          },
+          {
+            "work": "ラストハルマゲドン / ザナドゥ / シルフィード / ヴェイグス / メルヘンヴェール 등",
+            "disposition": "연상 검색 대상이며 후보 목록에는 추가하지 않음",
+            "reason": "해당 자기소개가 있는 원 화면·대본·잡지 문구를 확보하지 못함"
+          }
+        ],
+        "searchQueries": [
+          "\"ぐーるちゃん\" -東京 -VTuber",
+          "\"グール\" \"ちゃんで\" ゲーム",
+          "ぐーるちゃん ゲーム セリフ",
+          "\"グールちゃん\" ウィザードリィ ドルアーガ",
+          "\"グール\" \"でーす\" ゲーム",
+          "\"ぐーる\" \"ザナドゥ\"",
+          "\"ラストハルマゲドン\" \"グール\"",
+          "\"ラストハルマゲドン\" \"ちゃん\"",
+          "\"グール\" \"シルフィード\"",
+          "\"グール\" \"ヴェイグス\"",
+          "\"ぐーる\" \"ベーマガ\"",
+          "Ghoul chan Wizardry Japan",
+          "\"グールちゃんで\"",
+          "\"ぐーる\" \"ゴースト\"",
+          "\"ぐ～る\" ゲーム",
+          "まゆら 元ネタ セリフ 一覧",
+          "まゆら \"ぐーる\"",
+          "\"ぐーる\" \"ログイン\" ゲーム",
+          "\"グール\" \"登場\" \"メルヘンヴェール\""
+        ],
+        "remainingLimits": [
+          "원형이 ghoul이라는 가정부터 미확인",
+          "잡지의 말풍선·캡션·별명은 검색 색인에서 누락될 수 있음",
+          "원작자 전 기간 블로그·BBS·옛 인용 색인의 완전본은 확보하지 못함"
+        ]
+      },
+      {
+        "branch": 18,
+        "japanese": "鋼鉄は熱いうちに撃て！",
+        "previousStatus": "미확인",
+        "status": "미확인",
+        "verdict": "속담 鉄は熱いうちに打て의 鋼鉄·撃て 치환은 명백하지만, 특정 게임 광고의 출전은 여전히 미확인이다. 강철과 총격의 말장난을 보존하고 게임명을 임의로 덧붙이지 않는다.",
+        "newFindings": [
+          "1991년 12월 발매 예정으로 인쇄된 『鋼鉄帝国』 광고 스캔 2개와 일본판 상자 뒷면을 직접 확인했다. 두 광고는 색감 차이가 있는 같은 도안이므로 독립된 광고 2종으로 세지 않는다. 확인한 표어는 エトピリカ의 비행을 호소하는 문구로 대상 문장과 다르다.",
+          "『ゲームマシン』 1992-02-01 제419호 원 지면 p14의 LAST RESORT 광고와 p28의 Steel Gunner 2 광고를 고해상도로 확인했다. 각각 횡스크롤 슈팅의 출격, 가너의 재출동을 강조하며 대상 문구는 확인되지 않았다.",
+          "같은 PDF의 15개 스캔 면은 먼저 축소판으로 광고 배치를 확인했지만, 본문 전체를 정독했다고 세지 않는다. 확실한 문구 비교는 p14·p28의 광고로 한정한다.",
+          "바로 다음 분기에 슈트랄 표어가 있다는 사실은 이 문장도 슈트랄이라고 판정하는 근거가 아니다. 슈트랄 원 광고의 이 문장 일치는 확보하지 못했다."
+        ],
+        "sources": [
+          {
+            "title": "鋼鉄帝国 일본 광고 스캔",
+            "url": "https://images.launchbox-app.com/9682c9d9-b6f4-4a43-84ab-1c75a7ae46aa.jpg",
+            "date": "광고 인쇄: 1991년 12월 발매 예정 표기. 잡지 호수·쪽수는 미확인",
+            "page": "광고 전면",
+            "type": "당시 광고 원본의 수집가 스캔",
+            "directViewingScope": "원 JPG 전면의 제목·주표어·설명·가격과 발매 예정 표기를 직접 시각 확인",
+            "supports": "확인한 鋼鉄帝国 광고는 대상 문장과 다른 표어를 사용",
+            "localEvidence": "work/research-v7/quote-sources/steel-ad1.jpg"
+          },
+          {
+            "title": "鋼鉄帝国 같은 광고의 별도 스캔",
+            "url": "https://images.launchbox-app.com/eccd37a8-0b18-42d1-bd1d-86cae9ec0072.jpg",
+            "date": "1991년 12월 발매 예정 표기",
+            "page": "전면",
+            "type": "동일 광고 도안의 재스캔",
+            "directViewingScope": "원 JPG 직접 시각 확인. 위 광고와 동일 도안임을 확인",
+            "supports": "독립 증거로 중복 계산하지 않음",
+            "localEvidence": "work/research-v7/quote-sources/steel-ad2.jpg"
+          },
+          {
+            "title": "鋼鉄帝国 일본판 상자 뒷면",
+            "url": "https://images.launchbox-app.com/f5a0ee6b-b346-4fb4-9d50-b2ea7b3cf436.jpg",
+            "date": "원 제품 1992년; 스캔 작성일 미표시",
+            "page": "뒷면, 제품 번호 T-28033",
+            "type": "제품 패키지 원본 스캔",
+            "directViewingScope": "뒷면의 주표어·설명·삽입 게임 화면 3개 직접 시각 확인",
+            "supports": "확인한 패키지에도 대상 표어가 없음",
+            "localEvidence": "work/research-v7/quote-sources/steel-box-back.jpg"
+          },
+          {
+            "title": "ゲームマシン 419号",
+            "url": "https://onitama.tv/gamemachine/pdf/19920201p.pdf",
+            "date": "1992-02-01",
+            "page": "인쇄 p14 (PDF 8면 오른쪽), p28 (PDF 15면 오른쪽)",
+            "type": "당시 업계지 원 지면",
+            "directViewingScope": "p14 LAST RESORT 광고와 p28 Steel Gunner 2 광고를 렌더링해 시각 확인. 전체 15면은 배치 확인용 축소판으로만 훑음. 다른 지면의 본문 전체 정독·OCR 완독 아님.",
+            "supports": "확인한 두 광고의 표어는 대상 문장과 불일치",
+            "localEvidence": [
+              "work/research-v7/quote-sources/gm19920201-p8.png",
+              "work/research-v7/quote-sources/gm19920201-p15.png"
+            ]
+          }
+        ],
+        "candidateComparison": [
+          {
+            "work": "鋼鉄帝国",
+            "disposition": "확인한 광고·패키지에서는 불일치; 출전 채택 안 함",
+            "reason": "제목의 鋼鉄가 같다는 것 외에 문장 일치 없음. 다른 광고까지 완전히 배제한 것은 아님"
+          },
+          {
+            "work": "LAST RESORT / Steel Gunner 2",
+            "disposition": "419호의 해당 광고에서는 불일치",
+            "reason": "실제 표어와 설명을 확인했으나 대상 문장이 없었음"
+          },
+          {
+            "work": "鋼鉄要塞シュトラール / メタルブラック / メタルスラッグ",
+            "disposition": "미채택",
+            "reason": "인접 분기 또는 금속·슈팅이라는 연상만으로 귀속할 수 없음"
+          }
+        ],
+        "searchQueries": [
+          "鋼鉄 熱いうち ゲーム チラシ",
+          "\"熱いうちに撃て\" -site:syosetu.com -黒子 -なろう",
+          "\"鋼鉄\" \"熱いうち\"",
+          "鋼鉄帝国 キャッチコピー チラシ",
+          "\"鋼鉄\" \"タスクフォースハリアー\"",
+          "\"鋼鉄\" \"撃て\" キャッチコピー",
+          "シュトラール チラシ コピー",
+          "Strahl arcade flyer UPL 1992",
+          "Steel Empire 1992 Japanese flyer scan",
+          "\"スティールガンナー\" \"鋼鉄\"",
+          "\"メタルソルジャー\" \"熱い\"",
+          "\"鋼鉄\" \"まゆら\"",
+          "Strahl arcade flyer flyers"
+        ],
+        "remainingLimits": [
+          "확인하지 않은 광고·포스터·매뉴얼에 같은 문장이 있을 가능성은 남음",
+          "鋼鉄帝国 스캔의 실제 게재 잡지 호수와 페이지를 확인하지 못함",
+          "슈트랄 인접 분기의 확정 출전이 18번을 자동 확정하지 않음"
+        ]
+      },
+      {
+        "branch": 22,
+        "japanese": "当たりぢゃ。よかったのう。",
+        "previousStatus": "미확인",
+        "status": "미확인",
+        "verdict": "당첨을 축하하는 노인 말투는 분명하나 어느 게임의 음성·텍스트인지 확정하지 못했다. ぢゃ·のう의 노인 어조를 살리고 특정 복권 게임의 대사라고 주석하지 않는다.",
+        "newFindings": [
+          "드래곤 퀘스트 II의 복권 장면으로 조사 범위를 좁혀 일본어 대사 전사와 초기판 자료를 찾았다. 공개 검색 색인에서 확인된 전사의 복권 주변 NPC 대사는 복권권 보유 여부와 과몰입 주의에 관한 내용으로, 대상 당첨 대사는 확인되지 않았다.",
+          "GameFAQs 전사 본문은 웹 열람 제한과 HTTP 403으로 전체 확보에 실패했다. 따라서 전체 대본을 대조했다거나 DQ2를 완전히 배제했다고 기록하지 않는다.",
+          "1987년 FC 설명서의 복권 설명 부분은 검색 색인에 인쇄 p26–27로 잡히지만, PDF 원문은 웹 도구 크기 제한 및 직접 요청 HTTP 403으로 확보하지 못했다. 해당 지면을 직접 읽은 증거로 세지 않는다.",
+          "고에몬의 복권·메달 게임·베라보맨의 노인 캐릭터 방향으로도 검색했으나 당첨 문장과 일치하는 당시 화면·음성 전사는 확보하지 못했다."
+        ],
+        "sources": [
+          {
+            "title": "Dragon Warrior II — Japanese Game Script, x_loto",
+            "url": "https://gamefaqs.gamespot.com/nes/587248-dragon-warrior-ii/faqs/48108",
+            "date": "검색 색인상 약 2008년 게시; 정확한 개정일은 미확인",
+            "page": "Man: Near Lottery 발췌",
+            "type": "개인 일본어 게임 대사 전사",
+            "directViewingScope": "검색 결과에 노출된 복권 주변 NPC 발췌만 열람. 원 페이지 전체는 제한/403으로 열람 실패",
+            "supports": "DQ2 복권 관련 전사 자료의 존재와 열람 한계. 대상 대사 출전은 입증하지 않음"
+          },
+          {
+            "title": "ドラゴンクエストII FC판 일본어 설명서",
+            "url": "https://www.woodus.com/den/gallery/graphics/dw2nes/manual/dq2fc_manual_jpn.pdf",
+            "date": "1987년 제품 설명서; 스캔 일자 미확인",
+            "page": "검색 색인에서 p26–27",
+            "type": "원 설명서 스캔 링크",
+            "directViewingScope": "검색 색인 발췌만 확인. 약58MB PDF는 웹 크기 제한과 HTTP403으로 원 지면 열람 실패",
+            "supports": "자료 접근 실패 기록이며 직접 검수 증거로 계산하지 않음"
+          }
+        ],
+        "candidateComparison": [
+          {
+            "work": "ドラゴンクエストII",
+            "disposition": "미채택, 완전 배제도 아님",
+            "reason": "복권과 노인 어조라는 연상만으로 문장 귀속 불가. 당첨 화면의 직접 일치가 없음"
+          },
+          {
+            "work": "がんばれゴエモン / 超絶倫人ベラボーマン / 메달게임",
+            "disposition": "검색 방향만 검토, 후보로 추가하지 않음",
+            "reason": "같은 승리·당첨 대사의 원 화면이나 음성 자료 없음"
+          }
+        ],
+        "searchQueries": [
+          "\"当たりじゃ\" \"よかったのう\"",
+          "\"あたりじゃ\" ゲーム 音声",
+          "\"当たり\" \"よかったのう\" メダル",
+          "\"よかったのう\" \"大当たり\"",
+          "\"当たりじゃ\" メダル 昭和",
+          "ドラクエ2 福引 台詞 当たり よかったのう",
+          "\"ふくびき\" \"あたりじゃ\"",
+          "\"よかったのう\" \"ドラゴンクエスト\"",
+          "ドラクエ2 セリフ 全文 ふくびき",
+          "Dragon Quest II Japanese lottery dialogue script x_loto",
+          "\"ふくびき\" \"おめでとう\" \"FC\"",
+          "Ganbare Goemon lottery old man",
+          "がんばれゴエモン 宝くじ 当たり",
+          "\"がんばれゴエモン\" \"よかったのう\"",
+          "ドラゴンクエスト2 福引 スクリーンショット"
+        ],
+        "remainingLimits": [
+          "DQ2 복권 당첨 텍스트의 초기판 원 화면을 확보하지 못함",
+          "후대 리메이크 화면을 초기판 대사 증거로 대체하지 않음",
+          "음성 게임의 당첨 발화일 경우 표기가 じゃ·ぢゃ·あたり 등으로 달라질 수 있음"
+        ]
+      }
+    ]
+  },
+  "gameCounts": {
+    "candidate": 12,
+    "documented": 1,
+    "unresolved": 2
+  },
+  "corpusAudit": {
+    "date": "2026-10-17",
+    "catalogItems": 108,
+    "downloadSucceededThisTurn": 103,
+    "networkFailuresUsedPriorSuccessfulCache": 5,
+    "ocrFilesSearched": 108,
+    "distinctSha256": 108,
+    "newIssues": [
+      "micom-1985-09",
+      "micom-1981-04",
+      "micom-1987-05"
+    ],
+    "previouslyCachedIssues": 105,
+    "hitCount": 34,
+    "searchTerms": {
+      "press": [
+        "プレスクラブ",
+        "ブレスクラブ",
+        "pressclub"
+      ],
+      "yakyuken": [
+        "グラフィック野球拳",
+        "グラフィックス野球拳",
+        "野球拳"
+      ],
+      "red": [
+        "レベルはred",
+        "レベルはレッド"
+      ],
+      "strong": [
+        "ツヨクナッタヨウナキガスル",
+        "ツヨクナッタ",
+        "強くなったような"
+      ],
+      "ghoul": [
+        "ぐーるちゃん",
+        "グールちゃん"
+      ],
+      "iron": [
+        "鋼鉄は熱い",
+        "熱いうちに撃て"
+      ],
+      "lottery": [
+        "当たりぢゃ",
+        "あたりぢゃ",
+        "当りぢゃ"
+      ],
+      "iligks": [
+        "イリーガス",
+        "イリガス",
+        "iligks"
+      ],
+      "starfighter": [
+        "スターファイター"
+      ],
+      "oil": [
+        "オイルフィールド"
+      ],
+      "lovely": [
+        "ラブリーエンジェル"
+      ],
+      "crusader": [
+        "クルセイダー",
+        "クルセーダー"
+      ]
+    },
+    "method": "NFKC·소문자화·공백 및 일부 문장부호 제거 후 부분 문자열 검색. 각 검색어/호당 최대 15건 저장.",
+    "correction": "초기 파일명 비교는 과거의 identifier.txt 캐시명을 누락했다. SHA256 대조 후 103건 중 100건을 기존 내용으로 정정하고, 네트워크 실패 5호는 기존 정상 캐시로 별도 검색했다.",
+    "limitations": [
+      "108호 전체를 육안 통독한 수가 아니다.",
+      "OCR 글자 누락·오인식·열 혼합은 정규화만으로 복원되지 않는다.",
+      "미적중은 표제나 대사 부존재의 증거가 아니다.",
+      "이번 신규 추가 호는 3개이며, 기존 자료의 재검색과 신규 원지면 판독을 구분한다."
+    ],
+    "items": [
+      {
+        "identifier": "micom-1981-11",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1981-11/MICOM_1981_11_djvu.txt",
+            "sha256": "799e74c74503859cfe5ef3d6f6a92706f16128e9a02a4abf9e713a9e375fe7fe",
+            "bytes": 1407634,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-06",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-06/MICOM_1979_06_djvu.txt",
+            "sha256": "0076a749d2bd5870f886f8416d01b2ec8a5293c2ff9d461c61dd231164865e7b",
+            "bytes": 541260,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-02",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-02/MICOM_1980_02_djvu.txt",
+            "sha256": "f95d7206066195baa822057fdd1299eef40783a817116fc260b1d0ed40a9660e",
+            "bytes": 648010,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1984-05",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1984-05/MICOM_1984_05_djvu.txt",
+            "sha256": "db28ed94ee09e35e58210e98923d8127423cc29528bda5d3ea19ad529f5fca6b",
+            "bytes": 2227163,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-08",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-08/MICOM_1987_08_djvu.txt",
+            "sha256": "2991114aa64a5b625de189cec7205e3580ff313616087ce5dd3924cb14c06b83",
+            "bytes": 2157730,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-12",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-12/MICOM_1986_12_djvu.txt",
+            "sha256": "5413bca13c60ed8d8b009ed295175a3c391c493afa6c9d181bd239168be1835b",
+            "bytes": 2319006,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-01",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-01/MICOM_1986_01_djvu.txt",
+            "sha256": "0fda7684b62ec76ab0fe3bfc4dfbdab9ddbf04eea370f3962d4931e8a48c824a",
+            "bytes": 2275244,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-02",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-02/MICOM_1979_02_djvu.txt",
+            "sha256": "d376ee114b5fa18dbcd9898d9010e5f1c458a9cb39bbcbd15b9cfa0617c78450",
+            "bytes": 406668,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-02",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-02/MICOM_1985_02_djvu.txt",
+            "sha256": "5b447b805d2f4ef2ddb69c1acd2dd97fae1f35a9363e64823e8c03b974a0d3e7",
+            "bytes": 1988527,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-01",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-01/MICOM_1980_01_djvu.txt",
+            "sha256": "62c5d92677e1a41f0e9d57d3de15874ff9ba7fb46a73fbe95a8c9ecdbd33f126",
+            "bytes": 750230,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-05",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-05/MICOM_1978_05_djvu.txt",
+            "sha256": "25c16b039d88a7de233a58d11ae1d77b88a0961d669bdf7a4be62a2e1afd38de",
+            "bytes": 411428,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-05",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-05/MICOM_1980_05_djvu.txt",
+            "sha256": "360e8aa81fccb2a6379e224c7c7f40af0c516b32cc585ff03c08a17a915e1fe3",
+            "bytes": 749860,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-09",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-09/MICOM_1978_09_djvu.txt",
+            "sha256": "97eaa7eba8e28d842b566eb12c6c4edf24026aafa344e53adb9b747f15e0e8ab",
+            "bytes": 433452,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-12",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-12/MICOM_1978_12_djvu.txt",
+            "sha256": "683545b1a857c7c8e8ee506208a2e72992b2e6ea534df09d5a20de7148304caa",
+            "bytes": 462800,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1981-07",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1981-07/MICOM_1981_07_djvu.txt",
+            "sha256": "685b2d04ecbbbe7e7b332fe6b50ba8a3e2c3cb8c8239e4d2a65c9418eb772357",
+            "bytes": 1226602,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1981-08",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1981-08/MICOM_1981_08_djvu.txt",
+            "sha256": "83cde0789154ecb399c3fc672f797db607b53832d159742a762918ad2f1f8210",
+            "bytes": 1340808,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1982-03",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1982-03/MICOM_1982_03_djvu.txt",
+            "sha256": "e1800cd856c65b3f03a7d3619c20b80e3560ccb380acdc76a2674cb58aa24057",
+            "bytes": 1617514,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1983-07",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1983-07/MICOM_1983_07_djvu.txt",
+            "sha256": "db8beec2b6b1a2d297428e32255d3a9a0896b0e988f8692fff4afec8e5f97e11",
+            "bytes": 2530293,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1982-01",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1982-01/MICOM_1982_01_djvu.txt",
+            "sha256": "aed217b12eb1d1d093f96cbd458db8b26d96582e398485c5a47e5a047f28d318",
+            "bytes": 1535524,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-03",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-03/MICOM_1985_03_djvu.txt",
+            "sha256": "ab0c978be86437f2508aec0d7ccd20c00ef2f6a269e2b9161218da6381e8ef92",
+            "bytes": 1910300,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-01",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-01/MICOM_1985_01_djvu.txt",
+            "sha256": "8c9b398aaf29a2b88325b8611bc72dcc77516da3d04ed94e3bfe612b9e215dac",
+            "bytes": 2079549,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1984-03",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1984-03/MICOM_1984_03_djvu.txt",
+            "sha256": "165dd9049d875b0d2ee672a93cc610ddda8f449fd17c189d203f3a343afd13d0",
+            "bytes": 2237494,
+            "previouslyCached": true,
+            "hitCount": 2
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-05",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-05/MICOM_1979_05_djvu.txt",
+            "sha256": "647e949e6700ce5b2daf2aff6a5df68d0ce574a88aae65b30796a6569873908a",
+            "bytes": 484990,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-07",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-07/MICOM_1987_07_djvu.txt",
+            "sha256": "54204a5dd1dbf8dfacd3697535d9d2e5caa435a567622310912506fa76372874",
+            "bytes": 2217037,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-10",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-10/MICOM_1987_10_djvu.txt",
+            "sha256": "e71356a9e78150d5a82869583b9a87ec4607f6b75d32be9ddbe0d49f694dbba8",
+            "bytes": 2232327,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-08",
+        "status": "ok-from-prior-cache",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-08/MICOM_1985_08_djvu.txt",
+            "sha256": "3c0df060004fe4daa0b031b83005ea92f081863c84abae820b69cf2429f55a10",
+            "bytes": 2293282,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1981-01",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1981-01/MICOM_1981_01_djvu.txt",
+            "sha256": "7d4653ab2754acc5d5e578a0af8d81ed92da89c3646f6f094ca25a11bff47a47",
+            "bytes": 1073025,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1983-10",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1983-10/MICOM_1983_10_djvu.txt",
+            "sha256": "ba4f4b9fc099cb641e80d9e5151b9144fd41991a3bd27b506beccce40eb30e22",
+            "bytes": 2529475,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-11",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-11/MICOM_1985_11_djvu.txt",
+            "sha256": "68fbc9ad6d395926f463f9f117ae786ace8b92e128491f18164bfe2284de3ef5",
+            "bytes": 2233665,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-11",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-11/MICOM_1979_11_djvu.txt",
+            "sha256": "4d474638d19b09ab11cf711935e1916ecd60ad45951cb73cb10e10dd5e88976c",
+            "bytes": 684553,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1982-04",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1982-04/MICOM_1982_04_djvu.txt",
+            "sha256": "a5a70a5b3acec98ace1e7606168414885ac3a99b5e75e8969139ce5d5428f5dc",
+            "bytes": 1679312,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-07",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-07/MICOM_1980_07_djvu.txt",
+            "sha256": "e3ff1edb7be199bdf47f3340999ab57eb8ed2d32689f2e255989a9dcfc1b30eb",
+            "bytes": 816666,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-11",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-11/MICOM_1986_11_djvu.txt",
+            "sha256": "b1318ee21dd9d7fb204065e3cd25cdb23ed340c520e3d43d90eb19424f765f3b",
+            "bytes": 2229892,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1984-10",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1984-10/MICOM_1984_10_djvu.txt",
+            "sha256": "e405ad1e65950a18ea77bc780f97ae9b27731398892b4b473e906ee31e9d0c1c",
+            "bytes": 2351883,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1984-07",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1984-07/MICOM_1984_07_djvu.txt",
+            "sha256": "314359f53a64d283525b31126be49b90b493fee7f94ecb7b4e19c208c6569c67",
+            "bytes": 2270761,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-09",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-09/MICOM_1985_09_djvu.txt",
+            "sha256": "db91a1eef96fc24048f7b495f81bb26e44468af111e7918f67ef2a10a31a26b2",
+            "bytes": 2265362,
+            "previouslyCached": false,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1984-12",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1984-12/MICOM_1984_12_djvu.txt",
+            "sha256": "fbdbc51dc632b0629f5dbbc942391008b6705870b23d7d1b80773eb5f390b867",
+            "bytes": 2078033,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-01",
+        "status": "ok-from-prior-cache",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-01/MICOM_1987_01_djvu.txt",
+            "sha256": "2d8c8851211dc5a5234eeff9a0530c87d5fcf56cb625045db0b016204e397a13",
+            "bytes": 2130047,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-11",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-11/MICOM_1978_11_djvu.txt",
+            "sha256": "d0e88f569ec8eca2c6620cbbf5be525412ff8d9399050908f2233280bc86bd8f",
+            "bytes": 502864,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-10",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-10/MICOM_1978_10_djvu.txt",
+            "sha256": "3dbb305b4d6b2dedf8bdc156d2aa400681f488b68b88f50db2cd3b111cc98187",
+            "bytes": 494640,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-09",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-09/MICOM_1986_09_djvu.txt",
+            "sha256": "cdefda9adf6f815d55a91b6412d19b3559ee5dd6549a05dfa7155898c86887a2",
+            "bytes": 2321643,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-08",
+        "status": "ok-from-prior-cache",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-08/MICOM_1980_08_djvu.txt",
+            "sha256": "fcf12aefe2c9712ba074534765a029ebeb4135ffaca39060a99c1f1f37994eeb",
+            "bytes": 837467,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1981-02",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1981-02/MICOM_1981_02_djvu.txt",
+            "sha256": "23011057712cf5846bef541d618f7dcc3608b75421cde19a114ac40776882ab5",
+            "bytes": 1059721,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-06",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-06/MICOM_1980_06_djvu.txt",
+            "sha256": "76e0b2d3841791ebfa7905208f5a34957f105d9d920d4503c13a4fa1dee3410d",
+            "bytes": 784842,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1982-09",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1982-09/MICOM_1982_09_djvu.txt",
+            "sha256": "0ab8dfa6647368afa28de85260988c397bd7bbb5ae5db3c477a422df5c86a8e2",
+            "bytes": 1984828,
+            "previouslyCached": true,
+            "hitCount": 2
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1983-09",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1983-09/MICOM_1983_09_djvu.txt",
+            "sha256": "06789d956021184056711f7c5ec0c0a8516809c2b75a35127579f75751adaae4",
+            "bytes": 2540704,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-05",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-05/MICOM_1985_05_djvu.txt",
+            "sha256": "f159b6aebf8f5b97c48a55fd8bce0e60431d8db00625ba755c1a5a470833b297",
+            "bytes": 1953100,
+            "previouslyCached": true,
+            "hitCount": 4
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-12",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-12/MICOM_1985_12_djvu.txt",
+            "sha256": "147254cfe966df8322350855914ebb2277605f8c10c2e97a75e6933ab9f1bda6",
+            "bytes": 2311702,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-03",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-03/MICOM_1978_03_djvu.txt",
+            "sha256": "f412e6101ea79a4d4c34b3fe97553076c5240ff3bb08b1463e2989432095e722",
+            "bytes": 418150,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1981-09",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1981-09/MICOM_1981_09_djvu.txt",
+            "sha256": "9db9dfb9d1796df7956eb58eb28c183c92675e13074c6b252591b9e3e822972e",
+            "bytes": 1350363,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1981-12",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1981-12/MICOM_1981_12_djvu.txt",
+            "sha256": "92587de4999300c4dcf19f90a933fb4e8510de06f95ab48a2bffac6e3348d3f3",
+            "bytes": 1385412,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-12",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-12/MICOM_1987_12_djvu.txt",
+            "sha256": "5b3312e892a7d709befb24afdcceb6b41b898101c13ae95ba68832bd64481611",
+            "bytes": 2308228,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1983-08",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1983-08/MICOM_1983_08_djvu.txt",
+            "sha256": "b30bc66f681a7ba563bb241dcea12023032e3ffd0cc79eeec911a514a0ccf1d2",
+            "bytes": 2475499,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-02",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-02/MICOM_1987_02_djvu.txt",
+            "sha256": "a1d0614fc0c9766bc7e3fb2826dbcea114e7b46fe46602fa9d060055b204855f",
+            "bytes": 2215533,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1981-06",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1981-06/MICOM_1981_06_djvu.txt",
+            "sha256": "43d235d36ec2a9a8d7c2f6e2c3d43caf0a44c348261c5bb60459d7017ad1f793",
+            "bytes": 1040349,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-10",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-10/MICOM_1985_10_djvu.txt",
+            "sha256": "b182239cbe8bd81d0098a07fb1e1c46e7b3bcd1658943f59e05b46ff211af803",
+            "bytes": 2295325,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1984-01",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1984-01/MICOM_1984_01_djvu.txt",
+            "sha256": "9f9ae155ba3959945012254b25474a475f5e667cc22d97f23bb799d48a1445cc",
+            "bytes": 2433735,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-06",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-06/MICOM_1987_06_djvu.txt",
+            "sha256": "95af61c7d452deb26e7c224e20dad50072c8a130bc82f501ca23fc2df1837d77",
+            "bytes": 2293533,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1984-02",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1984-02/MICOM_1984_02_djvu.txt",
+            "sha256": "5099d079d94188b7ec32dc712bfb810c77baa0308bacc34d918872f53f8d63d9",
+            "bytes": 2386899,
+            "previouslyCached": true,
+            "hitCount": 2
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1984-04",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1984-04/MICOM_1984_04_djvu.txt",
+            "sha256": "f622291c0d76ee7e7b1f14de138a7a8a9e317cad8917e49256c09b2b31b6c0e2",
+            "bytes": 2264850,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-09",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-09/MICOM_1987_09_djvu.txt",
+            "sha256": "e2691d1ebc843faa7b418ee37864cbaa17c1d394014295e146e09004d9718562",
+            "bytes": 2313602,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-07",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-07/MICOM_1986_07_djvu.txt",
+            "sha256": "9bca9e29b10f64500f16cc7ca430effaeb59117d9fab079828bda591b1c7a627",
+            "bytes": 2340853,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1989-01",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1989-01/MICOM_1989_01_djvu.txt",
+            "sha256": "e5e3d8d9b7c8582c7fe785b4b727a5d3a8804a415ad32638d462a179bdb55d8a",
+            "bytes": 2581210,
+            "previouslyCached": true,
+            "hitCount": 2
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-10",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-10/MICOM_1986_10_djvu.txt",
+            "sha256": "f8ca1c7f7d94cc5cc2ef1d9294f1d78fcde9ccff51811ee34b761fd64445c241",
+            "bytes": 2378049,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-08",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-08/MICOM_1978_08_djvu.txt",
+            "sha256": "8405629f962c9b67a737cd95a253e2e81f595a897f81519ef12ccf55b9153e60",
+            "bytes": 514101,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-09",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-09/MICOM_1979_09_djvu.txt",
+            "sha256": "11012d0baa7d6075268cb5da2da91490186b6460705a25701f56565db81229e2",
+            "bytes": 590320,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1982-02",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1982-02/MICOM_1982_02_djvu.txt",
+            "sha256": "5671e200506b38e1dc60290212e21a78ce3b0179420e9a39661bbdd03c53fee0",
+            "bytes": 1497613,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-04",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-04/MICOM_1978_04_djvu.txt",
+            "sha256": "4b4d0b63140ccc897ff289e15d6ac22f5dec5ec6e44920a244b1d007b062f237",
+            "bytes": 416786,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-01",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-01/MICOM_1979_01_djvu.txt",
+            "sha256": "460ea846e34c1aeaf1e2b5b9dc75de890cc7ebf0e16efce6cfd7cd58d54fa59c",
+            "bytes": 518720,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1982-12",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1982-12/MICOM_1982_12_djvu.txt",
+            "sha256": "30d6fa64e3b4a7e2e1cd6a9e77ab691f3efe380228509e3638ff13cf5fd303be",
+            "bytes": 2066428,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-03",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-03/MICOM_1979_03_djvu.txt",
+            "sha256": "0a6781f44200c967a0fd8220efe2ddca2d1245b359055654dcfa3e3800986f75",
+            "bytes": 533009,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-09",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-09/MICOM_1980_09_djvu.txt",
+            "sha256": "adb1d9e9edbb9a0c0dbaac7fe852b11d141a247f48233fc7279f84f02b102273",
+            "bytes": 959568,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-12",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-12/MICOM_1980_12_djvu.txt",
+            "sha256": "12c9ded318323155ccc5ca60c43484736582bc6a33b92fe01e4a39e7a107b040",
+            "bytes": 996607,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-04",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-04/MICOM_1985_04_djvu.txt",
+            "sha256": "3e1b7bd2db82201567aec5bc1ba87e563bc6fe29090d9b468e45ca9b337d1e57",
+            "bytes": 2212078,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-06",
+        "status": "ok-from-prior-cache",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-06/MICOM_1985_06_djvu.txt",
+            "sha256": "144a5eba0f485aa7f9ee1a31ba948f56c1a85c836d9df730f1ecd300dd9d4948",
+            "bytes": 2217589,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1983-02",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1983-02/MICOM_1983_02_djvu.txt",
+            "sha256": "086cbdfd3be8d2d6a9577a9cf11f2c2cf7d25540cc87f02dcfe385662ff04fa6",
+            "bytes": 2217672,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-03",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-03/MICOM_1986_03_djvu.txt",
+            "sha256": "2cf671e51f5212b0f954927ebeaf594247015ef12d62bb0ad321e1ddf6a72d33",
+            "bytes": 2383969,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1983-03",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1983-03/MICOM_1983_03_djvu.txt",
+            "sha256": "903159e4faeb188227ab27b5cf99b4c63e9b4634ed35c52d0ad8dc5136663b8d",
+            "bytes": 2348008,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-08",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-08/MICOM_1986_08_djvu.txt",
+            "sha256": "75b6532ed737b80637bc63f2892d8488c817f8b88ffb16ba335c903cd2661d56",
+            "bytes": 2454676,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-05",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-05/MICOM_1986_05_djvu.txt",
+            "sha256": "7a30aa3df9cd07d7f419cb5ede60ae001731d6835f805efeb80340da3b9d4633",
+            "bytes": 2386497,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-03",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-03/MICOM_1987_03_djvu.txt",
+            "sha256": "339dd70b4e577b94c154480a7897b8c2b7df7d208b34785be5dc85e6d71ab279",
+            "bytes": 2304172,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1984-06",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1984-06/MICOM_1984_06_djvu.txt",
+            "sha256": "5725e387f834cafb014dff24fba804a213b5eb12ad321d2a25234629edbd59d8",
+            "bytes": 2141912,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-02",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-02/MICOM_1978_02_djvu.txt",
+            "sha256": "ac04024dc638b1b64da328927bfa151a695809b54681d7bd46ddea5e23c9481b",
+            "bytes": 435622,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1983-12",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1983-12/MICOM_1983_12_djvu.txt",
+            "sha256": "cf307d538d1db054b5eccd9c932a79b82e3259794ad17ddadbc2ba3c65bc556b",
+            "bytes": 2574295,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1984-09",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1984-09/MICOM_1984_09_djvu.txt",
+            "sha256": "8632eb9661d987142c278aa886f5efdf1674a9f78028c8477c9bcd5307b782a1",
+            "bytes": 2289220,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-02",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-02/MICOM_1986_02_djvu.txt",
+            "sha256": "751080459e2d99887c757c6d3051dcedadf6c855da5953ed17bb708baf20a243",
+            "bytes": 2193624,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1983-06",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1983-06/MICOM_1983_06_djvu.txt",
+            "sha256": "fd1a5134ac35be06b4891ebf3bbca45dfe677dd454d812ce8b49f8e61bf0ee0a",
+            "bytes": 2721247,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1982-07",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1982-07/MICOM_1982_07_djvu.txt",
+            "sha256": "1ee8659a8d890c246ca5a35921ba9e03a4338aa7aa66f68a2481b4be53772d6c",
+            "bytes": 2000989,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-10",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-10/MICOM_1980_10_djvu.txt",
+            "sha256": "0b119a2a9267f7e532991454f3804271b6238f744522fec3437945850d691548",
+            "bytes": 937589,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-03",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-03/MICOM_1980_03_djvu.txt",
+            "sha256": "c38bdec9d6e92b289871a7e5b52d4c82837cf6a71d6bce0b727dd26cbb5c1101",
+            "bytes": 741343,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-07",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-07/MICOM_1978_07_djvu.txt",
+            "sha256": "abdf21ccd9b65cc923fc113352a4893df9c981e66b5bcb4469032237a68ccb6d",
+            "bytes": 452498,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-04",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-04/MICOM_1986_04_djvu.txt",
+            "sha256": "afa75f82b507735a5e0b160c3596ba2ddff062f639a693317d85875986d7e0c1",
+            "bytes": 2334811,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-10",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-10/MICOM_1979_10_djvu.txt",
+            "sha256": "6378a20b8c37fb5c783a8503cafca8c82eab8022cf1fa855c6abeef3b69987e9",
+            "bytes": 591580,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-04",
+        "status": "ok-from-prior-cache",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-04/MICOM_1979_04_djvu.txt",
+            "sha256": "b60c7e70732252ab8405f4e60a8b904b240d6c91bcac00d4b0e968f0738d78ba",
+            "bytes": 513608,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-08",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-08/MICOM_1979_08_djvu.txt",
+            "sha256": "8446bbdcb306dfbf0849aec7ba12bdc30e4890be243daf4d0f14677c49a27491",
+            "bytes": 602241,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1981-04",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1981-04/MICOM_1981_04_djvu.txt",
+            "sha256": "ffc3e9cd1de7e34ee492cbbd841978cd0848695f1557d8190be68c390756c451",
+            "bytes": 1140297,
+            "previouslyCached": false,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1981-05",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1981-05/MICOM_1981_05_djvu.txt",
+            "sha256": "147ac4d3199c14249ef411782b65ee3cfd76e4a4c66e4ce6b4cc53b1e540740a",
+            "bytes": 1168790,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1979-12",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1979-12/MICOM_1979_12_djvu.txt",
+            "sha256": "d4b1b090c984920465f4ea36cd21702584f4a31d9922a1f79ac9f464931812f7",
+            "bytes": 643134,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-11",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-11/MICOM_1987_11_djvu.txt",
+            "sha256": "6101ccb5b1b5fa94a175211902e585f53d089b04984e0f87e4b07c5d88f850c0",
+            "bytes": 2218900,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1985-07",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1985-07/MICOM_1985_07_djvu.txt",
+            "sha256": "5b07aba60d8b5f6e0402c2e2b7120fbca42a3a71ff3fe6e7b9b6320923253e8a",
+            "bytes": 2356699,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-01",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-01/MICOM_1978_01_djvu.txt",
+            "sha256": "ef9b5cf04e39c5bbe46bcd594aecee98b819b185d5e4374bec6131faff9e5b76",
+            "bytes": 406290,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1978-06",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1978-06/MICOM_1978_06_djvu.txt",
+            "sha256": "7be929b8c77afca43899f9c6d215a9f8de280102a97f145a2a07f1551f1a26e5",
+            "bytes": 446106,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1977-10",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1977-10/MICOM_1977_10_djvu.txt",
+            "sha256": "139f9d09669b8f3d5574c2b7eb47fee1df1bcf3a595cdabdc9a86d349b9d64ab",
+            "bytes": 404760,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1986-06",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1986-06/MICOM_1986_06_djvu.txt",
+            "sha256": "4003620160e6c31ff97e69e5826305fc21162a1729218457cc9db83a4921c837",
+            "bytes": 2274684,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1980-04",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1980-04/MICOM_1980_04_djvu.txt",
+            "sha256": "0aa12a362bf353f78730959ec6393ea2073734a15cc30235ddf9447529f55fc8",
+            "bytes": 787722,
+            "previouslyCached": true,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1987-05",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1987-05/MICOM_1987_05_djvu.txt",
+            "sha256": "51241d32e1a92ff457a6cbad918a549008d16f86e6e331b8e8ed402990a00e81",
+            "bytes": 2319621,
+            "previouslyCached": false,
+            "hitCount": 0
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1983-11",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1983-11/MICOM_1983_11_djvu.txt",
+            "sha256": "602d1f301172daf9267fe49508e7b4eae3047af7a3327f5338846754c174b0fd",
+            "bytes": 2580550,
+            "previouslyCached": true,
+            "hitCount": 1
+          }
+        ]
+      },
+      {
+        "identifier": "micom-1983-05",
+        "status": "ok",
+        "files": [
+          {
+            "url": "https://archive.org/download/micom-1983-05/MICOM_1983_05_djvu.txt",
+            "sha256": "67ec48474caed630b898d0f28c05f4b49139c3a4abb5fadcdd7cc9003f93c88a",
+            "bytes": 2498255,
+            "previouslyCached": true,
+            "hitCount": 2
+          }
+        ]
+      }
+    ]
+  },
+  "runtimeChanged": false
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "japanese": "プレス・クラブ",
+    "patchKorean": "프레스 클럽",
+    "originalLocations": [
+      "o.game.etc:34"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 34,
+      "before": [
+        "ボンバーマン",
+        "ラビリンスランナー",
+        "コンストラクターズ･グランプリ"
+      ],
+      "after": [
+        "オーサム",
+        "セブンカラーズ",
+        "レミングス"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      },
+      "reviewProvenance": "v7에서 수행한 일본어 원문 대조 기록을 승계함. 이 항목을 v8 신규 원문 재검색으로 집계하지 않음."
+    },
+    "identity": "プレス・クラブ — 작품 식별 불가",
+    "category": "unresolved",
+    "previousCategory": "unresolved",
+    "checkedDate": "2026-10-17",
+    "researchRound": 8,
+    "reason": "새로 확보한 공략·프로그램집 OCR 및 목차에도 정확한 표제나 별칭 연결이 확인되지 않았다. 제목만 있는 마유라 선택지에 제조사·기종·등장인물을 보충할 근거는 여전히 부족하다.",
+    "status": "추가 공략·프로그램집 검색 후에도 작품 식별 자료 부족",
+    "newEvidence": [
+      {
+        "title": "MSXゲームプログラム — 하트소프트 편, 공학도서",
+        "url": "https://archive.org/details/msx_20250726/page/n6/mode/1up",
+        "locator": "leaf6 목차 원지면 / 전체 공개 OCR",
+        "supports": "목차의 16개 프로그램을 직접 판독. 오셀로·포격·에이시데이시·스키·테니스·바리케이드·블랙잭·헤드온·라이프게임·3차원미로 등이며 두 대상 표제가 없다.",
+        "accessScope": "목차 원지면과 전체 OCR 검색. 16개 프로그램의 모든 코드·화면을 통독한 것은 아니다.",
+        "sourceType": "당시 프로그램집",
+        "newThisRound": true
+      },
+      {
+        "title": "MSX快速マシン語ゲーム集 — MIA",
+        "url": "https://archive.org/details/msx_kaisoku_games/page/n9/mode/1up",
+        "locator": "leaf9 목차/직소 퍼즐 화면 원지면 / 전체 공개 OCR",
+        "supports": "목차의7개 게임(파이널 마작, 말괄량이 베키의 대모험, 론섬 탱크 진격, NYOROLS, 점핑 래빗, 어드벤추타, 직소 세트)과 두 표제가 일치하지 않는다.",
+        "accessScope": "목차와 삽입 스크린샷을 직접 판독. 미검출은 다른 책·판본의 부존재 증명이 아니다.",
+        "sourceType": "당시 프로그램집",
+        "newThisRound": true
+      },
+      {
+        "title": "自分で作れるパソコンゲーム―ゲーム作家があかすスーパー・テクの秘密",
+        "url": "https://archive.org/details/pcgamesyoucanbuildyourselfpc98/page/n7/mode/1up",
+        "locator": "leaf7·9 목차 원지면 / 전체 공개 OCR",
+        "supports": "실제 목차상 게임 제작 입문 및 오리지널 「呪いの屋敷」의 예제·데이터베이스를 다루는 책이다. 상용 고전 게임을 전부 수록한 사전이나 대상 두 게임의 공략집으로 볼 수 없다.",
+        "accessScope": "목차2면과 전체 OCR 검색. 발행일은 이 원지면에서 판독하지 않았다.",
+        "sourceType": "게임 제작서",
+        "newThisRound": true
+      },
+      {
+        "title": "美少女パソコンゲーム大研究’93総集編 上巻 AVG＆攻略法",
+        "url": "https://archive.org/details/Bishoujo-Pasocon-Game-Research-AVG-1993",
+        "locator": "공개 전체 OCR 파일 및 목차 텍스트",
+        "supports": "두 대상 표제 및 PRESS CLUB의 정규화 문자열을 찾지 못했다. 검색 범위를 넓힌 기록일 뿐 새 출전 근거가 아니다.",
+        "accessScope": "OCR만 검색. 책의 모든 원지면·그림을 읽었다고 주장하지 않는다.",
+        "sourceType": "당시 공략·목록서의 OCR",
+        "newThisRound": true
+      }
+    ],
+    "gameplayEvidence": [],
+    "corpusAudit": "v8-corpus-audit.json",
+    "changes": [
+      "새 OCR 4권의 내용 해시를 이전 파일과 대조했고 같은 내용을 신규 확보로 중복 집계하지 않았다.",
+      "프로그램집3권의 목차 원지면을 판독해 서지 제목만 보고 대상 게임 공략집으로 오인하지 않도록 범위를 정정했다."
+    ],
+    "remainingLimits": [
+      "정확히 이 표제로 된 상품의 원매뉴얼·게임 대본은 아직 식별하지 못했다.",
+      "목차 또는 OCR의 검색 실패만으로 게임이 존재하지 않거나 원문의 오기라고 확정할 수 없다.",
+      "지난7차의 잡지·실물·초기 화면 판독은 보존하되 이번 신규 조사 수에 합산하지 않는다."
+    ],
+    "searchQueries": [
+      "\"プレス・クラブ\" 攻略本",
+      "\"プレスクラブ\" パソコンゲーム",
+      "\"PRESS CLUB\" game computer 1985",
+      "\"プレスクラブ\" \"ゲーム\" \"ソフト\"",
+      "\"プレスクラブ\" \"ゲーム\" site:suruga-ya.jp",
+      "\"プレス\" \"クラブ\" \"ゲーム\" \"ポプコム\""
+    ],
+    "newFindings": [
+      "원문 o.game.etc:34의 독립 제목 선택지라는 맥락은 변하지 않는다. 공략집의 인물·장소·조작과 연결할 대사가 없다.",
+      "정확한 표기의 검색 결과는 기자클럽·단체·책명과 같은 비게임 용례가 중심이었다. 같은 단어라는 이유로 게임 제작사나 장르를 정하지 않는다."
+    ]
+  },
+  {
+    "japanese": "グラフィック野球拳",
+    "patchKorean": "그래픽 야구권",
+    "originalLocations": [
+      "o.game.etc:133"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 133,
+      "before": [
+        "ファンタジー",
+        "スカイデストロイヤー",
+        "ＤＯＭＥ"
+      ],
+      "after": [
+        "維新の嵐",
+        "パルテナの鏡",
+        "アンジェラス"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      },
+      "reviewProvenance": "v7에서 수행한 일본어 원문 대조 기록을 승계함. 이 항목을 v8 신규 원문 재검색으로 집계하지 않음."
+    },
+    "identity": "グラフィック野球拳 — 정확한 상품 표제 미확인",
+    "category": "unresolved",
+    "previousCategory": "unresolved",
+    "checkedDate": "2026-10-17",
+    "researchRound": 8,
+    "reason": "새로 확보한 공략·프로그램집 OCR 및 목차에도 정확한 표제나 별칭 연결이 확인되지 않았다. 제목만 있는 마유라 선택지에 제조사·기종·등장인물을 보충할 근거는 여전히 부족하다.",
+    "status": "추가 공략·프로그램집 검색 후에도 작품 식별 자료 부족",
+    "newEvidence": [
+      {
+        "title": "MSXゲームプログラム — 하트소프트 편, 공학도서",
+        "url": "https://archive.org/details/msx_20250726/page/n6/mode/1up",
+        "locator": "leaf6 목차 원지면 / 전체 공개 OCR",
+        "supports": "목차의 16개 프로그램을 직접 판독. 오셀로·포격·에이시데이시·스키·테니스·바리케이드·블랙잭·헤드온·라이프게임·3차원미로 등이며 두 대상 표제가 없다.",
+        "accessScope": "목차 원지면과 전체 OCR 검색. 16개 프로그램의 모든 코드·화면을 통독한 것은 아니다.",
+        "sourceType": "당시 프로그램집",
+        "newThisRound": true
+      },
+      {
+        "title": "MSX快速マシン語ゲーム集 — MIA",
+        "url": "https://archive.org/details/msx_kaisoku_games/page/n9/mode/1up",
+        "locator": "leaf9 목차/직소 퍼즐 화면 원지면 / 전체 공개 OCR",
+        "supports": "목차의7개 게임(파이널 마작, 말괄량이 베키의 대모험, 론섬 탱크 진격, NYOROLS, 점핑 래빗, 어드벤추타, 직소 세트)과 두 표제가 일치하지 않는다.",
+        "accessScope": "목차와 삽입 스크린샷을 직접 판독. 미검출은 다른 책·판본의 부존재 증명이 아니다.",
+        "sourceType": "당시 프로그램집",
+        "newThisRound": true
+      },
+      {
+        "title": "自分で作れるパソコンゲーム―ゲーム作家があかすスーパー・テクの秘密",
+        "url": "https://archive.org/details/pcgamesyoucanbuildyourselfpc98/page/n7/mode/1up",
+        "locator": "leaf7·9 목차 원지면 / 전체 공개 OCR",
+        "supports": "실제 목차상 게임 제작 입문 및 오리지널 「呪いの屋敷」의 예제·데이터베이스를 다루는 책이다. 상용 고전 게임을 전부 수록한 사전이나 대상 두 게임의 공략집으로 볼 수 없다.",
+        "accessScope": "목차2면과 전체 OCR 검색. 발행일은 이 원지면에서 판독하지 않았다.",
+        "sourceType": "게임 제작서",
+        "newThisRound": true
+      },
+      {
+        "title": "美少女パソコンゲーム大研究’93総集編 上巻 AVG＆攻略法",
+        "url": "https://archive.org/details/Bishoujo-Pasocon-Game-Research-AVG-1993",
+        "locator": "공개 전체 OCR 파일 및 목차 텍스트",
+        "supports": "두 대상 표제 및 PRESS CLUB의 정규화 문자열을 찾지 못했다. 검색 범위를 넓힌 기록일 뿐 새 출전 근거가 아니다.",
+        "accessScope": "OCR만 검색. 책의 모든 원지면·그림을 읽었다고 주장하지 않는다.",
+        "sourceType": "당시 공략·목록서의 OCR",
+        "newThisRound": true
+      },
+      {
+        "title": "포켓컴퓨터 서클 LL 회지 Vol.19 복각판 — 저자 공개 목차",
+        "url": "https://booth.pm/ja/items/4484997",
+        "locator": "공개 판매 페이지의 目次, 원회지1994년·복각판2023년 설명",
+        "supports": "カルチャーショック野球拳 / PC-1600K·PC-1605K / LL No.36 Rhi.로 기재. 마유라의 전체 표제와 일치하지 않는다.",
+        "accessScope": "무료 공개 목차만 읽음. 유료282쪽PDF나 게임 코드는 구매·열람하지 않음.",
+        "sourceType": "편집·발행자 공개 자료",
+        "newThisRound": true
+      },
+      {
+        "title": "MZ-700 ローディボール＋野球拳 중고품 목록",
+        "url": "https://jp.mercari.com/item/m25525728253",
+        "locator": "판매자 설명 및 연결된 사진4장 접근 결과",
+        "supports": "판매자가 箱説明書付き라고 설명한다. 그것만으로 설명서 내용이나 「グラフィック野球拳」 별칭을 확인할 수 없다.",
+        "accessScope": "본문만 열람. 사진4장403으로 판독 실패. 원매뉴얼 직접 열람 수에 포함하지 않음.",
+        "sourceType": "미열람 실물의 발견 기록",
+        "newThisRound": true
+      }
+    ],
+    "gameplayEvidence": [],
+    "corpusAudit": "v8-corpus-audit.json",
+    "changes": [
+      "새 OCR 4권의 내용 해시를 이전 파일과 대조했고 같은 내용을 신규 확보로 중복 집계하지 않았다.",
+      "프로그램집3권의 목차 원지면을 판독해 서지 제목만 보고 대상 게임 공략집으로 오인하지 않도록 범위를 정정했다."
+    ],
+    "remainingLimits": [
+      "정확히 이 표제로 된 상품의 원매뉴얼·게임 대본은 아직 식별하지 못했다.",
+      "목차 또는 OCR의 검색 실패만으로 게임이 존재하지 않거나 원문의 오기라고 확정할 수 없다.",
+      "지난7차의 잡지·실물·초기 화면 판독은 보존하되 이번 신규 조사 수에 합산하지 않는다."
+    ],
+    "searchQueries": [
+      "\"グラフィック野球拳\" 攻略",
+      "\"グラフィック\" \"野球拳\" \"ゲーム集\"",
+      "\"野球拳\" \"プログラム集\"",
+      "\"グラフィック野球拳\" \"カセット\"",
+      "\"グラフィック野球拳\" \"ツクモ\"",
+      "\"野球拳\" \"説明書\" \"ハドソン\"",
+      "\"野球拳\" \"T-1402\""
+    ],
+    "newFindings": [
+      "포켓컴퓨터 서클 LL 회지 Vol.19의 저자 공개 목차에서 「カルチャーショック野球拳」의 기종·제작자를 확인했지만 정확한 표제가 다르다. 동일 작품이라는 단정 대신 비교 대상으로만 기록했다.",
+      "HuPACK#2의 설명서가 있다는 중고품 설명을 찾았으나 사진은403으로 열리지 않았다. 설명서 본문을 읽었다고 집계하지 않는다.",
+      "기존 허드슨 광고의 「グラフィック」은 다른 상품 행에 있던 표현이다. 이번에도 그 행을 야구권 제목과 합치지 않았다."
+    ]
+  }
+]

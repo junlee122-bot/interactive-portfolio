@@ -1,0 +1,35 @@
+{
+  "nar": "Mayura-Korean-1.1.nar",
+  "sha256": "98febe189ce10c342c52967801f44b39f5c01717bad8609b9321f4450a919311",
+  "bytes": 1960266,
+  "files": 70,
+  "changedFiles": [
+    ".mayura-korean-patch.json",
+    "readme-ko.txt",
+    "updates2.dau",
+    "ghost/master/dict-oldgame.dat"
+  ],
+  "addedFiles": [
+    "changes-ko-1.1.txt"
+  ],
+  "changedTitles": 14,
+  "changedSlots": 15,
+  "dictionarySlots": 1562,
+  "zipCrc": "passed",
+  "updateHashes": "passed",
+  "cleanSaveUnchanged": true,
+  "baselineSourceCompilation": "byte-for-byte match",
+  "guiTestThisRelease": false,
+  "nativeProtocol": {
+    "selfTest": "COMPLETE: 385 assertions; 128 protocol responses.",
+    "changedSlotResponses": 15,
+    "allChangedTitlesUTF8": "passed",
+    "sourceOfTestValues": "actual NAR dictionary slots, copied into QA-only named entries",
+    "testedPackageUnmodified": true,
+    "guiTest": false,
+    "documentationOnlyChangeAfterTest": "Only readme-ko.txt and its updates2.dau hash changed after native testing; all engine, dictionary and save bytes were verified unchanged."
+  },
+  "rawDictionaryEntries": 1563,
+  "emptyEntriesPreserved": 1,
+  "slotCountNote": "1,563 raw comma-separated entries contain one original blank entry; 1,562 nonempty game-title slots are covered by the research."
+}

@@ -1,0 +1,1481 @@
+{
+  "date": "2026-10-17",
+  "catalogItems": 108,
+  "downloadSucceededThisTurn": 103,
+  "networkFailuresUsedPriorSuccessfulCache": 5,
+  "ocrFilesSearched": 108,
+  "distinctSha256": 108,
+  "newIssues": [
+    "micom-1985-09",
+    "micom-1981-04",
+    "micom-1987-05"
+  ],
+  "previouslyCachedIssues": 105,
+  "hitCount": 34,
+  "searchTerms": {
+    "press": [
+      "プレスクラブ",
+      "ブレスクラブ",
+      "pressclub"
+    ],
+    "yakyuken": [
+      "グラフィック野球拳",
+      "グラフィックス野球拳",
+      "野球拳"
+    ],
+    "red": [
+      "レベルはred",
+      "レベルはレッド"
+    ],
+    "strong": [
+      "ツヨクナッタヨウナキガスル",
+      "ツヨクナッタ",
+      "強くなったような"
+    ],
+    "ghoul": [
+      "ぐーるちゃん",
+      "グールちゃん"
+    ],
+    "iron": [
+      "鋼鉄は熱い",
+      "熱いうちに撃て"
+    ],
+    "lottery": [
+      "当たりぢゃ",
+      "あたりぢゃ",
+      "当りぢゃ"
+    ],
+    "iligks": [
+      "イリーガス",
+      "イリガス",
+      "iligks"
+    ],
+    "starfighter": [
+      "スターファイター"
+    ],
+    "oil": [
+      "オイルフィールド"
+    ],
+    "lovely": [
+      "ラブリーエンジェル"
+    ],
+    "crusader": [
+      "クルセイダー",
+      "クルセーダー"
+    ]
+  },
+  "method": "NFKC·소문자화·공백 및 일부 문장부호 제거 후 부분 문자열 검색. 각 검색어/호당 최대 15건 저장.",
+  "correction": "초기 파일명 비교는 과거의 identifier.txt 캐시명을 누락했다. SHA256 대조 후 103건 중 100건을 기존 내용으로 정정하고, 네트워크 실패 5호는 기존 정상 캐시로 별도 검색했다.",
+  "limitations": [
+    "108호 전체를 육안 통독한 수가 아니다.",
+    "OCR 글자 누락·오인식·열 혼합은 정규화만으로 복원되지 않는다.",
+    "미적중은 표제나 대사 부존재의 증거가 아니다.",
+    "이번 신규 추가 호는 3개이며, 기존 자료의 재검색과 신규 원지면 판독을 구분한다."
+  ],
+  "items": [
+    {
+      "identifier": "micom-1981-11",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1981-11/MICOM_1981_11_djvu.txt",
+          "sha256": "799e74c74503859cfe5ef3d6f6a92706f16128e9a02a4abf9e713a9e375fe7fe",
+          "bytes": 1407634,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-06",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-06/MICOM_1979_06_djvu.txt",
+          "sha256": "0076a749d2bd5870f886f8416d01b2ec8a5293c2ff9d461c61dd231164865e7b",
+          "bytes": 541260,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-02",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-02/MICOM_1980_02_djvu.txt",
+          "sha256": "f95d7206066195baa822057fdd1299eef40783a817116fc260b1d0ed40a9660e",
+          "bytes": 648010,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1984-05",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1984-05/MICOM_1984_05_djvu.txt",
+          "sha256": "db28ed94ee09e35e58210e98923d8127423cc29528bda5d3ea19ad529f5fca6b",
+          "bytes": 2227163,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-08",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-08/MICOM_1987_08_djvu.txt",
+          "sha256": "2991114aa64a5b625de189cec7205e3580ff313616087ce5dd3924cb14c06b83",
+          "bytes": 2157730,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-12",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-12/MICOM_1986_12_djvu.txt",
+          "sha256": "5413bca13c60ed8d8b009ed295175a3c391c493afa6c9d181bd239168be1835b",
+          "bytes": 2319006,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-01",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-01/MICOM_1986_01_djvu.txt",
+          "sha256": "0fda7684b62ec76ab0fe3bfc4dfbdab9ddbf04eea370f3962d4931e8a48c824a",
+          "bytes": 2275244,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-02",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-02/MICOM_1979_02_djvu.txt",
+          "sha256": "d376ee114b5fa18dbcd9898d9010e5f1c458a9cb39bbcbd15b9cfa0617c78450",
+          "bytes": 406668,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-02",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-02/MICOM_1985_02_djvu.txt",
+          "sha256": "5b447b805d2f4ef2ddb69c1acd2dd97fae1f35a9363e64823e8c03b974a0d3e7",
+          "bytes": 1988527,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-01",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-01/MICOM_1980_01_djvu.txt",
+          "sha256": "62c5d92677e1a41f0e9d57d3de15874ff9ba7fb46a73fbe95a8c9ecdbd33f126",
+          "bytes": 750230,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-05",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-05/MICOM_1978_05_djvu.txt",
+          "sha256": "25c16b039d88a7de233a58d11ae1d77b88a0961d669bdf7a4be62a2e1afd38de",
+          "bytes": 411428,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-05",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-05/MICOM_1980_05_djvu.txt",
+          "sha256": "360e8aa81fccb2a6379e224c7c7f40af0c516b32cc585ff03c08a17a915e1fe3",
+          "bytes": 749860,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-09",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-09/MICOM_1978_09_djvu.txt",
+          "sha256": "97eaa7eba8e28d842b566eb12c6c4edf24026aafa344e53adb9b747f15e0e8ab",
+          "bytes": 433452,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-12",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-12/MICOM_1978_12_djvu.txt",
+          "sha256": "683545b1a857c7c8e8ee506208a2e72992b2e6ea534df09d5a20de7148304caa",
+          "bytes": 462800,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1981-07",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1981-07/MICOM_1981_07_djvu.txt",
+          "sha256": "685b2d04ecbbbe7e7b332fe6b50ba8a3e2c3cb8c8239e4d2a65c9418eb772357",
+          "bytes": 1226602,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1981-08",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1981-08/MICOM_1981_08_djvu.txt",
+          "sha256": "83cde0789154ecb399c3fc672f797db607b53832d159742a762918ad2f1f8210",
+          "bytes": 1340808,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1982-03",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1982-03/MICOM_1982_03_djvu.txt",
+          "sha256": "e1800cd856c65b3f03a7d3619c20b80e3560ccb380acdc76a2674cb58aa24057",
+          "bytes": 1617514,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1983-07",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1983-07/MICOM_1983_07_djvu.txt",
+          "sha256": "db8beec2b6b1a2d297428e32255d3a9a0896b0e988f8692fff4afec8e5f97e11",
+          "bytes": 2530293,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1982-01",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1982-01/MICOM_1982_01_djvu.txt",
+          "sha256": "aed217b12eb1d1d093f96cbd458db8b26d96582e398485c5a47e5a047f28d318",
+          "bytes": 1535524,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-03",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-03/MICOM_1985_03_djvu.txt",
+          "sha256": "ab0c978be86437f2508aec0d7ccd20c00ef2f6a269e2b9161218da6381e8ef92",
+          "bytes": 1910300,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-01",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-01/MICOM_1985_01_djvu.txt",
+          "sha256": "8c9b398aaf29a2b88325b8611bc72dcc77516da3d04ed94e3bfe612b9e215dac",
+          "bytes": 2079549,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1984-03",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1984-03/MICOM_1984_03_djvu.txt",
+          "sha256": "165dd9049d875b0d2ee672a93cc610ddda8f449fd17c189d203f3a343afd13d0",
+          "bytes": 2237494,
+          "previouslyCached": true,
+          "hitCount": 2
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-05",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-05/MICOM_1979_05_djvu.txt",
+          "sha256": "647e949e6700ce5b2daf2aff6a5df68d0ce574a88aae65b30796a6569873908a",
+          "bytes": 484990,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-07",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-07/MICOM_1987_07_djvu.txt",
+          "sha256": "54204a5dd1dbf8dfacd3697535d9d2e5caa435a567622310912506fa76372874",
+          "bytes": 2217037,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-10",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-10/MICOM_1987_10_djvu.txt",
+          "sha256": "e71356a9e78150d5a82869583b9a87ec4607f6b75d32be9ddbe0d49f694dbba8",
+          "bytes": 2232327,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-08",
+      "status": "ok-from-prior-cache",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-08/MICOM_1985_08_djvu.txt",
+          "sha256": "3c0df060004fe4daa0b031b83005ea92f081863c84abae820b69cf2429f55a10",
+          "bytes": 2293282,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1981-01",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1981-01/MICOM_1981_01_djvu.txt",
+          "sha256": "7d4653ab2754acc5d5e578a0af8d81ed92da89c3646f6f094ca25a11bff47a47",
+          "bytes": 1073025,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1983-10",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1983-10/MICOM_1983_10_djvu.txt",
+          "sha256": "ba4f4b9fc099cb641e80d9e5151b9144fd41991a3bd27b506beccce40eb30e22",
+          "bytes": 2529475,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-11",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-11/MICOM_1985_11_djvu.txt",
+          "sha256": "68fbc9ad6d395926f463f9f117ae786ace8b92e128491f18164bfe2284de3ef5",
+          "bytes": 2233665,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-11",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-11/MICOM_1979_11_djvu.txt",
+          "sha256": "4d474638d19b09ab11cf711935e1916ecd60ad45951cb73cb10e10dd5e88976c",
+          "bytes": 684553,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1982-04",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1982-04/MICOM_1982_04_djvu.txt",
+          "sha256": "a5a70a5b3acec98ace1e7606168414885ac3a99b5e75e8969139ce5d5428f5dc",
+          "bytes": 1679312,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-07",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-07/MICOM_1980_07_djvu.txt",
+          "sha256": "e3ff1edb7be199bdf47f3340999ab57eb8ed2d32689f2e255989a9dcfc1b30eb",
+          "bytes": 816666,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-11",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-11/MICOM_1986_11_djvu.txt",
+          "sha256": "b1318ee21dd9d7fb204065e3cd25cdb23ed340c520e3d43d90eb19424f765f3b",
+          "bytes": 2229892,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1984-10",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1984-10/MICOM_1984_10_djvu.txt",
+          "sha256": "e405ad1e65950a18ea77bc780f97ae9b27731398892b4b473e906ee31e9d0c1c",
+          "bytes": 2351883,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1984-07",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1984-07/MICOM_1984_07_djvu.txt",
+          "sha256": "314359f53a64d283525b31126be49b90b493fee7f94ecb7b4e19c208c6569c67",
+          "bytes": 2270761,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-09",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-09/MICOM_1985_09_djvu.txt",
+          "sha256": "db91a1eef96fc24048f7b495f81bb26e44468af111e7918f67ef2a10a31a26b2",
+          "bytes": 2265362,
+          "previouslyCached": false,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1984-12",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1984-12/MICOM_1984_12_djvu.txt",
+          "sha256": "fbdbc51dc632b0629f5dbbc942391008b6705870b23d7d1b80773eb5f390b867",
+          "bytes": 2078033,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-01",
+      "status": "ok-from-prior-cache",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-01/MICOM_1987_01_djvu.txt",
+          "sha256": "2d8c8851211dc5a5234eeff9a0530c87d5fcf56cb625045db0b016204e397a13",
+          "bytes": 2130047,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-11",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-11/MICOM_1978_11_djvu.txt",
+          "sha256": "d0e88f569ec8eca2c6620cbbf5be525412ff8d9399050908f2233280bc86bd8f",
+          "bytes": 502864,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-10",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-10/MICOM_1978_10_djvu.txt",
+          "sha256": "3dbb305b4d6b2dedf8bdc156d2aa400681f488b68b88f50db2cd3b111cc98187",
+          "bytes": 494640,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-09",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-09/MICOM_1986_09_djvu.txt",
+          "sha256": "cdefda9adf6f815d55a91b6412d19b3559ee5dd6549a05dfa7155898c86887a2",
+          "bytes": 2321643,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-08",
+      "status": "ok-from-prior-cache",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-08/MICOM_1980_08_djvu.txt",
+          "sha256": "fcf12aefe2c9712ba074534765a029ebeb4135ffaca39060a99c1f1f37994eeb",
+          "bytes": 837467,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1981-02",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1981-02/MICOM_1981_02_djvu.txt",
+          "sha256": "23011057712cf5846bef541d618f7dcc3608b75421cde19a114ac40776882ab5",
+          "bytes": 1059721,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-06",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-06/MICOM_1980_06_djvu.txt",
+          "sha256": "76e0b2d3841791ebfa7905208f5a34957f105d9d920d4503c13a4fa1dee3410d",
+          "bytes": 784842,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1982-09",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1982-09/MICOM_1982_09_djvu.txt",
+          "sha256": "0ab8dfa6647368afa28de85260988c397bd7bbb5ae5db3c477a422df5c86a8e2",
+          "bytes": 1984828,
+          "previouslyCached": true,
+          "hitCount": 2
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1983-09",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1983-09/MICOM_1983_09_djvu.txt",
+          "sha256": "06789d956021184056711f7c5ec0c0a8516809c2b75a35127579f75751adaae4",
+          "bytes": 2540704,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-05",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-05/MICOM_1985_05_djvu.txt",
+          "sha256": "f159b6aebf8f5b97c48a55fd8bce0e60431d8db00625ba755c1a5a470833b297",
+          "bytes": 1953100,
+          "previouslyCached": true,
+          "hitCount": 4
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-12",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-12/MICOM_1985_12_djvu.txt",
+          "sha256": "147254cfe966df8322350855914ebb2277605f8c10c2e97a75e6933ab9f1bda6",
+          "bytes": 2311702,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-03",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-03/MICOM_1978_03_djvu.txt",
+          "sha256": "f412e6101ea79a4d4c34b3fe97553076c5240ff3bb08b1463e2989432095e722",
+          "bytes": 418150,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1981-09",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1981-09/MICOM_1981_09_djvu.txt",
+          "sha256": "9db9dfb9d1796df7956eb58eb28c183c92675e13074c6b252591b9e3e822972e",
+          "bytes": 1350363,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1981-12",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1981-12/MICOM_1981_12_djvu.txt",
+          "sha256": "92587de4999300c4dcf19f90a933fb4e8510de06f95ab48a2bffac6e3348d3f3",
+          "bytes": 1385412,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-12",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-12/MICOM_1987_12_djvu.txt",
+          "sha256": "5b3312e892a7d709befb24afdcceb6b41b898101c13ae95ba68832bd64481611",
+          "bytes": 2308228,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1983-08",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1983-08/MICOM_1983_08_djvu.txt",
+          "sha256": "b30bc66f681a7ba563bb241dcea12023032e3ffd0cc79eeec911a514a0ccf1d2",
+          "bytes": 2475499,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-02",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-02/MICOM_1987_02_djvu.txt",
+          "sha256": "a1d0614fc0c9766bc7e3fb2826dbcea114e7b46fe46602fa9d060055b204855f",
+          "bytes": 2215533,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1981-06",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1981-06/MICOM_1981_06_djvu.txt",
+          "sha256": "43d235d36ec2a9a8d7c2f6e2c3d43caf0a44c348261c5bb60459d7017ad1f793",
+          "bytes": 1040349,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-10",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-10/MICOM_1985_10_djvu.txt",
+          "sha256": "b182239cbe8bd81d0098a07fb1e1c46e7b3bcd1658943f59e05b46ff211af803",
+          "bytes": 2295325,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1984-01",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1984-01/MICOM_1984_01_djvu.txt",
+          "sha256": "9f9ae155ba3959945012254b25474a475f5e667cc22d97f23bb799d48a1445cc",
+          "bytes": 2433735,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-06",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-06/MICOM_1987_06_djvu.txt",
+          "sha256": "95af61c7d452deb26e7c224e20dad50072c8a130bc82f501ca23fc2df1837d77",
+          "bytes": 2293533,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1984-02",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1984-02/MICOM_1984_02_djvu.txt",
+          "sha256": "5099d079d94188b7ec32dc712bfb810c77baa0308bacc34d918872f53f8d63d9",
+          "bytes": 2386899,
+          "previouslyCached": true,
+          "hitCount": 2
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1984-04",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1984-04/MICOM_1984_04_djvu.txt",
+          "sha256": "f622291c0d76ee7e7b1f14de138a7a8a9e317cad8917e49256c09b2b31b6c0e2",
+          "bytes": 2264850,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-09",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-09/MICOM_1987_09_djvu.txt",
+          "sha256": "e2691d1ebc843faa7b418ee37864cbaa17c1d394014295e146e09004d9718562",
+          "bytes": 2313602,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-07",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-07/MICOM_1986_07_djvu.txt",
+          "sha256": "9bca9e29b10f64500f16cc7ca430effaeb59117d9fab079828bda591b1c7a627",
+          "bytes": 2340853,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1989-01",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1989-01/MICOM_1989_01_djvu.txt",
+          "sha256": "e5e3d8d9b7c8582c7fe785b4b727a5d3a8804a415ad32638d462a179bdb55d8a",
+          "bytes": 2581210,
+          "previouslyCached": true,
+          "hitCount": 2
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-10",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-10/MICOM_1986_10_djvu.txt",
+          "sha256": "f8ca1c7f7d94cc5cc2ef1d9294f1d78fcde9ccff51811ee34b761fd64445c241",
+          "bytes": 2378049,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-08",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-08/MICOM_1978_08_djvu.txt",
+          "sha256": "8405629f962c9b67a737cd95a253e2e81f595a897f81519ef12ccf55b9153e60",
+          "bytes": 514101,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-09",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-09/MICOM_1979_09_djvu.txt",
+          "sha256": "11012d0baa7d6075268cb5da2da91490186b6460705a25701f56565db81229e2",
+          "bytes": 590320,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1982-02",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1982-02/MICOM_1982_02_djvu.txt",
+          "sha256": "5671e200506b38e1dc60290212e21a78ce3b0179420e9a39661bbdd03c53fee0",
+          "bytes": 1497613,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-04",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-04/MICOM_1978_04_djvu.txt",
+          "sha256": "4b4d0b63140ccc897ff289e15d6ac22f5dec5ec6e44920a244b1d007b062f237",
+          "bytes": 416786,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-01",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-01/MICOM_1979_01_djvu.txt",
+          "sha256": "460ea846e34c1aeaf1e2b5b9dc75de890cc7ebf0e16efce6cfd7cd58d54fa59c",
+          "bytes": 518720,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1982-12",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1982-12/MICOM_1982_12_djvu.txt",
+          "sha256": "30d6fa64e3b4a7e2e1cd6a9e77ab691f3efe380228509e3638ff13cf5fd303be",
+          "bytes": 2066428,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-03",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-03/MICOM_1979_03_djvu.txt",
+          "sha256": "0a6781f44200c967a0fd8220efe2ddca2d1245b359055654dcfa3e3800986f75",
+          "bytes": 533009,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-09",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-09/MICOM_1980_09_djvu.txt",
+          "sha256": "adb1d9e9edbb9a0c0dbaac7fe852b11d141a247f48233fc7279f84f02b102273",
+          "bytes": 959568,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-12",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-12/MICOM_1980_12_djvu.txt",
+          "sha256": "12c9ded318323155ccc5ca60c43484736582bc6a33b92fe01e4a39e7a107b040",
+          "bytes": 996607,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-04",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-04/MICOM_1985_04_djvu.txt",
+          "sha256": "3e1b7bd2db82201567aec5bc1ba87e563bc6fe29090d9b468e45ca9b337d1e57",
+          "bytes": 2212078,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-06",
+      "status": "ok-from-prior-cache",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-06/MICOM_1985_06_djvu.txt",
+          "sha256": "144a5eba0f485aa7f9ee1a31ba948f56c1a85c836d9df730f1ecd300dd9d4948",
+          "bytes": 2217589,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1983-02",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1983-02/MICOM_1983_02_djvu.txt",
+          "sha256": "086cbdfd3be8d2d6a9577a9cf11f2c2cf7d25540cc87f02dcfe385662ff04fa6",
+          "bytes": 2217672,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-03",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-03/MICOM_1986_03_djvu.txt",
+          "sha256": "2cf671e51f5212b0f954927ebeaf594247015ef12d62bb0ad321e1ddf6a72d33",
+          "bytes": 2383969,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1983-03",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1983-03/MICOM_1983_03_djvu.txt",
+          "sha256": "903159e4faeb188227ab27b5cf99b4c63e9b4634ed35c52d0ad8dc5136663b8d",
+          "bytes": 2348008,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-08",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-08/MICOM_1986_08_djvu.txt",
+          "sha256": "75b6532ed737b80637bc63f2892d8488c817f8b88ffb16ba335c903cd2661d56",
+          "bytes": 2454676,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-05",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-05/MICOM_1986_05_djvu.txt",
+          "sha256": "7a30aa3df9cd07d7f419cb5ede60ae001731d6835f805efeb80340da3b9d4633",
+          "bytes": 2386497,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-03",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-03/MICOM_1987_03_djvu.txt",
+          "sha256": "339dd70b4e577b94c154480a7897b8c2b7df7d208b34785be5dc85e6d71ab279",
+          "bytes": 2304172,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1984-06",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1984-06/MICOM_1984_06_djvu.txt",
+          "sha256": "5725e387f834cafb014dff24fba804a213b5eb12ad321d2a25234629edbd59d8",
+          "bytes": 2141912,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-02",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-02/MICOM_1978_02_djvu.txt",
+          "sha256": "ac04024dc638b1b64da328927bfa151a695809b54681d7bd46ddea5e23c9481b",
+          "bytes": 435622,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1983-12",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1983-12/MICOM_1983_12_djvu.txt",
+          "sha256": "cf307d538d1db054b5eccd9c932a79b82e3259794ad17ddadbc2ba3c65bc556b",
+          "bytes": 2574295,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1984-09",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1984-09/MICOM_1984_09_djvu.txt",
+          "sha256": "8632eb9661d987142c278aa886f5efdf1674a9f78028c8477c9bcd5307b782a1",
+          "bytes": 2289220,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-02",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-02/MICOM_1986_02_djvu.txt",
+          "sha256": "751080459e2d99887c757c6d3051dcedadf6c855da5953ed17bb708baf20a243",
+          "bytes": 2193624,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1983-06",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1983-06/MICOM_1983_06_djvu.txt",
+          "sha256": "fd1a5134ac35be06b4891ebf3bbca45dfe677dd454d812ce8b49f8e61bf0ee0a",
+          "bytes": 2721247,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1982-07",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1982-07/MICOM_1982_07_djvu.txt",
+          "sha256": "1ee8659a8d890c246ca5a35921ba9e03a4338aa7aa66f68a2481b4be53772d6c",
+          "bytes": 2000989,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-10",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-10/MICOM_1980_10_djvu.txt",
+          "sha256": "0b119a2a9267f7e532991454f3804271b6238f744522fec3437945850d691548",
+          "bytes": 937589,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-03",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-03/MICOM_1980_03_djvu.txt",
+          "sha256": "c38bdec9d6e92b289871a7e5b52d4c82837cf6a71d6bce0b727dd26cbb5c1101",
+          "bytes": 741343,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-07",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-07/MICOM_1978_07_djvu.txt",
+          "sha256": "abdf21ccd9b65cc923fc113352a4893df9c981e66b5bcb4469032237a68ccb6d",
+          "bytes": 452498,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-04",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-04/MICOM_1986_04_djvu.txt",
+          "sha256": "afa75f82b507735a5e0b160c3596ba2ddff062f639a693317d85875986d7e0c1",
+          "bytes": 2334811,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-10",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-10/MICOM_1979_10_djvu.txt",
+          "sha256": "6378a20b8c37fb5c783a8503cafca8c82eab8022cf1fa855c6abeef3b69987e9",
+          "bytes": 591580,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-04",
+      "status": "ok-from-prior-cache",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-04/MICOM_1979_04_djvu.txt",
+          "sha256": "b60c7e70732252ab8405f4e60a8b904b240d6c91bcac00d4b0e968f0738d78ba",
+          "bytes": 513608,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-08",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-08/MICOM_1979_08_djvu.txt",
+          "sha256": "8446bbdcb306dfbf0849aec7ba12bdc30e4890be243daf4d0f14677c49a27491",
+          "bytes": 602241,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1981-04",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1981-04/MICOM_1981_04_djvu.txt",
+          "sha256": "ffc3e9cd1de7e34ee492cbbd841978cd0848695f1557d8190be68c390756c451",
+          "bytes": 1140297,
+          "previouslyCached": false,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1981-05",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1981-05/MICOM_1981_05_djvu.txt",
+          "sha256": "147ac4d3199c14249ef411782b65ee3cfd76e4a4c66e4ce6b4cc53b1e540740a",
+          "bytes": 1168790,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1979-12",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1979-12/MICOM_1979_12_djvu.txt",
+          "sha256": "d4b1b090c984920465f4ea36cd21702584f4a31d9922a1f79ac9f464931812f7",
+          "bytes": 643134,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-11",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-11/MICOM_1987_11_djvu.txt",
+          "sha256": "6101ccb5b1b5fa94a175211902e585f53d089b04984e0f87e4b07c5d88f850c0",
+          "bytes": 2218900,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1985-07",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1985-07/MICOM_1985_07_djvu.txt",
+          "sha256": "5b07aba60d8b5f6e0402c2e2b7120fbca42a3a71ff3fe6e7b9b6320923253e8a",
+          "bytes": 2356699,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-01",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-01/MICOM_1978_01_djvu.txt",
+          "sha256": "ef9b5cf04e39c5bbe46bcd594aecee98b819b185d5e4374bec6131faff9e5b76",
+          "bytes": 406290,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1978-06",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1978-06/MICOM_1978_06_djvu.txt",
+          "sha256": "7be929b8c77afca43899f9c6d215a9f8de280102a97f145a2a07f1551f1a26e5",
+          "bytes": 446106,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1977-10",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1977-10/MICOM_1977_10_djvu.txt",
+          "sha256": "139f9d09669b8f3d5574c2b7eb47fee1df1bcf3a595cdabdc9a86d349b9d64ab",
+          "bytes": 404760,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1986-06",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1986-06/MICOM_1986_06_djvu.txt",
+          "sha256": "4003620160e6c31ff97e69e5826305fc21162a1729218457cc9db83a4921c837",
+          "bytes": 2274684,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1980-04",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1980-04/MICOM_1980_04_djvu.txt",
+          "sha256": "0aa12a362bf353f78730959ec6393ea2073734a15cc30235ddf9447529f55fc8",
+          "bytes": 787722,
+          "previouslyCached": true,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1987-05",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1987-05/MICOM_1987_05_djvu.txt",
+          "sha256": "51241d32e1a92ff457a6cbad918a549008d16f86e6e331b8e8ed402990a00e81",
+          "bytes": 2319621,
+          "previouslyCached": false,
+          "hitCount": 0
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1983-11",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1983-11/MICOM_1983_11_djvu.txt",
+          "sha256": "602d1f301172daf9267fe49508e7b4eae3047af7a3327f5338846754c174b0fd",
+          "bytes": 2580550,
+          "previouslyCached": true,
+          "hitCount": 1
+        }
+      ]
+    },
+    {
+      "identifier": "micom-1983-05",
+      "status": "ok",
+      "files": [
+        {
+          "url": "https://archive.org/download/micom-1983-05/MICOM_1983_05_djvu.txt",
+          "sha256": "67ec48474caed630b898d0f28c05f4b49139c3a4abb5fadcdd7cc9003f93c88a",
+          "bytes": 2498255,
+          "previouslyCached": true,
+          "hitCount": 2
+        }
+      ]
+    }
+  ]
+}

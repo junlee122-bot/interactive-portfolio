@@ -1,0 +1,6 @@
+{
+  "records": 1397,
+  "slots": 1562,
+  "differentSlots": [],
+  "method": "Exact Korean string comparison by original game-list key and zero-based slot, with Sakura Unicode escapes decoded."
+}

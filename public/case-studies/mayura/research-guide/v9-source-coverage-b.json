@@ -1,0 +1,447 @@
+{
+  "scope": "후보 B6개 추가 조사",
+  "checkedDate": "2026-10-17",
+  "newFullGameScripts": 0,
+  "newGuidebookBodies": 0,
+  "newJapaneseOriginalManualInteriors": 0,
+  "newContemporaryStrategyArticles": 1,
+  "newContemporaryGameIntroductionArticles": 1,
+  "newOriginalPackageBacksRead": 1,
+  "newOriginalFlyerFacesRead": 1,
+  "newContemporaryOfficialRecords": 1,
+  "countingNote": "신규 공략집 전체 본문0건. 당시 잡지 공략1항목(1면), 소개1항목(부분면), 원품 패키지 뒷면1종, 일본 전단 앞면1종, 공식 고시1항목을 별도 확인. 이 대상 원자료는 총5종이며 이미지 장수·색인·표지·탐색용 페이지·재열람·영어 비교전단을 새 본문 수에 합산하지 않음.",
+  "entries": [
+    {
+      "japanese": "クルセイダー",
+      "category": "candidate",
+      "searchQueries": [
+        "クルセーダー MSX 説明書",
+        "クルセーダー 攻略 MSX マニュアル",
+        "クルセーダー MSX 攻略本",
+        "Crusader MSX manual pdf",
+        "クルセーダー ティアラ 説明書",
+        "クルセーダー ザーバック マニュアル",
+        "クルセーダー 説明書 ポニー",
+        "クルセーダー マニュアル R49X",
+        "Crusader manual R49X",
+        "Crusader manual site:generation-msx.nl",
+        "IA title:Crusader AND (MSX OR Compile OR Pony)"
+      ],
+      "fullScriptStatus": "전체 게임 대본 미확보. 이번 대상6개 모두 전체 대본을 읽었다는 주장을 하지 않음.",
+      "newPrimaryScope": [
+        {
+          "sourceId": "v9b-crusader-box",
+          "actualScope": "일본판 사진 8장을 열람. 실제 본문 판독은 뒷면 7284b4dc.jpg의 줄거리·캐릭터/아이템 설명과 라벨의 도입 화면. ecee8ba4.jpg는 解説書 표지뿐. 해설서 내지는 확보하지 못함.",
+          "pagesActuallyRead": {
+            "physical": "패키지 앞·뒤 및 카트리지 라벨, 해설서 표지; 내지0쪽"
+          }
+        },
+        {
+          "sourceId": "v9b-crusader-msx198601",
+          "actualScope": "표지와 인쇄143쪽/PDF177쪽의 クルセーダー 항목 본문 전체·게임 화면3장을 직접 판독. 잡지 전체276 PDF쪽 정독이 아님. 다른 탐색용 렌더 페이지는 해당 게임 검증으로 세지 않음.",
+          "pagesActuallyRead": {
+            "printed": [
+              143
+            ],
+            "pdfOneBased": [
+              1,
+              177
+            ],
+            "pdfZeroBased": [
+              0,
+              176
+            ]
+          }
+        }
+      ],
+      "limits": [
+        "초판 해설서 내지·일본어 완전 공략집·게임 전체 문자열 미확보. 패키지 뒷면을 완전 매뉴얼로 세지 않음.",
+        "MSX와 Origin/EA 후보를 구별할 인물명·시대·플레이 방식이 마유라 원문에 없음."
+      ]
+    },
+    {
+      "japanese": "ラブリーエンジェル",
+      "category": "candidate",
+      "searchQueries": [
+        "悪戯天使 ストーリー",
+        "ラブリーエンジェル 説明書 ゲーム",
+        "ラブリーエンジェル カシオ 説明書",
+        "Lovely Angel CG-128 manual",
+        "ラブリーエンジェル 豊丸",
+        "IA title:(Lovely Angel) OR title:(Itazura Tenshi)"
+      ],
+      "fullScriptStatus": "전체 게임 대본 미확보. 이번 대상6개 모두 전체 대본을 읽었다는 주장을 하지 않음.",
+      "newPrimaryScope": [
+        {
+          "sourceId": "v9b-lovely-flyer",
+          "actualScope": "원이미지 ZIP의 유일한 page_000.png 한 면 전체. 제목·홍보 설정·게임 사진2개·원형 테이블 사진을 판독. metadata imagecount=2를 실제 양면2장으로 오인하지 않음.",
+          "pagesActuallyRead": {
+            "image": [
+              "page_000.png 한 면 전체"
+            ]
+          }
+        },
+        {
+          "sourceId": "v9b-lovely-mie1990",
+          "actualScope": "인쇄27쪽/PDF14쪽 오른쪽 고시표와 첫 표지 발행일을 직접 판독. PDF8·9 탐색용 지면 및 전체17쪽 축소 접촉표는 해당 작품 내용 검증으로 세지 않음.",
+          "pagesActuallyRead": {
+            "printed": [
+              1,
+              27
+            ],
+            "pdfOneBased": [
+              1,
+              14
+            ],
+            "spreadSide": "PDF14 오른쪽"
+          }
+        }
+      ],
+      "limits": [
+        "원판매 매뉴얼/인스트·모든 게임 내 문자열 미확보.",
+        "IA2011 녹화물은 메타데이터만 열람. 영상을 보지 않았으므로 전체 스크립트·완주 근거로 쓰지 않음.",
+        "Casio CG-128 및 豊丸 동명유기기의 일본 원설명서/마유라 연결관계 미확보."
+      ]
+    },
+    {
+      "japanese": "ダークホース",
+      "category": "candidate",
+      "searchQueries": [
+        "ダークホース 取扱説明書 ゲーム",
+        "ダークホース ナスカ ゲーム マニュアル",
+        "ダークホース ナスカ 説明書 内",
+        "Dark Horse Taito manual",
+        "Dark Horse Nasca manual game arcade",
+        "DARK HORSE TAITO filetype:pdf",
+        "ダークホース ゲームボード 説明書",
+        "ダーク・ホース タイトー",
+        "ダークホース メダルゲーム マニュアル",
+        "ダークホース チャンピオンソフト 解説書",
+        "IA title:(Dark Horse) AND (arcade OR Taito OR manual OR Nasca)"
+      ],
+      "fullScriptStatus": "전체 게임 대본 미확보. 이번 대상6개 모두 전체 대본을 읽었다는 주장을 하지 않음.",
+      "newPrimaryScope": [],
+      "limits": [
+        "나스카 표기판 원설명서 속지·확실한 제작 연도/법인 식별 미확보.",
+        "타이토1975·동화물산1975·ChampionSoft PC작품을 구별할 마유라 고유 단서가 없음.",
+        "검색 미검출은 자료 또는 작품의 부존재를 입증하지 않음."
+      ]
+    },
+    {
+      "japanese": "デッドヒート",
+      "category": "candidate",
+      "searchQueries": [
+        "デッドヒート 日本ベンディング 説明",
+        "デットヒート タイトー マニュアル",
+        "Dead Heat Taito manual 1975",
+        "デッドヒート 日本物産 マニュアル -シフト -仮面 -ナムコ -バンダイ",
+        "デット・ヒート 解説",
+        "デッドヒート 昭和 遊び方",
+        "デット・ヒート タイトー",
+        "デッドヒート メダル 取扱",
+        "デッドヒート 1977 説明書",
+        "IA title:(Dead Heat) AND (Taito OR Nichibutsu OR Japan Vending)"
+      ],
+      "fullScriptStatus": "전체 게임 대본 미확보. 이번 대상6개 모두 전체 대본을 읽었다는 주장을 하지 않음.",
+      "newPrimaryScope": [],
+      "limits": [
+        "1975/1977 대상의 원매뉴얼·전체 문자열·완전 공략 미확보.",
+        "기존 동시대 광고로 확인된 동명 제품을 제목 한 줄로 유일하게 고를 수 없음.",
+        "Super 접두어 작품은 별도 비교 대상이다. 2010년 Namco판을 이 원문 표기와 잇는 근거는 없지만, 원문의 2012년 재배포·수정 가능성이 있어 연도만으로 배제하지 않음."
+      ]
+    },
+    {
+      "japanese": "アクロバット",
+      "category": "candidate",
+      "searchQueries": [
+        "アクロバットTV インスト",
+        "アクロバットTV 説明書",
+        "アクロバット タイトー インスト",
+        "ＴＴアクロバット 説明書",
+        "Acrobat TV manual Taito Japanese",
+        "アクロバットTV 遊び方",
+        "アクロバットTV チラシ 裏",
+        "Taito Acrobat instructions Japanese",
+        "アクロバット 攻略 1978 本",
+        "IA title:Acrobat AND (manual OR Taito OR game)",
+        "IA title:Acrobat AND collection:arcadeflyers"
+      ],
+      "fullScriptStatus": "전체 게임 대본 미확보. 이번 대상6개 모두 전체 대본을 읽었다는 주장을 하지 않음.",
+      "newPrimaryScope": [],
+      "limits": [
+        "일본 타이토판 원설명서·전체 인스트·게임 전체 문자열 미확보.",
+        "공개 전단 이미지는 HTTP403/웹도구시간초과로 실제 본문 미열람. 우회하지 않음.",
+        "해외 유사작 기능을 일본판과 무조건 같다고 전제하지 않음."
+      ]
+    },
+    {
+      "japanese": "ワールド・カップ",
+      "category": "candidate",
+      "searchQueries": [
+        "テーカンワールドカップ ゲーメスト",
+        "テーカンワールドカップ 1986年1月",
+        "Tehkan World Cup 241",
+        "ワールドカップ 響あきら",
+        "IA title:(World Cup) AND (Tehkan OR Sega) AND mediatype:texts",
+        "round4 basic-1986-01 OCR/DJVU XML의 ワールドカップ 검색 후 leaf240 원지면 판독"
+      ],
+      "fullScriptStatus": "전체 게임 대본 미확보. 이번 대상6개 모두 전체 대본을 읽었다는 주장을 하지 않음.",
+      "newPrimaryScope": [
+        {
+          "sourceId": "v9b-worldcup-basic198601",
+          "actualScope": "leaf240의 공략 한 쪽 전체를 직접 이미지 판독. Archive scandata의 pageNumber=241과 달리 지면 이미지에서 인쇄 쪽수 자체는 보이지 않아 인쇄241쪽으로 단정하지 않는다. 기존 round4 OCR에 있던 지면의 이번 신규 직접 판독이며 새 호 전체 조사로 세지 않음.",
+          "pagesActuallyRead": {
+            "archiveLeafZeroBased": [
+              240
+            ],
+            "scanOrdinalOneBased": [
+              241
+            ],
+            "printed": "이미지에서 번호 판독 불가; Archive pageNumber 메타데이터241"
+          }
+        }
+      ],
+      "limits": [
+        "일본 서비스매뉴얼 전체·게임 전체 문자열 미확보.",
+        "이번 자료는 당대 공략 한 면이며 전7팀 완주를 재현한 것이 아님.",
+        "Sega1978 동명작도 있고 마유라에 조작 방식·연도·제작사 단서가 없음."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "v9b-crusader-box",
+      "title": "PONYCA クルセーダー 일본 초판 패키지 뒷면·해설서 표지",
+      "url": "https://generation-msx.nl/software/compile-corporation/crusader/release/456",
+      "sourceType": "primary",
+      "language": "ja",
+      "originalPublicationDate": "패키지 자체 85.12; R49X5083; PONY INC.",
+      "scanOrWebPublicationDate": "공개 스캔/사진 제작일 불명. 열람일 2026-10-17은 원자료 발행일이 아님.",
+      "directVerificationScope": "일본판 사진 8장을 열람. 실제 본문 판독은 뒷면 7284b4dc.jpg의 줄거리·캐릭터/아이템 설명과 라벨의 도입 화면. ecee8ba4.jpg는 解説書 표지뿐. 해설서 내지는 확보하지 못함.",
+      "findings": [
+        "14XX년 십자군 병사 ザーバック이 나·사리 왕국의 공주를 구하러 가는 도입, 마왕 デッドロック과 왕 ネメシス를 원패키지에서 대조했다. 패키지 안에도 왕녀 이름 ティアリー/ティアラー 등의 표기 차이가 있어 후대 복각판 ティアラ와 조용히 통일하지 않는다.",
+        "키는 마왕 봉인에 필요한 물건, 다이아는 특정 적의 힘을 약하게 하는 물건으로 설명된다. 백마·빗자루·요정의 장면 이동 기능도 적혀 있다. 이 설명을 아이템 전부의 출현 조건이나 완전 공략으로 확대하지 않는다.",
+        "패키지·라벨의 게임 사진은 도입·일반 횡스크롤·마왕 장면. 공주 납치를 알리는 영문 도입 문구를 확인했지만 자체 플레이나 전체 대본 검증이 아니다."
+      ],
+      "novelty": "v9 새 직접 판독",
+      "isFullGameScript": false,
+      "localEvidence": [
+        "work/research-v9/b-sources/crusader-release.html",
+        "work/research-v9/b-sources/crusader-7284b4dc.jpg",
+        "work/research-v9/b-sources/crusader-f019f590.jpg",
+        "work/research-v9/b-sources/crusader-ecee8ba4.jpg",
+        "work/research-v9/b-sources/crusader-2f0d7857.jpg"
+      ],
+      "pagesActuallyRead": {
+        "physical": "패키지 앞·뒤 및 카트리지 라벨, 해설서 표지; 내지0쪽"
+      },
+      "imageURLs": [
+        "https://images.generation-msx.nl/cover/7284b4dc.jpg",
+        "https://images.generation-msx.nl/cover/ecee8ba4.jpg"
+      ],
+      "entryComplete": false
+    },
+    {
+      "id": "v9b-crusader-msx198601",
+      "title": "MSX MAGAZINE 1986년 1월호 SOFT INFORMATION — クルセーダー",
+      "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Magazine/MSX%20Magazine%20(1986-01).pdf#page=177",
+      "sourceType": "primary",
+      "language": "ja",
+      "originalPublicationDate": "1986-01호; 표지 JAN 1986 직접 확인",
+      "scanOrWebPublicationDate": "공개 스캔/사진 제작일 불명. 열람일 2026-10-17은 원자료 발행일이 아님.",
+      "directVerificationScope": "표지와 인쇄143쪽/PDF177쪽의 クルセーダー 항목 본문 전체·게임 화면3장을 직접 판독. 잡지 전체276 PDF쪽 정독이 아님. 다른 탐색용 렌더 페이지는 해당 게임 검증으로 세지 않음.",
+      "findings": [
+        "ポニー, ROM, 8K, 4,900엔으로 표시되며 ザーバック이 마왕에게 납치된 공주를 구하는 줄거리와 적별 행동을 소개한다.",
+        "도입 화면, 제작진을 담은 Crusader 타이틀, 횡스크롤 필드를 같은 항목에서 대조했다. 초판 제품 뒷면과 연결되는 당대 일본어 소개이며 완전 공략·매뉴얼은 아니다."
+      ],
+      "novelty": "v9 새 직접 판독",
+      "isFullGameScript": false,
+      "localEvidence": [
+        "work/research-v9/b-sources/msx198601-main.pdf",
+        "work/research-v9/b-sources/msx198601-main-pdf177.png",
+        "work/research-v9/b-sources/msx198601-main-cover.png"
+      ],
+      "pagesActuallyRead": {
+        "printed": [
+          143
+        ],
+        "pdfOneBased": [
+          1,
+          177
+        ],
+        "pdfZeroBased": [
+          0,
+          176
+        ]
+      },
+      "entryComplete": true
+    },
+    {
+      "id": "v9b-lovely-flyer",
+      "title": "日本物産 悪戯天使 / LOVELY ANGEL 일본 원전단 앞면",
+      "url": "https://archive.org/details/arcadeflyer_itazura-tenshi_JP",
+      "sourceType": "primary",
+      "language": "ja",
+      "originalPublicationDate": "전단 ©1984 Nihon Bussan Co., Ltd. 직접 확인",
+      "scanOrWebPublicationDate": "IA 공개등록2018-05-07; 원전단1984와 구별. 원스캔일 불명.",
+      "directVerificationScope": "원이미지 ZIP의 유일한 page_000.png 한 면 전체. 제목·홍보 설정·게임 사진2개·원형 테이블 사진을 판독. metadata imagecount=2를 실제 양면2장으로 오인하지 않음.",
+      "findings": [
+        "悪戯天使와 LOVELY ANGEL을 같은 전단에서 병기하며 일본물산 상호를 명시한다. 별자리를 그리는 천녀의 마음을 얻는 동화풍 연애라는 원판매 설정을 확인했다.",
+        "활을 든 인물·천녀와 별자리 게임 사진이 설정을 뒷받침한다. 인물의 상세 이름·모든 스테이지 메시지·완전 스토리 대본은 이 자료에 없다."
+      ],
+      "novelty": "v9 새 직접 판독",
+      "isFullGameScript": false,
+      "localEvidence": [
+        "work/research-v9/b-sources/lovely-flyer-metadata.json",
+        "work/research-v9/b-sources/lovely-flyer-originals.zip",
+        "work/research-v9/b-sources/lovely-flyer-0.png"
+      ],
+      "pagesActuallyRead": {
+        "image": [
+          "page_000.png 한 면 전체"
+        ]
+      },
+      "entryComplete": true
+    },
+    {
+      "id": "v9b-lovely-mie1990",
+      "title": "三重県公報 第178号 — 公安委員会告示第84号의 동명 遊技機",
+      "url": "https://www.pref.mie.lg.jp/common/content/000340159.pdf#page=14",
+      "sourceType": "primary",
+      "language": "ja",
+      "originalPublicationDate": "1990-09-28 (平成2年9月28日), 제178호",
+      "scanOrWebPublicationDate": "공개 스캔/사진 제작일 불명. 열람일 2026-10-17은 원자료 발행일이 아님.",
+      "directVerificationScope": "인쇄27쪽/PDF14쪽 오른쪽 고시표와 첫 표지 발행일을 직접 판독. PDF8·9 탐색용 지면 및 전체17쪽 축소 접촉표는 해당 작품 내용 검증으로 세지 않음.",
+      "findings": [
+        "ラブリーエンジェル / 豊丸産業株式会社 / 1990-09-28 검정 / 020337를 확인했다. 정확히 같은 가타카나 표제의 별개 당시 유기기 형식이 존재했다는 보조 근거다.",
+        "검정일을 제품 출시일로 바꾸지 않는다. 고시에는 게임 방식·줄거리·마유라와의 관계가 없으므로 우선후보 변경이나 작품 확정의 근거로 쓰지 않는다."
+      ],
+      "novelty": "v9 새 직접 판독",
+      "isFullGameScript": false,
+      "localEvidence": [
+        "work/research-v9/b-sources/lovely-mie19900928.pdf",
+        "work/research-v9/b-sources/lovely-mie-pdf1.png",
+        "work/research-v9/b-sources/lovely-mie-pdf14.png"
+      ],
+      "pagesActuallyRead": {
+        "printed": [
+          1,
+          27
+        ],
+        "pdfOneBased": [
+          1,
+          14
+        ],
+        "spreadSide": "PDF14 오른쪽"
+      },
+      "entryComplete": false
+    },
+    {
+      "id": "v9b-worldcup-basic198601",
+      "title": "マイコンBASICマガジン 1986년 1월호 — ワールドカップ / 響あきら의 공략",
+      "url": "https://archive.org/details/basic-1986-01/page/n240/mode/1up",
+      "sourceType": "primary",
+      "language": "ja",
+      "originalPublicationDate": "1986-01호, 당대 잡지 기사",
+      "scanOrWebPublicationDate": "IA 재등록본 공개일2022-10-31. 원호는1986-01이며 정확 스캔 제작일 불명.",
+      "directVerificationScope": "leaf240의 공략 한 쪽 전체를 직접 이미지 판독. Archive scandata의 pageNumber=241과 달리 지면 이미지에서 인쇄 쪽수 자체는 보이지 않아 인쇄241쪽으로 단정하지 않는다. 기존 round4 OCR에 있던 지면의 이번 신규 직접 판독이며 새 호 전체 조사로 세지 않음.",
+      "findings": [
+        "by テーカン과 TEHKAN WORLD CUP 타이틀, 팀 소개, 연속 플레이 사진이 같은 면에 있다. 1인은 컴퓨터 대전, 2인은 사람끼리 대전하며 반칙·오프사이드는 없다고 설명한다.",
+        "패스를 받기 전에 킥 버튼을 누르고 트랙볼을 돌려 트래핑을 생략하는 직접 슛, 차는 순간 버튼을 놓는 높은 볼, 화면 밖으로 나가 가장 가까운 선수로 조작을 옮기는 수비, 키퍼가 화면에 들어왔을 때의 직접 조작을 설명한다.",
+        "센터링 뒤 발리킥·헤딩·오버헤드킥, 슬라이딩·골키퍼의 게임 사진을 대조했다. 기자의 당대 공략 판독이며 조사자 자체 조작·전 경기 완주가 아니다."
+      ],
+      "novelty": "v9 새 직접 판독",
+      "isFullGameScript": false,
+      "localEvidence": [
+        "work/research-v9/b-sources/worldcup-basic198601-leaf240.jpg",
+        "work/research-v9/b-sources/basic198601-scandata.xml",
+        "work/research-v9/b-sources/basic198601-leaf240-ocr.txt"
+      ],
+      "pagesActuallyRead": {
+        "archiveLeafZeroBased": [
+          240
+        ],
+        "scanOrdinalOneBased": [
+          241
+        ],
+        "printed": "이미지에서 번호 판독 불가; Archive pageNumber 메타데이터241"
+      },
+      "entryComplete": true
+    }
+  ],
+  "searchAudit": [
+    {
+      "source": "File-Hunter Manuals 목록",
+      "url": "https://download.file-hunter.com/Manuals/",
+      "actualScope": "HTML 목록의 대소문자 무관 href 검색. Crusader/クルセーダー 원매뉴얼 항목을 찾지 못함. 폴더 전체 모든 파일 내지 검색은 아님.",
+      "localEvidence": "work/research-v9/b-sources/filehunter-manual-index.html"
+    },
+    {
+      "source": "Generation MSX Crusader Releases 및 Media",
+      "url": "https://generation-msx.nl/software/compile-corporation/crusader/release/456",
+      "actualScope": "일본판 사진8장과 Media목록1개 확인. 해설서 표지는 존재하지만 내지 링크는 찾지 못함. 유럽판 사진·영상 전체 열람 아님.",
+      "localEvidence": [
+        "work/research-v9/b-sources/crusader-release.html",
+        "work/research-v9/b-sources/crusader-media.html"
+      ]
+    },
+    {
+      "source": "Internet Archive advanced search",
+      "actualScope": "6개 제목 검색 및4개 좁힌 검색. 넓은 검색은 rows50의 첫50개 결과까지만 읽었고 전수확인으로 세지 않음. 원게임 ROM은 내려받지 않음.",
+      "localEvidence": [
+        "work/research-v9/b-sources/acrobat-ia-search.json",
+        "work/research-v9/b-sources/crusader-ia-search.json",
+        "work/research-v9/b-sources/dark-ia-search.json",
+        "work/research-v9/b-sources/dead-ia-search.json",
+        "work/research-v9/b-sources/lovely-ia-search.json",
+        "work/research-v9/b-sources/worldcup-ia-search.json",
+        "work/research-v9/b-sources/acrobat-flyer-ia.json",
+        "work/research-v9/b-sources/crusader-narrow-ia.json",
+        "work/research-v9/b-sources/dark-narrow-ia.json",
+        "work/research-v9/b-sources/dead-narrow-ia.json"
+      ]
+    },
+    {
+      "source": "arcarc 매뉴얼 디렉터리",
+      "url": "https://arcarc.xmission.com/PDF_Arcade_Manuals_and_Schematics/",
+      "actualScope": "파일명 목록에서 Acrobat/Dark Horse/Dead Heat/World Cup 탐색. World Cup90 등은 별개 작품이라 읽지 않았고 새 일본어 내지 확보 없음.",
+      "localEvidence": "work/research-v9/b-sources/arcarc-manual-index.html"
+    },
+    {
+      "source": "TAFA Acrobat TV 일본 전단",
+      "url": "https://flyers.arcade-museum.com/videogames/show/14",
+      "actualScope": "서지와 앞뒤 링크만 확인. 이미지2개는 웹도구Timeout/직접HTTP403. 원지면 직접 열람0쪽.",
+      "imageURLs": [
+        "https://flyers.arcade-museum.com/videogame-flyers/0/acrobat--taito-00015-01.jpg",
+        "https://flyers.arcade-museum.com/videogame-flyers/0/acrobat--taito-00015-02.jpg"
+      ]
+    },
+    {
+      "source": "IA Acrobat 영어 Venture Line 전단",
+      "url": "https://archive.org/details/arcadeflyer_acrobat",
+      "actualScope": "page_000.png 한 면을 실제 열람했지만 영어 Venture Line/Exidy 계열이므로 일본 타이토 원매뉴얼·신규 일본 공략 본문 집계에서 제외.",
+      "originalPublicationDate": "보존기관 서지1977; 지면 날짜 직접판독은 없음",
+      "scanOrWebPublicationDate": "IA2018-05-08 등록, 원스캔일불명",
+      "localEvidence": [
+        "work/research-v9/b-sources/acrobat-flyer-metadata.json",
+        "work/research-v9/b-sources/acrobat-flyer-0.png"
+      ]
+    },
+    {
+      "source": "IA 悪戯天使 2011년 녹화",
+      "url": "https://archive.org/details/nichibutsu-itazura-tenshi-footage",
+      "actualScope": "메타데이터·파일목록만 확인. 영상 본편·데모를 보지 않았고 문구를 전사하지 않음. 전체대본·엔딩 검증0건.",
+      "localEvidence": "work/research-v9/b-sources/lovely-video-metadata.json"
+    },
+    {
+      "source": "Launchbox ItazuraTenshi 이미지목록",
+      "url": "https://gamesdb.launchbox-app.com/games/details/36894-itazura-tenshi",
+      "actualScope": "검색으로 목록을 보았으나 직접HTML요청403. 자료로 세지 않음. 전단은 독립 공개 IA 보존본에서 읽음."
+    },
+    {
+      "source": "재검색된 현대 공략·과거 광고·미리보기",
+      "actualScope": "v8 카나야 설명서 표지/Exidy Circus영문설명서/DS#10/현대 플레이 기사/GM1977광고는 새 근거로 집계하지 않음. 검색에 나온 2026년 일반화된 Acrobat공략 SEO페이지와 별개 게임 설명서는 판정 근거로 쓰지 않음."
+    }
+  ]
+}
+

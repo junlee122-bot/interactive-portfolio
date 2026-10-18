@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Mayura-Korean-1.3-Final-README.txt",
+    "bytes": 2596,
+    "sha256": "ebfd627046743d8bd30add85ff822921649bf2a641b1dd9043427658788d0e2f"
+  },
+  {
+    "name": "Mayura-Korean-1.3-Final-SHA256.txt",
+    "bytes": 95,
+    "sha256": "137c6d04ac55ba569a29e0ef750778c20b1150bca7bd3c5866cc82cfcd84a3fb"
+  },
+  {
+    "name": "Mayura-Korean-1.3-Final.nar",
+    "bytes": 4638277,
+    "sha256": "b9dd7f3f6bf608460c44618dc736f2b78c8a192eae6a3ba83c47edc3a398b85a"
+  },
+  {
+    "name": "Mayura-Portfolio.pdf",
+    "bytes": 86128486,
+    "sha256": "c98cc33fa4cfaf9e420081657c4e46d1c1a62903d9012a3f3cf0c3be9f8e4806"
+  },
+  {
+    "name": "Mayura-Portfolio.zip",
+    "bytes": 145505578,
+    "sha256": "f45fd2051010a6dd0c9c260de41892d59d6e946eaa8f7a7f4f172b345d096ace"
+  }
+]

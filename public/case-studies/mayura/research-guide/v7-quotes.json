@@ -1,0 +1,132 @@
+{
+  "researchDate": "2026-10-17",
+  "scope": "미확인 인용 대사 5개: 일본어 원문·게임 대사 전사·실제 게임 화면·당시 광고 지면 대조",
+  "summary": {"reviewed": 5, "newlyAttributed": 0, "stillUnattributed": 5},
+  "method": "기존 quotes-final.json을 기준으로 문장 완전 일치 검색 이외에 게임별 대사 전사, 원 광고 스캔, 원 게임 화면을 조사했다. 제목·몬스터 이름·장르가 닮았다는 이유만으로 새 후보를 채택하지 않았다. 직접 본 범위와 검색 결과에만 나타난 범위를 구분했다. 이 작업은 원 게임을 직접 실행한 플레이 검증이 아니다.",
+  "globalLimits": [
+    "검색 결과가 없거나 특정 화면에 문장이 없다는 것은 작품 전체에 문장이 없다는 증명이 아니다.",
+    "잡지 광고의 표어는 검색 색인·OCR에서 누락될 수 있다. 확인한 광고만 제한적으로 비교했다.",
+    "출전이 없는 자체 농담이라고 확정할 근거도 없다. 5개를 일반 대화로 재분류하여 미확인 수를 줄이지 않았다.",
+    "현대 게임·후대 동인지·의미가 비슷한 문장은 출전으로 사용하지 않았다."
+  ],
+  "originalContext": {
+    "files": ["work/decoded/ghost-mayura.dat:66", "work/decoded/dict-oldgame.dat:31"],
+    "finding": "5개 모두 bootup.etc의 독립 분기에 있고 dict-oldgame의 o.word 목록에도 들어 있다. 16번과 22번은 lword 목록에도 재등장한다. 고전 게임 인용 목록에 들어 있다는 내부 정황은 있으나, 개별 출전을 특정하지는 못한다.",
+    "translationOrNarModified": false
+  },
+  "entries": [
+    {
+      "branch": 6,
+      "japanese": "気をつけな、レベルはＲＥＤだ。",
+      "previousStatus": "미확인",
+      "status": "미확인",
+      "verdict": "RED를 특정 게임명으로 해석할 근거를 확보하지 못했다. 경계 단계 RED라는 뜻과 거친 경고 어조만 유지하며 출전 주석은 붙이지 않는다.",
+      "newFindings": [
+        "PC엔진 『レッドアラート』 일본어 대사 전사 ACT 0–8을 열람·대조했다. 제목의 RED와 군사 통신 분위기는 닮지만 조사한 전사에서 해당 문장은 확인되지 않았다.",
+        "ACT 3-2에는 Red라는 적과 상대의 말버릇을 경고하는 대사가 있지만, 경계 레벨 RED를 말하는 문장이 아니다. 이 부분의 우연한 단어 겹침을 출전 근거로 채택하지 않았다.",
+        "아케이드 광고 표어라는 경로로도 탐색했으나, 현재 확보한 실제 광고에는 문장 일치가 없다."
+      ],
+      "sources": [
+        {"title":"レッドアラート / ACT 0–8 일본어 대사 전사", "url":"https://www.ne.jp/asahi/hzk/kommander/redalt.html", "date":"게임 1989-12-28; 전사 작성일 미표시", "page":"redaltk0.html–redaltk8.html, 총 9개 ACT 페이지", "type":"개인 플레이 기반 대사 전사·화면 자료", "directViewingScope":"ACT 0–5·7은 웹 본문, ACT 6·8은 원 HTML을 CP932로 해독해 본문 확인. 일본어 대사 텍스트 비교. 게임 실행·원 음성 청취·삽입 화면 전체의 별도 시각 검수는 하지 않음.", "supports":"해당 전사 범위에서 직접 일치 문장을 확인하지 못했다는 제한된 음성·대사 비교 결과만 뒷받침함"},
+        {"title":"レッドアラート ACT 3", "url":"https://www.ne.jp/asahi/hzk/kommander/redaltk3.html", "date":"게시일 미표시", "page":"ACT 3-2", "type":"개인 대사 전사", "directViewingScope":"일본어 본문 열람", "supports":"Red라는 적의 존재만으로 마유라의 RED 경계 문장과 연결할 수 없음"}
+      ],
+      "candidateComparison": [
+        {"work":"レッドアラート", "disposition":"연상으로 검토했으나 후보 채택 안 함", "reason":"제목 RED·군사 분위기 외 직접 일치 증거가 없고 ACT 0–8 전사에서도 확인되지 않음"},
+        {"work":"スナッチャー / ファイナルゾーン / 기타 SF·슈팅게임", "disposition":"미채택", "reason":"문장·화면·당시 표어가 일치하는 자료 없음. 인접 분기와 장르 유사성은 출전 증거가 아님"}
+      ],
+      "searchQueries": ["\"ゲーム\" \"レベルは\" \"RED\"", "\"レベルはＲＥＤだ\"", "\"レベル\" \"RED\" \"キャッチコピー\"", "ゲーム名言 レッド 気をつけな", "レッドアラート PCエンジン 台詞 オープニング", "アーケード キャッチコピー レベル RED", "ゲーム キャッチコピー RED レッド 1980", "\"気をつけな\" アーケード", "Red level arcade flyer Japanese 1985", "\"レベル\" \"ＲＥＤ\" チラシ", "\"レイメイズ\" \"レッド\"", "\"ナイトストライカー\" \"RED\"", "\"level is red\" arcade"],
+      "remainingLimits": ["팬 전사는 공식 완전 대본이 아니므로 누락 가능성이 있음", "마유라가 문장을 변형했거나 광고 문구를 인용했을 가능성을 배제하지 못함", "당시 광고 전체·게임 전체를 검수한 것은 아님"]
+    },
+    {
+      "branch": 12,
+      "japanese": "スコシ ツヨクナッタヨウナキガスル。",
+      "previousStatus": "미확인",
+      "status": "미확인",
+      "verdict": "가타카나로 옛 RPG 메시지 느낌을 내는 문장이다. 특정 RPG의 레벨 상승 메시지라는 근거는 여전히 없다. ‘조금 강해진 것 같은 기분’이라는 유보 표현을 보존한다.",
+      "newFindings": [
+        "『The BLACK ONYX』 SG-1000/SC-3000판의 실제 레벨 상승 화면을 확대 확인했다. 화면은 캐릭터 이름 뒤에 ‘2レベルになった!’라고 표시하므로 대상 문장과 일치하지 않는다.",
+        "이 화면 한 장은 해당 판본의 레벨 상승 표현을 비교하는 증거이며 PC-8801판·타 기종판·아이템 효과 대사를 함께 배제하는 증거는 아니다.",
+        "초기 PC RPG, Rogue, 夢幻の心臓 관련 레벨·능력치 메시지 방향으로 탐색했으나 정확한 문장과 게임명을 연결하는 원 화면이나 대본은 확보하지 못했다."
+      ],
+      "sources": [
+        {"title":"Game Report♪ Report5 The BLACK ONYX", "url":"https://oretic.lsv.jp/Kurofuchan_Room-005.html", "date":"게시일 미표시", "page":"제2부 地下迷宮B1–B5, レベルアップ 이미지", "type":"개인 플레이 기록과 게임 원 화면", "directViewingScope":"본문 레벨 상승 설명과 링크된 원 PNG https://oretic.lsv.jp/blackonyx-21.png를 직접 시각 확인. 캡처 한 장이며 직접 실행하지 않음.", "supports":"SG판의 확인된 레벨 상승 메시지가 대상 문장과 다름", "localEvidence":"work/research-v7/quote-sources/blackonyx-sg-level.png"}
+      ],
+      "candidateComparison": [
+        {"work":"The BLACK ONYX (SG-1000/SC-3000)", "disposition":"확인한 레벨 상승 화면은 불일치", "reason":"화면의 메시지는 레벨 수치를 직접 알리는 형식. ‘조금/그런 기분’이 없음"},
+        {"work":"The BLACK ONYX PC판, Rogue, 夢幻の心臓 등 초기 RPG", "disposition":"출전 후보로 채택 안 함", "reason":"시대·문체 연상 외에 해당 문장을 보여 주는 자료 없음"}
+      ],
+      "searchQueries": ["\"強くなった\" \"ブラックオニキス\"", "\"ツヨク\" \"キガスル\"", "\"少し強く\" ゲーム メッセージ", "\"スコシ\" RPG レベルアップ PC88", "\"スコシ\" \"ツヨクナッタ\" -競馬", "\"スコシツヨク\" ゲーム", "\"少し強くなったよう\" ブラックオニキス", "\"ツヨクナッタヨウナ\"", "The Black Onyx Japanese level up message", "\"ローグ\" \"キガスル\"", "ローグ レベルアップ メッセージ カタカナ", "rogue-clone Japanese message strength", "\"少し強く\" \"夢幻の心臓\""],
+      "remainingLimits": ["PC판을 포함한 모든 이식판의 문자열을 대조하지 못함", "레벨 상승 외에 장비·물약·상태 확인 메시지일 가능성은 남음", "카타카나와 띄어쓰기는 마유라가 재현한 스타일일 수 있어 그대로 원 게임의 출력이라고 단정하지 않음"]
+    },
+    {
+      "branch": 16,
+      "japanese": "ぐーるちゃんでーーーーす！！",
+      "previousStatus": "미확인",
+      "status": "미확인",
+      "verdict": "ぐーる가 누구인지, ghoul 종족인지, 잡지의 별칭인지 확정하지 못했다. 발음과 과장된 자기소개 말투를 살린 잠정 음역을 유지한다.",
+      "newFindings": [
+        "Wizardry IV New Age of Llylgamyn Arrange 인용이 같은 원문 목록의 다른 분기에 실제 존재하므로, 기존에 확보한 得物屋 모험가·파티 전사 15페이지를 UTF-8로 읽어 グール·ぐーる·ちゃん·でーー 부분 문자열을 재검색했다. 이 범위에서는 관련 일치 항목이 없다.",
+        "해당 15페이지는 모험가와 파티 자료이며 모든 몬스터·이벤트·미디어를 포함하는 완전 대본은 아니다. Wizardry 전체에서 문장이 없다고 판정하지 않았다.",
+        "그 밖의 고전 RPG·슈팅의 구울 이름, 베이직 매거진·로그인 별칭, 마유라 원작자 관련 검색에서도 자기소개 문장과 연결되는 자료를 찾지 못했다. 단지 몬스터 이름이 그루라는 결과는 귀속 근거에서 제외했다."
+      ],
+      "sources": [
+        {"title":"得物屋 — Windows版ニューエイジオブリルガミン #4 Arrange ADVENTURERS", "url":"https://www.emonoya.net/monster/4a/wna4aa_01.html", "date":"자료 게시일 미표시; 재검사 2026-10-17", "page":"wna4aa_01.html–wna4aa_15.html", "type":"게임 이미지·파티 소개와 대사 전사 데이터베이스", "directViewingScope":"기존 로컬 HTML 15개 전체 문자열 재검색(UTF-8). 15개 전체의 모든 게임 이미지를 눈으로 재검사하거나 게임 본편을 실행한 것은 아님.", "supports":"조사한 모험가·파티 전사 범위에서 대상 자기소개와 관련 부분 문자열 일치가 없음", "localEvidence":"work/research/wiz4-quotes/"}
+      ],
+      "candidateComparison": [
+        {"work":"Wizardry IV Arrange", "disposition":"현재 조사 범위에서 채택 안 함", "reason":"같은 원문에 별도 인용이 있더라도 16번의 대사 일치를 입증하지 못함"},
+        {"work":"ラストハルマゲドン / ザナドゥ / シルフィード / ヴェイグス / メルヘンヴェール 등", "disposition":"연상 검색 대상이며 후보 목록에는 추가하지 않음", "reason":"해당 자기소개가 있는 원 화면·대본·잡지 문구를 확보하지 못함"}
+      ],
+      "searchQueries": ["\"ぐーるちゃん\" -東京 -VTuber", "\"グール\" \"ちゃんで\" ゲーム", "ぐーるちゃん ゲーム セリフ", "\"グールちゃん\" ウィザードリィ ドルアーガ", "\"グール\" \"でーす\" ゲーム", "\"ぐーる\" \"ザナドゥ\"", "\"ラストハルマゲドン\" \"グール\"", "\"ラストハルマゲドン\" \"ちゃん\"", "\"グール\" \"シルフィード\"", "\"グール\" \"ヴェイグス\"", "\"ぐーる\" \"ベーマガ\"", "Ghoul chan Wizardry Japan", "\"グールちゃんで\"", "\"ぐーる\" \"ゴースト\"", "\"ぐ～る\" ゲーム", "まゆら 元ネタ セリフ 一覧", "まゆら \"ぐーる\"", "\"ぐーる\" \"ログイン\" ゲーム", "\"グール\" \"登場\" \"メルヘンヴェール\""],
+      "remainingLimits": ["원형이 ghoul이라는 가정부터 미확인", "잡지의 말풍선·캡션·별명은 검색 색인에서 누락될 수 있음", "원작자 전 기간 블로그·BBS·옛 인용 색인의 완전본은 확보하지 못함"]
+    },
+    {
+      "branch": 18,
+      "japanese": "鋼鉄は熱いうちに撃て！",
+      "previousStatus": "미확인",
+      "status": "미확인",
+      "verdict": "속담 鉄は熱いうちに打て의 鋼鉄·撃て 치환은 명백하지만, 특정 게임 광고의 출전은 여전히 미확인이다. 강철과 총격의 말장난을 보존하고 게임명을 임의로 덧붙이지 않는다.",
+      "newFindings": [
+        "1991년 12월 발매 예정으로 인쇄된 『鋼鉄帝国』 광고 스캔 2개와 일본판 상자 뒷면을 직접 확인했다. 두 광고는 색감 차이가 있는 같은 도안이므로 독립된 광고 2종으로 세지 않는다. 확인한 표어는 エトピリカ의 비행을 호소하는 문구로 대상 문장과 다르다.",
+        "『ゲームマシン』 1992-02-01 제419호 원 지면 p14의 LAST RESORT 광고와 p28의 Steel Gunner 2 광고를 고해상도로 확인했다. 각각 횡스크롤 슈팅의 출격, 가너의 재출동을 강조하며 대상 문구는 확인되지 않았다.",
+        "같은 PDF의 15개 스캔 면은 먼저 축소판으로 광고 배치를 확인했지만, 본문 전체를 정독했다고 세지 않는다. 확실한 문구 비교는 p14·p28의 광고로 한정한다.",
+        "바로 다음 분기에 슈트랄 표어가 있다는 사실은 이 문장도 슈트랄이라고 판정하는 근거가 아니다. 슈트랄 원 광고의 이 문장 일치는 확보하지 못했다."
+      ],
+      "sources": [
+        {"title":"鋼鉄帝国 일본 광고 스캔", "url":"https://images.launchbox-app.com/9682c9d9-b6f4-4a43-84ab-1c75a7ae46aa.jpg", "date":"광고 인쇄: 1991년 12월 발매 예정 표기. 잡지 호수·쪽수는 미확인", "page":"광고 전면", "type":"당시 광고 원본의 수집가 스캔", "directViewingScope":"원 JPG 전면의 제목·주표어·설명·가격과 발매 예정 표기를 직접 시각 확인", "supports":"확인한 鋼鉄帝国 광고는 대상 문장과 다른 표어를 사용", "localEvidence":"work/research-v7/quote-sources/steel-ad1.jpg"},
+        {"title":"鋼鉄帝国 같은 광고의 별도 스캔", "url":"https://images.launchbox-app.com/eccd37a8-0b18-42d1-bd1d-86cae9ec0072.jpg", "date":"1991년 12월 발매 예정 표기", "page":"전면", "type":"동일 광고 도안의 재스캔", "directViewingScope":"원 JPG 직접 시각 확인. 위 광고와 동일 도안임을 확인", "supports":"독립 증거로 중복 계산하지 않음", "localEvidence":"work/research-v7/quote-sources/steel-ad2.jpg"},
+        {"title":"鋼鉄帝国 일본판 상자 뒷면", "url":"https://images.launchbox-app.com/f5a0ee6b-b346-4fb4-9d50-b2ea7b3cf436.jpg", "date":"원 제품 1992년; 스캔 작성일 미표시", "page":"뒷면, 제품 번호 T-28033", "type":"제품 패키지 원본 스캔", "directViewingScope":"뒷면의 주표어·설명·삽입 게임 화면 3개 직접 시각 확인", "supports":"확인한 패키지에도 대상 표어가 없음", "localEvidence":"work/research-v7/quote-sources/steel-box-back.jpg"},
+        {"title":"ゲームマシン 419号", "url":"https://onitama.tv/gamemachine/pdf/19920201p.pdf", "date":"1992-02-01", "page":"인쇄 p14 (PDF 8면 오른쪽), p28 (PDF 15면 오른쪽)", "type":"당시 업계지 원 지면", "directViewingScope":"p14 LAST RESORT 광고와 p28 Steel Gunner 2 광고를 렌더링해 시각 확인. 전체 15면은 배치 확인용 축소판으로만 훑음. 다른 지면의 본문 전체 정독·OCR 완독 아님.", "supports":"확인한 두 광고의 표어는 대상 문장과 불일치", "localEvidence":["work/research-v7/quote-sources/gm19920201-p8.png", "work/research-v7/quote-sources/gm19920201-p15.png"]}
+      ],
+      "candidateComparison": [
+        {"work":"鋼鉄帝国", "disposition":"확인한 광고·패키지에서는 불일치; 출전 채택 안 함", "reason":"제목의 鋼鉄가 같다는 것 외에 문장 일치 없음. 다른 광고까지 완전히 배제한 것은 아님"},
+        {"work":"LAST RESORT / Steel Gunner 2", "disposition":"419호의 해당 광고에서는 불일치", "reason":"실제 표어와 설명을 확인했으나 대상 문장이 없었음"},
+        {"work":"鋼鉄要塞シュトラール / メタルブラック / メタルスラッグ", "disposition":"미채택", "reason":"인접 분기 또는 금속·슈팅이라는 연상만으로 귀속할 수 없음"}
+      ],
+      "searchQueries": ["鋼鉄 熱いうち ゲーム チラシ", "\"熱いうちに撃て\" -site:syosetu.com -黒子 -なろう", "\"鋼鉄\" \"熱いうち\"", "鋼鉄帝国 キャッチコピー チラシ", "\"鋼鉄\" \"タスクフォースハリアー\"", "\"鋼鉄\" \"撃て\" キャッチコピー", "シュトラール チラシ コピー", "Strahl arcade flyer UPL 1992", "Steel Empire 1992 Japanese flyer scan", "\"スティールガンナー\" \"鋼鉄\"", "\"メタルソルジャー\" \"熱い\"", "\"鋼鉄\" \"まゆら\"", "Strahl arcade flyer flyers"],
+      "remainingLimits": ["확인하지 않은 광고·포스터·매뉴얼에 같은 문장이 있을 가능성은 남음", "鋼鉄帝国 스캔의 실제 게재 잡지 호수와 페이지를 확인하지 못함", "슈트랄 인접 분기의 확정 출전이 18번을 자동 확정하지 않음"]
+    },
+    {
+      "branch": 22,
+      "japanese": "当たりぢゃ。よかったのう。",
+      "previousStatus": "미확인",
+      "status": "미확인",
+      "verdict": "당첨을 축하하는 노인 말투는 분명하나 어느 게임의 음성·텍스트인지 확정하지 못했다. ぢゃ·のう의 노인 어조를 살리고 특정 복권 게임의 대사라고 주석하지 않는다.",
+      "newFindings": [
+        "드래곤 퀘스트 II의 복권 장면으로 조사 범위를 좁혀 일본어 대사 전사와 초기판 자료를 찾았다. 공개 검색 색인에서 확인된 전사의 복권 주변 NPC 대사는 복권권 보유 여부와 과몰입 주의에 관한 내용으로, 대상 당첨 대사는 확인되지 않았다.",
+        "GameFAQs 전사 본문은 웹 열람 제한과 HTTP 403으로 전체 확보에 실패했다. 따라서 전체 대본을 대조했다거나 DQ2를 완전히 배제했다고 기록하지 않는다.",
+        "1987년 FC 설명서의 복권 설명 부분은 검색 색인에 인쇄 p26–27로 잡히지만, PDF 원문은 웹 도구 크기 제한 및 직접 요청 HTTP 403으로 확보하지 못했다. 해당 지면을 직접 읽은 증거로 세지 않는다.",
+        "고에몬의 복권·메달 게임·베라보맨의 노인 캐릭터 방향으로도 검색했으나 당첨 문장과 일치하는 당시 화면·음성 전사는 확보하지 못했다."
+      ],
+      "sources": [
+        {"title":"Dragon Warrior II — Japanese Game Script, x_loto", "url":"https://gamefaqs.gamespot.com/nes/587248-dragon-warrior-ii/faqs/48108", "date":"검색 색인상 약 2008년 게시; 정확한 개정일은 미확인", "page":"Man: Near Lottery 발췌", "type":"개인 일본어 게임 대사 전사", "directViewingScope":"검색 결과에 노출된 복권 주변 NPC 발췌만 열람. 원 페이지 전체는 제한/403으로 열람 실패", "supports":"DQ2 복권 관련 전사 자료의 존재와 열람 한계. 대상 대사 출전은 입증하지 않음"},
+        {"title":"ドラゴンクエストII FC판 일본어 설명서", "url":"https://www.woodus.com/den/gallery/graphics/dw2nes/manual/dq2fc_manual_jpn.pdf", "date":"1987년 제품 설명서; 스캔 일자 미확인", "page":"검색 색인에서 p26–27", "type":"원 설명서 스캔 링크", "directViewingScope":"검색 색인 발췌만 확인. 약58MB PDF는 웹 크기 제한과 HTTP403으로 원 지면 열람 실패", "supports":"자료 접근 실패 기록이며 직접 검수 증거로 계산하지 않음"}
+      ],
+      "candidateComparison": [
+        {"work":"ドラゴンクエストII", "disposition":"미채택, 완전 배제도 아님", "reason":"복권과 노인 어조라는 연상만으로 문장 귀속 불가. 당첨 화면의 직접 일치가 없음"},
+        {"work":"がんばれゴエモン / 超絶倫人ベラボーマン / 메달게임", "disposition":"검색 방향만 검토, 후보로 추가하지 않음", "reason":"같은 승리·당첨 대사의 원 화면이나 음성 자료 없음"}
+      ],
+      "searchQueries": ["\"当たりじゃ\" \"よかったのう\"", "\"あたりじゃ\" ゲーム 音声", "\"当たり\" \"よかったのう\" メダル", "\"よかったのう\" \"大当たり\"", "\"当たりじゃ\" メダル 昭和", "ドラクエ2 福引 台詞 当たり よかったのう", "\"ふくびき\" \"あたりじゃ\"", "\"よかったのう\" \"ドラゴンクエスト\"", "ドラクエ2 セリフ 全文 ふくびき", "Dragon Quest II Japanese lottery dialogue script x_loto", "\"ふくびき\" \"おめでとう\" \"FC\"", "Ganbare Goemon lottery old man", "がんばれゴエモン 宝くじ 当たり", "\"がんばれゴエモン\" \"よかったのう\"", "ドラゴンクエスト2 福引 スクリーンショット"],
+      "remainingLimits": ["DQ2 복권 당첨 텍스트의 초기판 원 화면을 확보하지 못함", "후대 리메이크 화면을 초기판 대사 증거로 대체하지 않음", "음성 게임의 당첨 발화일 경우 표기가 じゃ·ぢゃ·あたり 등으로 달라질 수 있음"]
+    }
+  ]
+}

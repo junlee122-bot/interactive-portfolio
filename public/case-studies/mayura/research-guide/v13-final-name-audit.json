@@ -1,0 +1,302 @@
+{
+  "date": "2026-10-18",
+  "scope": "1.3 소스의 이름 교정 11건 재검증; 소스와 적용 기록 및 카탈로그 판정 보존 대조",
+  "passed": true,
+  "nameSourceAuditPassed": true,
+  "releaseDocumentationSynchronized": false,
+  "findingChecks": [
+    {
+      "file": "ghost-mayura.dat",
+      "location": "rs.ゲームアーツ",
+      "before": "덱스터",
+      "expected": "테그저",
+      "actual": "\\0\\s[5]테그저 하고 싶어서 88을 샀지.\\w8\\1\\s[10]이 회사엔 신세를 많이 졌지.\\e",
+      "category": "translation-error",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-001"
+      ],
+      "passed": true
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "location": "rs.チュンソフト",
+      "before": "포토피아",
+      "expected": "포트피아",
+      "actual": "\\0\\s[0]도어 도어랑 포트피아네.\\w8\\1\\s[10]드래곤 퀘스트를 잊지 마.\\e",
+      "category": "translation-error",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-002"
+      ],
+      "passed": true
+    },
+    {
+      "file": "dict-oldgame.dat",
+      "location": "o.pc:61",
+      "before": "INTELLVISION",
+      "expected": "Intellivision",
+      "actual": "Intellivision",
+      "category": "original-typo",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-003"
+      ],
+      "passed": true
+    },
+    {
+      "file": "dict-oldgame.dat",
+      "location": "o.game.etc:229",
+      "before": "토플 짚",
+      "expected": "토플 집",
+      "actual": "토플 집",
+      "category": "editorial-consistency",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-004"
+      ],
+      "passed": true
+    },
+    {
+      "file": "dict-oldgame.dat",
+      "location": "o.veh:12",
+      "before": "토플 짚",
+      "expected": "토플 집",
+      "actual": "토플 집",
+      "category": "editorial-consistency",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-005"
+      ],
+      "passed": true
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "location": "rs.マイクロキャビン",
+      "before": "해리 폭스",
+      "expected": "하리 폭스",
+      "actual": "\\1\\s[10]여기도 설명 필요 없음.\\w8\\0\\s[1]세이렌이나 하리 폭스 같은 거 리메이크해 줘~.\\e",
+      "category": "editorial-consistency",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-006"
+      ],
+      "passed": true
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "location": "rs.マイクロネット",
+      "before": "하베스트",
+      "expected": "하비스트",
+      "actual": "\\0\\s[0]밀키웨이나 하비스트 같은 거.\\w8\\1\\s[10]최근에 내는 게임이 더 유명하지.\\e",
+      "category": "editorial-consistency",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-007"
+      ],
+      "passed": true
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "location": "rs.テクノソフト",
+      "before": "썬더 포스",
+      "expected": "선더 포스",
+      "actual": "\\0\\s[0]선더 포스네.\\w8\\1\\s[10]그때는 신선했지.\\e",
+      "category": "editorial-consistency",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-008"
+      ],
+      "passed": true
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "location": "rs.バンゲリング帝国復興計画",
+      "before": "번겔링 베이",
+      "expected": "밴게링 베이",
+      "actual": "\\1\\s[10]밴게링 베이의 훌륭함을 알리는 사이트다.\\w8망겜이라고 생각하는 녀석은 한번 봐 둬.\\e",
+      "category": "editorial-consistency",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-009"
+      ],
+      "passed": true
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "location": "rs.チュンソフト",
+      "before": "도어도어",
+      "expected": "도어 도어",
+      "actual": "\\0\\s[0]도어 도어랑 포트피아네.\\w8\\1\\s[10]드래곤 퀘스트를 잊지 마.\\e",
+      "category": "editorial-consistency",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-010"
+      ],
+      "passed": true
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "location": "rs.ジャレコ",
+      "before": "닌자 군",
+      "expected": "닌자군",
+      "actual": "\\0\\s[0]닌자군은 이 회사 작품이 아니지.\\w8\\1\\s[10]UPL이지.\\e",
+      "category": "editorial-consistency",
+      "sourcePassed": true,
+      "appliedRecordCount": 1,
+      "appliedRecordIds": [
+        "R13-011"
+      ],
+      "passed": true
+    }
+  ],
+  "protectedName": {
+    "file": "dict-oldgame.dat",
+    "location": "o.corp:94",
+    "original": "日本デクスタ",
+    "expected": "니혼 덱스터",
+    "actual": "니혼 덱스터",
+    "passed": true
+  },
+  "gameListDiff": {
+    "expectedChangedNonemptySlots": 1,
+    "actualChangedSlots": 1,
+    "changes": [
+      {
+        "location": "o.game.etc:229",
+        "before": "토플 짚",
+        "after": "토플 집"
+      }
+    ],
+    "poolStructure": [
+      {
+        "key": "o.game.etc",
+        "beforeTotalIncludingEmpty": 1076,
+        "afterTotalIncludingEmpty": 1076,
+        "beforeEmptyIndices": [
+          1034
+        ],
+        "afterEmptyIndices": [
+          1034
+        ]
+      },
+      {
+        "key": "o.game.ac",
+        "beforeTotalIncludingEmpty": 487,
+        "afterTotalIncludingEmpty": 487,
+        "beforeEmptyIndices": [],
+        "afterEmptyIndices": []
+      }
+    ],
+    "passed": true
+  },
+  "toppleDialoguePreserved": {
+    "key": "rs.ボーステック",
+    "before": "\\0\\s[0]노포네.\\w8\\n\\n\\1\\s[10]한마디로 다 얘기할 수는 없지.\\w8\\0\\s[1]토플 집의 초로Q 갖고 싶어~.\\e",
+    "after": "\\0\\s[0]노포네.\\w8\\n\\n\\1\\s[10]한마디로 다 얘기할 수는 없지.\\w8\\0\\s[1]토플 집의 초로Q 갖고 싶어~.\\e",
+    "passed": true
+  },
+  "candidateStates": {
+    "baseline": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+    "comparedPackage": "work/release-1.3/package/docs/game-research.json",
+    "all1397RecordCategoriesUnchanged": true,
+    "currentCounts": {
+      "documented": 806,
+      "official": 557,
+      "series": 20,
+      "candidate": 12,
+      "unresolved": 2
+    },
+    "passed": true
+  },
+  "sourceHashes": [
+    {
+      "file": "dict-oldgame.dat",
+      "path": "work/release-1.3/source/dict-oldgame.dat",
+      "sha256": "8d1765906206356aadf2c6e0769472a9aa0fad5f8f954c9803126c13f61a3473",
+      "matchesCorrectionsAppliedSourceSha256": true,
+      "compiledPackagePath": "work/release-1.3/package/ghost/master/dict-oldgame.dat",
+      "compiledPackageSha256": "e321562d8b2924d4f65570cbf6f9e96537d9866f8bf796fc0565fe13d36e9a8c",
+      "compiledPackageMatchesCorrectionsAppliedSha256": true
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "path": "work/release-1.3/source/ghost-mayura.dat",
+      "sha256": "51888ac4471a154120f89645659953842883de28229e641a92bdcb9e2fe081bd",
+      "matchesCorrectionsAppliedSourceSha256": true,
+      "compiledPackagePath": "work/release-1.3/package/ghost/master/ghost-mayura.dat",
+      "compiledPackageSha256": "da53b6b88276123f6139fb08f1e6affd9af23eaf1ab80b6c01e1129f8f6fc22d",
+      "compiledPackageMatchesCorrectionsAppliedSha256": true
+    }
+  ],
+  "historicalFilesUnmodified": [
+    {
+      "path": "work/final-release/source/dict-oldgame.dat",
+      "sha256": "a6d947025a1e92a90cf507130ee24ad76e6f1c6aa24649b7a0245269af21c7d3",
+      "matchesPreviousAudit": true
+    },
+    {
+      "path": "work/final-release/source/ghost-mayura.dat",
+      "sha256": "7d57ed94b796dda15ec952c8ff9a5c8579a17df481fe0c6dd01b8971323857c7",
+      "matchesPreviousAudit": true
+    },
+    {
+      "path": "work/original/ghost/master/dict-oldgame.dat",
+      "sha256": "7536b8160f0924fa21625b1c10c24e65b05d17035338e709217d5db391ae2f0b",
+      "matchesPreviousAudit": true
+    },
+    {
+      "path": "work/original/ghost/master/ghost-mayura.dat",
+      "sha256": "e3d86fbaad9e399380cda242e1767857c69bc9d7dffcf0a81b2baeda4ee59bc4",
+      "matchesPreviousAudit": true
+    },
+    {
+      "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+      "sha256": "3ee772e00391ab8973b9eaa496d54608c29f2e400d0f259ec8fe6174bd724a24",
+      "matchesPreviousAudit": true
+    }
+  ],
+  "documentationFindings": [
+    {
+      "severity": "needs-sync-before-release",
+      "path": "work/release-1.3/package/docs/game-research.json",
+      "issue": "현재 패키지 카탈로그의 トップルジップ 한국어 표기가 아직 1.2 Final의 토플 짚이다. 1.3의 토플 집으로 patchKorean 및 patchRecommendation.text를 동기화해야 한다. 기존 Research9 역사본은 보존한다.",
+      "mismatches": [
+        {
+          "location": "o.game.etc:229",
+          "japanese": "トップルジップ",
+          "source": "토플 집",
+          "catalogue": "토플 짚"
+        }
+      ]
+    }
+  ],
+  "imageVisualCheck": {
+    "path": "work/release-1.3/research-images/thexder-screen-official.jpg",
+    "sha256": "271a5ef488875084f47d18133f8a54c51ac58488da13929cc7c78121735c48bd",
+    "dimensions": [
+      194,
+      121
+    ],
+    "viewedWith": "view_image",
+    "visibleText": "THEXDER",
+    "observation": "파란 하늘·주황색 지형 위에 THEXDER 로고가 있는 픽셀 이미지. 게임명 교정 사례의 원표제 그림으로 사용 가능하며 SSP 실행 캡처로 표시하면 안 된다.",
+    "sourcePage": "https://www.gamearts.co.jp/ja/products/pc-thexder.html"
+  },
+  "limits": [
+    "이번 재검증은 11건 이름 표기의 적용과 관련 데이터 보존 검사다. 부모 작업의 전체 엔진·미궁 실행 결과를 새로 실행했다고 주장하지 않는다.",
+    "사전의 게임 목록 차이는 1개 슬롯이다. o.veh:12 기체명 통일은 게임 목록의 별도 2번째 변경으로 집계하지 않는다.",
+    "편집 표기 통일은 공식 한국어 표기 확정과 다르며 게임 후보 상태를 올리지 않았다.",
+    "corrections-applied.json의 sourceSha256는 편집용 UTF-8 소스, sha256는 인코딩 변환된 배포 사전을 뜻하므로 각각 해당 파일과 비교했다."
+  ]
+}

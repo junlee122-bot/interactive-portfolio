@@ -1,0 +1,27 @@
+{
+  "pdfPages": 106,
+  "uniqueImages": 43,
+  "citations": 123,
+  "checkedHtmlLinks": 1138,
+  "brokenLinks": [],
+  "duplicateIds": [],
+  "fonts": [
+    "/AAAAAA+Consolas",
+    "/AAAAAA+MalgunGothic",
+    "/AAAAAA+MalgunGothicBold",
+    "/AAAAAA+YuGothic-Bold-0",
+    "/AAAAAA+YuGothic-Medium-0",
+    "/AAAAAB+MalgunGothic",
+    "/AAAAAB+MalgunGothicBold",
+    "/AAAAAB+YuGothic-Bold-0",
+    "/AAAAAB+YuGothic-Medium-0",
+    "/AAAAAC+MalgunGothic",
+    "/AAAAAC+YuGothic-Medium-0",
+    "/AAAAAD+YuGothic-Medium-0",
+    "/Helvetica"
+  ],
+  "unembeddedFonts": [],
+  "imagesHashMatch": true,
+  "textReplacementCharacters": 0,
+  "allPagesContainText": true
+}

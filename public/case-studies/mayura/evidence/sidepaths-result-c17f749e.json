@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "responses": 37,
+  "firstFloorSideRooms": true,
+  "HButtonEleventhFloorFactoryAndReturn": true,
+  "archangelFeather": {
+    "normalUnlockVerified": false,
+    "reason": "일본어 최종본에 altoflag=1 설정/ghost.alto2 정의가 없음. 자연 해금 경로를 창작하지 않음.",
+    "fixture": "테스트 사본에서 altoflag=1 설정 후 화면에 반환된 상자 선택지를 사용",
+    "conditionalAcquisition": true,
+    "emptyChestAfterAcquisition": true,
+    "saveReloadPreservesItem": true
+  }
+}

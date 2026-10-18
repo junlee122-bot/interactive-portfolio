@@ -1,0 +1,210 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>미궁 진행·패러디 해설</title><style>*{box-sizing:border-box}body{margin:0;background:#eeebe4;color:#262936;font:16px/1.85 "Malgun Gothic",sans-serif}main{max-width:1060px;margin:auto;padding:48px 28px 80px}h1{font-size:38px;line-height:1.4;margin:10px 0 24px}h2{font-size:23px;margin-top:40px}h3{font-size:18px}a{color:#5c3e83;text-underline-offset:3px;overflow-wrap:anywhere}nav{display:flex;flex-wrap:wrap;gap:18px;border-bottom:1px solid #c8c0d0;padding-bottom:16px}.eyebrow,.muted{color:#676775}.eyebrow{letter-spacing:.12em;font-size:13px}article,.box,details{background:#faf8f3;border:1px solid #d9d2c7;border-radius:8px;padding:20px 24px;margin:18px 0}article details{border:0;border-top:1px solid #ddd;padding:12px 0;margin-bottom:0}summary{cursor:pointer;font-weight:700}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid #d8d1c6}ul,ol{padding-left:24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 "Malgun Gothic",sans-serif}.controls{display:flex;gap:12px;flex-wrap:wrap;position:sticky;top:0;background:#eeebe4;padding:16px 0}input,select,button{font:inherit;padding:9px 12px;border:1px solid #b7aec2;border-radius:5px;background:#fff}input{flex:1;min-width:220px}.tag{display:inline-block;background:#e8e1ee;border-radius:20px;padding:2px 12px;font-size:12px}footer{margin-top:50px;border-top:1px solid #c8c0d0;padding-top:20px;font-size:13px}.lead{font-size:18px}.notice{border-left:4px solid #7b6399;padding-left:20px}img{max-width:100%;height:auto} @media(max-width:600px){main{padding:26px 16px}h1{font-size:29px}th,td{padding:7px}.controls{position:static}}</style></head><body><main><aside class="notice"><strong>최신 배포: 한국어판 1.3 Final · 2026-10-18</strong><p><a href="review-1.3.html">잔여 오역·표기 수정과 새 실행 검증</a>. 일본어 조사 9차의 판정은 계승합니다. 아래 과거 1.2·조사 회차 설명은 당시 기록입니다.</p></aside><nav><a href="index.html">한국어판 안내</a><a href="games.html">게임명·출처 검색</a><a href="walkthrough.html">미궁 안내</a><a href="quality.html">변경점·검수</a><a href="research-v7.html">추가 조사 7차</a><a href="research-v8.html">추가 조사 8차</a><a href="research-v9.html">최신 조사 9차</a></nav><article id="mayura-walkthrough" lang="ko">
+  <header>
+    <h1>마유라의 미궁 안내와 고전 게임 패러디</h1>
+    <p>워드나의 마법 부적을 잃어버린 마유라와 검은 우뉴가 익숙한 미궁을 다시 찾습니다. 길을 고르는 재미와 두 사람의 대화를 함께 즐기는 미니게임입니다. 아래의 공략과 결말은 접힌 항목을 열어 볼 수 있습니다.</p>
+    <p>이 안내는 제공된 일본어 최종본의 대사·분기와 한국어판의 실제 엔진 실행 기록을 대조해 작성했습니다. 게임 안의 대사는 원문의 농담을 유지했고, 원전 설명은 이 문서에 따로 두었습니다.</p>
+  </header>
+
+  <nav aria-label="미궁 안내 목차">
+    <ul>
+      <li><a href="#maze-start">시작과 이어하기</a></li>
+      <li><a href="#maze-route">길 찾기와 곁길</a></li>
+      <li><a href="#maze-items">두 보물 상자</a></li>
+      <li><a href="#maze-quiz">수도사의 퀴즈</a></li>
+      <li><a href="#maze-ending">마지막 상대와 결말</a></li>
+      <li><a href="#maze-parody">원전과 패러디</a></li>
+      <li><a href="#maze-verification">검증 범위</a></li>
+    </ul>
+  </nav>
+
+  <section id="maze-start">
+    <h2>시작과 이어하기</h2>
+    <p>마유라의 모자를 더블클릭해 메뉴를 연 뒤, <strong>다음 페이지 → 다음 페이지 → 미니게임 → 미궁 들어가기</strong>로 들어갑니다. 「처음부터」는 도입 장면에서, 「이어서」는 마지막으로 기록된 지점에서 시작합니다.</p>
+    <ul>
+      <li>「뒤로」·「남쪽으로 돌아간다」 같은 선택지는 미궁 안에서 이동합니다. 별도의 「돌아간다」는 탐험을 그만두는 선택지입니다.</li>
+      <li>이어하기는 방마다 저장하는 방식이 아니라, 정해진 층의 입구를 기억하는 방식입니다. 종료 뒤 다시 시작하면 마지막 방보다 앞에서 재개될 수 있습니다.</li>
+      <li>3층과 5~8층을 건너뛰는 대사는 일본어 원문부터 있습니다. 해당 층을 모두 돌아야 하는 진행 조건은 없습니다.</li>
+      <li>무작위 적·아이템·주문과 과장된 전투 수치는 원래의 장난입니다. 조합이 엉뚱하다고 해서 진행 오류인 것은 아닙니다.</li>
+    </ul>
+    <details>
+      <summary>이어하기 지점과 저장 확인 내용</summary>
+      <table>
+        <caption>미궁이 기억하는 다섯 재개 지점</caption>
+        <thead><tr><th scope="col">위치</th><th scope="col">재개되는 장소</th><th scope="col">기록 값</th></tr></thead>
+        <tbody>
+          <tr><td>2층 · 엘리베이터 경로</td><td>북쪽에 문이 있는 엘리베이터 앞</td><td><code>20</code></td></tr>
+          <tr><td>2층 · 사다리 경로</td><td>올라가는 사다리가 있는 트인 곳</td><td><code>21</code></td></tr>
+          <tr><td>4층</td><td>북쪽 문과 남쪽 통로가 있는 엘리베이터 앞</td><td><code>40</code></td></tr>
+          <tr><td>9층</td><td>A 버튼이 있는 엘리베이터 앞</td><td><code>90</code></td></tr>
+          <tr><td>10층</td><td>슈트 아래, 워드나의 간판이 있는 곳</td><td><code>100</code></td></tr>
+        </tbody>
+      </table>
+      <p>다섯 지점 모두에서 탐험 종료 → 엔진 종료·다시 불러오기 → 이어하기를 확인했습니다. 재개 장면 뒤에 첫 입장 장면이 중복해 붙던 문제도 한국어판에서 고쳤습니다. 「처음부터」는 미궁의 진행 위치를 처음으로 돌리지만, 이미 획득한 보물까지 모두 초기화하는 기능으로 보아서는 안 됩니다.</p>
+    </details>
+  </section>
+
+  <section id="maze-route">
+    <h2>길 찾기와 곁길</h2>
+    <details>
+      <summary>1층에서 9층까지 빠르게 가기</summary>
+      <ol>
+        <li>입구에서 「계단을 내려간다」를 고릅니다. 마롤이 통하지 않는 대화 뒤 길 선택이 시작됩니다.</li>
+        <li>입구 통로에서 <strong>북쪽 → 동쪽 → 동쪽 → 동쪽 → 북쪽 → 북쪽 → 북쪽</strong>으로 갑니다. 이제 고집불통 마법사의 작은 방 앞입니다.</li>
+        <li>이곳에서 「들어간다」를 고르면 지상으로 쫓겨납니다. 계속 진행하려면 <strong>「북쪽으로」</strong>를 골라 엘리베이터로 갑니다.</li>
+        <li>첫 엘리베이터의 <strong>B는 2층, D는 4층</strong>입니다. 결말로 곧장 가려면 D를 고릅니다.</li>
+        <li>4층 엘리베이터에서 <strong>남쪽</strong>으로 가면 전용 엘리베이터가 나옵니다. <strong>F 버튼</strong>으로 9층에 갑니다.</li>
+        <li>9층 엘리베이터에서 <strong>북쪽 → 서쪽 방 → 슈트로 뛰어든다</strong>를 고르면 10층입니다.</li>
+      </ol>
+      <p>4층 북쪽의 통제 구역은 경비병과 블루 리본을 둘러싼 대화를 볼 수 있는 곁길입니다. 마유라 일행은 전용 엘리베이터 앞에서 이미 블루 리본을 갖고 있다고 말하므로, 이 구역을 먼저 끝내야만 9층으로 갈 수 있는 구조는 아닙니다.</p>
+    </details>
+    <details>
+      <summary>H 버튼, 9층의 경고문, 택시는 어디로 이어질까?</summary>
+      <ul>
+        <li><strong>H 버튼:</strong> 4층의 전용 엘리베이터에서 H를 누르면 지하 11층의 공장 구경으로 이어집니다. 워드나가 마법 부적과 희귀 아이템을 만드는 곳이라는 농담 뒤, 마피로 마하마 디로마토로 지상에 쫓겨납니다. 10층으로 가려면 F를 고릅니다.</li>
+        <li><strong>9층 북쪽의 경고문:</strong> 묘지·함정·진행 금지를 말하는 문구를 계속 무시하면 「돌 속에 있다!」 장면을 봅니다. 둘은 차까지 마시다가 귀환 주문을 쓰며, 이 미니게임에서는 그대로 끝나는 게임 오버가 아닙니다.</li>
+        <li><strong>압둘의 택시:</strong> 10층에서 타면 지상으로 돌아갑니다. 사무실로 계속 가려면 「타지 않는다」를 고릅니다.</li>
+      </ul>
+      <p>지상으로 되돌아간 장면에서 「다시 도전」을 고르면 1층부터 걷습니다. 기록된 층에서 다시 시작하고 싶다면 탐험을 종료한 뒤 미궁 메뉴의 「이어서」를 이용할 수 있습니다. 실제 엔진에서 9층 함정 귀환과 10층 택시 귀환 뒤의 재진입을 확인했습니다. H 버튼 공장은 원문·한국어 분기를 대조한 내용입니다.</p>
+    </details>
+    <details>
+      <summary>10층의 주요 방향과 텔레포터</summary>
+      <p>10층에서는 문을 통과할 때마다 자동 전투나 대화가 길게 이어집니다. 다음 선택지가 나타날 때까지 진행한 뒤 아래 표를 따라가면 됩니다.</p>
+      <table>
+        <caption>사무실로 향하는 선택</caption>
+        <thead><tr><th scope="col">보이는 장소</th><th scope="col">계속 진행하는 선택</th><th scope="col">다른 선택의 결과</th></tr></thead>
+        <tbody>
+          <tr><td>슈트 아래의 간판</td><td>북쪽으로</td><td>동쪽의 수상한 공간은 지상 귀환</td></tr>
+          <tr><td>첫 큰 방 · 북서/남동 텔레포터</td><td>북서쪽 텔레포터</td><td>남동쪽은 10층 시작 지점</td></tr>
+          <tr><td>북쪽 벽에 텔레포터 두 개가 있는 방</td><td>왼쪽 텔레포터</td><td>오른쪽은 10층 시작 지점</td></tr>
+          <tr><td>노란 택시</td><td>타지 않는다</td><td>타면 지상 귀환</td></tr>
+          <tr><td>몰래 빠져나가려는 남자가 있는 방</td><td>남자를 붙잡거나 내버려 둔 뒤, 정면 텔레포터</td><td>오른쪽은 10층 시작 지점</td></tr>
+          <tr><td>수도사의 퀴즈를 통과한 방</td><td>방 한가운데의 텔레포터</td><td>서쪽은 10층 시작 지점</td></tr>
+          <tr><td>폴레와 마주친 방</td><td>동쪽 텔레포터</td><td>남쪽은 10층 시작 지점</td></tr>
+          <tr><td>가짜 마유라와 가짜 우뉴를 쓰러뜨린 뒤</td><td>북서쪽 텔레포터</td><td>동쪽은 10층 시작 지점</td></tr>
+        </tbody>
+      </table>
+      <p>남자를 붙잡는 장면, 수류탄으로 지름길을 내려는 장면, 복제 일행과의 싸움은 대화를 따라 진행하는 이벤트입니다. 수류탄을 던질 위치나 시간을 플레이어가 따로 입력할 필요는 없습니다.</p>
+    </details>
+  </section>
+
+  <section id="maze-items">
+    <h2>2층의 두 보물 상자</h2>
+    <details>
+      <summary>도적의 장갑을 얻는 길과 효과</summary>
+      <p>1층에서 넓은 T자 갈림길의 북쪽으로 간 뒤, 다음 갈림길에서 <strong>서쪽 → 아래로 내려간다</strong>를 고르면 2층의 사다리 입구입니다. 여기서 <strong>북쪽 → 서쪽 → 남쪽 → 남쪽 → 문을 열고 남쪽</strong>으로 가면 색색의 가스가 차는 방을 지나 넓은 방에 도착합니다. 그곳의 <strong>남쪽 방</strong>에 호화로운 보물 상자가 있습니다. 「연다」를 고르면 도적의 장갑을 얻습니다.</p>
+      <p>장갑은 미궁 밖의 「강탈하기」에 보탬이 되는 아이템입니다. 원문 TIPS도 특정 미궁 아이템이 강탈 성공 확률을 높인다고 설명합니다. 미궁의 마지막 상대에게 가기 위한 필수 열쇠는 아닙니다. 실제 선택지를 따라 획득하고, 다시 찾았을 때 빈 상자가 되는 것과 엔진 재시작 뒤에도 보유하는 것을 확인했습니다.</p>
+    </details>
+    <details>
+      <summary>대천사의 날개 상자가 열리지 않는 이유</summary>
+      <p>첫 엘리베이터에서 B를 눌러 2층에 도착한 뒤 <strong>북쪽 문 → 왼쪽 문</strong>으로 들어가면 새하얀 보물 상자가 있습니다. 안에는 천사 알레르기와 관련된 <strong>대천사의 날개</strong>가 들어 있도록 작성되어 있습니다.</p>
+      <p>다만 제공된 원작 최종본에는 알토 관련 상태를 해금 단계로 만드는 이벤트 정의가 연결되어 있지 않습니다. 관련 호출의 흔적은 남아 있지만, 알토를 만나기만 하면 반드시 열린다고 안내할 근거는 없습니다. 한국어판에서도 새 해금 이벤트를 만들어 넣지 않았습니다.</p>
+      <p><strong>확인된 범위:</strong> 일반 진행에서는 상자가 잠겨 있었습니다. 별도의 시험 환경에서 알토 관련 상태를 해금 단계로 설정했을 때 열리는 분기·획득·재저장을 검증했습니다. 이는 자연 진행으로 해금까지 완료했다는 뜻은 아닙니다. 날개 없이도 미궁 결말까지 진행할 수 있습니다.</p>
+      <p>기술적으로는 <code>altoflag = 1</code>일 때 열리고, 획득하면 <code>2</code>가 됩니다. 이 값은 원작에 남은 조건을 설명하기 위한 것이며, 일반 공략에서 저장 파일 편집을 요구하는 것은 아닙니다.</p>
+    </details>
+  </section>
+
+  <section id="maze-quiz">
+    <h2>수도사의 퀴즈</h2>
+    <p>첫 문제는 고정이고, 두 번째와 세 번째는 각각 세 종류 중 하나가 나옵니다. 아래 답은 <strong>마유라 미니게임이 정답으로 처리하는 선택지</strong>입니다. 개별 고전 게임의 모든 이식판에 공통으로 적용되는 공략이라는 의미는 아닙니다.</p>
+    <details>
+      <summary>1번 문제 · 사무라이의 특성치</summary>
+      <p>정답은 <strong>C. 15 / 11 / 10 / 14 / 10 / --</strong>입니다.</p>
+      <table>
+        <caption>첫 문제의 세 선택지</caption>
+        <thead><tr><th scope="col">선택</th><th scope="col">표시값</th><th scope="col">이 미궁의 판정</th></tr></thead>
+        <tbody>
+          <tr><td>A</td><td>15 / 10 / -- / 15 / 14 / 10</td><td>오답</td></tr>
+          <tr><td>B</td><td>15 / 12 / 12 / 15 / 14 / 15</td><td>오답</td></tr>
+          <tr><td>C</td><td>15 / 11 / 10 / 14 / 10 / --</td><td>정답</td></tr>
+        </tbody>
+      </table>
+      <p>표의 순서는 힘·지능·신앙심·생명력·민첩성·행운에 대응합니다. 위저드리의 직업·능력치 체계는 <a href="https://www.wizardryarchives.com/downloads/archivesmanual.pdf">공식 Archives 설명서의 외부 보존 PDF</a>에서 함께 살펴볼 수 있습니다. 패치의 선택지 숫자는 일본어 원문 그대로입니다.</p>
+    </details>
+    <details>
+      <summary>2·3번 문제 · 무작위 퀴즈 여섯 종류의 정답</summary>
+      <table>
+        <caption>원문 분기와 실제 엔진 응답을 대조한 정답</caption>
+        <thead><tr><th scope="col">차례</th><th scope="col">문제</th><th scope="col">정답 선택</th></tr></thead>
+        <tbody>
+          <tr><td>2번</td><td>게인 그라운드에서 사이버가 등장하는 라운드</td><td><strong>B. 2-9 및 3-4</strong></td></tr>
+          <tr><td>2번</td><td>겐페이토마전에서 가이에 등장하는 보스</td><td><strong>A. 벤케이</strong></td></tr>
+          <tr><td>2번</td><td>버블보블의 주황색 사탕 효과</td><td><strong>C. 연사력이 올라간다</strong></td></tr>
+          <tr><td>3번</td><td>사이코닉스 오스카에서 게이지를 두 바퀴 돌린 숨은 파워업</td><td><strong>B. QUICK</strong></td></tr>
+          <tr><td>3번</td><td>크레이지 클라이머에서 크레딧을 늘리는 방법</td><td><strong>B. 이름 입력에서 JORDAN을 넣는다</strong></td></tr>
+          <tr><td>3번</td><td>채큰 팝에서 2만 점 보너스를 내는 방법</td><td><strong>C. 적을 한 마리도 잡지 않고 클리어</strong></td></tr>
+        </tbody>
+      </table>
+      <p>여섯 종류 모두 실제로 출제되는 것과 정답 분기로 넘어가는 것을 확인했습니다. 틀리면 수도사가 일행을 10층 시작 지점으로 밀쳐 보냅니다. 다시 찾아가 도전할 수 있습니다. 모두 맞히면 딩크의 명함을 받습니다.</p>
+      <p>판본을 구별할 때 참고할 공식 자료로는 <a href="https://manual.sega.jp/switch/segaages_gainground/?pid=15">SEGA AGES 게인 그라운드 설명서</a>와 <a href="https://www.sega.jp/mdmini2/assets/manual/pdf/JP_Gain-Ground.pdf">메가드라이브판 설명서</a>가 있습니다. 이 두 자료가 있다는 이유만으로 마유라의 퀴즈를 가정용 이식판 기준으로 고쳐 쓰지는 않았습니다.</p>
+    </details>
+  </section>
+
+  <section id="maze-ending">
+    <h2>마지막 상대와 결말</h2>
+    <details>
+      <summary>호크윈드와의 싸움이 끝나지 않을 때</summary>
+      <p>사무실에서 만나는 상대는 호크윈드입니다. 공격 주문을 바꾸거나 피해 수치가 커지기를 기다려도 일반 공격은 통하지 않습니다. 딩크에게 전화하는 선택은 대화를 더 볼 수 있지만, 전화가 연결되어 대신 싸워 주지는 않습니다.</p>
+      <ol>
+        <li>「싸운다」를 세 차례 골라, 호크윈드가 잡지를 읽는 장면까지 갑니다.</li>
+        <li><strong>「이쪽도 잡지를 읽는다」</strong>를 고릅니다. 둘이 버티다가 마유라가 다시 싸우기로 합니다.</li>
+        <li>이어지는 싸움 선택을 두 번 더 고릅니다. 답장·손톱·초밥 주문으로 이어지는 호크윈드의 행동을 봅니다.</li>
+        <li>초밥을 주문하는 장면에서 <strong>「이쪽도 초밥을 주문한다」</strong>를 고르면 결말로 이어집니다.</li>
+      </ol>
+      <p>「싸운다」만 계속 고르면 앞의 전투 장면으로 돌아가는 반복 분기가 있습니다. 잡지와 초밥이라는 새 선택지를 골라야 이야기가 바뀝니다.</p>
+    </details>
+    <details>
+      <summary>결말 스포일러 · 129 대 58</summary>
+      <p>승부는 초밥 먹기 대결이 됩니다. 마유라가 <strong>129개</strong>, 호크윈드가 <strong>58개</strong>를 먹고 마유라가 이깁니다. 호크윈드는 물러나지만, 둘은 결국 마법 부적을 얻지 못한 채 지상으로 돌아옵니다. 마유라는 재미있었고 초밥도 잔뜩 먹었다며 만족합니다.</p>
+      <p>마지막에 나오는 미스릴 장갑 이야기는 앞서 얻는 도적의 장갑과 다른 물건입니다. 도적의 장갑을 먹기 대결 전에 꼭 얻어야 한다는 뜻도 아닙니다. 마지막 부탁이 다시 저녁거리 장보기라는 점까지, 마유라와 우뉴의 평소 관계로 돌아오는 결말입니다.</p>
+    </details>
+  </section>
+
+  <section id="maze-parody">
+    <h2>어디서 온 미궁일까?</h2>
+    <p>입장 문구, 워드나와 마법 부적, 지하 10층으로 향하는 길은 <strong>Wizardry I: Proving Grounds of the Mad Overlord</strong>의 골격을 이용합니다. 원전의 배경은 <a href="https://www.wizardryarchives.com/downloads/archivesmanual.pdf">공식 Archives 설명서 보존본</a>, 층별 형태는 <a href="https://wizardryarchives.com/maps/WizardryIMaps.html">Wizardry Archives의 I편 지도 보존 자료</a>와 비교할 수 있습니다. 마유라의 미궁은 이 길에 엉뚱한 방문객과 일상적인 투덜거림을 더한 별도의 패러디입니다.</p>
+    <details>
+      <summary>Wizardry IV가 섞이는 장면들 · 후반부 스포일러</summary>
+      <table>
+        <caption>I편의 미궁 안에 들어온 IV편 계열의 소재</caption>
+        <thead><tr><th scope="col">마유라의 장면</th><th scope="col">대조할 수 있는 원전 맥락</th><th scope="col">자료의 성격</th></tr></thead>
+        <tbody>
+          <tr><td>딩크 명함을 받고 호크윈드에게 맞선다</td><td>IV편 공략에는 호크윈드를 쓰러뜨리는 데 Dink가 필요하다고 나온다. 명함과 휴대전화, 연결 실패는 마유라 쪽의 변형이다.</td><td><a href="https://www.zimlab.com/wizardry/walk/w4/2/wizardry-4-walkthrough-2.htm">Mike Marcelais의 IV편 공략 보존본</a> · 사용자 공략</td></tr>
+          <tr><td>성스러운 수류탄을 쓰다가 클렌징 오일을 찾는다</td><td>IV편의 Holy Hand Grenade of Aunty Ock와 Cleansing Oil은 함께 다루는 공략 요소다. 우뉴에게 수류탄을 맡기는 사고 장면은 마유라의 대화로 구성됐다.</td><td><a href="https://www.zimlab.com/wizardry/walk/w4/1/wizardry-4-walkthrough-1.htm">Stephen S. Lee의 IV편 공략 보존본</a> · 사용자 공략</td></tr>
+          <tr><td>진짜 아뮬렛에는 미스릴 장갑이 필요하다고 한다</td><td>IV편 공략은 Mythril Gauntlet을 장비하지 않고 아뮬렛에 손대면 사라지는 조건을 설명한다. 미궁 끝의 말장난을 이해하는 배경이다.</td><td><a href="https://www.zimlab.com/wizardry/walk/w4/2/wizardry-4-walkthrough-2.htm">IV편 공략의 카도르트 석상·엔딩 항목</a> · 사용자 공략</td></tr>
+        </tbody>
+      </table>
+      <p>이 비교는 등장 요소와 게임 공략의 대응을 설명합니다. 제작자가 모든 대사의 출전을 직접 해설한 기록을 확보했다는 뜻은 아닙니다. 초밥으로 129 대 58 승부를 벌이는 방법은 마유라 미니게임의 결말입니다.</p>
+    </details>
+    <details>
+      <summary>엉터리 공략과 무작위 대사를 그대로 둔 이유</summary>
+      <p>워드나의 간판을 보고 우뉴가 PS판 콘트라의 비기라고 설명하는 장면은, 곧바로 본인이 농담이라고 정리합니다. 원문의 장난을 실제 공략 설명으로 바로잡으면 두 사람의 대화가 달라집니다. 엉뚱한 적 이름이나 컴퓨터가 보물 상자에서 나오는 것도 같은 방식의 웃음입니다.</p>
+      <p>평소 대사의 드루아가 보물 상자 조건도 무작위로 뒤섞입니다. 공식 작품 소개는 <a href="https://www.arcadearchives.com/title/aca-210/">드루아가의 탑</a>의 숨겨진 아이템 구조와 <a href="https://www.arcadearchives.com/title/aca-225/">이시타의 부활</a>의 후속작 관계를 확인하는 데 썼고, 우뉴가 늘어놓는 모든 조건을 정답으로 인정하는 근거로 쓰지 않았습니다.</p>
+    </details>
+    <details>
+      <summary>미궁 밖에서도 들리는 옛 게임의 말투</summary>
+      <p>검은 우뉴가 갑자기 다른 말투로 외치는 대사는 게임 음성이나 광고의 인용일 수 있습니다. 예를 들어 「베라보 등장!」와 바쿠다 박사의 자기소개는 베라보맨 계열의 음성으로, 「엔조~이 허드슨」은 회사 광고의 사운드 로고로 조사했습니다. 인용하는 순간의 말투를 우뉴의 평소 성격과 같다고 보지 않았습니다.</p>
+      <p>자료의 역할도 구분했습니다. <a href="https://www.arcadearchives.com/title/aca-259/">아케아카 공식 베라보맨 소개</a>는 작품과 캐릭터 정보를, <a href="https://ameblo.jp/namy2/entry-10359676880.html">음성을 인용한 개인 회고</a>는 문구 대응을 뒷받침합니다. 허드슨 로고는 <a href="https://ameblo.jp/meijin16shot/entry-12747310857.html">당시 홍보 담당자 다카하시 명인의 설명</a>을 참고했습니다. 전체 25개 등장 대사의 분류와 미확인 항목은 게임 조사 보고서의 인용문 조사에 남겼습니다.</p>
+    </details>
+    <details>
+      <summary>「시테오쿠」를 그대로 부르는 이유</summary>
+      <p>시테오쿠는 일본어 동사 「しておく」를 그대로 옮긴 말이 아닙니다. <a href="https://archive.org/details/basic-1992-02/page/n282/mode/1up">『마이컴 BASIC 매거진』 1992년 2월호 인쇄 307쪽</a>의 「나니와 통신」 원지면에서 Hiaro의 이름과 시테오쿠 용례를 직접 확인했습니다. 독자 그림에 붙인 「이번 달의 시테오쿠」와 편지를 모집하는 문맥에 이 말이 나옵니다.</p>
+      <p>이 한 지면은 당시 잡지에 실제로 쓰인 말이라는 근거입니다. 최초 사용 시점, 음절을 만든 과정, 10단계 판정 규칙까지 이 페이지 하나로 확정할 수는 없습니다. 마유라에서는 어처구니없고 묘하게 씁쓸한 상황을 함께 웃는 반복어로 쓰이므로, 「한심하다」 같은 한 가지 평가로 좁히지 않고 시테오쿠를 남겼습니다.</p>
+    </details>
+  </section>
+
+  <section id="maze-verification">
+    <h2>무엇을 직접 확인했나</h2>
+    <p>한국어판 검증에서는 실제 32비트 SHIORI 엔진에 이벤트를 보냈습니다. 미궁 메뉴 재진입을 제외한 진행에서는 <strong>직전 응답에 표시된 선택지만 이어서 선택</strong>했습니다. 연속 진행 기록은 <strong>248개 응답, 선택지 이동 232회</strong>이며, 도적의 장갑 획득·재보유, 다섯 저장 지점의 재시작, 강제 귀환, 무작위 퀴즈 여섯 종류, 호크윈드전과 최종 결말을 확인했습니다.</p>
+    <p>이는 엔진의 실제 분기·응답 검증입니다. SSP 화면에서 마우스로 처음부터 끝까지 클릭한 완주 기록으로 표시하지 않습니다. 화면 표시와 설치 확인은 별도의 검증이며, 이 문서의 경로 근거와 구분합니다. 대천사의 날개 해금 단계는 앞서 설명한 별도 시험 조건을 사용했습니다.</p>
+    <details>
+      <summary>검증 자료와 읽을 때의 주의점</summary>
+      <ul>
+        <li>일본어 <code>maze.dat</code>와 최종 한국어 소스의 150개 정의를 대조했습니다. 길 안내·퀴즈·결말은 이 미니게임의 대사와 판정에 근거합니다.</li>
+        <li>엔진 연속 진행은 <code>playthrough-result.json</code>과 <code>playthrough-log.json</code>에 기록했습니다. 응답 수는 명령 호출과 재시작도 포함하므로, 서로 다른 방 248개를 뜻하지 않습니다.</li>
+        <li>원전 설명서, 보존 지도, 사용자 공략은 서로 다른 종류의 자료입니다. 사용자 공략을 제작사 공식 설명서로 표시하지 않았습니다.</li>
+        <li>무작위 게임 사전의 제목을 확인한 것과 그 게임을 직접 끝까지 플레이한 것은 별개의 조사입니다. 이 안내는 모든 등장 게임을 실기 플레이했다는 주장을 포함하지 않습니다.</li>
+      </ul>
+    </details>
+  </section>
+</article>
+<footer>마유라 한국어판 1.2 Final · 일본어 원본 기준 · 2026-10-17<br>비공식 번역·조사 자료입니다. 원작자 표기와 일본어 원본 설명서는 패키지에 보존했습니다.</footer></main></body></html>

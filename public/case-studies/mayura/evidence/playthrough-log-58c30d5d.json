@@ -1,0 +1,2416 @@
+[
+  {
+    "event": "OnBoot",
+    "choice": null,
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\1\\s[10]\\0\\s[5]밤이네에~.\\w8밤은 참 좋지이~.\\w8\\w8\\0\\s[5]\\n\\n오늘의 말장난은\\n\\n\\w8「웃어라 요리토모」\\n\\n\\w8이야.\\w8\\1\\s[10]\\n돈이 돈다더니 돈은 안 도네.\\e\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "menu.adv",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\0\\s[0]\\q[처음부터,adv.opening]\\n\\q[이어서,adv.start]\r\n\r\n",
+    "choices": [
+      "adv.opening",
+      "adv.start"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.opening",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\_q\\n\\n\\n\\n　　　　　　　＊　마유라의 집　＊\\_q\\x\\c\\0\\s[3]으음~ 어쩌지.\\n\\n\\w8\\1\\s[10]…\\w8…\\w8。\\n\\w8\\0곤란하네…… 큰일 나 버렸어.\\n\\n\\w8\\1\\s[10]…\\w8…\\w8。\\n\\w8\\0\\s[7]아~ 곤란해 곤란해 곤란해. 엄청 곤란하다구!\\n\\n\\w8\\1\\s[10]…\\w8…\\w8。\\n\\w8\\0…\\w8…\\w8…\\w8…\\w8\\s[0]슬슬 한마디 받아 주지 않으면 날려 버린다.\\1\\s[10]무슨 일이십니까, 아가씨?\\x\\c\\0\\s[3]그게 말야, 워드나의 마법 부적을 떨어뜨린 것 같아.\\n\\n\\w8\\1\\s[10]설마, A.Greenberg하고 R.Woodhead의 사인이 새겨진 초회 한정판 말이냐?\\n\\w8\\0응. 아마 아까 지하 10층에서 뱀파이어 로드하고 슬라임 괴롭히기 하면서 놀 때였던 것 같은데.\\n\\n\\w8\\1\\s[10]벌써 누가 주워 갔겠지. 그 미궁, 의외로 지나다니는 사람이 많거든.\\w8\\0\\s[4]……그렇겠지~.\\x\\c\\w8\\1\\s[10]그래서, 어쩔 건데?\\n\\w8\\0\\s[0]이렇게 된 이상 워드나가 가진 진품을 빼앗는 수밖에 없겠네.\\n\\n\\w8\\1\\s[10]아무리 그래도 그건 너무하잖냐. 그 영감, 꽤 아끼던 물건인데.\\n\\w8\\0\\s[5]괜찮대두. 몰래 다른 거랑 바꿔 놓으면 모를 거야.\\w8나이도 많고.\\n\\w8\\1\\s[10]너는 정말…….\\x\\c\\0\\s[5]그런 고로, 바로 미궁으로 출발~!\\w8\\1\\s[10]……역시 나도 가야 하는 거냐.\\x\\t\\c\\0\\_q\\n\\n\\n\\n　　　　　　　　　　 ENTERING\\n　　　 PROVING GROUNDS OF THE MAD OVERLORD\\_q\\x\\c\\w8\\1\\s[10]여기도 이젠 지겹게 봤군.\\n\\w8\\0\\s[0]이제는 우리 집 마당 같은 곳이니까~.\\w8\\n\\n\\*\\q[계단을 내려간다,adv00]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv00",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv00",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[5]그럼, 가 볼까.\\n\\n\\w8\\1\\s[10]얼른 마롤로 내려가자.\\w8\\0\\s[5]오케이~.\\x\\c\\0\\s[0]마로~올~.\\n\\n\\w8\\w8\\1\\s[10]…\\w8…\\w8。\\n\\w8\\0\\s[0]…\\w8…\\w8。\\n\\n\\w8\\1\\s[10]…\\w8…\\w8야.\\n\\w8\\w8\\0응?\\n\\n\\w8\\w8\\1\\s[10]또냐.\\n\\w8\\0\\s[4]이상하네~. 왜 안 통하지?\\n\\n\\w8\\1\\s[10]영문은 모르겠다만 걸어갈 수밖에 없겠군.\\w8\\0귀찮아~.\\x\\t\\c\\0\\s[0]통로가 북쪽과 동쪽으로 이어진다.\\n\\n\\*\\q[동쪽으로,adv02]\\n\\q[북쪽으로,adv030]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv02",
+      "adv030",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv02",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]조금 가자 북쪽에 방이 있었다.\\n\\n\\*\\q[안으로 뛰어든다,adv02b]\\n\\q[서쪽으로,adv01]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv02b",
+      "adv01",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv01",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]통로가 북쪽과 동쪽으로 이어진다.\\n\\n\\*\\q[동쪽으로,adv02]\\n\\q[북쪽으로,adv030]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv02",
+      "adv030",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv030",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]모퉁이다.\\n\\n\\*\\q[남쪽,adv01]\\n\\q[동쪽,adv031]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv01",
+      "adv031",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv031",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]한동안 나아가자 T자 갈림길이 나왔다.\\n\\n\\*\\q[남쪽,adv04]\\n\\q[동쪽,adv05]\\n\\q[서쪽,adv030]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv04",
+      "adv05",
+      "adv030",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv05",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]또 T자 갈림길이다.\\n\\n\\*\\q[남쪽,adv06]\\n\\q[동쪽,adv07]\\n\\q[서쪽,adv031]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv06",
+      "adv07",
+      "adv031",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv07",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 8 모피레인저\\n２） 9 바츠라\\n３） 4 슬라임 진흙\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]도망칠 것도 없군. 해치워라。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라의 공격!\\w8\\n84회 명중, 5499의 피해.\\n적이 잠들었다!\\n적이 침묵했다!\\n적이 석화됐다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 먼지가 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 4265 E.P와 234 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]이제 와서 필요 없잖냐.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 386 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]어쩔 거야, 이거?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]넓은 T자 갈림길로 나왔다.\\n\\n\\*\\q[북쪽,adv08]\\n\\q[동쪽,adv13]\\n\\q[서쪽,adv05]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv08",
+      "adv13",
+      "adv05",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv08",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]조금 가자 갈림길이 있었다.\\n\\n\\*\\q[북쪽,adv09]\\n\\q[서쪽,adv12]\\n\\q[남쪽,adv07]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv09",
+      "adv12",
+      "adv07",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv09",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\_q\\n\\n\\n　　　　　벽에 붙은 커다란 간판에는,\\n　　*** 회랑의 끝을 넘어가려 하고 있다 ***\\n　　　　　　　　돌아가라!\\_q\\x\\c…\\w8…\\w8\\0\\s[8]언제 봐도 무슨 말인지 모르겠네.\\n\\n\\w8\\1\\s[10]여기서 북쪽은 늘 보던 다크 존이군.\\n\\w8\\0\\s[0]뭐, 우리라면 눈 감고도 걷지만~.\\n\\n\\w8\\1\\s[10]그래서, 어쩔 건데?\\w8\\0\\*\\q[북쪽으로 간다,adv10]\\n\\q[남쪽으로 돌아간다,adv08]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv10",
+      "adv08",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv10",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 9 무신\\n２） 3 하이 닌자\\_q\\n\\n\\w8\\w8\\s[2]적의 와갸나이저！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\0\\s[5]그런 건 안 맞는다구~.\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n１19회 명중, 6838의 피해.\\n적이 마비됐다!\\n적이 석화됐다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 숯이 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 6570 E.P와 309 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\s[0]다크 존을 한동안 지나자 작은 방에 다다랐다.\\n\\n\\w8\\1\\s[10]그 고집불통 아저씨 방이군.\\n\\w8\\0\\s[3]안 들어가는 게 좋을 것 같은데.\\n\\n\\w8\\1\\s[10]그러게.\\w8\\0\\*\\q[들어간다,adv10b]\\n\\q[북쪽으로,adv11]\\n\\q[남쪽으로,adv09]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv10b",
+      "adv11",
+      "adv09",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv10b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]이 방에서는 수상한 빛이 새어 나온다.\\w8한가운데서 긴 로브를 입은 작은 남자가 일행을 돌아보며 외쳤다.\\w8\\n”이방인들이여, 떠나라!”\\w8\\n그는 손을 휘두르며 주문을 외웠다.\\w8\\n”MAPIRO MAHAMA DIROMAT!”\\n\\n\\w8\\0\\s[2]그러니까 내가 말했잖아~!\\x\\c\\0\\_q\\n\\n\\n\\n　　　　　　　　　　 ENTERING\\n　　　 PROVING GROUNDS OF THE MAD OVERLORD\\_q\\x\\c\\w8\\1\\s[10]도로 쫓겨났잖냐.\\n\\w8\\0\\s[4]뭐, 흔한 일이지.\\w8\\n\\n\\*\\q[다시 도전,adv01]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv01",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv01",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]통로가 북쪽과 동쪽으로 이어진다.\\n\\n\\*\\q[동쪽으로,adv02]\\n\\q[북쪽으로,adv030]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv02",
+      "adv030",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv030",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]모퉁이다.\\n\\n\\*\\q[남쪽,adv01]\\n\\q[동쪽,adv031]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv01",
+      "adv031",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv031",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]한동안 나아가자 T자 갈림길이 나왔다.\\n\\n\\*\\q[남쪽,adv04]\\n\\q[동쪽,adv05]\\n\\q[서쪽,adv030]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv04",
+      "adv05",
+      "adv030",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv05",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]또 T자 갈림길이다.\\n\\n\\*\\q[남쪽,adv06]\\n\\q[동쪽,adv07]\\n\\q[서쪽,adv031]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv06",
+      "adv07",
+      "adv031",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv07",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 7 스파이스 대왕\\_q\\n\\n\\w8\\w8\\s[2]적의 조상님！\\n\\w8\\w81회 명중, １의 피해.\\w8\\w8\\n\\n\\s[0]…\\w8…\\w8\\s[5]하나도 안 듣는데~.\\w8\\1\\s[10]그 정도로 우릴 쓰러뜨릴 수 있을 줄 알았나.\\x\\c\\0\\s[5]이번엔 우리 차례네.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n81회 명중, 7353의 피해.\\n적이 독에 걸렸다!\\n적이 침묵했다!\\n적이 석화됐다!\\n적은 ６레벨만큼의 경험치를 빼앗겼다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 소멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 9032 E.P와 249 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 변변한 건 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 팝컴 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]왜?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]넓은 T자 갈림길로 나왔다.\\n\\n\\*\\q[북쪽,adv08]\\n\\q[동쪽,adv13]\\n\\q[서쪽,adv05]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv08",
+      "adv13",
+      "adv05",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv08",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]조금 가자 갈림길이 있었다.\\n\\n\\*\\q[북쪽,adv09]\\n\\q[서쪽,adv12]\\n\\q[남쪽,adv07]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv09",
+      "adv12",
+      "adv07",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv12",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]통로를 따라가다 막다른 곳에 다다랐다.\\w8\\n아래로 내려가는 사다리가 있다.\\n\\n\\w8\\0\\*\\q[아래로 내려간다,adv207]\\n\\q[동쪽으로 돌아간다,adv08]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv207",
+      "adv08",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv207",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]트인 곳으로 나왔다. 안쪽에 올라가는 사다리가 있다.\\n\\n\\w8\\0\\*\\q[사다리를 올라간다,adv12b]\\n\\q[북쪽으로,adv202]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv12b",
+      "adv202",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.end",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]관둘래. 역시 오늘은 돌아가자.\\n\\n\\w8\\1\\s[10]뭐냐.\\n\\w8\\0\\s[8]하다 만 게임 뒷부분이 궁금해서。\\w8\\1\\s[10]야, 야.\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnBoot",
+    "choice": null,
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\1\\s[10]\\0\\s[0]불렀어~?\\w8\\1\\s[10]이젠 더는 못 참겠다. 잇키이!!\\e\\w8\\w8\\0\\s[5]\\n\\n오늘의 드래곤 퀘스트 부활의 주문은\\n\\n\\w8めねざあか　ゆじむぢぐむよ　ははびぢせ　つこれ\\n\\n\\w8이야. 인식이 안 돼도 끈기 있게 입력해 줘.\\w8\\1\\s[10]\\n어이 어이.\\e\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "menu.adv",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\0\\s[0]\\q[처음부터,adv.opening]\\n\\q[이어서,adv.start]\r\n\r\n",
+    "choices": [
+      "adv.opening",
+      "adv.start"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.start",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]트인 곳으로 나왔다. 안쪽에 올라가는 사다리가 있다.\\n\\n\\w8\\0\\*\\q[사다리를 올라간다,adv12b]\\n\\q[북쪽으로,adv202]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv12b",
+      "adv202",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv202",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]서쪽과 남쪽으로 통로가 이어진다. 북쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[서쪽으로,adv203]\\n\\q[남쪽으로,adv207]\\n\\q[문을 열고 북쪽으로,adv201]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv203",
+      "adv207",
+      "adv201",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv201",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]오른쪽으로 꺾이는 통로가 이어진다. 한참 빙빙 돌다가 막다른 길에 다다랐다.\\n\\w8발밑에 내려가는 사다리가 있다.\\n\\n\\w8\\w8\\s[8]3층은 재미없으니까 안 가도 되겠지.\\w8\\1\\s[10]엘리베이터로 4층 가는 게 상식이다. 돌아가자.\\x\\t\\c\\0\\s[0]서쪽과 남쪽으로 통로가 이어진다. 북쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[서쪽으로,adv203]\\n\\q[남쪽으로,adv207]\\n\\q[문을 열고 북쪽으로,adv201]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv203",
+      "adv207",
+      "adv201",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv203",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]모퉁이에 왔다. 북쪽에 문이 있다.\\n\\n\\w8\\0\\*\\q[동쪽으로,adv202]\\n\\q[남쪽으로,adv208]\\n\\q[문을 열고 북쪽으로,adv204]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv202",
+      "adv208",
+      "adv204",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv204",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]일행이 방에 들어서자마자 천장에서 은빛 안개가 내려왔다.\\w8\\n갑자기 무시무시한 악마의 모습이 나타나기 시작했다.\\x\\c악마「어이쿠, 수고하십니다」\\n\\n\\w8\\s[5]요즘 어때?\\n\\n\\w8악마「옛날에 비하면 영 아니죠. 요즘 모험자들은 물러 터져서 탈이라니까요」\\n\\n\\w8\\1\\s[10]그러게 말이다. 플레이어 자체가 줄어들기만 하니.\\w8\\0악마「그럼 근무 중이라 이만 실례하겠습니다」\\w8\\s[0]\\n\\n악마는 사라졌다.\\x\\c동쪽으로 가자 문이 있었다.\\n\\n\\w8\\0\\*\\q[문을 열고 북쪽으로,adv205]\\n\\q[뒤로,adv203b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv205",
+      "adv203b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv205",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]문이 있다.\\n\\n\\w8\\0\\*\\q[안으로 들어간다,adv206]\\n\\q[뒤로,adv203b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv206",
+      "adv203b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv206",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 7 토머스\\n２） 7 빅 맥스\\n３） 9 탐린\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]대충 정리하고 갈까。\\w8\\0\\s[0]그럼, 적당히。\\x\\s[7]마유라의 공격!\\w8\\n14회 명중, 1728의 피해.\\n적이 독에 걸렸다!\\n적이 마비됐다!\\n적이 석화됐다!\\n적은 ６레벨만큼의 경험치를 빼앗겼다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 17 E.P와 302 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]잔챙이들은 성가시기만 하다니까.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 별거 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 BEEP 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]필요 없어, 이런 건.\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]안쪽은 넓은 방이었다. 정면 북쪽에 문 세 개가 나란히 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 문으로 들어간다,adv206b]\\n\\q[가운데 문으로 들어간다,adv206b]\\n\\q[왼쪽 문으로 들어간다,adv206c]\\n\\q[방을 나간다,adv203b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv206b",
+      "adv206b",
+      "adv206c",
+      "adv203b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv206b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 8 모피레인저\\n２） 9 바츠라\\n３） 4 슬라임 진흙\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]도망칠 것도 없군. 해치워라。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라의 공격!\\w8\\n84회 명중, 5499의 피해.\\n적이 잠들었다!\\n적이 침묵했다!\\n적이 석화됐다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 먼지가 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 4265 E.P와 234 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]이제 와서 필요 없잖냐.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 386 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]어쩔 거야, 이거?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[4]…\\w8…\\w8방 안에는 별다른 것이 없다。\\n\\n\\w8\\1\\s[10]참나.\\w8\\0그렇게 귀찮다는 투로 말하지 마.\\n\\n\\w8\\*\\q[뒤로,adv206]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv206",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv206",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 9 보그\\_q\\n\\n\\w8\\w8\\s[2]적의 꽃가루 폭탄！\\n\\w8\\w86회 명중, ０의 피해.\\w8\\w8\\n\\n\\s[0]…\\w8…\\w8\\s[5]아프지도 가렵지도 않네.\\w8\\1\\s[10]우리한테 덤비기엔 백만 년은 이르다.\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n１12회 명중, 4461의 피해.\\n적이 독에 걸렸다!\\n적이 잠들었다!\\n적이 침묵했다!\\n적이 석화됐다!\\n\\n\\w8적은 먼지가 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 9359 E.P와 866 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\c\\0\\s[0]안쪽은 넓은 방이었다. 정면 북쪽에 문 세 개가 나란히 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 문으로 들어간다,adv206b]\\n\\q[가운데 문으로 들어간다,adv206b]\\n\\q[왼쪽 문으로 들어간다,adv206c]\\n\\q[방을 나간다,adv203b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv206b",
+      "adv206b",
+      "adv206c",
+      "adv203b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv206c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]작은 받침대 위에 카디널 팽의 조각상이 있다.\\w8그 뒤의 간판에는,\\n\\w8”나는 그놈들을 수백만이나 죽였다!”\\n\\n\\w8\\1\\s[10]…\\w8…\\w8아직 멀었군.\\w8\\0\\s[8]이 정도로는 자랑도 못 하지~.\\n\\n\\w8\\*\\q[찾아본다,adv206d]\\n\\q[떠난다,adv206]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv206d",
+      "adv206",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv206d",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]…\\w8…\\w8\\s[3]어라? 그러고 보니 곰 조각상은?\\n\\n\\w8\\1\\s[10]홋카이도 기념품도 아니고, 언제까지 곰만 두면 질리잖냐.\\w8\\0\\s[4]그렇다고 이건 좀 아닌 것 같은데.\\w8\\n\\n\\*\\q[떠난다,adv206]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv206",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv206",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 1 류 엔젤\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]도망칠 것도 없군. 해치워라。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라의 공격!\\w8\\n33회 명중, 3586의 피해.\\n적이 잠들었다!\\n적이 석화됐다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 숯이 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 3539 E.P와 552 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 변변한 건 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 3D 이미저 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]왜?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]안쪽은 넓은 방이었다. 정면 북쪽에 문 세 개가 나란히 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 문으로 들어간다,adv206b]\\n\\q[가운데 문으로 들어간다,adv206b]\\n\\q[왼쪽 문으로 들어간다,adv206c]\\n\\q[방을 나간다,adv203b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv206b",
+      "adv206b",
+      "adv206c",
+      "adv203b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv203b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]왔던 통로를 되돌아가 문을 열고 남쪽 통로로 나왔다.\\n\\n\\w8\\0\\*\\q[동쪽으로,adv202]\\n\\q[남쪽으로,adv208]\\n\\q[문을 열고 북쪽으로,adv204]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv202",
+      "adv208",
+      "adv204",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv208",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]서쪽에 문이 있다.\\n\\n\\w8\\0\\*\\q[서쪽으로,adv212]\\n\\q[북쪽으로,adv203]\\n\\q[남쪽으로,adv209]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv212",
+      "adv203",
+      "adv209",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv209",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]통로가 북쪽으로 이어진다. 남쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[문을 열고 남쪽으로,adv210]\\n\\q[북쪽으로,adv208]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv210",
+      "adv208",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv210",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 9 버블리 슬라임\\n２） 2 윌 오 위스프\\n３） 6 다고\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]도망칠 것도 없군. 해치워라。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데빌 89마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 3633의 피해.\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 9150 E.P와 220 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\c\\0\\s[0]들어서자마자 방 안이 겨자색 연기로 가득 찼다. 일행은 갑자기 들어온 쪽으로 나가고 싶은 충동에 사로잡혔다.\\n\\n\\w8\\0\\s[1]윽…… 뭔가 가스 색이 다른……!\\n\\n\\w8\\1\\s[11]이런 얘긴 못 들었다고.\\x\\t\\c\\1\\s[10]\\0\\s[0]연기를 뚫고 남쪽 방으로 도망쳤다.\\w8\\n안은 넓고, 동쪽과 서쪽에 통로가 이어진다. 남쪽에는 다른 방으로 통하는 문이 있다.\\n\\n\\w8\\0\\*\\q[서쪽으로,adv211h]\\n\\q[동쪽으로,adv211e]\\n\\q[남쪽 방으로,adv211c]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv211h",
+      "adv211e",
+      "adv211c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv211c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 7 로드 브리티시\\n２） 3 구보타 박사\\_q\\n\\n\\w8\\w8\\s[2]적의 보이드 랭케이지！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\0\\s[5]그런 건 안 맞는다구~.\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 28마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 2863의 피해.\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 7757 E.P와 806 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]잔챙이들은 성가시기만 하다니까.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]이제 와서 필요 없잖냐.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 메카닉 매거진 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]어쩔 거야, 이거?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]방 한가운데에 주변 분위기와 어울리지 않는 호화로운 보물 상자가 놓여 있다.\\w8\\n보물 상자에는 검은 금속으로 만든 자물쇠가 달려 있다.\\n\\n\\w8\\0…\\w8…\\w8\\s[3]이런 게 있었나?\\n\\n\\w8\\1\\s[10]…\\w8…\\w8아니, 모르겠는데.\\n\\w8\\0왠지 엄청~ 수상한데.\\n\\n\\w8\\1\\s[10]열면 안 된다고 내 고스트가 속삭이는군.\\n\\w8\\0\\s[4]……아니, 우리가 고스트잖아.\\n\\n\\w8\\0\\*\\q[연다,adv211d]\\n\\q[방을 나간다,adv211b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv211d",
+      "adv211b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv211d",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]…\\w8…\\w8…\\w8\\s[2]앗, 열렸다!\\n\\n\\w8\\1\\s[11]진짜냐.\\n\\w8\\0\\s[0]안에 든 건\\w8…\\w8…\\w8\\s[3]뭘까, 이 장갑 같은 건.\\n\\n\\w8\\1\\s[10]그건 『도적의 장갑』이다.\\n\\w8\\0\\s[5]그렇다는 건, 이걸 쓰면…….\\w8\\1뭐, 그런 거지. 일단 챙겨 둬라.\\x\\t\\c\\0\\s[0]넓은 방이다. 동쪽과 서쪽에는 안으로 이어지는 통로, 남쪽에는 다른 방으로 통하는 문이 있다.\\n\\n\\w8\\0\\*\\q[서쪽으로,adv211h]\\n\\q[동쪽으로,adv211e]\\n\\q[남쪽 방으로,adv211c]\\n\\q[넓은 방을 나간다,adv209b]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv211h",
+      "adv211e",
+      "adv211c",
+      "adv209b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv211c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 9 아돌 크리스틴\\n２） 8 다크 위저드\\n３） 9 하곤\\_q\\n\\n\\w8\\w8\\s[2]적의 탑랑종격파 반격！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\s[8]제대로 좀 겨눠 봐~.\\x\\c\\0\\s[5]반격 시작~.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n33회 명중, 5388의 피해.\\n적이 독에 걸렸다!\\n적이 잠들었다!\\n\\n\\w8적은 숯이 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 5679 E.P와 413 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]잔챙이들은 성가시기만 하다니까.\\x\\c\\0\\c\\0\\s[0]방 한가운데에 주변 분위기와 어울리지 않는 호화로운 보물 상자가 놓여 있다.\\w8\\n보물 상자는 이미 누군가 열어 놓았다. 안은 비어 있었다.\\n\\n\\w8\\0\\s[8]……라지만, 연 건 우리지.\\n\\n\\w8\\1\\s[10]그렇지.\\w8\\0\\*\\q[방을 나간다,adv211b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv211b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv211b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]넓은 방이다. 동쪽과 서쪽에는 안으로 이어지는 통로, 남쪽에는 다른 방으로 통하는 문이 있다.\\n\\n\\w8\\0\\*\\q[서쪽으로,adv211h]\\n\\q[동쪽으로,adv211e]\\n\\q[남쪽 방으로,adv211c]\\n\\q[넓은 방을 나간다,adv209b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv211h",
+      "adv211e",
+      "adv211c",
+      "adv209b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv211e",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]북쪽과 남쪽에 방이 있다.\\n\\n\\w8\\0\\*\\q[북쪽 방으로,adv211f]\\n\\q[남쪽 방으로,adv211g]\\n\\q[넓은 방으로 돌아간다,adv211b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv211f",
+      "adv211g",
+      "adv211b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv211f",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]은빛으로 빛나는 커다란 원반 위에는 빨강 파랑 망토를 두른 마리오의 조각상이 올라가 있다.\\w8\\n금속으로 만들어졌는데도 묘하게 생명이 깃든 듯, 허리를 앞뒤로 흔들며\\n”예이!!!……”\\n하고 높은 소리로 외치며 춤을 춘다.\\n\\n\\w8\\w8…\\w8…\\w8。\\n\\n\\w8\\1\\s[10]…\\w8…\\w8。\\w8\\0\\s[4]못 본 걸로 하자.\\x\\t\\c\\0\\s[0]북쪽과 남쪽에 방이 있다.\\n\\n\\w8\\0\\*\\q[북쪽 방으로,adv211f]\\n\\q[남쪽 방으로,adv211g]\\n\\q[넓은 방으로 돌아간다,adv211b]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv211f",
+      "adv211g",
+      "adv211b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv211g",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 9 버블룬\\_q\\n\\n\\w8\\w8\\s[2]적의 일렉트릭 선더！\\n\\w8\\w84회 명중, ０의 피해.\\w8\\w8\\n\\n\\s[0]…\\w8…\\w8\\s[0]방금 뭐가 닿았어?\\w8\\1\\s[10]풋내기들 같으니.\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n１82회 명중, 6592의 피해.\\n적이 잠들었다!\\n적이 침묵했다!\\n적이 석화됐다!\\n적은 ６레벨만큼의 경험치를 빼앗겼다!\\n\\n\\w8적은 산산조각 났다。\\n\\x\\c\\0\\s[0]살아남은 일행은 222 E.P와 709 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 별거 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 유부 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]어쩔 거야, 이거?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[4]방 안쪽에는 아무것도 없었다.\\n\\n\\w8\\1\\s[10]지도만 보면 알 텐데.\\w8\\0또 그렇게 대놓고 말하네.\\x\\t\\c\\0\\s[0]북쪽과 남쪽에 방이 있다.\\n\\n\\w8\\0\\*\\q[북쪽 방으로,adv211f]\\n\\q[남쪽 방으로,adv211g]\\n\\q[넓은 방으로 돌아간다,adv211b]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv211f",
+      "adv211g",
+      "adv211b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv211b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]넓은 방이다. 동쪽과 서쪽에는 안으로 이어지는 통로, 남쪽에는 다른 방으로 통하는 문이 있다.\\n\\n\\w8\\0\\*\\q[서쪽으로,adv211h]\\n\\q[동쪽으로,adv211e]\\n\\q[남쪽 방으로,adv211c]\\n\\q[넓은 방을 나간다,adv209b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv211h",
+      "adv211e",
+      "adv211c",
+      "adv209b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv211h",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[8]이쪽에는 아무것도 없으니까 돌아가자.\\n\\n\\w8\\1\\s[10]아~.\\w8\\0\\s[4]……네네, 대충 때운다는 말이지.\\x\\t\\c\\0\\s[0]넓은 방이다. 동쪽과 서쪽에는 안으로 이어지는 통로, 남쪽에는 다른 방으로 통하는 문이 있다.\\n\\n\\w8\\0\\*\\q[서쪽으로,adv211h]\\n\\q[동쪽으로,adv211e]\\n\\q[남쪽 방으로,adv211c]\\n\\q[넓은 방을 나간다,adv209b]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv211h",
+      "adv211e",
+      "adv211c",
+      "adv209b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv209b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]연기로 가득한 통로를 달려 지나 북쪽 문으로 빠져나왔다.\\n\\w8통로가 북쪽으로 이어진다. 남쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[문을 열고 남쪽으로,adv210]\\n\\q[북쪽으로,adv208]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv210",
+      "adv208",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv208",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]서쪽에 문이 있다.\\n\\n\\w8\\0\\*\\q[서쪽으로,adv212]\\n\\q[북쪽으로,adv203]\\n\\q[남쪽으로,adv209]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv212",
+      "adv203",
+      "adv209",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv212",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]도중에 문을 몇 개 발견했지만 무시하고 나아간다.\\w8\\n이윽고 T자 갈림길에 다다랐다. 북쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[북쪽 문으로,adv213]\\n\\q[서쪽으로,adv216]\\n\\q[동쪽으로,adv208b]\\n\\q[남쪽으로,adv216]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv213",
+      "adv216",
+      "adv208b",
+      "adv216",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv213",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]또 문이다.\\n\\n\\w8\\1\\s[10]여기 문은 곰 조각상이 없으면 못 연다.\\n\\w8\\0\\s[5]제대로 챙겨 왔다구~.\\w8자, 봐…\\w8…\\w8…\\w8…\\w8\\n\\s[3]어라?\\n\\n\\w8\\w8\\1\\s[10]왜 그래?\\n\\w8\\0\\s[4]안 열려! 왜지?\\n\\n\\w8\\1\\s[10]진짜냐.\\n\\w8\\0…\\w8…\\w8\\s[0]부숴도 돼?\\n\\n\\w8\\1\\s[10]잠깐 기다려……\\s[11]으악!!\\x\\c\\1\\s[10]……진짜로 부숴 버렸군.\\w8그것도 발길질 한 방에.\\n\\w8\\0\\s[5]거봐, 열렸네.\\n\\n\\w8\\1\\s[10]거봐, 열렸네가 아니잖냐.\\w8\\0\\*\\q[앞으로 간다,adv214]\\n\\q[뒤로,adv212b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv214",
+      "adv212b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv214",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]또다시 문이다.\\n\\n\\w8\\w8……어차피 여기도 안 열리겠지.\\n\\n\\w8\\1\\s[10]아니, 일단 확인은 해 보는 게……\\s[11]으아악!!\\x\\c\\1\\s[10]또 걷어찼군. 너 발버릇 나쁘다.\\n\\w8\\0\\s[3]주먹으로 치면 손 다치잖아.\\n\\n\\w8\\1\\s[10]…\\w8…\\w8。\\w8\\0\\*\\q[앞으로 간다,adv215]\\n\\q[뒤로,adv212b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv215",
+      "adv212b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv215",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 6 바이데스\\n２） 5 버블리 슬라임\\_q\\n\\n\\w8\\w8\\s[2]적의 반격탄！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\0\\s[5]그런 건 안 맞는다구~.\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데빌 55마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 8893의 피해.\\n\\n\\w8적은 산산조각 났다。\\n\\x\\c\\0\\s[0]살아남은 일행은 2099 E.P와 790 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]잔챙이들은 성가시기만 하다니까.\\x\\c\\0\\c\\0\\s[0]주위가 갑자기 어둠에 휩싸였다.\\n\\n\\w8\\w8\\0\\s[5]여기도 식은 죽 먹기네~.\\x\\c\\s[0]술술 어둠 속을 나아가다가 이윽고 밝은 방에 들어섰다.\\n\\w8방에는 머리가 세 바퀴 산짱 모양이고, 몸은 로퍼 모습을 한 기괴한 짐승 조각상이 있다.\\w8\\n조각상 재료는 나무, 받침대는 절임돌 재질이다.\\w8\\n장식대 위에 부자연스러운 흠집이 있다.\\w8\\w8\\n\\n\\s[4]……또야.\\n\\n\\w8\\1\\s[10]전보다 더 끔찍해졌군.\\w8\\0\\*\\q[찾아본다,adv215b]\\n\\q[떠난다,adv212b]\\e\r\n\r\n",
+    "choices": [
+      "adv215b",
+      "adv212b"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv215b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]…\\w8…\\w8…\\w8Pentium 발견.\\n\\n\\w8\\s[4]금 열쇠…….\\n\\n\\w8\\1\\s[10]이젠 딴지 걸 기운도 없냐.\\w8\\0……가자.\\x\\t\\c\\0\\s[0]T자 갈림길이다. 북쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[북쪽 문으로,adv213]\\n\\q[서쪽으로,adv216]\\n\\q[동쪽으로,adv208b]\\n\\q[남쪽으로,adv216]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv213",
+      "adv216",
+      "adv208b",
+      "adv216",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv216",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[8]분명 이쪽은 별 볼일 없는 방만 있었지.\\n\\n\\w8\\1\\s[10]굳이 갈 필요 없겠군.\\w8\\0\\s[4]또 대충 때운다고 하겠네…….\\x\\t\\c\\0\\s[0]T자 갈림길이다. 북쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[북쪽 문으로,adv213]\\n\\q[서쪽으로,adv216]\\n\\q[동쪽으로,adv208b]\\n\\q[남쪽으로,adv216]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv213",
+      "adv216",
+      "adv208b",
+      "adv216",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv208b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]한동안 동쪽으로 가자 문이 있었다. 그 너머는 남북으로 뻗은 통로였다.\\n\\n\\w8\\0\\*\\q[서쪽으로 돌아간다,adv212]\\n\\q[북쪽으로,adv203]\\n\\q[남쪽으로,adv209]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv212",
+      "adv203",
+      "adv209",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv203",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]모퉁이에 왔다. 북쪽에 문이 있다.\\n\\n\\w8\\0\\*\\q[동쪽으로,adv202]\\n\\q[남쪽으로,adv208]\\n\\q[문을 열고 북쪽으로,adv204]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv202",
+      "adv208",
+      "adv204",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv202",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]서쪽과 남쪽으로 통로가 이어진다. 북쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[서쪽으로,adv203]\\n\\q[남쪽으로,adv207]\\n\\q[문을 열고 북쪽으로,adv201]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv203",
+      "adv207",
+      "adv201",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv207",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]트인 곳으로 나왔다. 안쪽에 올라가는 사다리가 있다.\\n\\n\\w8\\0\\*\\q[사다리를 올라간다,adv12b]\\n\\q[북쪽으로,adv202]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv12b",
+      "adv202",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv12b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]발밑에 내려가는 사다리가 있다. 동쪽으로 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[아래로 내려간다,adv207]\\n\\q[동쪽으로,adv08]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv207",
+      "adv08",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv08",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]조금 가자 갈림길이 있었다.\\n\\n\\*\\q[북쪽,adv09]\\n\\q[서쪽,adv12]\\n\\q[남쪽,adv07]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv09",
+      "adv12",
+      "adv07",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv09",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\_q\\n\\n\\n　　　　　벽에 붙은 커다란 간판에는,\\n　　*** 회랑의 끝을 넘어가려 하고 있다 ***\\n　　　　　　　　돌아가라!\\_q\\x\\c…\\w8…\\w8\\0\\s[8]언제 봐도 무슨 말인지 모르겠네.\\n\\n\\w8\\1\\s[10]여기서 북쪽은 늘 보던 다크 존이군.\\n\\w8\\0\\s[0]뭐, 우리라면 눈 감고도 걷지만~.\\n\\n\\w8\\1\\s[10]그래서, 어쩔 건데?\\w8\\0\\*\\q[북쪽으로 간다,adv10]\\n\\q[남쪽으로 돌아간다,adv08]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv10",
+      "adv08",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv10",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 5 신입사원 도오루군\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]도망칠 것도 없군. 해치워라。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 58마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 8528의 피해.\\n\\n\\w8적은 숯이 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 7861 E.P와 762 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\s[0]다크 존을 한동안 지나자 작은 방에 다다랐다.\\n\\n\\w8\\1\\s[10]그 고집불통 아저씨 방이군.\\n\\w8\\0\\s[3]안 들어가는 게 좋을 것 같은데.\\n\\n\\w8\\1\\s[10]그러게.\\w8\\0\\*\\q[들어간다,adv10b]\\n\\q[북쪽으로,adv11]\\n\\q[남쪽으로,adv09]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv10b",
+      "adv11",
+      "adv09",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv11",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]엘리베이터가 있다.\\w8\\n\\n『A부터 D까지 표시된 버튼이 있다. 하나를 눌러 주십시오』\\n\\n\\w8\\1\\s[10]3층은 볼일 없으니 누를 건 이 두 개뿐이지.\\n\\n\\w8\\0\\*\\q[B 버튼을 누른다,adv217]\\n\\q[D 버튼을 누른다,adv401]\\n\\q[남쪽으로 돌아간다,adv10]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv217",
+      "adv401",
+      "adv10",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv217",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]엘리베이터가 있다. 북쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[A 버튼을 누른다,adv11]\\n\\q[D 버튼을 누른다,adv401]\\n\\q[문을 열고 북쪽으로,adv218]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv11",
+      "adv401",
+      "adv218",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.end",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]관둘래. 역시 오늘은 돌아가자.\\n\\n\\w8\\1\\s[10]뭐냐.\\n\\w8\\0\\s[8]하다 만 게임 뒷부분이 궁금해서。\\w8\\1\\s[10]야, 야.\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnBoot",
+    "choice": null,
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\1\\s[10]\\0\\s[5]또 만났네.\\w8\\1\\s[10]으윽. 또 너냐! 이쪽은 목발을 짚고 있단 말이다!\\0\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "menu.adv",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\0\\s[0]\\q[처음부터,adv.opening]\\n\\q[이어서,adv.start]\r\n\r\n",
+    "choices": [
+      "adv.opening",
+      "adv.start"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.start",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]엘리베이터가 있다. 북쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[A 버튼을 누른다,adv11]\\n\\q[D 버튼을 누른다,adv401]\\n\\q[문을 열고 북쪽으로,adv218]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv11",
+      "adv401",
+      "adv218",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv218",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]좁은 방이었다.\\w8서쪽 벽에 문이 두 개 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 문을 연다,adv219]\\n\\q[왼쪽 문을 연다,adv220]\\n\\q[방을 나와 엘리베이터로 돌아간다,adv217]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv219",
+      "adv220",
+      "adv217",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv219",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 4 고데스\\n２） 1 떠도는 사금\\n３） 9 서큐버스\\_q\\n\\n\\w8\\w8\\s[2]적의 로스트！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\0\\s[5]그런 건 안 맞는다구~.\\x\\c\\0\\s[5]이번엔 우리 차례네.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n１47회 명중, 9471의 피해.\\n적이 독에 걸렸다!\\n적이 마비됐다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 소멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 5108 E.P와 123 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 변변한 건 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 68030 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]어쩔 거야, 이거?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]안은 작은 방이었다. 별다른 것은 눈에 띄지 않는다.\\n\\n\\w8\\1\\s[10]참나. 돌아가자.\\x\\t\\c\\0\\s[0]좁은 방이었다.\\w8서쪽 벽에 문이 두 개 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 문을 연다,adv219]\\n\\q[왼쪽 문을 연다,adv220]\\n\\q[방을 나와 엘리베이터로 돌아간다,adv217]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv219",
+      "adv220",
+      "adv217",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv220",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 3 발키리\\n２） 1 PC 원인\\n３） 1 민우\\_q\\n\\n\\w8\\w8\\s[2]적의 필살 선풍검！\\n\\w8\\w89회 명중, ０의 피해.\\w8\\w8\\n\\n\\s[0]…\\w8…\\w8\\s[5]하나도 안 듣는데~.\\w8\\1\\s[10]그 정도로 우릴 쓰러뜨릴 수 있을 줄 알았나.\\x\\c\\0\\s[5]이번엔 우리 차례네.\\n\\n\\w8\\w8\\s[7]마유라: ZAP 시전!\\w8\\n적 전원에게 3717의 피해.\\n\\n\\w8적은 먼지가 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 8825 E.P와 311 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 별거 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 6502 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]어쩔 거야, 이거?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]작은 방 한가운데에 양손으로 겨우 들 만한 커다란 상자가 놓여 있다.\\w8표면은 진주처럼 새하얗게 빛나며 신성함마저 느끼게 한다.\\n\\n\\w8\\0…\\w8…\\w8\\s[3]뭐야, 이거?\\n\\n\\w8\\1\\s[10]…\\w8…\\w8모른다.\\n\\w8\\0너무 뜬금없지 않아?\\n\\n\\w8\\1\\s[10]위험한 기운이 팍팍 느껴지는군.\\n\\w8\\0그래도 궁금한걸~.\\n\\n\\w8\\0\\*\\q[연다,adv220b]\\n\\q[방을 나간다,adv218]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv220b",
+      "adv218",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv220b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]…\\w8…\\w8…\\w8\\s[4]안 열려~.\\n\\n\\w8\\1\\s[10]잠긴 모양이군.\\w8\\0일단 돌아가자.\\x\\t\\c\\0\\s[0]좁은 방이었다.\\w8서쪽 벽에 문이 두 개 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 문을 연다,adv219]\\n\\q[왼쪽 문을 연다,adv220]\\n\\q[방을 나와 엘리베이터로 돌아간다,adv217]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv219",
+      "adv220",
+      "adv217",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv217",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]엘리베이터가 있다. 북쪽에는 문이 있다.\\n\\n\\w8\\0\\*\\q[A 버튼을 누른다,adv11]\\n\\q[D 버튼을 누른다,adv401]\\n\\q[문을 열고 북쪽으로,adv218]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv11",
+      "adv401",
+      "adv218",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv401",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]엘리베이터가 있다. 북쪽에는 문, 남쪽에는 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv404]\\n\\q[남쪽으로,adv402]\\n\\q[A 버튼을 누른다,adv11]\\n\\q[B 버튼을 누른다,adv217]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv404",
+      "adv402",
+      "adv11",
+      "adv217",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.end",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]관둘래. 역시 오늘은 돌아가자.\\n\\n\\w8\\1\\s[10]뭐냐.\\n\\w8\\0\\s[8]카벙클하고 놀러 가기로 한 걸 깜빡했어。\\w8\\1\\s[10]야, 야.\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnBoot",
+    "choice": null,
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\1\\s[10]\\0\\s[5]또 만났네.\\w8\\1\\s[10]으윽. 또 너냐! 이쪽은 목발을 짚고 있단 말이다!\\0\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "menu.adv",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\0\\s[0]\\q[처음부터,adv.opening]\\n\\q[이어서,adv.start]\r\n\r\n",
+    "choices": [
+      "adv.opening",
+      "adv.start"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.start",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]엘리베이터가 있다. 북쪽에는 문, 남쪽에는 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv404]\\n\\q[남쪽으로,adv402]\\n\\q[A 버튼을 누른다,adv11]\\n\\q[B 버튼을 누른다,adv217]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv404",
+      "adv402",
+      "adv11",
+      "adv217",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv404",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]길고 어두운 통로를 북쪽으로 나아갔다.\\w8이윽고 문 하나에 다다랐다.\\w8\\n문의 간판에 쓰이기를,\\w8\\n\\n\\_q　　 *** TESTING GROUNDS CONTROL CENTER ***\\n　　　　　　이 구역은 출입 금지!\\n　　　　　　　<<< 들어오지 말 것 >>>\\_q\\n\\n\\w8\\w8\\1\\s[10]참 거만하군.\\w8\\0\\s[8]이런 거 써 놔도 들어갈 게 뻔한데~.\\n\\n\\w8\\*\\q[문을 열고 북쪽으로,adv405]\\n\\q[남쪽으로,adv401b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv405",
+      "adv401b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv405",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]갑자기 커다란 경보음이 들린다. 경보기 소리가 멎자 고요해졌다.\\w8이윽고 경비 마물들이 철컥거리며 다가오는 소리가 난다.\\w8\\n모험자들은 ”귀찮은 일이 생겼군” 하고 생각하기 시작했다.\\w8\\n\\n\\1\\s[10]……귀찮군.\\n\\w8\\0\\s[4]귀찮네.\\n\\n\\w8\\1\\s[10]잔챙이 처리 말이다.\\w8\\0잔챙이 처리 말야.\\x\\t\\c\\0\\s[0]통로가 동서로 이어진다. 북쪽과 남쪽에는 문이 있다.\\n\\n\\w8\\*\\q[문을 열고 북쪽으로,adv407]\\n\\q[문을 열고 남쪽으로,adv401b]\\n\\q[서쪽으로,adv408]\\n\\q[동쪽으로,adv410]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv407",
+      "adv401b",
+      "adv408",
+      "adv410",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv407",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 1 프로스트 자이언트\\n２） 4 쿠파\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]도망칠 것도 없군. 해치워라。\\w8\\0\\s[0]오케이~。\\x\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데빌 18마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 3693의 피해.\\n\\n\\w8적은 먼지가 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 1231 E.P와 928 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 별거 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 봉캉 사탕 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]어쩔 거야, 이거?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]안은 작은 방이었다. 별다른 것은 떨어져 있지 않다.\\n\\n\\w8\\s[4]……슬슬 이 대사도 지겹네.\\n\\n\\w8\\1\\s[10]다음엔 노래라도 부를까.\\n\\w8\\0……싫어.\\x\\t\\c\\0\\s[0]통로가 동서로 이어진다. 북쪽과 남쪽에는 문이 있다.\\n\\n\\w8\\*\\q[문을 열고 북쪽으로,adv407]\\n\\q[문을 열고 남쪽으로,adv401b]\\n\\q[서쪽으로,adv408]\\n\\q[동쪽으로,adv410]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv407",
+      "adv401b",
+      "adv408",
+      "adv410",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv408",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]북쪽 벽에 문이 있다.\\w8\\n문의 간판에는,\\n\\n\\w8\\_q　　　　　 *** TREASURE REPOSITORY ***\\_q\\n\\n\\w8\\w8…\\w8…\\w8\\s[0]보물 창고네.\\n\\n\\w8\\1\\s[10]아무것도 없군.\\n\\w8\\0\\s[8]뭐, 내가 이 미궁을 손에 넣는 날엔 여길 보물로 꽉 채울 거지만.\\n\\n\\w8\\1\\s[10]그러려면 얼마나 피를 흘려야 할지…… 무섭군.\\n\\w8\\0\\s[5]뭐라고 했어?\\n\\n\\w8\\1아니, 아무것도.\\w8\\0\\*\\q[방에 들어간다,adv409]\\n\\q[동쪽으로 돌아간다,adv406]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv409",
+      "adv406",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv409",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 1 PC 원인\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]도망칠 것도 없군. 해치워라。\\w8\\0\\s[0]그럼, 적당히。\\x\\s[7]마유라: 틸토웨이트 시전!\\w8\\n적 전원에게 6664의 피해.\\n\\n\\w8적은 소멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 6241 E.P와 133 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]잔챙이들은 성가시기만 하다니까.\\x\\c\\0\\c\\0\\s[0]방은 휑했다.\\n\\n\\w8\\s[0]……뭐, 아무것도 없는 건 알고 있지만.\\w8\\1\\s[10]시간 낭비다. 돌아간다.\\x\\t\\c\\0\\s[0]통로가 동서로 이어진다. 북쪽과 남쪽에는 문이 있다.\\n\\n\\w8\\*\\q[문을 열고 북쪽으로,adv407]\\n\\q[문을 열고 남쪽으로,adv401b]\\n\\q[서쪽으로,adv408]\\n\\q[동쪽으로,adv410]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv407",
+      "adv401b",
+      "adv408",
+      "adv410",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv410",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]남쪽 벽에 문이 있다.\\w8\\n문의 간판에는,\\w8\\n\\n\\_q　　　 *** MONSTER ALLOCATION CENTER ***\\_q\\n\\n\\w8\\w8\\1\\s[10]여기 오는 것도 오랜만이군.\\w8\\0\\s[5]시련의 장소네.\\n\\n\\w8\\*\\q[방에 들어간다,adv411]\\n\\q[서쪽으로 돌아간다,adv406]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv411",
+      "adv406",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv411",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１）２ LVL 2 FIGHTERS\\n２）２ LVL 1 MAGES\\n３）２ LVL 1 PRIESTS\\n４）１ LVL 3 THIEF\\_q\\n\\n\\w8\\w8…\\w8…\\w8\\s[4]어라?\\n\\n\\w8\\w8\\1\\s[10]응?\\n\\w8\\w8\\0왠지 다들 엄청 약하지 않아?\\n\\n\\w8\\1\\s[10]전부 낮은 레벨에, 닌자는 시프가 돼 버렸군.\\n\\w8\\w8\\0\\s[3]어떻게 된 거야?\\x\\c파이터「아이고, 요즘 일손이 부족해서요」\\n\\n\\w8시프「손님이 뜸해서 벌이가 확 줄었거든요.\\w8요즘 대우도 영 시원찮아서 솜씨 좋은 사람들은 다 다른 데로 갔죠」\\n\\n\\w8\\s[4]…\\w8…\\w8뭐, 힘내.\\w8\\1\\s[10]……말이 안 나오는군.\\x\\t\\c\\0\\s[0]방을 가로질러 남쪽 문으로 다음 방에 들어갔다.\\n\\w8모험자들은 방 안에 넓은 테이블이 있다는 걸 알아차렸다.\\w8그 위와 주변에는 EYE·COM하고 LKIT－8하고 드래곤 스테이크 같은 취미와 쓸데없는 지식의 공예품(?)이 무수히 널려 있다.\\w8\\n불행히도 이미 손쓸 수 없는 상태였다.\\x\\c\\s[4]……지저분한 것도 정도가 있지.\\n\\n\\w8\\1\\s[10]꼭 누구 방 같군.\\n\\w8\\0그러게.\\x\\c\\s[0]일행이 방에 들어서자 왼쪽 벽의 미닫이문이 닫히더니 창백한 빛을 냈다.\\w8아무도 그 문을 열지 못했다.\\w8\\n그러자 반대쪽 문이 일행을 부르듯 밝은 주황색으로…\\w8…\\w8…\\w8…\\w8빛나지 않았다.\\x\\c\\s[4]어라?\\n\\n\\w8\\w8\\1\\s[10]아~, 요즘 이것도 낡아서 말이지.\\n\\w8\\w8\\0\\s[0]우뉴의 발길질이 모서리에 꽂히자, 문은 다시 주황빛을 냈다.\\n\\n\\w8\\w8\\1\\s[10]거봐라.\\w8\\w8\\0…\\w8…\\w8\\s[4]완전 시테오쿠.\\x\\t\\c\\0\\s[0]일행이 방에 들어서자 문이 쾅 닫히고 밝은 주황빛을 내며 사라졌다. 오른쪽에 문이 나타났다.\\x\\c어디선가 목소리가 들려왔다.\\n\\w8”축하한다, 충성스럽고 유능한 나의 종들이여. 이제 그대들은……”\\n\\n\\w8\\1\\s[10]잔말 말고 얼른 블루 리본이나 내놔.\\w8\\0\\s[0]”좀 들어 줘……(훌쩍)”\\x\\c\\s[5]블루 리본을 손에 넣었다.\\n\\n\\w8\\1\\s[10]이걸로 몇 개째냐?\\n\\w8\\0음~, 150개쯤.\\n\\n\\w8\\1\\s[10]……。\\x\\t\\c\\0\\s[0]방을 나서자 전에 본 통로가 나왔다. 어느새 뒤의 문은 사라져 있다.\\n\\n\\w8\\*\\q[북쪽으로,adv404]\\n\\q[남쪽으로,adv401c]\\n\\q[돌아간다,adv.end]\\e\\e\\e\\e\r\n\r\n",
+    "choices": [
+      "adv404",
+      "adv401c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv401c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]문을 몇 개 지나자 엘리베이터가 나왔다.\\n\\n\\w8\\0\\*\\q[문을 열고 북쪽으로,adv404]\\n\\q[남쪽으로,adv402]\\n\\q[A 버튼을 누른다,adv11]\\n\\q[B 버튼을 누른다,adv217]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv404",
+      "adv402",
+      "adv11",
+      "adv217",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv402",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]긴 통로를 따라가자 마침내 문 하나가 앞을 가로막았다.\\w8문의 간판에는,\\n\\n\\_q\\w8　　　* PRIVATE EXPRESS SERVICE ELEVATOR *\\n　　　　　　 허가받지 않은 자는 사용 금지!\\_q\\n\\n\\w8\\w8\\s[5]블루 리본도 제대로 갖고 있거든~.\\x\\t\\c\\0\\s[0]어렵지 않게 문을 지나 엘리베이터 앞에 도착했다.\\n\\n\\w8\\『A부터 F까지 표시된 버튼이 있다. 하나를 눌러 주십시오』\\n\\n\\w8\\w8\\1\\s[10]알고 있겠지만…….\\n\\w8\\05층부터 8층은 안 가도 되지.\\n\\n\\w8\\1\\s[10]하지만 처음에는 전 층을 제대로 공략해라. 그게 올바른 게이머다.\\w8\\0\\s[8]네네.\\x\\c\\0\\*\\q[F 버튼을 누른다,adv901]\\n\\q[H 버튼을 누른다,advx01]\\n\\q[북쪽으로 돌아간다,adv401b]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv901",
+      "advx01",
+      "adv401b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv901",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]엘리베이터가 있다.\\n\\n\\w8\\『A부터 F까지 표시된 버튼이 있다. 하나를 눌러 주십시오』\\n\\n\\w8\\0\\*\\q[A 버튼을 누른다,adv403b]\\n\\q[북쪽으로,adv902]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv403b",
+      "adv902",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.end",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]관둘래. 역시 오늘은 돌아가자.\\n\\n\\w8\\1\\s[10]뭐냐.\\n\\w8\\0\\s[8]레드 나이트하고 놀러 가기로 한 걸 깜빡했어。\\w8\\1\\s[10]야, 야.\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnBoot",
+    "choice": null,
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\1\\s[10]\\0\\s[5]또 만났네.\\w8\\1\\s[10]으윽. 또 너냐! 이쪽은 목발을 짚고 있단 말이다!\\0\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "menu.adv",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\0\\s[0]\\q[처음부터,adv.opening]\\n\\q[이어서,adv.start]\r\n\r\n",
+    "choices": [
+      "adv.opening",
+      "adv.start"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.start",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]엘리베이터가 있다.\\n\\n\\w8\\『A부터 F까지 표시된 버튼이 있다. 하나를 눌러 주십시오』\\n\\n\\w8\\0\\*\\q[A 버튼을 누른다,adv403b]\\n\\q[북쪽으로,adv902]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv403b",
+      "adv902",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv902",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]서쪽과 동쪽에 문이 있다. 북쪽으로 이어지는 통로는 조금 앞에서 오른쪽으로 꺾인다.\\n\\n\\w8이번에는 10층에 가는 게 목적이니까 서쪽 방 말고는 안 가도 되겠네.\\n\\n\\w8\\1\\s[10]뭐, 그렇긴 한데 오랜만에 돌아보는 것도 나쁘진 않지.\\w8\\0\\*\\q[북쪽으로,adv904]\\n\\q[문을 열고 동쪽으로,adv903]\\n\\q[서쪽 방으로,adv908]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv904",
+      "adv903",
+      "adv908",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv903",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 9 나가\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]대충 정리하고 갈까。\\w8\\0\\s[0]오케이~。\\x\\s[7]마유라의 공격!\\w8\\n15회 명중, 5579의 피해.\\n적이 잠들었다!\\n적이 마비됐다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 3776 E.P와 557 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]잔챙이들은 성가시기만 하다니까.\\x\\c\\0\\c\\0\\s[0]남쪽으로 좁은 통로가 이어진다.\\w8한동안 가자 막다른 길에 다다랐다. 그 벽에는,\\w8\\n\\n「이 임무는 자네들에게 맞지 않는 것 같지 않은가?」\\n\\n\\w8\\w8……\\s[4]이 대사, 어디서 본 것 같은데.\\n\\n\\w8\\1\\s[10]다른 시나리오 아니냐?\\w8\\0돌아가자.\\x\\t\\c\\0\\s[0]서쪽과 동쪽에 문이 있다. 북쪽으로 이어지는 통로는 조금 앞에서 오른쪽으로 꺾인다.\\n\\n\\w8이번에는 10층에 가는 게 목적이니까 서쪽 방 말고는 안 가도 되겠네.\\n\\n\\w8\\1\\s[10]뭐, 그렇긴 한데 오랜만에 돌아보는 것도 나쁘진 않지.\\w8\\0\\*\\q[북쪽으로,adv904]\\n\\q[문을 열고 동쪽으로,adv903]\\n\\q[서쪽 방으로,adv908]\\n\\q[돌아간다,adv.end]\\e\\e\\e\r\n\r\n",
+    "choices": [
+      "adv904",
+      "adv903",
+      "adv908",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv904",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]앞으로 가자 벽에 글씨가 있었다.\\n\\n\\w8「묘지는 어둡고……」\\n\\n\\w8\\w8\\s[2]이거 혹시……!\\n\\n\\w8\\1\\s[10]이런 데 있을 리가 없는데.\\n\\w8\\0\\s[3]누가 장난친 거겠지.\\n\\n\\w8\\0\\*\\q[앞으로 간다,adv905]\\n\\q[뒤로,adv902]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv905",
+      "adv902",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv905",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]무시하고 나아가자 이번에는 바닥에 글씨가 있었다.\\n\\n\\w8「함정은 시간을 새기는 것……」\\n\\n\\w8\\w8\\s[3]……장난치고는 도가 지나친데.\\n\\n\\w8\\1\\s[10]설마.\\n\\n\\w8\\0\\*\\q[앞으로 간다,adv906]\\n\\q[뒤로,adv902]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv906",
+      "adv902",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv906",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]더 앞으로 가자 통로 옆에 표지판이 서 있다.\\n\\n\\w8「이 앞에는 가지 않는 편이 좋다 그렇지 않으면……」\\n\\n\\w8\\w8\\s[3]……어쩔까?\\n\\n\\w8\\1\\s[10]슬슬 장난이 아닌데.\\n\\n\\w8\\0\\*\\q[앞으로 간다,adv907]\\n\\q[뒤로,adv902]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv907",
+      "adv902",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv907",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\_q\\s[2]\\n\\n\\n\\n　　　　　　　＊　돌 속에 있다!　＊\\_q\\x\\c…\\w8…\\w8…\\w8…\\w8\\s[8]돌 속이네.\\n\\n\\w8\\w8\\1\\s[10]……돌 속이군.\\n\\w8\\w8\\0어쩌지.\\n\\w8\\w8\\1\\s[10]뭐, 당황해 봐야 소용없지.\\x\\c\\0\\s[0]그럼, 일단 차라도 마실까.\\n\\n\\w8\\1\\s[10]음.\\n\\w8\\0\\s[6]후루룩.\\n\\n\\w8\\1\\s[10]후루룩.\\n\\w8\\0…\\w8…\\w8…\\w8…\\w8\\s[7]이러고 있을 때가 아니잖아!\\n\\n\\w8\\1\\s[11]진정해!\\x\\c\\0\\s[0]탈출하고 싶기야 하지만, 마롤을 못 쓰잖아.\\n\\n\\w8\\1\\s[10]그럼 역시 그거냐.\\n\\w8\\0\\s[4]응, 그거.\\n\\n\\w8\\1\\s[10]여기까지 와서 그건 좀 그렇지.\\n\\w8\\0그렇지.\\x\\c\\s[0]그럼, 간다.\\n\\n\\w8\\w8마피로 마하마 디로마토~.\\x\\c\\0\\_q\\n\\n\\n\\n　　　　　　　　　　 ENTERING\\n　　　 PROVING GROUNDS OF THE MAD OVERLORD\\_q\\x\\c\\w8\\0\\s[4]……에휴.\\n\\n\\w8\\1\\s[10]뭐, 로스트보다는 낫잖냐.\\0\\w8\\*\\q[다시 도전,adv01]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv01",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.end",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]관둘래. 역시 오늘은 돌아가자.\\n\\n\\w8\\1\\s[10]뭐냐.\\n\\w8\\0\\s[8]저녁거리 사는 걸 깜빡했어。\\w8\\1\\s[10]야, 야.\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "menu.adv",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\0\\s[0]\\q[처음부터,adv.opening]\\n\\q[이어서,adv.start]\r\n\r\n",
+    "choices": [
+      "adv.opening",
+      "adv.start"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.start",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]엘리베이터가 있다.\\n\\n\\w8\\『A부터 F까지 표시된 버튼이 있다. 하나를 눌러 주십시오』\\n\\n\\w8\\0\\*\\q[A 버튼을 누른다,adv403b]\\n\\q[북쪽으로,adv902]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv403b",
+      "adv902",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv902",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]서쪽과 동쪽에 문이 있다. 북쪽으로 이어지는 통로는 조금 앞에서 오른쪽으로 꺾인다.\\n\\n\\w8이번에는 10층에 가는 게 목적이니까 서쪽 방 말고는 안 가도 되겠네.\\n\\n\\w8\\1\\s[10]뭐, 그렇긴 한데 오랜만에 돌아보는 것도 나쁘진 않지.\\w8\\0\\*\\q[북쪽으로,adv904]\\n\\q[문을 열고 동쪽으로,adv903]\\n\\q[서쪽 방으로,adv908]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv904",
+      "adv903",
+      "adv908",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv908",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 3 플랙\\n２） 2 오딘\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]이 정도 적에게 등을 보이면 수치지。\\w8\\0\\s[0]오케이~。\\x\\s[7]마유라의 공격!\\w8\\n１11회 명중, 7342의 피해.\\n적이 독에 걸렸다!\\n적이 석화됐다!\\n적은 ６레벨만큼의 경험치를 빼앗겼다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 산산조각 났다。\\n\\x\\c\\0\\s[0]살아남은 일행은 9711 E.P와 646 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\c\\0\\s[0]안으로 들어갔다. 언뜻 비어 보이지만 안쪽 어둠 속에 낙하문이 설치되어 있다.\\n\\n여기서 내려가면 10층이네.\\n\\n\\w8\\1\\s[10]얼른 가자.\\w8\\0\\*\\q[슈트로 뛰어든다,adv1001]\\n\\q[방을 나간다,adv902]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001",
+      "adv902",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1001",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]아래로 내려왔다.\\w8\\n그곳은 지금까지 지나온 층들과 확연히 달랐다.\\w8어두운 통로는 불길한 기운으로 가득하고, 공기는 차갑고 팽팽하다.\\w8\\n……그런데 그 분위기를 다 망치는 간판 하나가 눈에 들어왔다.\\x\\c촌스러운 금테 안에는 전언이 적혀 있었다. 먼지 덮인 글자들은 여러 색으로 깜박였다.\\w8\\n\\n”알고 있겠지만, 너희는 주인인 마법사 워드나의 영역을 침범하고 있다. 너희는 이 몸의 수비를 뚫지 못할 것이다. 하물며 나와 싸울 생각은 꿈도 꾸지 마라!\\n\\w8그러니 가엾은 너희에게 이런 단서를 알려 주마.\\n\\nCONTRA-DEXTRA AVENUE　PS - TREBOR SUX”\\x\\c\\0\\s[0]…\\w8…\\w8\\s[4]아직 있었네, 이 간판.\\n\\n\\w8\\1\\s[10]기운 빠지는군.\\n\\w8\\0\\s[0]그런데 이 CONTRA……는 무슨 뜻이야?\\n\\n\\w8\\1\\s[10]뭐야, 모르냐.\\w8이건 말이다, 트레버가 PS판 콘트라에서 추가 컨티뉴 비기를 찾았을 때 쓴 거다.\\w8\\w8\\0\\s[4]……뭐?\\n\\n\\w8\\1\\s[10]\\n너무 감격해서 글이 엉망이 된 게 매력이지.\\w8\\0……。\\x\\c\\1\\s[10]자, 농담은 그만하고 서두르자.\\w8……왜 그러냐?\\n\\w8\\0아니, 아무것도.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv1002]\\n\\q[동쪽의 수상한 공간으로 뛰어든다,adv1001b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1002",
+      "adv1001b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.end",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]관둘래. 역시 오늘은 돌아가자.\\n\\n\\w8\\1\\s[10]뭐냐.\\n\\w8\\0\\s[8]저녁거리 사는 걸 깜빡했어。\\w8\\1\\s[10]야, 야.\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnBoot",
+    "choice": null,
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\1\\s[10]\\0\\s[0]불렀어~?\\w8\\1\\s[10]조심해라. 레벨은 RED다.\\0\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "menu.adv",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\0\\s[0]\\q[처음부터,adv.opening]\\n\\q[이어서,adv.start]\r\n\r\n",
+    "choices": [
+      "adv.opening",
+      "adv.start"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.start",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]아래로 내려왔다.\\w8\\n그곳은 지금까지 지나온 층들과 확연히 달랐다.\\w8어두운 통로는 불길한 기운으로 가득하고, 공기는 차갑고 팽팽하다.\\w8\\n……그런데 그 분위기를 다 망치는 간판 하나가 눈에 들어왔다.\\x\\c촌스러운 금테 안에는 전언이 적혀 있었다. 먼지 덮인 글자들은 여러 색으로 깜박였다.\\w8\\n\\n”알고 있겠지만, 너희는 주인인 마법사 워드나의 영역을 침범하고 있다. 너희는 이 몸의 수비를 뚫지 못할 것이다. 하물며 나와 싸울 생각은 꿈도 꾸지 마라!\\n\\w8그러니 가엾은 너희에게 이런 단서를 알려 주마.\\n\\nCONTRA-DEXTRA AVENUE　PS - TREBOR SUX”\\x\\c\\0\\s[0]…\\w8…\\w8\\s[4]아직 있었네, 이 간판.\\n\\n\\w8\\1\\s[10]기운 빠지는군.\\n\\w8\\0\\s[0]그런데 이 CONTRA……는 무슨 뜻이야?\\n\\n\\w8\\1\\s[10]뭐야, 모르냐.\\w8이건 말이다, 트레버가 PS판 콘트라에서 추가 컨티뉴 비기를 찾았을 때 쓴 거다.\\w8\\w8\\0\\s[4]……뭐?\\n\\n\\w8\\1\\s[10]\\n너무 감격해서 글이 엉망이 된 게 매력이지.\\w8\\0……。\\x\\c\\1\\s[10]자, 농담은 그만하고 서두르자.\\w8……왜 그러냐?\\n\\w8\\0아니, 아무것도.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv1002]\\n\\q[동쪽의 수상한 공간으로 뛰어든다,adv1001b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1002",
+      "adv1001b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1002",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]길고 구불구불한 길을 걷다 마침내 문 앞에 도착했다.\\w8너머에서 누군가의 기척이 느껴진다.\\n\\n\\w8\\0\\*\\q[문을 연다,adv1003]\\n\\q[남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1003",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1003",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 7 리 영\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]대충 정리하고 갈까。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라의 공격!\\w8\\n99회 명중, 4875의 피해.\\n적이 독에 걸렸다!\\n적이 침묵했다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 먼지가 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 1660 E.P와 328 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북서쪽과 남동쪽 구석에 검은 공간이 입을 벌리고 있다.\\n\\n\\w8…\\w8…\\w8\\s[0]어, 텔레포터가 돌아왔네.\\n\\n\\w8\\1\\s[10]괜찮겠지?\\w8\\0\\*\\q[북서쪽 텔레포터로 뛰어든다,adv1004]\\n\\q[남동쪽 텔레포터로 뛰어든다,adv1001c]\\n\\q[방을 나와 남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1004",
+      "adv1001c",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1004",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]잠깐 몸이 뜨는 느낌. 그리고 눈앞에 새로운 풍경이 펼쳐졌다.\\n\\n\\w8\\w8\\s[4]여기 텔레포터는 승차감이 별로네. 멀미 나겠어.\\n\\n\\w8\\1뭐, 낡았으니까.\\x\\c\\0\\s[0]동쪽으로 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[동쪽으로 간다,adv1005]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1005",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1005",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]바닥에 글씨가 휘갈겨져 있다.\\n\\n\\w8”수비대 하나쯤 물리쳤겠지만, 아직 한참 남았다!\\w8돌아가라, 그럴 수 있을 때. 죽을 운명을 타고난 자여!”\\n\\n\\w8\\s[0]…\\w8…\\w8\\s[4]한가한 사람이네~.\\n\\n\\w8\\1\\s[10]허세랑 심술은 일급이지, 그 영감.\\n\\w8\\0\\s[8]그런데도 어딘가 허술하단 말이야.\\n\\n\\w8\\1\\s[10]맞아, 맞아.\\n\\w8\\0분명 이것도 신나서 썼겠지.\\w8\\1\\s[10]히죽거리면서 말이다.\\x\\c\\0\\s[0]다시 걷기 시작했다.\\w8\\n긴 통로 끝에는 또 문이 있었다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로 들어간다,adv1006]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1006",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1006",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 9 무신\\n２） 3 하이 닌자\\_q\\n\\n\\w8\\w8\\s[2]적의 와갸나이저！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\0\\s[5]그런 건 안 맞는다구~.\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n１19회 명중, 6838의 피해.\\n적이 마비됐다!\\n적이 석화됐다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 숯이 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 6570 E.P와 309 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북쪽 벽에 텔레포터 두 개가 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[왼쪽 텔레포터로 들어간다,adv1007]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1007",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1007",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 통로에 내려섰다. 주변의 사악한 기운이 점점 짙어진다.\\w8\\n어두운 길이 동쪽으로 이어지다가 저편에서 남쪽으로 꺾인다.\\n\\n\\w8\\w8\\s[0]분명 이 앞에도 방이 있었던 것 같은데.\\n\\n\\w8\\1네 개 남았군.\\n\\w8\\0\\s[4]아무리 그래도 너무 멀잖아.\\x\\c\\s[0]그때 통로 너머에서 경적이 울렸다.\\n\\n\\w8\\s[2]뭐야?!\\n\\n\\w8\\1설마…….\\x\\c\\0\\s[0]통로 모퉁이를 돌자 노란 차 한 대가 서 있었다.\\w8\\n차 문에는 이렇게 적혀 있다.\\n\\n\\w8”압둘의 택시　편도 2500GP”\\x\\c…\\w8…\\w8\\s[2]왜 이런 데에?\\n\\n\\w8\\1\\s[10]영업에 열심이군.\\n\\w8\\0\\s[4]……그보다, 압둘의 택시가 자동차였어?\\n\\n\\w8\\1\\s[10]그럼 뭐가 있겠냐?\\n\\w8\\w8\\0왠지 이제 아무래도 좋아졌어…….\\x\\c\\0\\*\\q[택시를 탄다,adv1008]\\n\\q[타지 않는다,adv1009]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1008",
+      "adv1009",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1008",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]택시에 올라탔다.\\n\\n\\w8압둘「고맙소」\\x\\c\\0\\s[4]……저기~. 하나 물어봐도 돼?\\n\\n\\w8압둘「뭔데?」\\n\\n\\w8\\w8여기서 어떻게 나가?\\w8……아니, 어떻게 들어왔어?\\n\\n\\w8\\w8압둘「좋은 질문이군.\\w8하지만 그것만은 알려 줄 수 없지. 영업 비밀이야」\\n\\n\\w8\\w8……。\\n\\w8\\w8뭐, 됐어. 물어봐도 제대로 된 답이 나올 것 같진 않고.\\x\\c\\0\\s[0]아무튼 택시는 지상에 도착했다.\\n\\n\\w8\\w8\\s[4]으음~, 결국 어떻게 돌아왔는지 모르겠어.\\n\\n\\w8\\1\\s[10]주변이 캄캄했으니.\\n\\n\\0\\w8…\\w8…\\w8\\s[7]언젠가 비밀을 밝혀내고 말겠어!\\w8\\1\\s[10]세상엔 모르는 게 좋은 일도 있다.\\x\\c\\0\\_q\\n\\n\\n\\n　　　　　　　　　　 ENTERING\\n　　　 PROVING GROUNDS OF THE MAD OVERLORD\\_q\\x\\c\\w8\\0\\s[4]그러고 보니 중요한 걸 잊은 것 같은데…….\\n\\n\\w8\\1\\s[10]그래?\\0\\w8\\*\\q[다시 도전,adv01]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv01",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.end",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]관둘래. 역시 오늘은 돌아가자.\\n\\n\\w8\\1\\s[10]뭐냐.\\n\\w8\\0\\s[8]OA 시스템 플라자에서 정크 세일 하는 걸 깜빡했어。\\w8\\1\\s[10]야, 야.\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "menu.adv",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\0\\s[0]\\q[처음부터,adv.opening]\\n\\q[이어서,adv.start]\r\n\r\n",
+    "choices": [
+      "adv.opening",
+      "adv.start"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv.start",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]아래로 내려왔다.\\w8\\n그곳은 지금까지 지나온 층들과 확연히 달랐다.\\w8어두운 통로는 불길한 기운으로 가득하고, 공기는 차갑고 팽팽하다.\\w8\\n……그런데 그 분위기를 다 망치는 간판 하나가 눈에 들어왔다.\\x\\c촌스러운 금테 안에는 전언이 적혀 있었다. 먼지 덮인 글자들은 여러 색으로 깜박였다.\\w8\\n\\n”알고 있겠지만, 너희는 주인인 마법사 워드나의 영역을 침범하고 있다. 너희는 이 몸의 수비를 뚫지 못할 것이다. 하물며 나와 싸울 생각은 꿈도 꾸지 마라!\\n\\w8그러니 가엾은 너희에게 이런 단서를 알려 주마.\\n\\nCONTRA-DEXTRA AVENUE　PS - TREBOR SUX”\\x\\c\\0\\s[0]…\\w8…\\w8\\s[4]아직 있었네, 이 간판.\\n\\n\\w8\\1\\s[10]기운 빠지는군.\\n\\w8\\0\\s[0]그런데 이 CONTRA……는 무슨 뜻이야?\\n\\n\\w8\\1\\s[10]뭐야, 모르냐.\\w8이건 말이다, 트레버가 PS판 콘트라에서 추가 컨티뉴 비기를 찾았을 때 쓴 거다.\\w8\\w8\\0\\s[4]……뭐?\\n\\n\\w8\\1\\s[10]\\n너무 감격해서 글이 엉망이 된 게 매력이지.\\w8\\0……。\\x\\c\\1\\s[10]자, 농담은 그만하고 서두르자.\\w8……왜 그러냐?\\n\\w8\\0아니, 아무것도.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv1002]\\n\\q[동쪽의 수상한 공간으로 뛰어든다,adv1001b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1002",
+      "adv1001b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1002",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]길고 구불구불한 길을 걷다 마침내 문 앞에 도착했다.\\w8너머에서 누군가의 기척이 느껴진다.\\n\\n\\w8\\0\\*\\q[문을 연다,adv1003]\\n\\q[남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1003",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1003",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 8 태평한 아버지\\n２） 7 후루야기\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]대충 정리하고 갈까。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라: 플레어 시전!\\w8\\n적 전원에게 5669의 피해.\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 3844 E.P와 902 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북서쪽과 남동쪽 구석에 검은 공간이 입을 벌리고 있다.\\n\\n\\w8…\\w8…\\w8\\s[0]어, 텔레포터가 돌아왔네.\\n\\n\\w8\\1\\s[10]괜찮겠지?\\w8\\0\\*\\q[북서쪽 텔레포터로 뛰어든다,adv1004]\\n\\q[남동쪽 텔레포터로 뛰어든다,adv1001c]\\n\\q[방을 나와 남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1004",
+      "adv1001c",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1004",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]잠깐 몸이 뜨는 느낌. 그리고 눈앞에 새로운 풍경이 펼쳐졌다.\\n\\n\\w8\\w8\\s[4]여기 텔레포터는 승차감이 별로네. 멀미 나겠어.\\n\\n\\w8\\1뭐, 낡았으니까.\\x\\c\\0\\s[0]동쪽으로 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[동쪽으로 간다,adv1005]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1005",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1005",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]바닥에 글씨가 휘갈겨져 있다.\\n\\n\\w8”수비대 하나쯤 물리쳤겠지만, 아직 한참 남았다!\\w8돌아가라, 그럴 수 있을 때. 죽을 운명을 타고난 자여!”\\n\\n\\w8\\s[0]…\\w8…\\w8\\s[4]한가한 사람이네~.\\n\\n\\w8\\1\\s[10]허세랑 심술은 일급이지, 그 영감.\\n\\w8\\0\\s[8]그런데도 어딘가 허술하단 말이야.\\n\\n\\w8\\1\\s[10]맞아, 맞아.\\n\\w8\\0분명 이것도 신나서 썼겠지.\\w8\\1\\s[10]히죽거리면서 말이다.\\x\\c\\0\\s[0]다시 걷기 시작했다.\\w8\\n긴 통로 끝에는 또 문이 있었다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로 들어간다,adv1006]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1006",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1006",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 8 와이번\\n２） 3 옥티\\n３） 3 서큰 화이트\\_q\\n\\n\\w8\\w8\\s[2]적의 비룡검！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\s[8]제대로 좀 겨눠 봐~.\\x\\c\\0\\s[5]반격 시작~.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n52회 명중, 1423의 피해.\\n적이 잠들었다!\\n적이 마비됐다!\\n\\n\\w8적은 소멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 2875 E.P와 807 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북쪽 벽에 텔레포터 두 개가 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[왼쪽 텔레포터로 들어간다,adv1007]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1007",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1007",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 통로에 내려섰다. 주변의 사악한 기운이 점점 짙어진다.\\w8\\n어두운 길이 동쪽으로 이어지다가 저편에서 남쪽으로 꺾인다.\\n\\n\\w8\\w8\\s[0]분명 이 앞에도 방이 있었던 것 같은데.\\n\\n\\w8\\1네 개 남았군.\\n\\w8\\0\\s[4]아무리 그래도 너무 멀잖아.\\x\\c\\s[0]그때 통로 너머에서 경적이 울렸다.\\n\\n\\w8\\s[2]뭐야?!\\n\\n\\w8\\1설마…….\\x\\c\\0\\s[0]통로 모퉁이를 돌자 노란 차 한 대가 서 있었다.\\w8\\n차 문에는 이렇게 적혀 있다.\\n\\n\\w8”압둘의 택시　편도 2500GP”\\x\\c…\\w8…\\w8\\s[2]왜 이런 데에?\\n\\n\\w8\\1\\s[10]영업에 열심이군.\\n\\w8\\0\\s[4]……그보다, 압둘의 택시가 자동차였어?\\n\\n\\w8\\1\\s[10]그럼 뭐가 있겠냐?\\n\\w8\\w8\\0왠지 이제 아무래도 좋아졌어…….\\x\\c\\0\\*\\q[택시를 탄다,adv1008]\\n\\q[타지 않는다,adv1009]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1008",
+      "adv1009",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1009",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]택시를 무시하고 앞으로 갔다.\\w8\\n이윽고 문 앞에 도착했다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로,adv1010]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1010",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1010",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 4 라스푸틴\\n２） 5 하타모토\\_q\\n\\n\\w8\\w8\\s[2]적의 방전 파괴 프린터！\\n\\w8\\w87회 명중, ０의 피해.\\w8\\w8\\n\\n\\s[0]…\\w8…\\w8\\s[0]방금 뭐가 닿았어?\\w8\\1\\s[10]풋내기들 같으니.\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 88마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 9386의 피해.\\n\\n\\w8적은 소멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 2590 E.P와 57 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]이제 와서 필요 없잖냐.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 여고생 모둠 세트 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]필요 없어, 이런 건.\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]좁고 어두운 방이었다. 정면과 오른쪽에 텔레포터가 있다.\\w8\\w8\\n\\n문득 뒤에서 인기척이 났다.\\w8돌아보니 남자 하나가 몰래 방을 빠져나가려 한다.\\n\\n\\w8\\*\\q[붙잡는다,adv1011]\\n\\q[내버려 둔다,adv1011b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1011",
+      "adv1011b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1011b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[정면 텔레포터로 들어간다,adv1012]\\n\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1012",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1012",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 순간이동.\\n\\n\\w8\\s[4]아무리 그래도 이렇게 기니까 지친다.\\n\\n\\w8\\1수련이 부족하군.\\n\\w8\\0역시 아까 그 택시 탈걸~.\\x\\c터덜터덜 걷다 보니 다음 방에 도착했다.\\n\\n\\w8\\*\\q[방에 들어간다,adv1013]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1013",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]방에 들어서자마자 안쪽에서 나이 든 수도사 하나가 나타났다.\\n\\n\\w8\\w8수도사「그대의 영혼과 맞바꾸어 이 상자 안의 것을 얻으리라」\\n\\n\\w8\\w8\\1……이 영감도 어디서 봤는데.\\n\\w8\\0봤지.\\x\\c\\0어차피 안에는 골드 메달리온이지?\\n\\n\\w8\\w8수도사「그게 아니란 말이지」\\n\\n\\w8\\w8그럼 뭔데?\\n\\n\\w8수도사「비밀」\\x\\c…\\w8…\\w8\\s[3]궁금해.\\n\\n\\w8\\1어차피 변변한 건 아닐 거다.\\n\\w8\\0\\s[4]그래도 궁금해~.\\x\\c수도사「정 갖고 싶다면 내가 내는 문제를 멋지게 맞혀 보거라.\\w8문제는 세 개, 전부 게임 관련이다」\\n\\n\\w8\\1그렇게 나오는군.\\n\\w8\\0\\s[5]좋아~. 게임 문제라면 쉽지.\\n\\n\\w8\\w8수도사「그럼 간다」\\x\\c\\0\\s[0]수도사「문제.\\n\\w8위저드리에서 사무라이를 만드는 데 필요한 특성치는?」\\n\\n\\w8\\1너무 쉽군. 그 정도는 초등학생도 알겠다.\\0\\w8\\*\\q[A.15/10/--/15/14/10,adv1013b]\\n\\q[B.15/12/12/15/14/15,adv1013b]\\n\\q[C.15/11/10/14/10/--,adv1013c]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1013c"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「틀렸다. 다시 오너라」\\n\\n\\w8\\w8그렇게 말하고 수도사는 우리를 텔레포터 안으로 밀쳐 버렸다.\\n\\n\\w8\\s[2]그럴 수가~!!\\x\\t\\c\\0\\s[0]슈트 바로 아래다. 옆에는 촌스러운 금테 간판이 싸구려 빛을 뿜고 있다.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv1002]\\n\\q[동쪽의 수상한 공간으로 뛰어든다,adv1001b]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv1002",
+      "adv1001b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1002",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]길고 구불구불한 길을 걷다 마침내 문 앞에 도착했다.\\w8너머에서 누군가의 기척이 느껴진다.\\n\\n\\w8\\0\\*\\q[문을 연다,adv1003]\\n\\q[남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1003",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1003",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 3 코볼트\\n２） 7 켄\\n３） 8 킬러 박스\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]도망칠 것도 없군. 해치워라。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라의 공격!\\w8\\n１96회 명중, 3968의 피해.\\n적이 독에 걸렸다!\\n적이 석화됐다!\\n\\n\\w8적은 산산조각 났다。\\n\\x\\c\\0\\s[0]살아남은 일행은 1689 E.P와 923 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 별거 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 LKIT－16 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]왜?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]안은 넓은 방이었다. 북서쪽과 남동쪽 구석에 검은 공간이 입을 벌리고 있다.\\n\\n\\w8…\\w8…\\w8\\s[0]어, 텔레포터가 돌아왔네.\\n\\n\\w8\\1\\s[10]괜찮겠지?\\w8\\0\\*\\q[북서쪽 텔레포터로 뛰어든다,adv1004]\\n\\q[남동쪽 텔레포터로 뛰어든다,adv1001c]\\n\\q[방을 나와 남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1004",
+      "adv1001c",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1004",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]잠깐 몸이 뜨는 느낌. 그리고 눈앞에 새로운 풍경이 펼쳐졌다.\\n\\n\\w8\\w8\\s[4]여기 텔레포터는 승차감이 별로네. 멀미 나겠어.\\n\\n\\w8\\1뭐, 낡았으니까.\\x\\c\\0\\s[0]동쪽으로 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[동쪽으로 간다,adv1005]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1005",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1005",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]바닥에 글씨가 휘갈겨져 있다.\\n\\n\\w8”수비대 하나쯤 물리쳤겠지만, 아직 한참 남았다!\\w8돌아가라, 그럴 수 있을 때. 죽을 운명을 타고난 자여!”\\n\\n\\w8\\s[0]…\\w8…\\w8\\s[4]한가한 사람이네~.\\n\\n\\w8\\1\\s[10]허세랑 심술은 일급이지, 그 영감.\\n\\w8\\0\\s[8]그런데도 어딘가 허술하단 말이야.\\n\\n\\w8\\1\\s[10]맞아, 맞아.\\n\\w8\\0분명 이것도 신나서 썼겠지.\\w8\\1\\s[10]히죽거리면서 말이다.\\x\\c\\0\\s[0]다시 걷기 시작했다.\\w8\\n긴 통로 끝에는 또 문이 있었다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로 들어간다,adv1006]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1006",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1006",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 3 페이퍼보이\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]이 정도 적에게 등을 보이면 수치지。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 76마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 1638의 피해.\\n\\n\\w8적은 산산조각 났다。\\n\\x\\c\\0\\s[0]살아남은 일행은 7473 E.P와 340 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북쪽 벽에 텔레포터 두 개가 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[왼쪽 텔레포터로 들어간다,adv1007]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1007",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1007",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 통로에 내려섰다. 주변의 사악한 기운이 점점 짙어진다.\\w8\\n어두운 길이 동쪽으로 이어지다가 저편에서 남쪽으로 꺾인다.\\n\\n\\w8\\w8\\s[0]분명 이 앞에도 방이 있었던 것 같은데.\\n\\n\\w8\\1네 개 남았군.\\n\\w8\\0\\s[4]아무리 그래도 너무 멀잖아.\\x\\c\\s[0]그때 통로 너머에서 경적이 울렸다.\\n\\n\\w8\\s[2]뭐야?!\\n\\n\\w8\\1설마…….\\x\\c\\0\\s[0]통로 모퉁이를 돌자 노란 차 한 대가 서 있었다.\\w8\\n차 문에는 이렇게 적혀 있다.\\n\\n\\w8”압둘의 택시　편도 2500GP”\\x\\c…\\w8…\\w8\\s[2]왜 이런 데에?\\n\\n\\w8\\1\\s[10]영업에 열심이군.\\n\\w8\\0\\s[4]……그보다, 압둘의 택시가 자동차였어?\\n\\n\\w8\\1\\s[10]그럼 뭐가 있겠냐?\\n\\w8\\w8\\0왠지 이제 아무래도 좋아졌어…….\\x\\c\\0\\*\\q[택시를 탄다,adv1008]\\n\\q[타지 않는다,adv1009]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1008",
+      "adv1009",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1009",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]택시를 무시하고 앞으로 갔다.\\w8\\n이윽고 문 앞에 도착했다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로,adv1010]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1010",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1010",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 6 바이데스\\n２） 5 버블리 슬라임\\_q\\n\\n\\w8\\w8\\s[2]적의 반격탄！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\0\\s[5]그런 건 안 맞는다구~.\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데빌 55마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 8893의 피해.\\n\\n\\w8적은 산산조각 났다。\\n\\x\\c\\0\\s[0]살아남은 일행은 2099 E.P와 790 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]잔챙이들은 성가시기만 하다니까.\\x\\c\\0\\c\\0\\s[0]좁고 어두운 방이었다. 정면과 오른쪽에 텔레포터가 있다.\\w8\\w8\\n\\n문득 뒤에서 인기척이 났다.\\w8돌아보니 남자 하나가 몰래 방을 빠져나가려 한다.\\n\\n\\w8\\*\\q[붙잡는다,adv1011]\\n\\q[내버려 둔다,adv1011b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1011",
+      "adv1011b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1011b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[정면 텔레포터로 들어간다,adv1012]\\n\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1012",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1012",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 순간이동.\\n\\n\\w8\\s[4]아무리 그래도 이렇게 기니까 지친다.\\n\\n\\w8\\1수련이 부족하군.\\n\\w8\\0역시 아까 그 택시 탈걸~.\\x\\c터덜터덜 걷다 보니 다음 방에 도착했다.\\n\\n\\w8\\*\\q[방에 들어간다,adv1013]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1013",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]방에 들어서자마자 안쪽에서 나이 든 수도사 하나가 나타났다.\\n\\n\\w8\\w8수도사「그대의 영혼과 맞바꾸어 이 상자 안의 것을 얻으리라」\\n\\n\\w8\\w8\\1……이 영감도 어디서 봤는데.\\n\\w8\\0봤지.\\x\\c\\0어차피 안에는 골드 메달리온이지?\\n\\n\\w8\\w8수도사「그게 아니란 말이지」\\n\\n\\w8\\w8그럼 뭔데?\\n\\n\\w8수도사「비밀」\\x\\c…\\w8…\\w8\\s[3]궁금해.\\n\\n\\w8\\1어차피 변변한 건 아닐 거다.\\n\\w8\\0\\s[4]그래도 궁금해~.\\x\\c수도사「정 갖고 싶다면 내가 내는 문제를 멋지게 맞혀 보거라.\\w8문제는 세 개, 전부 게임 관련이다」\\n\\n\\w8\\1그렇게 나오는군.\\n\\w8\\0\\s[5]좋아~. 게임 문제라면 쉽지.\\n\\n\\w8\\w8수도사「그럼 간다」\\x\\c\\0\\s[0]수도사「문제.\\n\\w8위저드리에서 사무라이를 만드는 데 필요한 특성치는?」\\n\\n\\w8\\1너무 쉽군. 그 정도는 초등학생도 알겠다.\\0\\w8\\*\\q[A.15/10/--/15/14/10,adv1013b]\\n\\q[B.15/12/12/15/14/15,adv1013b]\\n\\q[C.15/11/10/14/10/--,adv1013c]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1013c"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「정답. 뭐, 방금 건 가벼운 몸풀기였지」\\n\\n\\w8\\1얼른 다음으로 넘어가.\\n\\w8\\0수도사「그리 재촉하지 말거라.\\w8자, 두 번째 문제.\\n\\w8버블보블에서 주황색 사탕의 효과는?\\n\\n\\w8\\*\\q[A. 10스테이지 앞으로 워프,adv1013b]\\n\\q[B. 적이 케이크로 변한다,adv1013b]\\n\\q[C. 연사력이 올라간다,adv1013d]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1013d"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013d",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「제법 하는구나」\\n\\n\\w8\\1훗, 얕보지 마라.\\n\\w8\\0수도사「그럼 이건 어떠냐.\\w8세 번째 문제.\\w8\\n채큰 팝에서 2만 점 보너스를 내는 방법은?\\n\\n\\w8\\*\\q[A. 적 여덟 마리를 한꺼번에 쓰러뜨린다,adv1013b]\\n\\q[B. 딸기 세 개를 먹고 클리어,adv1013b]\\n\\q[C. 적을 한 마리도 잡지 않고 클리어,adv1014]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1014"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1014",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「큭…… 내가 진 건가」\\n\\n\\w8\\1이 정도 문제로 우리를 이길 줄 알았나.\\n\\w8\\0\\s[5]아주 쉽지~.\\n\\n\\w8\\w8수도사「약속대로 이 상자는 너희 것이다. 받아라」\\n\\n\\w8\\w8그렇게 말하고 상자를 건넨 수도사는 방을 나갔다.\\x\\c\\0\\s[5]자아~, 뭐가 들어 있을까~.\\n\\n\\w8\\1……그 버릇, 이제 좀 고치는 게 좋겠다.\\n\\w8\\w8\\0\\s[0]뭐?\\n\\n\\w8\\w8\\1상자만 보면 다 열어 보려는 거.\\n\\w8\\0\\s[8]이것만은 못 그만두겠네~.\\n\\n\\w8\\w8\\1……그래서, 뭐가 들었냐?\\n\\w8\\0\\s[0]그러니까\\w8…\\w8…\\w8\\s[3]뭐야, 이거.\\n\\n\\w8\\w8\\1뭐냐?\\n\\w8\\w8\\0딩크 명함.\\w8「필요하실 때 부담 없이 전화 주십시오」라는데.\\n\\n\\w8\\1참나.\\x\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[서쪽 텔레포터로 들어간다,adv1001c]\\n\\q[방 한가운데의 텔레포터로 들어간다,adv1015]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1015",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1001c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]슈트 바로 아래다. 옆에는 촌스러운 금테 간판이 싸구려 빛을 뿜고 있다.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv1002]\\n\\q[동쪽의 수상한 공간으로 뛰어든다,adv1001b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1002",
+      "adv1001b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1002",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]길고 구불구불한 길을 걷다 마침내 문 앞에 도착했다.\\w8너머에서 누군가의 기척이 느껴진다.\\n\\n\\w8\\0\\*\\q[문을 연다,adv1003]\\n\\q[남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1003",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1003",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 3 용왕\\_q\\n\\n\\w8\\w8\\s[2]적의 방범 주문！\\n\\w8\\w86회 명중, １의 피해.\\w8\\w8\\n\\n\\s[0]…\\w8…\\w8\\s[5]아프지도 가렵지도 않네.\\w8\\1\\s[10]우리한테 덤비기엔 백만 년은 이르다.\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라: ZAP 시전!\\w8\\n적 전원에게 6859의 피해.\\n\\n\\w8적은 산산조각 났다。\\n\\x\\c\\0\\s[0]살아남은 일행은 8135 E.P와 467 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 변변한 건 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 Z80A 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]어쩔 거야, 이거?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]안은 넓은 방이었다. 북서쪽과 남동쪽 구석에 검은 공간이 입을 벌리고 있다.\\n\\n\\w8…\\w8…\\w8\\s[0]어, 텔레포터가 돌아왔네.\\n\\n\\w8\\1\\s[10]괜찮겠지?\\w8\\0\\*\\q[북서쪽 텔레포터로 뛰어든다,adv1004]\\n\\q[남동쪽 텔레포터로 뛰어든다,adv1001c]\\n\\q[방을 나와 남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1004",
+      "adv1001c",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1004",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]잠깐 몸이 뜨는 느낌. 그리고 눈앞에 새로운 풍경이 펼쳐졌다.\\n\\n\\w8\\w8\\s[4]여기 텔레포터는 승차감이 별로네. 멀미 나겠어.\\n\\n\\w8\\1뭐, 낡았으니까.\\x\\c\\0\\s[0]동쪽으로 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[동쪽으로 간다,adv1005]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1005",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1005",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]바닥에 글씨가 휘갈겨져 있다.\\n\\n\\w8”수비대 하나쯤 물리쳤겠지만, 아직 한참 남았다!\\w8돌아가라, 그럴 수 있을 때. 죽을 운명을 타고난 자여!”\\n\\n\\w8\\s[0]…\\w8…\\w8\\s[4]한가한 사람이네~.\\n\\n\\w8\\1\\s[10]허세랑 심술은 일급이지, 그 영감.\\n\\w8\\0\\s[8]그런데도 어딘가 허술하단 말이야.\\n\\n\\w8\\1\\s[10]맞아, 맞아.\\n\\w8\\0분명 이것도 신나서 썼겠지.\\w8\\1\\s[10]히죽거리면서 말이다.\\x\\c\\0\\s[0]다시 걷기 시작했다.\\w8\\n긴 통로 끝에는 또 문이 있었다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로 들어간다,adv1006]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1006",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1006",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 9 쿠니오군\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]이 정도 적에게 등을 보이면 수치지。\\w8\\0\\s[0]그럼, 적당히。\\x\\s[7]마유라: 알테마 시전!\\w8\\n적 전원에게 8827의 피해.\\n\\n\\w8적은 숯이 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 2168 E.P와 691 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북쪽 벽에 텔레포터 두 개가 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[왼쪽 텔레포터로 들어간다,adv1007]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1007",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1007",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 통로에 내려섰다. 주변의 사악한 기운이 점점 짙어진다.\\w8\\n어두운 길이 동쪽으로 이어지다가 저편에서 남쪽으로 꺾인다.\\n\\n\\w8\\w8\\s[0]분명 이 앞에도 방이 있었던 것 같은데.\\n\\n\\w8\\1네 개 남았군.\\n\\w8\\0\\s[4]아무리 그래도 너무 멀잖아.\\x\\c\\s[0]그때 통로 너머에서 경적이 울렸다.\\n\\n\\w8\\s[2]뭐야?!\\n\\n\\w8\\1설마…….\\x\\c\\0\\s[0]통로 모퉁이를 돌자 노란 차 한 대가 서 있었다.\\w8\\n차 문에는 이렇게 적혀 있다.\\n\\n\\w8”압둘의 택시　편도 2500GP”\\x\\c…\\w8…\\w8\\s[2]왜 이런 데에?\\n\\n\\w8\\1\\s[10]영업에 열심이군.\\n\\w8\\0\\s[4]……그보다, 압둘의 택시가 자동차였어?\\n\\n\\w8\\1\\s[10]그럼 뭐가 있겠냐?\\n\\w8\\w8\\0왠지 이제 아무래도 좋아졌어…….\\x\\c\\0\\*\\q[택시를 탄다,adv1008]\\n\\q[타지 않는다,adv1009]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1008",
+      "adv1009",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1009",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]택시를 무시하고 앞으로 갔다.\\w8\\n이윽고 문 앞에 도착했다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로,adv1010]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1010",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1010",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 1 베라보맨\\n２） 1 후루야기\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]이 정도 적에게 등을 보이면 수치지。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라의 공격!\\w8\\n61회 명중, 9414의 피해.\\n적이 독에 걸렸다!\\n적이 침묵했다!\\n적이 석화됐다!\\n적은 ７레벨만큼의 경험치를 빼앗겼다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 산산조각 났다。\\n\\x\\c\\0\\s[0]살아남은 일행은 230 E.P와 272 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\c\\0\\s[0]좁고 어두운 방이었다. 정면과 오른쪽에 텔레포터가 있다.\\w8\\w8\\n\\n문득 뒤에서 인기척이 났다.\\w8돌아보니 남자 하나가 몰래 방을 빠져나가려 한다.\\n\\n\\w8\\*\\q[붙잡는다,adv1011]\\n\\q[내버려 둔다,adv1011b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1011",
+      "adv1011b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1011b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[정면 텔레포터로 들어간다,adv1012]\\n\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1012",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1012",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 순간이동.\\n\\n\\w8\\s[4]아무리 그래도 이렇게 기니까 지친다.\\n\\n\\w8\\1수련이 부족하군.\\n\\w8\\0역시 아까 그 택시 탈걸~.\\x\\c터덜터덜 걷다 보니 다음 방에 도착했다.\\n\\n\\w8\\*\\q[방에 들어간다,adv1013]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1013",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]방에 들어서자마자 안쪽에서 나이 든 수도사 하나가 나타났다.\\n\\n\\w8\\w8수도사「그대의 영혼과 맞바꾸어 이 상자 안의 것을 얻으리라」\\n\\n\\w8\\w8\\1……이 영감도 어디서 봤는데.\\n\\w8\\0봤지.\\x\\c\\0어차피 안에는 골드 메달리온이지?\\n\\n\\w8\\w8수도사「그게 아니란 말이지」\\n\\n\\w8\\w8그럼 뭔데?\\n\\n\\w8수도사「비밀」\\x\\c…\\w8…\\w8\\s[3]궁금해.\\n\\n\\w8\\1어차피 변변한 건 아닐 거다.\\n\\w8\\0\\s[4]그래도 궁금해~.\\x\\c수도사「정 갖고 싶다면 내가 내는 문제를 멋지게 맞혀 보거라.\\w8문제는 세 개, 전부 게임 관련이다」\\n\\n\\w8\\1그렇게 나오는군.\\n\\w8\\0\\s[5]좋아~. 게임 문제라면 쉽지.\\n\\n\\w8\\w8수도사「그럼 간다」\\x\\c\\0\\s[0]수도사「문제.\\n\\w8위저드리에서 사무라이를 만드는 데 필요한 특성치는?」\\n\\n\\w8\\1너무 쉽군. 그 정도는 초등학생도 알겠다.\\0\\w8\\*\\q[A.15/10/--/15/14/10,adv1013b]\\n\\q[B.15/12/12/15/14/15,adv1013b]\\n\\q[C.15/11/10/14/10/--,adv1013c]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1013c"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「정답. 뭐, 방금 건 가벼운 몸풀기였지」\\n\\n\\w8\\1얼른 다음으로 넘어가.\\n\\w8\\0수도사「그리 재촉하지 말거라.\\w8자, 두 번째 문제.\\n\\w8겐페이토마전에서 가이에 등장하는 보스는?\\n\\n\\w8\\*\\q[A. 벤케이,adv1013d]\\n\\q[B. 요시츠네,adv1013b]\\n\\q[C. 용,adv1013b]\\e\r\n\r\n",
+    "choices": [
+      "adv1013d",
+      "adv1013b",
+      "adv1013b"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013d",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「제법 하는구나」\\n\\n\\w8\\1훗, 얕보지 마라.\\n\\w8\\0수도사「그럼 이건 어떠냐.\\w8세 번째 문제.\\w8\\n크레이지 클라이머에서 크레딧을 늘리는 방법은?\\n\\n\\w8\\*\\q[A. 1P를 누른 채 전원 ON,adv1013b]\\n\\q[B. 이름 입력에서 「JORDAN」을 넣는다,adv1014]\\n\\q[C. 동전을 넣을 때 1P와 2P를 동시에 누른다,adv1013b]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1014",
+      "adv1013b"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1014",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「큭…… 내가 진 건가」\\n\\n\\w8\\1이 정도 문제로 우리를 이길 줄 알았나.\\n\\w8\\0\\s[5]아주 쉽지~.\\n\\n\\w8\\w8수도사「약속대로 이 상자는 너희 것이다. 받아라」\\n\\n\\w8\\w8그렇게 말하고 상자를 건넨 수도사는 방을 나갔다.\\x\\c\\0\\s[5]자아~, 뭐가 들어 있을까~.\\n\\n\\w8\\1……그 버릇, 이제 좀 고치는 게 좋겠다.\\n\\w8\\w8\\0\\s[0]뭐?\\n\\n\\w8\\w8\\1상자만 보면 다 열어 보려는 거.\\n\\w8\\0\\s[8]이것만은 못 그만두겠네~.\\n\\n\\w8\\w8\\1……그래서, 뭐가 들었냐?\\n\\w8\\0\\s[0]그러니까\\w8…\\w8…\\w8\\s[3]뭐야, 이거.\\n\\n\\w8\\w8\\1뭐냐?\\n\\w8\\w8\\0딩크 명함.\\w8「필요하실 때 부담 없이 전화 주십시오」라는데.\\n\\n\\w8\\1참나.\\x\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[서쪽 텔레포터로 들어간다,adv1001c]\\n\\q[방 한가운데의 텔레포터로 들어간다,adv1015]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1015",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1001c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]슈트 바로 아래다. 옆에는 촌스러운 금테 간판이 싸구려 빛을 뿜고 있다.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv1002]\\n\\q[동쪽의 수상한 공간으로 뛰어든다,adv1001b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1002",
+      "adv1001b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1002",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]길고 구불구불한 길을 걷다 마침내 문 앞에 도착했다.\\w8너머에서 누군가의 기척이 느껴진다.\\n\\n\\w8\\0\\*\\q[문을 연다,adv1003]\\n\\q[남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1003",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1003",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 4 도기\\n２） 3 민우\\_q\\n\\n\\w8\\w8\\s[2]적의 자라키！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\1\\s[10]야, 야.\\0\\x\\c\\0\\s[5]이번엔 우리 차례네.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n１56회 명중, 7589의 피해.\\n적이 침묵했다!\\n\\n\\w8적은 숯이 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 2011 E.P와 25 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 별거 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 여고생 모둠 세트 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]어쩔 거야, 이거?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]안은 넓은 방이었다. 북서쪽과 남동쪽 구석에 검은 공간이 입을 벌리고 있다.\\n\\n\\w8…\\w8…\\w8\\s[0]어, 텔레포터가 돌아왔네.\\n\\n\\w8\\1\\s[10]괜찮겠지?\\w8\\0\\*\\q[북서쪽 텔레포터로 뛰어든다,adv1004]\\n\\q[남동쪽 텔레포터로 뛰어든다,adv1001c]\\n\\q[방을 나와 남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1004",
+      "adv1001c",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1004",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]잠깐 몸이 뜨는 느낌. 그리고 눈앞에 새로운 풍경이 펼쳐졌다.\\n\\n\\w8\\w8\\s[4]여기 텔레포터는 승차감이 별로네. 멀미 나겠어.\\n\\n\\w8\\1뭐, 낡았으니까.\\x\\c\\0\\s[0]동쪽으로 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[동쪽으로 간다,adv1005]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1005",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1005",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]바닥에 글씨가 휘갈겨져 있다.\\n\\n\\w8”수비대 하나쯤 물리쳤겠지만, 아직 한참 남았다!\\w8돌아가라, 그럴 수 있을 때. 죽을 운명을 타고난 자여!”\\n\\n\\w8\\s[0]…\\w8…\\w8\\s[4]한가한 사람이네~.\\n\\n\\w8\\1\\s[10]허세랑 심술은 일급이지, 그 영감.\\n\\w8\\0\\s[8]그런데도 어딘가 허술하단 말이야.\\n\\n\\w8\\1\\s[10]맞아, 맞아.\\n\\w8\\0분명 이것도 신나서 썼겠지.\\w8\\1\\s[10]히죽거리면서 말이다.\\x\\c\\0\\s[0]다시 걷기 시작했다.\\w8\\n긴 통로 끝에는 또 문이 있었다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로 들어간다,adv1006]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1006",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1006",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 1 하이웨이맨\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]이 정도 적에게 등을 보이면 수치지。\\w8\\0\\s[0]오케이~。\\x\\s[7]마유라의 공격!\\w8\\n78회 명중, 8397의 피해.\\n적이 독에 걸렸다!\\n적이 잠들었다!\\n적의 목이 날아갔다!\\n\\n\\w8적은 소멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 9589 E.P와 902 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북쪽 벽에 텔레포터 두 개가 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[왼쪽 텔레포터로 들어간다,adv1007]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1007",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1007",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 통로에 내려섰다. 주변의 사악한 기운이 점점 짙어진다.\\w8\\n어두운 길이 동쪽으로 이어지다가 저편에서 남쪽으로 꺾인다.\\n\\n\\w8\\w8\\s[0]분명 이 앞에도 방이 있었던 것 같은데.\\n\\n\\w8\\1네 개 남았군.\\n\\w8\\0\\s[4]아무리 그래도 너무 멀잖아.\\x\\c\\s[0]그때 통로 너머에서 경적이 울렸다.\\n\\n\\w8\\s[2]뭐야?!\\n\\n\\w8\\1설마…….\\x\\c\\0\\s[0]통로 모퉁이를 돌자 노란 차 한 대가 서 있었다.\\w8\\n차 문에는 이렇게 적혀 있다.\\n\\n\\w8”압둘의 택시　편도 2500GP”\\x\\c…\\w8…\\w8\\s[2]왜 이런 데에?\\n\\n\\w8\\1\\s[10]영업에 열심이군.\\n\\w8\\0\\s[4]……그보다, 압둘의 택시가 자동차였어?\\n\\n\\w8\\1\\s[10]그럼 뭐가 있겠냐?\\n\\w8\\w8\\0왠지 이제 아무래도 좋아졌어…….\\x\\c\\0\\*\\q[택시를 탄다,adv1008]\\n\\q[타지 않는다,adv1009]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1008",
+      "adv1009",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1009",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]택시를 무시하고 앞으로 갔다.\\w8\\n이윽고 문 앞에 도착했다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로,adv1010]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1010",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1010",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 6 닌자 타이거\\_q\\n\\n\\w8\\w8\\s[2]적의 팻 프레스！\\n\\w8\\w84회 명중, ０의 피해.\\w8\\w8\\n\\n\\s[0]…\\w8…\\w8\\s[0]방금 뭐가 닿았어?\\w8\\1\\s[10]우리한테 덤비기엔 백만 년은 이르다.\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n１11회 명중, 7792의 피해.\\n적이 독에 걸렸다!\\n적이 잠들었다!\\n적이 침묵했다!\\n적이 마비됐다!\\n적이 석화됐다!\\n적은 ９레벨만큼의 경험치를 빼앗겼다!\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 9808 E.P와 195 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]잔챙이들은 성가시기만 하다니까.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 별거 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 SMC－70 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]필요 없어, 이런 건.\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]좁고 어두운 방이었다. 정면과 오른쪽에 텔레포터가 있다.\\w8\\w8\\n\\n문득 뒤에서 인기척이 났다.\\w8돌아보니 남자 하나가 몰래 방을 빠져나가려 한다.\\n\\n\\w8\\*\\q[붙잡는다,adv1011]\\n\\q[내버려 둔다,adv1011b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1011",
+      "adv1011b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1011b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[정면 텔레포터로 들어간다,adv1012]\\n\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1012",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1012",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 순간이동.\\n\\n\\w8\\s[4]아무리 그래도 이렇게 기니까 지친다.\\n\\n\\w8\\1수련이 부족하군.\\n\\w8\\0역시 아까 그 택시 탈걸~.\\x\\c터덜터덜 걷다 보니 다음 방에 도착했다.\\n\\n\\w8\\*\\q[방에 들어간다,adv1013]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1013",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]방에 들어서자마자 안쪽에서 나이 든 수도사 하나가 나타났다.\\n\\n\\w8\\w8수도사「그대의 영혼과 맞바꾸어 이 상자 안의 것을 얻으리라」\\n\\n\\w8\\w8\\1……이 영감도 어디서 봤는데.\\n\\w8\\0봤지.\\x\\c\\0어차피 안에는 골드 메달리온이지?\\n\\n\\w8\\w8수도사「그게 아니란 말이지」\\n\\n\\w8\\w8그럼 뭔데?\\n\\n\\w8수도사「비밀」\\x\\c…\\w8…\\w8\\s[3]궁금해.\\n\\n\\w8\\1어차피 변변한 건 아닐 거다.\\n\\w8\\0\\s[4]그래도 궁금해~.\\x\\c수도사「정 갖고 싶다면 내가 내는 문제를 멋지게 맞혀 보거라.\\w8문제는 세 개, 전부 게임 관련이다」\\n\\n\\w8\\1그렇게 나오는군.\\n\\w8\\0\\s[5]좋아~. 게임 문제라면 쉽지.\\n\\n\\w8\\w8수도사「그럼 간다」\\x\\c\\0\\s[0]수도사「문제.\\n\\w8위저드리에서 사무라이를 만드는 데 필요한 특성치는?」\\n\\n\\w8\\1너무 쉽군. 그 정도는 초등학생도 알겠다.\\0\\w8\\*\\q[A.15/10/--/15/14/10,adv1013b]\\n\\q[B.15/12/12/15/14/15,adv1013b]\\n\\q[C.15/11/10/14/10/--,adv1013c]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1013c"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「정답. 뭐, 방금 건 가벼운 몸풀기였지」\\n\\n\\w8\\1얼른 다음으로 넘어가.\\n\\w8\\0수도사「그리 재촉하지 말거라.\\w8자, 두 번째 문제.\\n\\w8버블보블에서 주황색 사탕의 효과는?\\n\\n\\w8\\*\\q[A. 10스테이지 앞으로 워프,adv1013b]\\n\\q[B. 적이 케이크로 변한다,adv1013b]\\n\\q[C. 연사력이 올라간다,adv1013d]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1013d"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013d",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「제법 하는구나」\\n\\n\\w8\\1훗, 얕보지 마라.\\n\\w8\\0수도사「그럼 이건 어떠냐.\\w8세 번째 문제.\\w8\\n크레이지 클라이머에서 크레딧을 늘리는 방법은?\\n\\n\\w8\\*\\q[A. 1P를 누른 채 전원 ON,adv1013b]\\n\\q[B. 이름 입력에서 「JORDAN」을 넣는다,adv1014]\\n\\q[C. 동전을 넣을 때 1P와 2P를 동시에 누른다,adv1013b]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1014",
+      "adv1013b"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1014",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「큭…… 내가 진 건가」\\n\\n\\w8\\1이 정도 문제로 우리를 이길 줄 알았나.\\n\\w8\\0\\s[5]아주 쉽지~.\\n\\n\\w8\\w8수도사「약속대로 이 상자는 너희 것이다. 받아라」\\n\\n\\w8\\w8그렇게 말하고 상자를 건넨 수도사는 방을 나갔다.\\x\\c\\0\\s[5]자아~, 뭐가 들어 있을까~.\\n\\n\\w8\\1……그 버릇, 이제 좀 고치는 게 좋겠다.\\n\\w8\\w8\\0\\s[0]뭐?\\n\\n\\w8\\w8\\1상자만 보면 다 열어 보려는 거.\\n\\w8\\0\\s[8]이것만은 못 그만두겠네~.\\n\\n\\w8\\w8\\1……그래서, 뭐가 들었냐?\\n\\w8\\0\\s[0]그러니까\\w8…\\w8…\\w8\\s[3]뭐야, 이거.\\n\\n\\w8\\w8\\1뭐냐?\\n\\w8\\w8\\0딩크 명함.\\w8「필요하실 때 부담 없이 전화 주십시오」라는데.\\n\\n\\w8\\1참나.\\x\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[서쪽 텔레포터로 들어간다,adv1001c]\\n\\q[방 한가운데의 텔레포터로 들어간다,adv1015]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1015",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1001c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]슈트 바로 아래다. 옆에는 촌스러운 금테 간판이 싸구려 빛을 뿜고 있다.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv1002]\\n\\q[동쪽의 수상한 공간으로 뛰어든다,adv1001b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1002",
+      "adv1001b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1002",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]길고 구불구불한 길을 걷다 마침내 문 앞에 도착했다.\\w8너머에서 누군가의 기척이 느껴진다.\\n\\n\\w8\\0\\*\\q[문을 연다,adv1003]\\n\\q[남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1003",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1003",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 5 다나 오시\\n２） 4 카인 서지\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]이 정도 적에게 등을 보이면 수치지。\\w8\\0\\s[0]오케이~。\\x\\s[7]마유라의 공격!\\w8\\n１45회 명중, 1439의 피해.\\n적이 마비됐다!\\n적은 ９레벨만큼의 경험치를 빼앗겼다!\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 630 E.P와 745 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북서쪽과 남동쪽 구석에 검은 공간이 입을 벌리고 있다.\\n\\n\\w8…\\w8…\\w8\\s[0]어, 텔레포터가 돌아왔네.\\n\\n\\w8\\1\\s[10]괜찮겠지?\\w8\\0\\*\\q[북서쪽 텔레포터로 뛰어든다,adv1004]\\n\\q[남동쪽 텔레포터로 뛰어든다,adv1001c]\\n\\q[방을 나와 남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1004",
+      "adv1001c",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1004",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]잠깐 몸이 뜨는 느낌. 그리고 눈앞에 새로운 풍경이 펼쳐졌다.\\n\\n\\w8\\w8\\s[4]여기 텔레포터는 승차감이 별로네. 멀미 나겠어.\\n\\n\\w8\\1뭐, 낡았으니까.\\x\\c\\0\\s[0]동쪽으로 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[동쪽으로 간다,adv1005]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1005",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1005",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]바닥에 글씨가 휘갈겨져 있다.\\n\\n\\w8”수비대 하나쯤 물리쳤겠지만, 아직 한참 남았다!\\w8돌아가라, 그럴 수 있을 때. 죽을 운명을 타고난 자여!”\\n\\n\\w8\\s[0]…\\w8…\\w8\\s[4]한가한 사람이네~.\\n\\n\\w8\\1\\s[10]허세랑 심술은 일급이지, 그 영감.\\n\\w8\\0\\s[8]그런데도 어딘가 허술하단 말이야.\\n\\n\\w8\\1\\s[10]맞아, 맞아.\\n\\w8\\0분명 이것도 신나서 썼겠지.\\w8\\1\\s[10]히죽거리면서 말이다.\\x\\c\\0\\s[0]다시 걷기 시작했다.\\w8\\n긴 통로 끝에는 또 문이 있었다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로 들어간다,adv1006]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1006",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1006",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 2 맨프레티즈 고스트\\_q\\n\\n\\w8\\w8\\s[2]적의 매드맨 어택！\\n\\w8\\w88회 명중, ０의 피해.\\w8\\w8\\n\\n\\s[0]…\\w8…\\w8\\s[0]방금 뭐가 닿았어?\\w8\\1\\s[10]풋내기들 같으니.\\x\\c\\0\\s[5]이번엔 우리 차례네.\\n\\n\\w8\\w8\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 86마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 6622의 피해.\\n\\n\\w8적은 숯이 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 3042 E.P와 934 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]잔챙이들은 성가시기만 하다니까.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북쪽 벽에 텔레포터 두 개가 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[왼쪽 텔레포터로 들어간다,adv1007]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1007",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1007",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 통로에 내려섰다. 주변의 사악한 기운이 점점 짙어진다.\\w8\\n어두운 길이 동쪽으로 이어지다가 저편에서 남쪽으로 꺾인다.\\n\\n\\w8\\w8\\s[0]분명 이 앞에도 방이 있었던 것 같은데.\\n\\n\\w8\\1네 개 남았군.\\n\\w8\\0\\s[4]아무리 그래도 너무 멀잖아.\\x\\c\\s[0]그때 통로 너머에서 경적이 울렸다.\\n\\n\\w8\\s[2]뭐야?!\\n\\n\\w8\\1설마…….\\x\\c\\0\\s[0]통로 모퉁이를 돌자 노란 차 한 대가 서 있었다.\\w8\\n차 문에는 이렇게 적혀 있다.\\n\\n\\w8”압둘의 택시　편도 2500GP”\\x\\c…\\w8…\\w8\\s[2]왜 이런 데에?\\n\\n\\w8\\1\\s[10]영업에 열심이군.\\n\\w8\\0\\s[4]……그보다, 압둘의 택시가 자동차였어?\\n\\n\\w8\\1\\s[10]그럼 뭐가 있겠냐?\\n\\w8\\w8\\0왠지 이제 아무래도 좋아졌어…….\\x\\c\\0\\*\\q[택시를 탄다,adv1008]\\n\\q[타지 않는다,adv1009]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1008",
+      "adv1009",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1009",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]택시를 무시하고 앞으로 갔다.\\w8\\n이윽고 문 앞에 도착했다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로,adv1010]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1010",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1010",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 1 제다 차프\\_q\\n\\n\\w8\\w8\\s[2]적의 DEL *.*！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\0\\s[5]그런 건 안 맞는다구~.\\x\\c\\0\\s[5]반격 시작~.\\n\\n\\w8\\w8\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 18마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 5992의 피해.\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 8236 E.P와 925 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]이제 와서 필요 없잖냐.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 게임&워치 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]필요 없어, 이런 건.\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]좁고 어두운 방이었다. 정면과 오른쪽에 텔레포터가 있다.\\w8\\w8\\n\\n문득 뒤에서 인기척이 났다.\\w8돌아보니 남자 하나가 몰래 방을 빠져나가려 한다.\\n\\n\\w8\\*\\q[붙잡는다,adv1011]\\n\\q[내버려 둔다,adv1011b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1011",
+      "adv1011b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1011b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[정면 텔레포터로 들어간다,adv1012]\\n\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1012",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1012",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 순간이동.\\n\\n\\w8\\s[4]아무리 그래도 이렇게 기니까 지친다.\\n\\n\\w8\\1수련이 부족하군.\\n\\w8\\0역시 아까 그 택시 탈걸~.\\x\\c터덜터덜 걷다 보니 다음 방에 도착했다.\\n\\n\\w8\\*\\q[방에 들어간다,adv1013]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1013",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]방에 들어서자마자 안쪽에서 나이 든 수도사 하나가 나타났다.\\n\\n\\w8\\w8수도사「그대의 영혼과 맞바꾸어 이 상자 안의 것을 얻으리라」\\n\\n\\w8\\w8\\1……이 영감도 어디서 봤는데.\\n\\w8\\0봤지.\\x\\c\\0어차피 안에는 골드 메달리온이지?\\n\\n\\w8\\w8수도사「그게 아니란 말이지」\\n\\n\\w8\\w8그럼 뭔데?\\n\\n\\w8수도사「비밀」\\x\\c…\\w8…\\w8\\s[3]궁금해.\\n\\n\\w8\\1어차피 변변한 건 아닐 거다.\\n\\w8\\0\\s[4]그래도 궁금해~.\\x\\c수도사「정 갖고 싶다면 내가 내는 문제를 멋지게 맞혀 보거라.\\w8문제는 세 개, 전부 게임 관련이다」\\n\\n\\w8\\1그렇게 나오는군.\\n\\w8\\0\\s[5]좋아~. 게임 문제라면 쉽지.\\n\\n\\w8\\w8수도사「그럼 간다」\\x\\c\\0\\s[0]수도사「문제.\\n\\w8위저드리에서 사무라이를 만드는 데 필요한 특성치는?」\\n\\n\\w8\\1너무 쉽군. 그 정도는 초등학생도 알겠다.\\0\\w8\\*\\q[A.15/10/--/15/14/10,adv1013b]\\n\\q[B.15/12/12/15/14/15,adv1013b]\\n\\q[C.15/11/10/14/10/--,adv1013c]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1013c"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「정답. 뭐, 방금 건 가벼운 몸풀기였지」\\n\\n\\w8\\1얼른 다음으로 넘어가.\\n\\w8\\0수도사「그리 재촉하지 말거라.\\w8자, 두 번째 문제.\\n\\w8겐페이토마전에서 가이에 등장하는 보스는?\\n\\n\\w8\\*\\q[A. 벤케이,adv1013d]\\n\\q[B. 요시츠네,adv1013b]\\n\\q[C. 용,adv1013b]\\e\r\n\r\n",
+    "choices": [
+      "adv1013d",
+      "adv1013b",
+      "adv1013b"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013d",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「제법 하는구나」\\n\\n\\w8\\1훗, 얕보지 마라.\\n\\w8\\0수도사「그럼 이건 어떠냐.\\w8세 번째 문제.\\w8\\n채큰 팝에서 2만 점 보너스를 내는 방법은?\\n\\n\\w8\\*\\q[A. 적 여덟 마리를 한꺼번에 쓰러뜨린다,adv1013b]\\n\\q[B. 딸기 세 개를 먹고 클리어,adv1013b]\\n\\q[C. 적을 한 마리도 잡지 않고 클리어,adv1014]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1014"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1014",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「큭…… 내가 진 건가」\\n\\n\\w8\\1이 정도 문제로 우리를 이길 줄 알았나.\\n\\w8\\0\\s[5]아주 쉽지~.\\n\\n\\w8\\w8수도사「약속대로 이 상자는 너희 것이다. 받아라」\\n\\n\\w8\\w8그렇게 말하고 상자를 건넨 수도사는 방을 나갔다.\\x\\c\\0\\s[5]자아~, 뭐가 들어 있을까~.\\n\\n\\w8\\1……그 버릇, 이제 좀 고치는 게 좋겠다.\\n\\w8\\w8\\0\\s[0]뭐?\\n\\n\\w8\\w8\\1상자만 보면 다 열어 보려는 거.\\n\\w8\\0\\s[8]이것만은 못 그만두겠네~.\\n\\n\\w8\\w8\\1……그래서, 뭐가 들었냐?\\n\\w8\\0\\s[0]그러니까\\w8…\\w8…\\w8\\s[3]뭐야, 이거.\\n\\n\\w8\\w8\\1뭐냐?\\n\\w8\\w8\\0딩크 명함.\\w8「필요하실 때 부담 없이 전화 주십시오」라는데.\\n\\n\\w8\\1참나.\\x\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[서쪽 텔레포터로 들어간다,adv1001c]\\n\\q[방 한가운데의 텔레포터로 들어간다,adv1015]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1015",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1001c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]슈트 바로 아래다. 옆에는 촌스러운 금테 간판이 싸구려 빛을 뿜고 있다.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv1002]\\n\\q[동쪽의 수상한 공간으로 뛰어든다,adv1001b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1002",
+      "adv1001b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1002",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]길고 구불구불한 길을 걷다 마침내 문 앞에 도착했다.\\w8너머에서 누군가의 기척이 느껴진다.\\n\\n\\w8\\0\\*\\q[문을 연다,adv1003]\\n\\q[남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1003",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1003",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 1 푸얀\\n２） 4 닌자 타이거\\n３） 4 효겐족\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]이 정도 적에게 등을 보이면 수치지。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라: 루시네마 시전!\\w8\\n적 전원에게 8368의 피해.\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 7399 E.P와 776 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]잔챙이들은 성가시기만 하다니까.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북서쪽과 남동쪽 구석에 검은 공간이 입을 벌리고 있다.\\n\\n\\w8…\\w8…\\w8\\s[0]어, 텔레포터가 돌아왔네.\\n\\n\\w8\\1\\s[10]괜찮겠지?\\w8\\0\\*\\q[북서쪽 텔레포터로 뛰어든다,adv1004]\\n\\q[남동쪽 텔레포터로 뛰어든다,adv1001c]\\n\\q[방을 나와 남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1004",
+      "adv1001c",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1004",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]잠깐 몸이 뜨는 느낌. 그리고 눈앞에 새로운 풍경이 펼쳐졌다.\\n\\n\\w8\\w8\\s[4]여기 텔레포터는 승차감이 별로네. 멀미 나겠어.\\n\\n\\w8\\1뭐, 낡았으니까.\\x\\c\\0\\s[0]동쪽으로 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[동쪽으로 간다,adv1005]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1005",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1005",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]바닥에 글씨가 휘갈겨져 있다.\\n\\n\\w8”수비대 하나쯤 물리쳤겠지만, 아직 한참 남았다!\\w8돌아가라, 그럴 수 있을 때. 죽을 운명을 타고난 자여!”\\n\\n\\w8\\s[0]…\\w8…\\w8\\s[4]한가한 사람이네~.\\n\\n\\w8\\1\\s[10]허세랑 심술은 일급이지, 그 영감.\\n\\w8\\0\\s[8]그런데도 어딘가 허술하단 말이야.\\n\\n\\w8\\1\\s[10]맞아, 맞아.\\n\\w8\\0분명 이것도 신나서 썼겠지.\\w8\\1\\s[10]히죽거리면서 말이다.\\x\\c\\0\\s[0]다시 걷기 시작했다.\\w8\\n긴 통로 끝에는 또 문이 있었다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로 들어간다,adv1006]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1006",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1006",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 8 뱀파이어 로드\\n２） 5 락슈미\\n３） 1 코볼트\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]대충 정리하고 갈까。\\w8\\0\\s[0]오케이~。\\x\\s[7]마유라의 공격!\\w8\\n44회 명중, 8977의 피해.\\n적이 마비됐다!\\n적이 석화됐다!\\n적은 ５레벨만큼의 경험치를 빼앗겼다!\\n\\n\\w8적은 숯이 됐다。\\n\\x\\c\\0\\s[0]살아남은 일행은 1050 E.P와 323 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]뭐, 낙승이네.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 변변한 건 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 라멘과 밥 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]왜?\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]안은 넓은 방이었다. 북쪽 벽에 텔레포터 두 개가 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[왼쪽 텔레포터로 들어간다,adv1007]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1007",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1007",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 통로에 내려섰다. 주변의 사악한 기운이 점점 짙어진다.\\w8\\n어두운 길이 동쪽으로 이어지다가 저편에서 남쪽으로 꺾인다.\\n\\n\\w8\\w8\\s[0]분명 이 앞에도 방이 있었던 것 같은데.\\n\\n\\w8\\1네 개 남았군.\\n\\w8\\0\\s[4]아무리 그래도 너무 멀잖아.\\x\\c\\s[0]그때 통로 너머에서 경적이 울렸다.\\n\\n\\w8\\s[2]뭐야?!\\n\\n\\w8\\1설마…….\\x\\c\\0\\s[0]통로 모퉁이를 돌자 노란 차 한 대가 서 있었다.\\w8\\n차 문에는 이렇게 적혀 있다.\\n\\n\\w8”압둘의 택시　편도 2500GP”\\x\\c…\\w8…\\w8\\s[2]왜 이런 데에?\\n\\n\\w8\\1\\s[10]영업에 열심이군.\\n\\w8\\0\\s[4]……그보다, 압둘의 택시가 자동차였어?\\n\\n\\w8\\1\\s[10]그럼 뭐가 있겠냐?\\n\\w8\\w8\\0왠지 이제 아무래도 좋아졌어…….\\x\\c\\0\\*\\q[택시를 탄다,adv1008]\\n\\q[타지 않는다,adv1009]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1008",
+      "adv1009",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1009",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]택시를 무시하고 앞으로 갔다.\\w8\\n이윽고 문 앞에 도착했다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로,adv1010]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1010",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1010",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 3 골드 아머\\n２） 8 신입사원 도오루군\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]이 정도 적에게 등을 보이면 수치지。\\w8\\0\\s[0]알았어~。\\x\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 34마리를 소환해 적을 뭇매질했다!\\w8\\n적 전원에게 5835의 피해.\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 7214 E.P와 948 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]정말, 아무 보탬도 안 되는군.\\x\\c\\0\\c\\0\\s[0]좁고 어두운 방이었다. 정면과 오른쪽에 텔레포터가 있다.\\w8\\w8\\n\\n문득 뒤에서 인기척이 났다.\\w8돌아보니 남자 하나가 몰래 방을 빠져나가려 한다.\\n\\n\\w8\\*\\q[붙잡는다,adv1011]\\n\\q[내버려 둔다,adv1011b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1011",
+      "adv1011b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1011b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[정면 텔레포터로 들어간다,adv1012]\\n\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1012",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1012",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 순간이동.\\n\\n\\w8\\s[4]아무리 그래도 이렇게 기니까 지친다.\\n\\n\\w8\\1수련이 부족하군.\\n\\w8\\0역시 아까 그 택시 탈걸~.\\x\\c터덜터덜 걷다 보니 다음 방에 도착했다.\\n\\n\\w8\\*\\q[방에 들어간다,adv1013]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1013",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]방에 들어서자마자 안쪽에서 나이 든 수도사 하나가 나타났다.\\n\\n\\w8\\w8수도사「그대의 영혼과 맞바꾸어 이 상자 안의 것을 얻으리라」\\n\\n\\w8\\w8\\1……이 영감도 어디서 봤는데.\\n\\w8\\0봤지.\\x\\c\\0어차피 안에는 골드 메달리온이지?\\n\\n\\w8\\w8수도사「그게 아니란 말이지」\\n\\n\\w8\\w8그럼 뭔데?\\n\\n\\w8수도사「비밀」\\x\\c…\\w8…\\w8\\s[3]궁금해.\\n\\n\\w8\\1어차피 변변한 건 아닐 거다.\\n\\w8\\0\\s[4]그래도 궁금해~.\\x\\c수도사「정 갖고 싶다면 내가 내는 문제를 멋지게 맞혀 보거라.\\w8문제는 세 개, 전부 게임 관련이다」\\n\\n\\w8\\1그렇게 나오는군.\\n\\w8\\0\\s[5]좋아~. 게임 문제라면 쉽지.\\n\\n\\w8\\w8수도사「그럼 간다」\\x\\c\\0\\s[0]수도사「문제.\\n\\w8위저드리에서 사무라이를 만드는 데 필요한 특성치는?」\\n\\n\\w8\\1너무 쉽군. 그 정도는 초등학생도 알겠다.\\0\\w8\\*\\q[A.15/10/--/15/14/10,adv1013b]\\n\\q[B.15/12/12/15/14/15,adv1013b]\\n\\q[C.15/11/10/14/10/--,adv1013c]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1013c"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「정답. 뭐, 방금 건 가벼운 몸풀기였지」\\n\\n\\w8\\1얼른 다음으로 넘어가.\\n\\w8\\0수도사「그리 재촉하지 말거라.\\w8자, 두 번째 문제.\\n\\w8버블보블에서 주황색 사탕의 효과는?\\n\\n\\w8\\*\\q[A. 10스테이지 앞으로 워프,adv1013b]\\n\\q[B. 적이 케이크로 변한다,adv1013b]\\n\\q[C. 연사력이 올라간다,adv1013d]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1013d"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013d",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「제법 하는구나」\\n\\n\\w8\\1훗, 얕보지 마라.\\n\\w8\\0수도사「그럼 이건 어떠냐.\\w8세 번째 문제.\\w8\\n크레이지 클라이머에서 크레딧을 늘리는 방법은?\\n\\n\\w8\\*\\q[A. 1P를 누른 채 전원 ON,adv1013b]\\n\\q[B. 이름 입력에서 「JORDAN」을 넣는다,adv1014]\\n\\q[C. 동전을 넣을 때 1P와 2P를 동시에 누른다,adv1013b]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1014",
+      "adv1013b"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1014",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「큭…… 내가 진 건가」\\n\\n\\w8\\1이 정도 문제로 우리를 이길 줄 알았나.\\n\\w8\\0\\s[5]아주 쉽지~.\\n\\n\\w8\\w8수도사「약속대로 이 상자는 너희 것이다. 받아라」\\n\\n\\w8\\w8그렇게 말하고 상자를 건넨 수도사는 방을 나갔다.\\x\\c\\0\\s[5]자아~, 뭐가 들어 있을까~.\\n\\n\\w8\\1……그 버릇, 이제 좀 고치는 게 좋겠다.\\n\\w8\\w8\\0\\s[0]뭐?\\n\\n\\w8\\w8\\1상자만 보면 다 열어 보려는 거.\\n\\w8\\0\\s[8]이것만은 못 그만두겠네~.\\n\\n\\w8\\w8\\1……그래서, 뭐가 들었냐?\\n\\w8\\0\\s[0]그러니까\\w8…\\w8…\\w8\\s[3]뭐야, 이거.\\n\\n\\w8\\w8\\1뭐냐?\\n\\w8\\w8\\0딩크 명함.\\w8「필요하실 때 부담 없이 전화 주십시오」라는데.\\n\\n\\w8\\1참나.\\x\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[서쪽 텔레포터로 들어간다,adv1001c]\\n\\q[방 한가운데의 텔레포터로 들어간다,adv1015]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1015",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1001c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]슈트 바로 아래다. 옆에는 촌스러운 금테 간판이 싸구려 빛을 뿜고 있다.\\n\\n\\w8\\0\\*\\q[북쪽으로,adv1002]\\n\\q[동쪽의 수상한 공간으로 뛰어든다,adv1001b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1002",
+      "adv1001b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1002",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]길고 구불구불한 길을 걷다 마침내 문 앞에 도착했다.\\w8너머에서 누군가의 기척이 느껴진다.\\n\\n\\w8\\0\\*\\q[문을 연다,adv1003]\\n\\q[남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1003",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1003",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 1 미러 나이트\\n２） 8 검은 대마도사\\_q\\n\\n\\w8\\w8\\s[2]적의 무한 루프！\\n\\w8\\w8하지만 공격은 빗나갔다.\\w8\\w8\\n\\n\\1\\s[10]야, 야.\\0\\x\\c\\0\\s[5]그럼, 답례할게~.\\n\\n\\w8\\w8\\s[7]마유라: 바요~엔 시전!\\w8\\n적 전원에게 4611의 피해.\\n\\n\\w8적은 산산조각 났다。\\n\\x\\c\\0\\s[0]살아남은 일행은 1254 E.P와 214 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\t\\c\\0\\s[0]…\\w8…\\w8어, 보물 상자다. 어쩔까?\\n\\n\\w8\\1\\s[10]어차피 변변한 건 안 들었겠지.\\n\\w8\\0\\s[8]뭐, 여기까지 왔으니까 열어 보자.\\x\\c\\0\\s[0]보물 상자 안에는 386 같은 게 들어 있었다.\\w8\\w8\\n\\n…\\w8…\\w8\\s[4]필요 없어, 이런 건.\\w8\\1\\s[10]그러게 내가 뭐랬냐.\\x\\c\\0\\s[0]안은 넓은 방이었다. 북서쪽과 남동쪽 구석에 검은 공간이 입을 벌리고 있다.\\n\\n\\w8…\\w8…\\w8\\s[0]어, 텔레포터가 돌아왔네.\\n\\n\\w8\\1\\s[10]괜찮겠지?\\w8\\0\\*\\q[북서쪽 텔레포터로 뛰어든다,adv1004]\\n\\q[남동쪽 텔레포터로 뛰어든다,adv1001c]\\n\\q[방을 나와 남쪽으로 돌아간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1004",
+      "adv1001c",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1004",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]잠깐 몸이 뜨는 느낌. 그리고 눈앞에 새로운 풍경이 펼쳐졌다.\\n\\n\\w8\\w8\\s[4]여기 텔레포터는 승차감이 별로네. 멀미 나겠어.\\n\\n\\w8\\1뭐, 낡았으니까.\\x\\c\\0\\s[0]동쪽으로 통로가 이어진다.\\n\\n\\w8\\0\\*\\q[동쪽으로 간다,adv1005]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1005",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1005",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]바닥에 글씨가 휘갈겨져 있다.\\n\\n\\w8”수비대 하나쯤 물리쳤겠지만, 아직 한참 남았다!\\w8돌아가라, 그럴 수 있을 때. 죽을 운명을 타고난 자여!”\\n\\n\\w8\\s[0]…\\w8…\\w8\\s[4]한가한 사람이네~.\\n\\n\\w8\\1\\s[10]허세랑 심술은 일급이지, 그 영감.\\n\\w8\\0\\s[8]그런데도 어딘가 허술하단 말이야.\\n\\n\\w8\\1\\s[10]맞아, 맞아.\\n\\w8\\0분명 이것도 신나서 썼겠지.\\w8\\1\\s[10]히죽거리면서 말이다.\\x\\c\\0\\s[0]다시 걷기 시작했다.\\w8\\n긴 통로 끝에는 또 문이 있었다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로 들어간다,adv1006]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1006",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1006",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１） 3 와간\\n２） 8 검은 대마도사\\_q\\w8\\w8\\n\\n어쩔까?\\n\\n\\w8\\1\\s[10]대충 정리하고 갈까。\\w8\\0\\s[0]그럼, 적당히。\\x\\s[7]마유라: 틸토웨이트 시전!\\w8\\n적 전원에게 7673의 피해.\\n\\n\\w8적은 전멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 3458 E.P와 795 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]역시 적을 싹 쓸어 버리면 기분 좋다니까~.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\c\\0\\s[0]안은 넓은 방이었다. 북쪽 벽에 텔레포터 두 개가 있다.\\n\\n\\w8\\0\\*\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[왼쪽 텔레포터로 들어간다,adv1007]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1007",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1007",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 통로에 내려섰다. 주변의 사악한 기운이 점점 짙어진다.\\w8\\n어두운 길이 동쪽으로 이어지다가 저편에서 남쪽으로 꺾인다.\\n\\n\\w8\\w8\\s[0]분명 이 앞에도 방이 있었던 것 같은데.\\n\\n\\w8\\1네 개 남았군.\\n\\w8\\0\\s[4]아무리 그래도 너무 멀잖아.\\x\\c\\s[0]그때 통로 너머에서 경적이 울렸다.\\n\\n\\w8\\s[2]뭐야?!\\n\\n\\w8\\1설마…….\\x\\c\\0\\s[0]통로 모퉁이를 돌자 노란 차 한 대가 서 있었다.\\w8\\n차 문에는 이렇게 적혀 있다.\\n\\n\\w8”압둘의 택시　편도 2500GP”\\x\\c…\\w8…\\w8\\s[2]왜 이런 데에?\\n\\n\\w8\\1\\s[10]영업에 열심이군.\\n\\w8\\0\\s[4]……그보다, 압둘의 택시가 자동차였어?\\n\\n\\w8\\1\\s[10]그럼 뭐가 있겠냐?\\n\\w8\\w8\\0왠지 이제 아무래도 좋아졌어…….\\x\\c\\0\\*\\q[택시를 탄다,adv1008]\\n\\q[타지 않는다,adv1009]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1008",
+      "adv1009",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1009",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]택시를 무시하고 앞으로 갔다.\\w8\\n이윽고 문 앞에 도착했다.\\n\\n\\w8\\0\\*\\q[문을 열고 안으로,adv1010]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1010",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1010",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\w8\\w8\\n\\n　　　　　　　　마물에게 기습당했다!\\x\\c\\0\\s[0]１） 3 고데스\\_q\\n\\n\\w8\\w8\\s[2]적의 투구 쪼개기！\\n\\w8\\w82회 명중, １의 피해.\\w8\\w8\\n\\n\\s[0]…\\w8…\\w8\\s[5]아프지도 가렵지도 않네.\\w8\\1\\s[10]그 정도로 우릴 쓰러뜨릴 수 있을 줄 알았나.\\x\\c\\0\\s[5]반격 시작~.\\n\\n\\w8\\w8\\s[7]마유라의 공격!\\w8\\n31회 명중, 9925의 피해.\\n적이 독에 걸렸다!\\n적이 침묵했다!\\n\\n\\w8적은 소멸했다。\\n\\x\\c\\0\\s[0]살아남은 일행은 2061 E.P와 221 GOLD를 얻었다.\\w8\\w8\\n\\n\\0\\s[5]아~ 개운하다.\\w8\\1\\s[10]쓸데없이 힘만 썼군.\\x\\c\\0\\c\\0\\s[0]좁고 어두운 방이었다. 정면과 오른쪽에 텔레포터가 있다.\\w8\\w8\\n\\n문득 뒤에서 인기척이 났다.\\w8돌아보니 남자 하나가 몰래 방을 빠져나가려 한다.\\n\\n\\w8\\*\\q[붙잡는다,adv1011]\\n\\q[내버려 둔다,adv1011b]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1011",
+      "adv1011b",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1011b",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[정면 텔레포터로 들어간다,adv1012]\\n\\q[오른쪽 텔레포터로 들어간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1012",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1012",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]다시 순간이동.\\n\\n\\w8\\s[4]아무리 그래도 이렇게 기니까 지친다.\\n\\n\\w8\\1수련이 부족하군.\\n\\w8\\0역시 아까 그 택시 탈걸~.\\x\\c터덜터덜 걷다 보니 다음 방에 도착했다.\\n\\n\\w8\\*\\q[방에 들어간다,adv1013]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1013",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]방에 들어서자마자 안쪽에서 나이 든 수도사 하나가 나타났다.\\n\\n\\w8\\w8수도사「그대의 영혼과 맞바꾸어 이 상자 안의 것을 얻으리라」\\n\\n\\w8\\w8\\1……이 영감도 어디서 봤는데.\\n\\w8\\0봤지.\\x\\c\\0어차피 안에는 골드 메달리온이지?\\n\\n\\w8\\w8수도사「그게 아니란 말이지」\\n\\n\\w8\\w8그럼 뭔데?\\n\\n\\w8수도사「비밀」\\x\\c…\\w8…\\w8\\s[3]궁금해.\\n\\n\\w8\\1어차피 변변한 건 아닐 거다.\\n\\w8\\0\\s[4]그래도 궁금해~.\\x\\c수도사「정 갖고 싶다면 내가 내는 문제를 멋지게 맞혀 보거라.\\w8문제는 세 개, 전부 게임 관련이다」\\n\\n\\w8\\1그렇게 나오는군.\\n\\w8\\0\\s[5]좋아~. 게임 문제라면 쉽지.\\n\\n\\w8\\w8수도사「그럼 간다」\\x\\c\\0\\s[0]수도사「문제.\\n\\w8위저드리에서 사무라이를 만드는 데 필요한 특성치는?」\\n\\n\\w8\\1너무 쉽군. 그 정도는 초등학생도 알겠다.\\0\\w8\\*\\q[A.15/10/--/15/14/10,adv1013b]\\n\\q[B.15/12/12/15/14/15,adv1013b]\\n\\q[C.15/11/10/14/10/--,adv1013c]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013b",
+      "adv1013c"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013c",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「정답. 뭐, 방금 건 가벼운 몸풀기였지」\\n\\n\\w8\\1얼른 다음으로 넘어가.\\n\\w8\\0수도사「그리 재촉하지 말거라.\\w8자, 두 번째 문제.\\n\\w8게인 그라운드에서 사이버가 등장하는 라운드는?」\\n\\n\\w8\\*\\q[A. 2-7,adv1013b]\\n\\q[B. 2-9 및 3-4,adv1013d]\\n\\q[C. 그런 캐릭터는 없다,adv1013b]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1013d",
+      "adv1013b"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1013d",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「제법 하는구나」\\n\\n\\w8\\1훗, 얕보지 마라.\\n\\w8\\0수도사「그럼 이건 어떠냐.\\w8세 번째 문제.\\w8\\n사이코닉스 오스카에서 게이지를 두 바퀴 돌리면 나오는 숨은 파워업은?\\n\\n\\w8\\*\\q[A. SPECIAL,adv1013b]\\n\\q[B. QUICK,adv1014]\\n\\q[C. SHIELD,adv1013b]\\e\r\n\r\n",
+    "choices": [
+      "adv1013b",
+      "adv1014",
+      "adv1013b"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1014",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]수도사「큭…… 내가 진 건가」\\n\\n\\w8\\1이 정도 문제로 우리를 이길 줄 알았나.\\n\\w8\\0\\s[5]아주 쉽지~.\\n\\n\\w8\\w8수도사「약속대로 이 상자는 너희 것이다. 받아라」\\n\\n\\w8\\w8그렇게 말하고 상자를 건넨 수도사는 방을 나갔다.\\x\\c\\0\\s[5]자아~, 뭐가 들어 있을까~.\\n\\n\\w8\\1……그 버릇, 이제 좀 고치는 게 좋겠다.\\n\\w8\\w8\\0\\s[0]뭐?\\n\\n\\w8\\w8\\1상자만 보면 다 열어 보려는 거.\\n\\w8\\0\\s[8]이것만은 못 그만두겠네~.\\n\\n\\w8\\w8\\1……그래서, 뭐가 들었냐?\\n\\w8\\0\\s[0]그러니까\\w8…\\w8…\\w8\\s[3]뭐야, 이거.\\n\\n\\w8\\w8\\1뭐냐?\\n\\w8\\w8\\0딩크 명함.\\w8「필요하실 때 부담 없이 전화 주십시오」라는데.\\n\\n\\w8\\1참나.\\x\\c\\0\\s[0]텔레포터가 있다.\\n\\n\\w8\\0\\*\\q[서쪽 텔레포터로 들어간다,adv1001c]\\n\\q[방 한가운데의 텔레포터로 들어간다,adv1015]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1015",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1015",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]순간이동한 곳에서도 여전히 긴 통로가 이어졌다.\\n\\n\\w8\\w8있지, 우뉴。\\n\\n\\w8\\1뭐냐?\\n\\w8\\w8\\0이 남쪽 벽을 부수면 지름길이 되겠지.\\n\\n\\w8\\1확실히 여길 지나면 마지막 구역으로 가는군.\\w8하지만 무리겠지.\\x\\c\\0\\s[5]후후후, 이런 일도 있을까 해서.\\n\\n\\w8\\1\\s[11]그, 그건……!\\n\\w8\\w8\\0그래. 오크 아줌마의 성스러운 수류탄.\\w8클렌징 오일도 제대로 챙겼어~.\\n\\n\\w8\\1\\s[10]그런 걸 어디서…….\\n\\w8\\0\\s[0]어디 보자, 쓰는 법이……\\n\\n\\w81. 장비하고 안전핀을 뽑는다.\\n2. 저주받으므로 곧바로 해제한다.\\n3. 파괴하고 싶은 곳에 버린다.\\n4. 멀리 도망간다.\\n\\n\\w8\\w8\\s[5]응, 쉽네.\\n\\n\\w8\\1실수로 안전핀을 던지지는 마라.\\n\\w8\\0\\s[4]그건 너무 뻔하잖아…….\\x\\c\\0\\s[0]그럼, 할게. 최대한 떨어져 있어.\\n\\n\\w8\\1안 그래도 도망간다.\\n\\w8\\w8\\0우선 안전핀을 뽑고……\\w8\\s[5]자, 뽑았다.\\n\\w8\\w8그리고 클렌징 오일을 쓰면 되네.\\w8\\s[0]어디 보자, 오일 오일…….\\n\\w8\\1야, 빨리 버려.\\n\\w8\\w8\\0응?\\n\\n\\w8\\1그러니까, 오일…… 말고 수류탄 말이다.\\n\\w8\\w8\\0\\s[3]하지만 오일로 씻지 않으면 저주받잖아.\\n\\n\\w8\\1그건 나중에 해도 되니까 빨리. 안 그러면……\\n\\w8\\0\\s[0]잠깐 이거 들고 있어.\\n\\n\\w8\\1그래.\\w8\\s[11]……야, 이거 수류탄이잖아! 으아악!\\w8\\w8\\s[-1]\\b[-1]\\x\\c\\0\\s[5]휴, 겨우 찾았다.\\w8\\s[8]……어라, 우뉴 어디 갔지?\\x\\c\\0\\s[0]그때 통로 너머에서 엄청난 폭발음이 들렸다.\\n\\n\\w8\\s[2]뭐, 뭐야?!\\x\\c\\0\\s[0]소리가 난 쪽으로 가 보니 폭발 때문에 큰 낙반이 일어나 있었다.\\w8주변에는 흙먼지가 자욱하다.\\w8\\n발밑을 보니 무너진 잔해 속에 무언가 검은 것이 묻혀 있다.\\n\\n\\w8\\s[2]설마……?!\\x\\c\\s[0]파내 보니, 그건 우뉴였다.\\n\\n\\w8\\w8\\1\\s[10]\\w8\\0\\s[2]우뉴, 괜찮아?!\\n\\n\\w8\\w8\\1…\\w8…\\w8상당히 안 괜찮다.\\n\\w8\\0\\s[3]우와, 온몸이 새까매…….\\n\\n\\w8\\1애초에 검었거든.\\x\\c\\0\\s[4]하아…… 수류탄 작전도 실패했고, 역시 착실히 걸어가는 수밖에 없나.\\n\\n\\w8\\1아무래도 좋지만, 내가 죽을 뻔한 것에 대해 할 말은 없냐?\\n\\w8\\0\\s[5]괜찮잖아. 살아 있는데.\\n\\n\\w8\\1너는 정말…….\\x\\c\\t\\c\\0\\s[0]여러 일이 있었지만 어떻게든 다음 방에 도착했다.\\n\\n\\w8\\*\\q[방에 들어간다,adv1017]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv1017",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1017",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\_q\\n\\n\\n\\n　　　　　　　＊ 마물과 마주쳤다! ＊\\n\\n\\w8\\w8\\x\\c\\0\\s[0]１）１ ＰＯ’ＬＥ\\_q\\n\\n\\w8\\w8…\\w8…\\w8\\s[2]앗, 폴레다.\\n\\n\\w8\\1왜 이런 데에?\\n\\w8\\w8\\0\\s[5]어~이, 폴레.\\n\\n\\w8\\1폴레 폴레.\\n\\w8\\0폴레「시끄럽다」\\x\\c\\0\\s[0]폴레「그런 너희에게 느닷없이 틸토웨이트」\\n\\n\\w8\\s[2]와아악!!\\n\\n\\w8마유라: 5포인트의 피해를 입었다.\\n우뉴에게는 통하지 않았다.\\n\\n\\w8\\s[4]안 아픈데…… 아파.\\n\\n\\w8\\1\\s[11]한 방 먹였겠다. 반격이다.\\x\\c\\0\\s[0]폴레「그럼 잘 있거라」\\n\\n\\w8…\\w8…\\w8\\s[4]어, 도망갔네.\\n\\n\\w8\\1\\s[10]그러고 보니 치고 도망가는 건 그놈 특기였지.\\n\\w8\\0시테오쿠네.\\x\\c\\0\\s[0]방 안을 살펴보니 역시 텔레포터 두 개가 있었다.\\n\\n\\w8\\0\\*\\q[동쪽 텔레포터로 들어간다,adv1018]\\n\\q[남쪽 텔레포터로 들어간다,adv1001c]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1018",
+      "adv1001c",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1018",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[5]조금만 더 가면 되네.\\n\\n\\w8\\1다음 방만 지나면 드디어 워드나의 사무실이다.\\x\\c\\0\\s[0]모퉁이 몇 개를 지나 곧 방 앞에 도착했다.\\n\\n\\w8\\*\\q[방에 들어간다,adv1019]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1019",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1019",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]방에 들어서자마자 눈앞에 빛나는 문이 나타났다.\\w8그리고 그 안에서 이상한 인물들이 나왔다.\\x\\c\\0\\s[0]\\_q１）１ 마유라\\n２）１ 우뉴\\_q\\n\\n\\w8\\w8\\s[2]어, 내가 한 명 더!?\\n\\n\\w8\\1설마 우리 복제인간이 나올 줄이야.\\n\\w8\\0\\s[4]왠지 싸우기 싫은데~.\\n\\n\\w8\\w8\\1그럼 이렇게 하자.\\w8나는 가짜 마유라 쪽을 잡겠다. 너는 가짜 우뉴 쪽을 맡아라.\\n\\w8\\0\\s[5]그거 좋네!\\w8그럼, 사양 않고.\\x\\c\\0\\s[7]마유라의 공격!\\w8\\n２21회 명중, 3683의 피해.\\n\\n\\w8가짜 우뉴 격파.\\n\\n\\w8\\w8\\1\\s[11]우뉴의 Frenzy 주문！\\w8\\n１67회 명중, 1782의 피해.\\n\\w8가짜 마유라 격파.\\w8\\w8\\0가짜 마유라 일행은 문과 함께 사라졌다.\\x\\c\\0\\s[4]꽤 약했네.\\n\\n\\w8\\1\\s[10]뭐, 결국 가짜니까.\\n\\w8\\w8\\0\\s[3]그래도 조금만 살살 해 주지 그랬어.\\w8그 애, 엄청 아파 보이던데.\\n\\n\\w8\\1너야말로 유난히 힘이 들어가지 않았냐?\\n\\w8\\0\\s[5]저언혀 그런 거 없었는데~.\\n\\n\\w8\\1……。\\x\\c\\t\\c\\0\\s[0]고요해진 방을 둘러보니 텔레포터가 있었다.\\n\\n\\w8이걸로 마지막이네.\\n\\n\\w8\\1참나.\\w8\\0\\*\\q[동쪽 텔레포터로 들어간다,adv1001c]\\n\\q[북서쪽 텔레포터로 들어간다,adv1021]\\n\\q[돌아간다,adv.end]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv1001c",
+      "adv1021",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1021",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]마지막 텔레포터를 지나 우리는 마침내 워드나의 사무실에 도착했다.\\n\\n\\w8벽의 표지판에는,\\n\\n\\w8\\_q　　　　”사악한 마법사 워드나의 사무실”\\n　　　　　영업시간: 오전 9시부터 오후 3시\\n　　　　　　 현재 워드나는 ＊부재중＊”\\_q\\w8\\w8\\1그건 그렇고, 자기 손으로 ”사악한 마법사”라고 쓰진 말아야지.\\x\\c\\0\\s[5]아무래도 계획대로 워드나는 없는 모양이네.\\n\\n\\w8\\1우린 칭호도 있으니까.\\n\\w8\\0그럼, 지금 아뮬렛을 찾아서 바꿔치기하자.\\n\\n\\w8\\1왠지 켕기는 건 나뿐이냐?\\0\\w8\\*\\q[사무실에 들어간다,adv1022]\\n\\q[돌아간다,adv.end]\\e\r\n\r\n",
+    "choices": [
+      "adv1022",
+      "adv.end"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1022",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]우리는 사무실에 발을 들였다.\\n\\n\\w8…\\w8…\\w8\\s[3]뭐지, 이 느낌.\\w8누구 있어?\\n\\n\\w8\\1이 기척, 보통 놈이 아니군.\\w8\\w8\\0어둑한 실내는 소름 끼칠 만큼 고요했고, 누구도 다가갈 수 없는 긴장감이 감돌았다.\\n\\w8그 날카로운 기운은 방 안쪽의 한 남자에게서 흘러나왔다.\\x\\c남자는 한때 워드나가 앉았던 커다란 의자에 깊숙이 몸을 묻고 흐릿한 눈으로 이쪽을 바라봤다.\\w8\\n백은처럼 빛나는 옷, 그리고 신성하기까지 한 위엄과 기품.\\w8우리는 그를 잘 알고 있었다.\\x\\c\\s[2]설마……\\w8호크윈드?!\\n\\n\\w8\\1틀림없다. 그놈이다.\\n\\w8\\w8\\0호크윈드「……누구냐」\\n\\n\\w8\\w8\\s[8]그러니까, 나는 마유라。\\w8그리고 이쪽의 작은 애는 우뉴. 잘 부탁해~.\\n\\n\\w8\\w8호크윈드「……」\\x\\c저기~, 왜 이런 데 있어?\\n\\n\\w8\\w8호크윈드「……뻔한 일. 워드나 토벌이다.\\w8그리고 이미 끝냈다」\\n\\n\\w8\\s[2]어, 끝냈다니…….\\n\\n\\w8\\w8호크윈드「”진짜” 워드나는 내 손으로 처단하여 지하에 봉인했다. 아뮬렛은 카도르트 신께 돌려드렸다」\\n\\n\\w8그럴 수가~!!\\x\\c\\s[4]그럼 일부러 여기까지 온 우리는 대체…….\\n\\n\\w8\\1완전히 헛걸음이군.\\n\\w8\\0으음~.\\n\\n\\w8\\w8그때 호크윈드가 천천히 일어섰다.\\x\\c호크윈드「너희에게서 사악한 기운이 느껴진다. 워드나의 권속이구나」\\n\\n\\w8\\s[2]뭐어!? 아니야, 전혀 아니야. 우뉴 쪽은 마물일지도 모르지만.\\n\\n\\w8\\1\\s[11]쓸데없는 소리 마.\\n\\w8\\w8\\0호크윈드「나를 속이려 해도 소용없다. 그놈처럼 영겁의 어둠으로 돌아가거라」\\n\\n\\w8…\\w8…\\w8\\s[4]아무래도 싸우는 수밖에 없겠네.\\n\\n\\w8\\1\\s[10]정말, 꽉 막힌 놈이군.\\x\\c1) 1 호크윈드\\n\\n\\w8\\*\\q[싸운다,adv1024]\\n\\q[딩크에게 전화한다,adv1023]\\e\r\n\r\n",
+    "choices": [
+      "adv1024",
+      "adv1023"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1023",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]그러고 보니 딩크 명함이 있었지.\\n\\n\\w8\\1그놈이면 호크윈드를 쓰러뜨릴 수 있다.\\n\\w8\\0그럼, 휴대폰으로.\\n\\n\\w8\\w8따르릉, 따르릉……\\w8찰칵.\\w8\\w8\\n「지금 거신 번호는 없는 번호입니다」\\n\\n\\w8…\\w8…\\w8\\s[4]왜?\\n\\n\\w8\\1꼭 MRON 같군.\\w8\\w8\\0어쩔 수 없네. 그냥 싸우자.\\x\\c1) 1 호크윈드\\n\\n\\w8\\*\\q[싸운다,adv1024]\\e\r\n\r\n",
+    "choices": [
+      "adv1024"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1024",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라: 바요~엔 시전!\\w8\\n하지만 호크윈드에게는 통하지 않았다.\\w8\\n\\n\\s[4]어라~?\\n\\n\\w8호크윈드는 웃어넘겼다.\\n\\n\\w8\\*\\q[그래도 싸운다,adv1025]\\e\r\n\r\n",
+    "choices": [
+      "adv1025"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1025",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라의 공격!\\w8\\n하지만 공격은 빗나갔다.\\w8\\n\\n\\s[4]안 통해~.\\n\\n\\w8호크윈드는 코웃음을 쳤다.\\n\\n\\w8\\*\\q[그래도 싸운다,adv1026]\\e\r\n\r\n",
+    "choices": [
+      "adv1026"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1026",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라의 공격!\\w8\\n하지만 공격은 빗나갔다.\\w8\\n\\n\\s[4]전혀 안 돼~.\\n\\n\\w8호크윈드는 무시하고 잡지에 푹 빠졌다.\\x\\c\\*\\q[아직 더 싸운다,adv1024]\\n\\q[이쪽도 잡지를 읽는다,adv1027]\\e\r\n\r\n",
+    "choices": [
+      "adv1024",
+      "adv1027"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1024",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 87마리를 소환해 적을 뭇매질했다!\\w8\\n하지만 호크윈드에게는 통하지 않았다.\\w8\\n\\n\\s[4]어라~?\\n\\n\\w8호크윈드는 웃어넘겼다.\\n\\n\\w8\\*\\q[아직 더 싸운다,adv1025]\\e\r\n\r\n",
+    "choices": [
+      "adv1025"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1025",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라의 공격!\\w8\\n하지만 공격은 빗나갔다.\\w8\\n\\n\\s[4]안 통해~.\\n\\n\\w8호크윈드는 코웃음을 쳤다.\\n\\n\\w8\\*\\q[아직 더 싸운다,adv1026]\\e\r\n\r\n",
+    "choices": [
+      "adv1026"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1026",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 36마리를 소환해 적을 뭇매질했다!\\w8\\n하지만 호크윈드에게는 통하지 않았다.\\w8\\n\\n\\s[4]전혀 안 돼~.\\n\\n\\w8호크윈드는 무시하고 잡지에 푹 빠졌다.\\x\\c\\*\\q[끝까지 싸운다,adv1024]\\n\\q[이쪽도 잡지를 읽는다,adv1027]\\e\r\n\r\n",
+    "choices": [
+      "adv1024",
+      "adv1027"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1027",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\w8…\\w8…\\w8。\\n\\n\\w8호크윈드「……」\\n\\n\\w8\\w8…\\w8…\\w8。\\n\\n\\w8호크윈드「……」\\n\\n\\w8…\\w8…\\w8\\s[7]아~, 끝이 안 나잖아! 역시 싸울래!\\x\\c\\t\\c\\0\\s[7]마유라의 공격!\\w8\\n하지만 공격은 빗나갔다.\\w8\\n\\n\\s[4]왜애~?\\n\\n\\w8호크윈드는 답장을 썼다.\\n\\n\\w8\\*\\q[역시 싸운다,adv1029]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv1029"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1029",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라의 공격!\\w8\\n하지만 공격은 빗나갔다.\\w8\\n\\n\\w8호크윈드는 손톱을 갈았다.\\n\\n\\w8\\s[4]짜증 나~.\\n\\n\\w8\\*\\q[끈질기게 싸운다,adv1030]\\e\r\n\r\n",
+    "choices": [
+      "adv1030"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1030",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 29마리를 소환해 적을 뭇매질했다!\\w8\\n하지만 호크윈드에게는 통하지 않았다.\\w8\\n\\n\\w8호크윈드는 초밥을 주문했다.\\n\\n\\w8\\s[7]아~, 자기만 먹다니 치사해!\\x\\c\\*\\q[끈질기게 싸운다,adv1024]\\n\\q[이쪽도 초밥을 주문한다,adv1031]\\e\r\n\r\n",
+    "choices": [
+      "adv1024",
+      "adv1031"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1024",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라의 공격!\\w8\\n하지만 공격은 빗나갔다.\\w8\\n\\n\\s[4]어라~?\\n\\n\\w8호크윈드는 웃어넘겼다.\\n\\n\\w8\\*\\q[끈질기게 싸운다,adv1025]\\e\r\n\r\n",
+    "choices": [
+      "adv1025"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1025",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라의 공격!\\w8\\n하지만 공격은 빗나갔다.\\w8\\n\\n\\s[4]안 통해~.\\n\\n\\w8호크윈드는 코웃음을 쳤다.\\n\\n\\w8\\*\\q[그래도 싸운다,adv1026]\\e\r\n\r\n",
+    "choices": [
+      "adv1026"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1026",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데몬 55마리를 소환해 적을 뭇매질했다!\\w8\\n하지만 호크윈드에게는 통하지 않았다.\\w8\\n\\n\\s[4]전혀 안 돼~.\\n\\n\\w8호크윈드는 무시하고 잡지에 푹 빠졌다.\\x\\c\\*\\q[끈질기게 싸운다,adv1024]\\n\\q[이쪽도 잡지를 읽는다,adv1027]\\e\r\n\r\n",
+    "choices": [
+      "adv1024",
+      "adv1027"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1027",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[0]\\w8…\\w8…\\w8。\\n\\n\\w8호크윈드「……」\\n\\n\\w8\\w8…\\w8…\\w8。\\n\\n\\w8호크윈드「……」\\n\\n\\w8…\\w8…\\w8\\s[7]아~, 끝이 안 나잖아! 역시 싸울래!\\x\\c\\t\\c\\0\\s[7]마유라: 아브리엘 시전!\\w8\\n마유라: 그레이터 데빌 74마리를 소환해 적을 뭇매질했다!\\w8\\n하지만 호크윈드에게는 통하지 않았다.\\w8\\n\\n\\s[4]왜애~?\\n\\n\\w8호크윈드는 답장을 썼다.\\n\\n\\w8\\*\\q[끝까지 싸운다,adv1029]\\e\\e\r\n\r\n",
+    "choices": [
+      "adv1029"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1029",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라의 공격!\\w8\\n하지만 공격은 빗나갔다.\\w8\\n\\n\\w8호크윈드는 손톱을 갈았다.\\n\\n\\w8\\s[4]짜증 나~.\\n\\n\\w8\\*\\q[그래도 싸운다,adv1030]\\e\r\n\r\n",
+    "choices": [
+      "adv1030"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1030",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[7]마유라의 공격!\\w8\\n하지만 공격은 빗나갔다.\\w8\\n\\n\\w8호크윈드는 초밥을 주문했다.\\n\\n\\w8\\s[7]아~, 자기만 먹다니 치사해!\\x\\c\\*\\q[아직 더 싸운다,adv1024]\\n\\q[이쪽도 초밥을 주문한다,adv1031]\\e\r\n\r\n",
+    "choices": [
+      "adv1024",
+      "adv1031"
+    ]
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "adv1031",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\t\\c\\0\\s[5]아, 여보세요. 최고급 30인분, 고추냉이 빼고 부탁드려요~.\\n\\n\\w8\\1야, 그걸 다 먹게?\\n\\w8\\0\\s[7]이렇게 된 이상 먹기 대결밖에 없잖아.\\n\\n\\w8호크윈드「훗, 나를 이길 수 있을 것 같으냐」\\n\\n\\w8\\w8\\1……왠지 이상하게 돌아가는군.\\x\\c\\0\\s[0]조금 뒤 초밥집 주인이 들어왔다.\\n\\n\\w8초밥집 주인「배달 왔습니다~」\\n\\n\\w8\\s[5]야호~, 초밥이다~!\\n\\n\\w8\\1……평소에 정크 푸드만 먹더니, 좋아하는 것도 보통이 아니군.\\x\\c호크윈드「더 많이 먹는 쪽이 이긴다. 시작하자」\\n\\n\\w8\\s[5]지는 쪽이 사는 거야.\\w8그럼, 잘 먹겠습니다~.\\w8\\1둘은 무서운 기세로 초밥을 먹기 시작했다.\\x\\c\\1\\w8…\\w8…\\w8…\\w8…\\w830분 뒤.\\w8\\w8\\0\\s[0]호크윈드「\\w8…\\w8…\\w8더는 못 먹겠다」\\n\\n\\w8\\s[5]어, 벌써 끝이야? 아직 50개도 안 먹었는데.\\w8\\n……아, 아저씨. 숭어알이랑 지느러미살이랑 아보카도 추가요~.\\w8우뉴, 차 좀 줘.\\n\\n\\w8\\1\\n괜찮냐? 벌써 80개는 먹었다.\\n\\w8\\0응? 완전 괜찮은데.\\w8\\1……。\\x\\c\\1\\w8…\\w8…\\w8…\\w8…\\w8한 시간 뒤.\\n\\w8\\0\\s[5]아~ 잘 먹었다. 승부 끝이네.\\n\\n\\w8\\w8호크윈드「……」\\n\\n\\w8\\w8\\s[0]그러니까…… 나는 129개, 호크윈드는 58개.\\n\\w8\\w8\\s[5]그런 고로, 내 승리~!\\x\\c\\0\\s[0]호크윈드「큭…… 이 빚은 언젠가 갚겠다」\\n\\n\\w8마지막 말을 남기고 호크윈드는 한 줄기 바람과 함께 사라졌다.\\n\\n\\w8\\w8\\1설마 이런 수로 이길 줄이야…….\\n\\w8\\0\\s[5]말만 번지르르했네.\\n\\w8\\1그보다 너 그 먹성은 대체 뭐냐.\\x\\c\\t\\c\\0\\s[0]격렬한 싸움(?)을 끝낸 우리는 오랜만에 지상으로 돌아왔다.\\n\\n\\w8\\1결국 이번엔 아무것도 못 얻었군.\\n\\w8\\0\\s[5]괜찮아, 뭐. 재미있었고 초밥도 잔뜩 먹었는걸.\\w8\\n게다가 진짜 아뮬렛은 미스릴 장갑이 없으면 다룰 수 없거든.\\n\\n\\w8\\1\\s[11]야, 너 처음부터 그걸 알고도……!\\n\\w8\\0\\s[8]아니, 방금 생각났어.\\n\\n\\w8\\1\\s[10]…\\w8…\\w8。\\x\\c\\0\\s[5]자아~, 돌아가서 하던 게임이나 마저 해야지.\\w8아, 우뉴, 돌아가는 길에 저녁거리 좀 사다 줘~.\\n\\n\\w8\\1……결국 난 언제나 이렇지.\\x\\c\\0\\n\\n\\n\\n\\n　　　　　　　　　 ～ 끝 ～\\e\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnBoot",
+    "choice": null,
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\1\\s[10]\\0\\s[5]또 만났네.\\w8\\1\\s[10]으윽. 또 너냐! 이쪽은 목발을 짚고 있단 말이다!\\0\\e\r\n\r\n",
+    "choices": []
+  },
+  {
+    "event": "OnChoiceSelect",
+    "choice": "braceattack",
+    "response": "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\0\\s[5]지금까지 얻은 아이템이야~.\\w8\\n\\n도적의 장갑\\n\\n\\w8이상.\\e\r\n\r\n",
+    "choices": []
+  }
+]

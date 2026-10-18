@@ -1,0 +1,963 @@
+[
+  {
+    "id": "siteoku",
+    "title": "시테오쿠: 사전적 의미보다 먼저 용례와 독자 문화를 확인하다",
+    "originalTerm": "シテオク",
+    "reading": "シテオク / 시테오쿠. 동사 しておく와 구별하는 고유한 표현으로 처리.",
+    "ja_summary": "1992年2月号の『マイコンBASICマガジン』では、マイコンソフト開発室の読者交流欄にシテオクという語が現れる。Hiaroは冒頭で年始の挨拶をし、誌面の月号と実際の発売月が異なることにも触れる。右下では読者から届いた絵を紹介し、その語の説明を求められると辞書を引くよう勧め、すぐに辞書には載っていないと付け加える。語義を明確に定義する記事ではなく、読者との共通理解を利用した冗談の文脈である。したがって、通常の動詞表現として韓国語に直訳せず、音写した名称を残す判断を支える。一方、この一号だけで初出、造語者、語源、後年の評価段階を確定することはできない。確認したのは当時の用例と、その用例が置かれた会話的な文脈である。",
+    "ko_context": "마유라의 시테오쿠를 일반 일본어 しておく로 분석하면 ‘미리 해 두다’ 같은 동작 표현으로 바뀌어 원문의 농담과 어긋난다. 조사에서는 현재 용어집의 뜻만 가져오기보다, 당시 PC 잡지의 독자 참여란에서 실제로 어떻게 쓰였는지 확인했다. 1992년 2월호 나니와 통신의 인사말·독자 그림·편지 모집이라는 지면 전체의 성격을 함께 읽었다.",
+    "evidence_chain": "① 제목과 Hiaro의 자기소개로 마이컴소프트 개발실의 독자 교류 지면임을 확인했다. ② 우측 하단의 그림 설명에서 시테오쿠가 실제 명칭처럼 쓰이는 것을 읽었다. ③ 사전을 찾아보라는 말 직후 사전에 없다고 덧붙이는 농담을 문맥과 함께 판독했다. ④ 이 용례는 보통 동사와 구별할 근거로 채택하되, 마유라의 세부 평가 규칙을 직접 설명한 문헌으로 확대하지 않았다.",
+    "alternatives": "첫 가설은 일반 동사 しておく를 가타카나로 적었다는 해석이었다. 그러나 그림을 지칭하고 독자와 그 뜻을 두고 농담하는 잡지 문맥은 고유한 문화적 표현이라는 해석을 뒷받침한다. 반대로 특정 감정 하나를 뜻하는 고정된 사전어로 단정하는 것도 피했다. 이 지면에는 명시적인 정의나 단계표가 없으므로, 단어의 전체 의미 체계는 이 한 자료만으로 닫을 수 없다.",
+    "decision": "패치에서는 시테오쿠라는 음역을 유지하고 일반 동사로 번역하지 않았다. 조사 안내에는 확인한 당대 용례와 잡지의 독자 문화라는 배경을 설명했다. 마유라 원문이 사용하는 평가 문맥과 외부 잡지의 용례는 연결해 소개하되, 10단계 규칙이나 조어설이 모두 이 지면에 적혀 있는 것처럼 출처를 합치지 않았다. 번역에 필요한 최소한의 의미 구별과 문화적 질감을 우선했다.",
+    "limits": "1992년 2월호의 사용을 확인한 것이며 그 이전 모든 호를 통독한 것은 아니다. 최초 사용 시점, 누가 처음 만들었는지, 단어의 정확한 조합 과정은 이 지면만으로 입증되지 않는다. 기사에 실제 발매월이 1월이라는 설명은 있지만 특정 발매일을 새로 확정하지 않았다. 마유라의 평가 단계와 후대 용어 해설을 당대 지면에서 직접 확인한 사실처럼 소급하지 않도록 각각의 출처를 구분했다.",
+    "terms": [
+      {
+        "ja": "シテオク",
+        "ko": "시테오쿠",
+        "role": "보통 동사와 분리해 보존한 핵심 표현"
+      },
+      {
+        "ja": "なにわ通信",
+        "ko": "나니와 통신",
+        "role": "독자 참여와 농담이 놓인 코너명"
+      },
+      {
+        "ja": "Hiaro",
+        "ko": "Hiaro",
+        "role": "지면 서두에서 자신을 밝히는 필자명"
+      }
+    ],
+    "short_quotes": [
+      {
+        "text": "今月のシテオク。",
+        "source_key": "siteoku199202",
+        "purpose": "실제 용례의 존재만 확인하는 짧은 구절"
+      }
+    ],
+    "status": "당대 용례 확인; 최초 사용·어원·단계 규칙 미확정",
+    "searchQueries": [
+      "シテオク なにわ通信",
+      "シテオク Hiaro",
+      "マイコンBASICマガジン 1992 2 シテオク"
+    ],
+    "source_metadata": [
+      {
+        "key": "siteoku199202",
+        "title": "マイコンBASICマガジン 1992年2月号・なにわ通信",
+        "publicationDate": "1992年2月号。本文は実発売月を1月と説明するが日付は未確定。",
+        "printedPage": "307",
+        "scanLocator": "zero-based leaf 282",
+        "url": "https://archive.org/details/basic-1992-02/page/n282/mode/1up",
+        "localEvidence": "work/final-release/research/siteoku/page-282.jpg",
+        "directScope": "제목·필자 서두·우측 하단 용례와 주변 그림·편지 모집 문맥 직접 판독"
+      }
+    ],
+    "ja_summary_label": "日本語調査要約（編集部要約・原文引用ではない）",
+    "ja_summary_note_ko": "아래 일본어는 원문을 이어 붙인 인용이나 번역이 아니라, 확인한 자료와 조사 판단을 바탕으로 새로 작성한 요약이다.",
+    "images": [
+      {
+        "path": "work/final-release/research/siteoku/page-282.jpg",
+        "caption": "BASIC 매거진 1992년 2월호 인쇄 307쪽 우측 하단 확대. 독자 그림과 시테오쿠에 관한 장난스러운 설명을 함께 대조했다.",
+        "url": "https://archive.org/details/basic-1992-02/page/n282/mode/1up",
+        "type": "당대 잡지 원지면",
+        "crop": [
+          0.63,
+          0.59,
+          0.94,
+          0.94
+        ],
+        "sourceTitle": "マイコンBASICマガジン 1992-02 なにわ通信",
+        "locator": "인쇄 307쪽 / 스캔 leaf 282"
+      }
+    ],
+    "sources": [
+      {
+        "title": "시테오쿠 원자료 판독 기록",
+        "path": "work/final-release/siteoku-evidence.json"
+      }
+    ],
+    "sourceLinks": [
+      {
+        "title": "マイコンBASICマガジン 1992年2月号・なにわ通信",
+        "url": "https://archive.org/details/basic-1992-02/page/n282/mode/1up",
+        "locator": "zero-based leaf 282"
+      }
+    ],
+    "reviewedAgainst": [
+      "work/portfolio/research-pages.json",
+      "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+    ],
+    "newResearchClaim": false,
+    "searchQueriesBasis": "보존 자료의 핵심어를 재조합한 재검색용 검색어. 이번 단계의 실제 검색 실행 로그가 아니다.",
+    "layoutSuggestion": {
+      "pageA": "일본어 조사 요약·핵심 용어·출처별 서지·원지면 확대",
+      "pageB": "한국어 맥락·증거사슬·경쟁 가설·반영·검증 범위"
+    }
+  },
+  {
+    "id": "equites",
+    "title": "에퀴테스: 탁점 하나의 차이를 교정 가능한 오기로 판단하다",
+    "originalTerm": "エクイデス",
+    "reading": "원문 エクイデス와 상품 표기 エクイテス를 구별. 최종 패치 에퀴테스.",
+    "ja_summary": "原辞書にはエクイデスという表記があり、そのまま音写すると韓国語名にも濁点の差が残る。しかし、1984年10月1日号の『ゲームマシン』に掲載されたセガの広告では、英字のEQUITESと片仮名のエクイテスが同じゲーム画面の上に示される。開発・販売の表示も同じ広告内で確認できる。さらに、まゆらの原辞書には正しいエクイテスという別の項目も存在する。外部の商品表示と内部の重複表記が一致するため、別作品を仮定し続けるより、テに濁点が付いた編集上の誤記として整理する根拠が強い。韓国語名はエクイテスに対応する音写へ修正した。ただし、これは原作者による訂正文の発見でも、公式韓国語商品名の確認でもない。同じ号の紹介記事と広告も、別々の刊行物とは数えない。",
+    "ko_context": "원사전 o.game.etc:56의 エクイデス를 그대로 음역한 중간 번역은 에퀴데스였다. 원본을 기준으로 작업하더라도 고유명사의 명백한 오기까지 그대로 확산할 필요는 없다. 다만 발음이 비슷하다는 직감으로 고쳐서는 안 되므로, 당대 제작·판매 측의 일본어와 영문 표제, 그리고 원사전 안의 다른 표기를 함께 확인해 교정 기준을 세웠다.",
+    "evidence_chain": "① Game Machine 제245호 PDF 11쪽의 왼쪽 광고면을 인쇄 21쪽으로 식별했다. ② 같은 게임 화면 위의 EQUITES와 エクイテス, 화면 아래 세가·알파 표시를 직접 읽었다. ③ 원사전에 정확한 エクイテス도 따로 있는 사실과 대조했다. ④ 외부 상품 표시와 내부 중복 표기가 합치므로 탁점 오기로 정규화했다. 같은 PDF의 기사와 광고는 한 호 안의 다른 근거로 기록했다.",
+    "alternatives": "エクイデス라는 별도 게임일 가능성과, 알려진 에퀴테스의 오기일 가능성을 구분했다. 별도 작품의 실물이나 당대 기록은 찾지 못했지만, 미검출만으로 부재를 증명한 것은 아니다. 교정을 결정한 긍정적 근거는 당대 광고의 양언어 표제와 원문 내부의 정확한 표기다. 원저자의 직접 정정이 없다는 이유만으로 이 일치까지 계속 미확인 처리하지는 않았다.",
+    "decision": "에퀴데스를 에퀴테스로 교정하고 적용 슬롯과 이전 표기를 이력에 남겼다. 조사 상태는 제작사 자료로 표제를 확인한 항목으로 분류했다. 여기서 ‘공식’은 일본어·영문 상품 표제의 출처 성격을 뜻하며 이번 한국어 음역이 공식 한국어명이라는 뜻은 아니다. 특정 이식판까지 지정하는 설명도 추가하지 않았다. 원문 보존과 실제 표시의 교정을 동시에 추적할 수 있게 했다.",
+    "limits": "새 근거는 이미 확보했던 잡지 PDF에서 제작사 광고면을 추가로 읽은 것이다. 이를 새로운 잡지 한 권이나 독립된 두 문헌의 발견으로 계산하지 않았다. 게임을 직접 실행해 광고 화면과 전 스테이지를 비교한 검증도 아니다. エクイデス가 생긴 구체적 입력 과정과 원저자의 의도는 확인하지 못했으므로, 오기 판정은 명시한 증거에 기초한 편집 판단으로 제시했다.",
+    "terms": [
+      {
+        "ja": "エクイデス",
+        "ko": "에퀴데스",
+        "role": "원사전의 교정 대상 표기"
+      },
+      {
+        "ja": "エクイテス",
+        "ko": "에퀴테스",
+        "role": "당대 상품 표제와 일치하는 최종 음역"
+      },
+      {
+        "ja": "EQUITES",
+        "ko": "Equites",
+        "role": "일본어 제목을 교차 확인하는 영문 로고"
+      },
+      {
+        "ja": "濁点",
+        "ko": "탁점",
+        "role": "テ와 デ의 차이를 설명하는 문자 수준의 단서"
+      }
+    ],
+    "short_quotes": [
+      {
+        "text": "EQUITES / エクイテス",
+        "source_key": "equites19841001",
+        "purpose": "같은 상품에 병기된 제목 대조"
+      }
+    ],
+    "status": "official 유지; 한국어명은 비공식 패치 음역",
+    "source_metadata": [
+      {
+        "key": "equites19841001",
+        "title": "ゲームマシン 第245号・セガ EQUITES広告",
+        "publicationDate": "1984-10-01（広告掲載号の日付）",
+        "printedPage": "21",
+        "scanLocator": "PDF 11쪽, 펼침면 왼쪽",
+        "url": "https://onitama.tv/gamemachine/pdf/19841001p.pdf",
+        "localEvidence": "work/research/round3-1-sources/equites-p11.png",
+        "directScope": "광고의 일본어·영문 표제, 화면, 세가·알파 표시 직접 판독"
+      }
+    ],
+    "ja_summary_label": "日本語調査要約（編集部要約・原文引用ではない）",
+    "ja_summary_note_ko": "아래 일본어는 원문을 이어 붙인 인용이나 번역이 아니라, 확인한 자료와 조사 판단을 바탕으로 새로 작성한 요약이다.",
+    "images": [
+      {
+        "path": "work/research/round3-1-sources/equites-p11.png",
+        "caption": "Game Machine 제245호 인쇄 21쪽 광고 확대. EQUITES / エクイテス 표기와 세가 광고라는 문맥을 확인했다.",
+        "url": "https://onitama.tv/gamemachine/pdf/19841001p.pdf",
+        "type": "당대 제작사 광고",
+        "crop": [
+          0.025,
+          0.04,
+          0.475,
+          0.51
+        ],
+        "sourceTitle": "Game Machine 1984-10-01 EQUITES 광고",
+        "locator": "인쇄 21쪽 / PDF 11쪽"
+      }
+    ],
+    "sources": [
+      {
+        "title": "최신 게임명 교정 이력: エクイデス",
+        "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+        "locator": "appliedCorrection / 에퀴데스 → 에퀴테스"
+      }
+    ],
+    "sourceLinks": [
+      {
+        "title": "ゲームマシン 第245号・セガ EQUITES広告",
+        "url": "https://onitama.tv/gamemachine/pdf/19841001p.pdf",
+        "locator": "PDF 11쪽, 펼침면 왼쪽"
+      }
+    ],
+    "reviewedAgainst": [
+      "work/portfolio/research-pages.json",
+      "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+    ],
+    "newResearchClaim": false,
+    "searchQueries": [
+      "\"エクイデス\" ゲーム",
+      "\"エクイテス\" site:onitama.tv/gamemachine/pdf/19841001p.pdf",
+      "\"エクイテス\" アルファ電子 セガ",
+      "\"エクイデス\" 広告",
+      "\"エクイテス\" アルファ セガ 1984",
+      "エクイテス Technopolis 1984"
+    ],
+    "searchQueriesBasis": "기존 조사 데이터에 보존된 검색어. 이번 편집 단계에서 새로 실행한 검색이라는 뜻은 아니다.",
+    "originalLocations": [
+      "o.game.etc:56"
+    ],
+    "layoutSuggestion": {
+      "pageA": "일본어 조사 요약·핵심 용어·출처별 서지·원지면 확대",
+      "pageB": "한국어 맥락·증거사슬·경쟁 가설·반영·검증 범위"
+    }
+  },
+  {
+    "id": "final-furlong",
+    "title": "파이널 펄롱: 광고와 발매 발표를 통해 바론이라는 음역을 교정하다",
+    "originalTerm": "ファイナルバロン",
+    "reading": "원문 ファイナルバロン / 상품명 ファイナルハロン / 영문 FINAL FURLONG. 최종 파이널 펄롱.",
+    "ja_summary": "まゆらの辞書ではファイナルバロンとなっているが、ナムコの当時資料はファイナルハロンを示す。1997年7月15日号の『ゲームマシン』の広告下部には、乗馬型の筐体と英字ロゴ、片仮名の題名が同時に載っている。広告とは別に、当時の発売発表も同じ日本語名を用い、1997年7月30日の発売を告知する。したがって、バとハの違いを理由に別の作品を想定するより、濁点の誤りとして整理する根拠がある。韓国語では英字のFurlongを参照して名称を修正し、以前の音写も変更履歴に残した。広告の掲載日と発売予定日を混同せず、この照合を実機試乗や全マニュアルの検証として表現しないことも重要である。公式資料で確認したのは商品名とその対応であり、公式韓国語名ではない。",
+    "ko_context": "o.game.etc:326의 ファイナルバロン은 처음에 파이널 바론으로 옮겨졌다. 그러나 실제 작품의 영문명과 무관한 이름을 만들 수 있는 차이라 추가 검토가 필요했다. 광고 이미지에서 일본어만 읽는 데 그치지 않고 기체 로고의 영문, 판매 회사, 당시 발표의 제목을 함께 비교했다. 문자 한 개를 고치는 판단에도 원문 표기와 상품명을 연결하는 근거를 남기는 사례다.",
+    "evidence_chain": "① Game Machine 1997년 7월 15일호 인쇄 24쪽 광고 하단에서 승마형 기체와 일본어·영문 제목을 확인했다. ② Namco의 당시 발매 발표가 같은 일본어 제목을 쓰는지 대조했다. ③ 원문 バ와 상품명 ハ의 탁점 차이를 분리하고, 영문 Furlong이 음역 선택을 보강한다고 판단했다. ④ 파이널 바론에서 파이널 펄롱으로 교정해 변경 사유와 적용 슬롯을 기록했다.",
+    "alternatives": "일본어 원문을 그대로 보존한 파이널 바론과, 당대 상품 자료로 정상화한 파이널 펄롱을 비교했다. 별도 ファイナルバロン 상품의 근거는 찾지 못했으나 검색 실패만으로 결론 내린 것은 아니다. 서로 다른 광고와 발매 발표가 같은 표제를 제시하는 긍정적 일치가 핵심이다. 원저자의 직접 정정은 없다는 점도 남겨, 자료 확인과 저자 의도 추정을 구분했다.",
+    "decision": "최종 표시를 파이널 펄롱으로 바꾸고 원문의 ファイナルバロン은 조사 데이터에 보존했다. 영문명의 의미나 게임 설명을 대사 안에 새로 덧붙이지는 않았다. 조사 결과는 원상품에 대응하는 편집상 교정으로 설명하며, 한국 시장에서 실제 사용된 공식 발매명이라고 주장하지 않았다. 광고를 본 날짜·광고 게재일·발매 발표에 담긴 출시일이 서로 다른 날짜임도 기록했다.",
+    "limits": "이 사례는 원상품명 식별과 음역 교정이다. 실물 승마 기체의 조작감, 전체 코스와 경기 조건, 운영·정비 매뉴얼을 검증한 결과는 아니다. 1997년 7월 15일은 광고가 실린 호의 날짜이고 7월 30일은 당시 발표에 제시된 발매일이다. 보존 웹 주소의 파일명만으로 보도자료 작성일을 새로 확정하지 않았으며, 광고에 있는 모든 기체를 별도의 조사 성과로 세지 않았다.",
+    "terms": [
+      {
+        "ja": "ファイナルバロン",
+        "ko": "파이널 바론",
+        "role": "원문의 탁점이 반영된 이전 음역"
+      },
+      {
+        "ja": "ファイナルハロン",
+        "ko": "파이널 하론",
+        "role": "당대 일본어 상품 표기 대조용; 최종 한국어 표기와 구별"
+      },
+      {
+        "ja": "FINAL FURLONG",
+        "ko": "파이널 펄롱",
+        "role": "최종 음역의 기준이 된 영문 표제"
+      }
+    ],
+    "short_quotes": [
+      {
+        "text": "FINAL FURLONG / ファイナルハロン",
+        "source_key": "furlong19970715",
+        "purpose": "기체 로고와 일본어 제목의 대응 확인"
+      }
+    ],
+    "status": "official 유지; 오기 정규화 적용",
+    "source_metadata": [
+      {
+        "key": "furlong19970715",
+        "title": "ゲームマシン 第545号・ナムコ広告",
+        "publicationDate": "1997-07-15（広告掲載号の日付）",
+        "printedPage": "24",
+        "scanLocator": "PDF 13쪽, 펼침면 오른쪽 하단",
+        "url": "https://onitama.tv/gamemachine/pdf/19970715p.pdf",
+        "localEvidence": "work/research/round3-1-sources/finalfurlong-last.png",
+        "directScope": "승마형 기체, 일본어 제목, 영문 로고, Namco 저작권 표시 판독"
+      },
+      {
+        "key": "furlong-release",
+        "title": "ナムコ 当時のファイナルハロン発売発表",
+        "publicationDate": "1997年7月の発表。本文が告知する発売日は1997-07-30。",
+        "printedPage": "웹 문서, 인쇄 쪽수 없음",
+        "scanLocator": "HTML 본문",
+        "url": "https://www.bandainamcoent.co.jp/corporate/press/namco/1997/1997_july/news_july08.html",
+        "directScope": "기존 조사에서 확인한 제목·승마형 기체·발매 발표 기록을 대조"
+      }
+    ],
+    "ja_summary_label": "日本語調査要約（編集部要約・原文引用ではない）",
+    "ja_summary_note_ko": "아래 일본어는 원문을 이어 붙인 인용이나 번역이 아니라, 확인한 자료와 조사 판단을 바탕으로 새로 작성한 요약이다.",
+    "images": [
+      {
+        "path": "work/research/round3-1-sources/finalfurlong-last.png",
+        "caption": "Game Machine 1997-07-15 인쇄 24쪽 Namco 광고 하단. 기체 로고의 FINAL FURLONG과 일본어 ファイナルハロン을 대조했다.",
+        "url": "https://onitama.tv/gamemachine/pdf/19970715p.pdf",
+        "type": "당대 제작사 광고",
+        "crop": [
+          0.525,
+          0.64,
+          0.975,
+          0.965
+        ],
+        "sourceTitle": "Game Machine 1997-07-15 Final Furlong 광고",
+        "locator": "인쇄 24쪽 / PDF 13쪽"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Namco 당시 ファイナルハロン 발매 발표",
+        "url": "https://www.bandainamcoent.co.jp/corporate/press/namco/1997/1997_july/news_july08.html",
+        "locator": "1997년 7월 보도자료"
+      },
+      {
+        "title": "최신 게임명 교정 이력: ファイナルバロン",
+        "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+      }
+    ],
+    "sourceLinks": [
+      {
+        "title": "ゲームマシン 第545号・ナムコ広告",
+        "url": "https://onitama.tv/gamemachine/pdf/19970715p.pdf",
+        "locator": "PDF 13쪽, 펼침면 오른쪽 하단"
+      },
+      {
+        "title": "ナムコ 当時のファイナルハロン発売発表",
+        "url": "https://www.bandainamcoent.co.jp/corporate/press/namco/1997/1997_july/news_july08.html",
+        "locator": "HTML 본문"
+      }
+    ],
+    "reviewedAgainst": [
+      "work/portfolio/research-pages.json",
+      "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+    ],
+    "newResearchClaim": false,
+    "searchQueries": [
+      "\"ファイナルバロン\" ゲーム",
+      "\"ファイナルハロン\" ナムコ 1997 公式",
+      "\"ファイナルバロン\" ナムコ",
+      "\"ファイナルハロン\" 1997 広告",
+      "Final Furlong Game Machine 1997"
+    ],
+    "searchQueriesBasis": "기존 조사 데이터에 보존된 검색어. 이번 편집 단계에서 새로 실행한 검색이라는 뜻은 아니다.",
+    "originalLocations": [
+      "o.game.etc:326"
+    ],
+    "layoutSuggestion": {
+      "pageA": "일본어 조사 요약·핵심 용어·출처별 서지·원지면 확대",
+      "pageB": "한국어 맥락·증거사슬·경쟁 가설·반영·검증 범위"
+    }
+  },
+  {
+    "id": "kax",
+    "title": "KAX: 짧은 제목·긴 부제·수록 디스크를 서로 다른 근거로 연결하다",
+    "originalTerm": "Ｋａｘ・グリーンアスパラの見る夢",
+    "reading": "KAX의 공식 발음 지정은 미확인. 한국어 표기는 KAX·그린 아스파라거스가 꾸는 꿈.",
+    "ja_summary": "1989年10月号の『マイコンBASICマガジン』299頁には、PC-9801版のサークに隠されたゲームを扱う読者投稿がある。単にKAXという文字が出るだけでなく、二枚目のディスク内の同名ディレクトリを使う準備手順が示され、本編、機種、収録場所が一つの文脈で結び付く。一方、長い副題は後年の日本語Wiki資料に頼る部分であり、当時の投稿で副題まで確認したわけではない。原辞書の見ると後年資料の観るも区別して記録する。この組合せによりPC-9801版サークの付録ゲームとして整理できるが、似た名前のX68000同人作品を同一作品へ統合する根拠にはならない。複数のWikiが同じ記述を持つことも、独立した取材が複数あることを意味しない。",
+    "ko_context": "원문 o.game.etc:171은 짧은 Kax와 특이한 긴 부제를 한 항목에 결합한다. 이름만 검색하면 다른 기종의 동인 게임과 보존 사이트 파일도 함께 나와 잘못 연결하기 쉽다. 조사에서는 제목과 비슷한 그림을 찾는 방식에서 벗어나 어떤 본편의 어느 판본에 어떤 경로로 수록되었는지를 확인했다. 부제까지 같은 수준의 1차 자료로 입증됐는지도 따로 나누어 평가했다.",
+    "evidence_chain": "① BASIC 매거진 인쇄 299쪽 가운데 투고에서 PC-9801판 사크와 KAX가 한 문장 안에 연결됨을 읽었다. ② No.2 디스크의 KAX 디렉터리를 사용하는 준비 절차로 수록 위치를 확인했다. ③ 긴 부제는 후대 일본어 게임음악 위키와 사크 항목으로 보강했다. ④ 당시 자료가 입증한 기종·수록 관계와 후대 자료가 제시한 부제를 합쳐 문헌 식별로 정리하되 근거의 층위를 유지했다.",
+    "alternatives": "X68000용 동인 Kax도 보존 목록에 있지만, 그 게임을 PC-9801 사크의 부록과 잇는 제작자·배포물 증거는 없다. 확보한 X68000 화면에는 긴 부제도 보이지 않아 동일성의 증거로 채택하지 않았다. 두 일본어 위키가 같은 부제를 쓴다는 점 역시 독립된 두 취재로 계산하지 않았다. 원문 見る와 후대 표기 観る의 차이는 한국어 번역에서 사라지더라도 기록에는 남겼다.",
+    "decision": "KAX·그린 아스파라거스가 꾸는 꿈이라는 현재 한국어 표기를 유지하고, 자료 대조로 식별된 항목으로 분류했다. 당대 원지면의 실행 위치는 작품의 정체를 설명하는 근거로 사용했으며 사용자가 따라 해야 할 설치 절차로 안내하지 않았다. 대소문자 정리는 반영하되 공식 발음이나 원게임 타이틀의 정확한 부제 한자를 새로 확인한 것처럼 쓰지 않았다.",
+    "limits": "당대 투고의 실행법을 읽었지만 실제 원디스크를 조작하거나 부록 게임을 실행한 것은 아니다. 긴 부제 전체와 観る 표기는 당시 게임 화면에서 확인하지 못했다. 후대 위키의 최초 출전과 상호 의존성도 미확인이다. 그러므로 확정 범위는 본편·기종·숨은 게임의 대응이며, PC-98과 X68000 자료를 합치거나 원작자의 모든 의도를 입증했다는 의미로 확장하지 않았다.",
+    "terms": [
+      {
+        "ja": "KAX",
+        "ko": "KAX",
+        "role": "게임명과 디렉터리명이 연결되는 식별 단서"
+      },
+      {
+        "ja": "サーク",
+        "ko": "사크 / Xak",
+        "role": "숨은 게임을 수록한 본편"
+      },
+      {
+        "ja": "PC-9801",
+        "ko": "PC-9801",
+        "role": "동명 작품과 구별할 기종"
+      },
+      {
+        "ja": "見る／観る",
+        "ko": "보다 / 감상하다 계열의 표기 차이",
+        "role": "원문과 후대 부제에서 달라지는 한자; 원기록에 보존"
+      }
+    ],
+    "short_quotes": [
+      {
+        "text": "KAX",
+        "source_key": "kax198910",
+        "purpose": "당대 표제의 짧은 핵심 이름"
+      }
+    ],
+    "status": "documented 유지; 부제의 당대 원화면과 공식 독음은 미확인",
+    "source_metadata": [
+      {
+        "key": "kax198910",
+        "title": "マイコンBASICマガジン 1989年10月号・読者投稿",
+        "publicationDate": "1989年10月号。正確な発売日は今回未確定。",
+        "printedPage": "299",
+        "scanLocator": "zero-based leaf 254",
+        "url": "https://archive.org/details/basic-1989-10/page/n254/mode/1up",
+        "localEvidence": "work/research/round4/sources-1/basic-1989-10-leaf254.jpg",
+        "directScope": "가운데 투고의 본편·기종·KAX 디렉터리·No.2 디스크 절차 판독"
+      },
+      {
+        "key": "kax-wiki-music",
+        "title": "みんなで決めるゲーム音楽ベスト100まとめwiki・サーク",
+        "publicationDate": "후대 공동 편집 자료, 해당 문장의 최초 게시일 미확인",
+        "printedPage": "웹 문서",
+        "scanLocator": "PC-9801판 부록 게임 언급",
+        "url": "https://w.atwiki.jp/gamemusicbest100/pages/348.html",
+        "directScope": "기존 조사에서 확인한 긴 부제 표기; 당대 원출전은 미제시"
+      },
+      {
+        "key": "kax-wikipedia",
+        "title": "日本語版Wikipedia・サーク",
+        "publicationDate": "후대 공동 편집 자료, 최초 취재 경로 미확인",
+        "printedPage": "웹 문서",
+        "scanLocator": "PC-9801版 단락",
+        "url": "https://ja.wikipedia.org/wiki/サーク",
+        "directScope": "긴 부제와 PC-9801 연결; 다른 위키와 독립성 미확인"
+      }
+    ],
+    "ja_summary_label": "日本語調査要約（編集部要約・原文引用ではない）",
+    "ja_summary_note_ko": "아래 일본어는 원문을 이어 붙인 인용이나 번역이 아니라, 확인한 자료와 조사 판단을 바탕으로 새로 작성한 요약이다.",
+    "images": [
+      {
+        "path": "work/research/round4/sources-1/basic-1989-10-leaf254.jpg",
+        "caption": "BASIC 매거진 인쇄 299쪽 가운데 투고 확대. PC-9801판 사크, KAX, No.2 디스크의 디렉터리라는 연결을 확인했다.",
+        "url": "https://archive.org/details/basic-1989-10/page/n254/mode/1up",
+        "type": "당대 독자 투고 원지면",
+        "crop": [
+          0.37,
+          0.35,
+          0.65,
+          0.62
+        ],
+        "sourceTitle": "マイコンBASICマガジン 1989-10 KAX 투고",
+        "locator": "인쇄 299쪽 / leaf 254"
+      }
+    ],
+    "sources": [
+      {
+        "title": "게임음악 일본어 위키: サーク",
+        "url": "https://w.atwiki.jp/gamemusicbest100/pages/348.html",
+        "locator": "후대의 긴 부제 표기"
+      },
+      {
+        "title": "최신 게임명 데이터: KAX",
+        "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+      }
+    ],
+    "sourceLinks": [
+      {
+        "title": "マイコンBASICマガジン 1989年10月号・読者投稿",
+        "url": "https://archive.org/details/basic-1989-10/page/n254/mode/1up",
+        "locator": "zero-based leaf 254"
+      },
+      {
+        "title": "みんなで決めるゲーム音楽ベスト100まとめwiki・サーク",
+        "url": "https://w.atwiki.jp/gamemusicbest100/pages/348.html",
+        "locator": "PC-9801판 부록 게임 언급"
+      },
+      {
+        "title": "日本語版Wikipedia・サーク",
+        "url": "https://ja.wikipedia.org/wiki/サーク",
+        "locator": "PC-9801版 단락"
+      }
+    ],
+    "reviewedAgainst": [
+      "work/portfolio/research-pages.json",
+      "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+    ],
+    "newResearchClaim": false,
+    "searchQueries": [
+      "\"KAX\" \"グリーンアスパラ\"; \"サーク\" \"KAX\" PC98 裏技; \"グリーンアスパラの見る夢\"; \"グリーンアスパラの観る夢\"",
+      "BASIC 1989-10 OCR의 kax + サーク",
+      "BASIC·LOGiN·Oh!PC OCR: KAX / アスパラ",
+      "D4 2008-02-19 PC-98 Xak 발표문 및 1989·1990 베ーマガ 레스큐 색인",
+      "{\"query\":\"\\\"KAX\\\" \\\"グリーンアスパラ\\\"; \\\"サーク\\\" \\\"KAX\\\" PC98 裏技; \\\"グリーンアスパラの見る夢\\\"; \\\"グリーンアスパラの観る夢\\\"\",\"result\":\"일본 위키에서 긴 부제를 새로 찾았다. 원문의 見る 그대로의 독립 원자료는 확보하지 못했다.\"}",
+      "{\"query\":\"BASIC 1989-10 OCR의 kax + サーク\",\"result\":\"공동 코퍼스에서 실질적 문맥 발견 후 leaf254 / p299 원스캔 확인.\"}",
+      "{\"query\":\"BASIC·LOGiN·Oh!PC OCR: KAX / アスパラ\",\"result\":\"다수 KAX 일치는 BASIC 변수·FAX 오인식으로 제외. KAX 게임의 유효한 지면은 위 p299.\"}",
+      "{\"query\":\"D4 2008-02-19 PC-98 Xak 발표문 및 1989·1990 베ーマガ 레스큐 색인\",\"result\":\"발표문은 Xak PC98만 설명하고 KAX 부제는 말하지 않아 부제의 공식 근거로 사용하지 않았다.\"}"
+    ],
+    "searchQueriesBasis": "기존 조사 데이터에 보존된 검색어. 이번 편집 단계에서 새로 실행한 검색이라는 뜻은 아니다.",
+    "originalLocations": [
+      "o.game.etc:171"
+    ],
+    "layoutSuggestion": {
+      "pageA": "일본어 조사 요약·핵심 용어·출처별 서지·원지면 확대",
+      "pageB": "한국어 맥락·증거사슬·경쟁 가설·반영·검증 범위"
+    }
+  },
+  {
+    "id": "mr-pac",
+    "title": "MR.PAC!: 경품명에서 광고와 리뷰로 되짚어 제품을 식별하다",
+    "originalTerm": "Ｍｒ．Ｐａｃｋ！",
+    "reading": "공식 광고 일본어 ミスターパック！와 영문 MR.PAC!를 확인. 최종 패치 미스터 팩!.",
+    "ja_summary": "調査の入口は1985年1月号の『Oh!MZ』にある景品名だった。しかし、景品一覧だけでは機種やメーカーを確定できないため、前の号へ戻って広告とレビューを照合した。1984年7月号のメーカー広告にはMR.PAC!のロゴ、日本語の読み、X1・X1C、テープ、四千円が並ぶ。十月号のレビューも同じメーカーと価格を示し、街のリンゴを拾い、敵を避けながら進む遊びや、他のナムコ作品を思わせる仕掛けを説明する。この一致から、原辞書のPackという綴りを商品のPACへ対応付ける判断を行った。韓国語では読みを生かした名称に整理したが、広告の予告だけでPC-8801版が実際に発売されたとまでは言えない。レビューに載る画面の判読と、調査者自身によるゲームの実行も区別した。",
+    "ko_context": "원문 o.game.etc:494의 Ｍｒ．Ｐａｃｋ！는 영어 철자만 보면 범용적인 이름이라 다른 유명 게임에 잘못 대응시킬 수 있었다. 1985년 경품 당첨자 목록에서 짧은 표기를 찾았지만 그 자체로 작품을 결정하지 않았다. 이전 호의 광고와 리뷰를 거슬러 읽으며 기종·판매 주체·가격·게임 내용이 같은 상품으로 연결되는지 확인한 사례다.",
+    "evidence_chain": "① 1985년 1월호의 경품명은 탐색 단서로만 사용했다. ② 1984년 7월호 제조사 광고에서 MR.PAC!와 일본어 독음, X1·X1C 테이프판 4,000엔을 확인했다. ③ 10월호 인쇄 123쪽의 리뷰에서 같은 제작사·기종·가격과 게임 화면을 대조했다. ④ 사과 수집과 적 회피, 패러디 요소라는 내용까지 연결되어 원문의 Pack을 해당 상품 PAC에 대응시키는 근거를 확보했다.",
+    "alternatives": "단순히 팩맨의 다른 표기라고 처리하거나 원문의 Pack 철자만 보존하는 방법을 검토 대상에서 구분했다. 채택한 작품은 독자적인 상품 광고와 리뷰가 있는 X1 게임이다. 원문에 k가 붙은 원인을 제작자의 진술로 확인한 것은 아니므로 오기 해석은 연구 판단으로 명시했다. 광고의 PC-8801/mkII 예정 문구는 X1 제품의 실재와 다른 종류의 근거로 분리했다.",
+    "decision": "현재 패치 표기는 미스터 팩!으로 적용하고 정식 영문 로고는 MR.PAC!로 안내했다. 초기 1.1 조사 기록에 남아 있던 Mr．Pack！ 상태를 최신 결과로 반복하지 않았다. 원문 문자열, 과거 번역, 상품 표제, 현재 한국어 표기를 따로 보존해 변화의 이유를 확인할 수 있게 했다. 게임 내용을 조사했어도 다른 남코 작품의 패러디를 대사에 새 설명으로 덧붙이지는 않았다.",
+    "limits": "당대 리뷰의 설명과 삽입 화면을 판독했으며 게임 본편을 직접 실행해 모든 적 행동과 점수 규칙을 검증한 것은 아니다. 7월 광고가 예고한 PC-8801판의 실제 발매는 이 자료로 확인되지 않는다. 광고면은 인쇄 쪽 번호가 없고 PDF 184쪽이라는 위치만 확인된다. 10월 리뷰의 인쇄 123쪽과 PDF 125쪽도 구분해, 숫자가 다른 사실을 자료 오류로 오인하지 않았다.",
+    "terms": [
+      {
+        "ja": "MR.PAC!",
+        "ko": "미스터 팩!",
+        "role": "광고에 적힌 영문 상품 로고"
+      },
+      {
+        "ja": "ミスターパック！",
+        "ko": "미스터 팩!",
+        "role": "한글 음역을 확인하는 당대 일본어 독음"
+      },
+      {
+        "ja": "X1・X1C",
+        "ko": "X1·X1C",
+        "role": "광고에서 확인한 실제 판매 기종"
+      },
+      {
+        "ja": "タスクフォーツ高知",
+        "ko": "타스크포츠 고치(당시 지면 표기)",
+        "role": "당시 광고·리뷰에 적힌 판매 주체"
+      }
+    ],
+    "short_quotes": [
+      {
+        "text": "MR.PAC! / ミスターパック！",
+        "source_key": "mrpac198407",
+        "purpose": "영문 철자와 일본어 독음 대조"
+      }
+    ],
+    "status": "official 유지; 최신 표기는 미스터 팩!",
+    "source_metadata": [
+      {
+        "key": "mrpac198407",
+        "title": "Oh!MZ 1984年7月号・タスクフォーツ高知広告",
+        "publicationDate": "1984年7月号。正確な発売日は今回未確定。",
+        "printedPage": "광고면 쪽수 미표시",
+        "scanLocator": "PDF 184쪽",
+        "url": "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-07.pdf#page=184",
+        "localEvidence": "work/research/round4/mrpac-198407-p184.png",
+        "directScope": "로고·일본어 독음·기종·매체·가격·다른 기종 예고 판독"
+      },
+      {
+        "key": "mrpac198410",
+        "title": "Oh!MZ 1984年10月号・Mr. Pac!レビュー",
+        "publicationDate": "1984年10月号。正確な発売日は今回未確定。",
+        "printedPage": "123",
+        "scanLocator": "PDF 125쪽",
+        "url": "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-10.pdf#page=125",
+        "localEvidence": "work/research/round4/mrpac-198410-p123.png",
+        "directScope": "제목·리뷰 본문·게임 화면·사양과 가격란 판독"
+      },
+      {
+        "key": "mrpac198501",
+        "title": "Oh!MZ 1985年1月号・11月号プレゼント当選者発表",
+        "publicationDate": "1985年1月号",
+        "printedPage": "160",
+        "scanLocator": "PDF 162쪽 / leaf 161",
+        "url": "https://archive.org/details/OhMZ19850101X1TurboBIOS/page/n161/mode/1up",
+        "directScope": "기존 조사에서 경품명 확인; 이 목록만으로 기종을 확정하지 않음"
+      }
+    ],
+    "ja_summary_label": "日本語調査要約（編集部要約・原文引用ではない）",
+    "ja_summary_note_ko": "아래 일본어는 원문을 이어 붙인 인용이나 번역이 아니라, 확인한 자료와 조사 판단을 바탕으로 새로 작성한 요약이다.",
+    "images": [
+      {
+        "path": "work/research/round4/mrpac-198407-p184.png",
+        "caption": "1984년 7월 제조사 광고의 MR.PAC! 부분 확대. 로고·일본어 독음·X1 기종·가격을 같은 영역에서 읽었다.",
+        "url": "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-07.pdf#page=184",
+        "type": "당대 제조사 광고",
+        "crop": [
+          0.04,
+          0.72,
+          0.465,
+          0.875
+        ],
+        "sourceTitle": "Oh!MZ 1984-07 タスクフォーツ高知 광고",
+        "locator": "PDF 184쪽 / 인쇄 쪽수 미표시"
+      },
+      {
+        "path": "work/research/round4/mrpac-198410-p123.png",
+        "caption": "1984년 10월 리뷰 하단의 사양란과 실제 게임 사진. 광고에서 식별한 제품과 내용이 이어지는지 확인했다.",
+        "url": "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-10.pdf#page=125",
+        "type": "당대 리뷰와 게임 화면",
+        "crop": [
+          0.35,
+          0.7,
+          0.96,
+          0.96
+        ],
+        "sourceTitle": "Oh!MZ 1984-10 Mr. Pac! 리뷰",
+        "locator": "인쇄 123쪽 / PDF 125쪽"
+      }
+    ],
+    "sources": [
+      {
+        "title": "최신 게임명 데이터: Ｍｒ．Ｐａｃｋ！",
+        "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+      }
+    ],
+    "sourceLinks": [
+      {
+        "title": "Oh!MZ 1984年7月号・タスクフォーツ高知広告",
+        "url": "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-07.pdf#page=184",
+        "locator": "PDF 184쪽"
+      },
+      {
+        "title": "Oh!MZ 1984年10月号・Mr. Pac!レビュー",
+        "url": "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-10.pdf#page=125",
+        "locator": "PDF 125쪽"
+      },
+      {
+        "title": "Oh!MZ 1985年1月号・11月号プレゼント当選者発表",
+        "url": "https://archive.org/details/OhMZ19850101X1TurboBIOS/page/n161/mode/1up",
+        "locator": "PDF 162쪽 / leaf 161"
+      }
+    ],
+    "reviewedAgainst": [
+      "work/portfolio/research-pages.json",
+      "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+    ],
+    "newResearchClaim": false,
+    "searchQueries": [
+      "\"Mr.Pack!\" game",
+      "\"Mr.Pac\" MZ",
+      "\"Mr.PAC\" \"1984\"",
+      "\"ミスターパック\" シャープ",
+      "Oh!MZ 1984년 1–12월 각 OCR의 mrpac / mrpack / ミスターパック",
+      "I/O·월간 마이컴·마이컴 BASIC 매거진·LOGiN·Oh!MZ/PC/FM 등 확장 코퍼스의 일본어·영문·구두점 제거 변형 검색. 아카이브 합본의 두 번째 이후 OCR 파일도 추가 검색. 정확한 접근·성공 수는 period-corpus-audit.json 참조.",
+      "일반 웹 검색은 현대 게임·음악가·포장재·압축 도구로 혼선. 1985-01 원지면 단서를 사용해 1984년 합본의 개별 12개 호를 재검색했고 7월 광고와 10월 리뷰로 확인.",
+      "검색어: \"Mr.Pack!\" game | \"Mr.Pac\" MZ | \"Mr.PAC\" \"1984\" | \"ミスターパック\" シャープ | Oh!MZ 1984년 1–12월 각 OCR의 mrpac / mrpack / ミスターパック"
+    ],
+    "searchQueriesBasis": "기존 조사 데이터에 보존된 검색어. 이번 편집 단계에서 새로 실행한 검색이라는 뜻은 아니다.",
+    "originalLocations": [
+      "o.game.etc:494"
+    ],
+    "layoutSuggestion": {
+      "pageA": "일본어 조사 요약·핵심 용어·출처별 서지·원지면 확대",
+      "pageB": "한국어 맥락·증거사슬·경쟁 가설·반영·검증 범위"
+    }
+  },
+  {
+    "id": "scop",
+    "title": "SCOP: 보통명사 검색 결과를 버리고 표제·기종 열을 읽다",
+    "originalTerm": "スコップ",
+    "reading": "スコップ와 SCOP의 상품 병기 확인. 패치 한국어 표기는 스콥.",
+    "ja_summary": "スコップは道具の一般名でもあるため、検索で見つかる語をすべて作品名として扱うことはできない。別ゲームの道具の説明や、同じ語を含む投稿者名を除外したうえで、1994年12月2日号の『LOGiN』の発売予定表を読んだ。該当項目はMacintosh欄ではなくWindows欄に置かれ、SCOPとの併記、メーカー、価格、十一月下旬の予定が分かる。同じ号の販売広告でもWindows用として掲示される。他方、後年の保存サイトにある実物CDの写真はMacintosh版と製品番号を示す。両者を合わせれば同じ題名の商品資料は得られるが、写真にない発売年や版の前後関係まで補うことはできない。原辞書の指すOSは特定せず、日本語表題との対応を確認した名称として韓国語訳を整理した。",
+    "ko_context": "원문 o.game.etc:551의 スコップ는 ‘삽’이라는 일반 단어와 겹쳐 잡지 OCR에서 관련 없는 결과가 많이 나왔다. 제목이 비슷한 프로그램, 도구 설명, 투고자의 이름을 같은 작품의 근거로 섞을 위험이 있었다. 조사에서는 단어 발견을 작품 발견과 구분하고, 실제 표의 제목·회사·기종 열을 읽는 단계로 넘어가 Windows와 Macintosh 자료의 역할도 분리했다.",
+    "evidence_chain": "① 다른 게임의 삽 도구와 スコップ松本라는 이름을 제목 증거에서 제외했다. ② LOGiN 인쇄 11쪽의 Windows 구획에서 スコップ―SCOP―, 스파이스, RPG, 11,200엔, 11월 하순 예정을 읽었다. ③ 같은 호 소매 광고의 WIN 표기로 다시 대조했다. ④ 별도 원제품 CD 사진에서 Macintosh CD-ROM과 SPR-304를 확인해 두 기종의 증거를 섞지 않고 함께 기록했다.",
+    "alternatives": "SCOOP-3는 JR-100용 별도 작품이며 본문 속 삽이 SCOP라는 상품명을 입증하지 않는다. エイリアンFMパニック의 도구나 スコップ松本라는 필명도 같은 이유로 제외했다. Macintosh 실물 사진만 먼저 보면 일본어 이름과 출시연도를 추정할 수 있지만 사진에는 그 정보가 없다. 반대로 Windows 예정표가 있다는 이유로 Macintosh판을 오기나 같은 디스크라고 간주하지 않았다.",
+    "decision": "한국어 표기를 스콥으로 적용하고 일본어 표제와 제품명이 대응한다는 문헌 식별 결과를 유지했다. 문서에는 Windows 예정표·판매 광고와 Macintosh 실물의 근거를 각각 적었다. 원문이 기종을 명시하지 않으므로 특정 OS를 제목에 추가하거나 버전 우열을 정하지 않았다. 예정 시기와 실제 판매를 구분해, 자료가 입증한 범위만 결과 카드에 제시했다.",
+    "limits": "발매 예정표는 예정 정보이고 소매 광고도 실제 재고나 판매 완료를 보장하지 않는다. 두 기종 판본의 정확한 출시일과 선후 관계는 확인하지 못했다. CD 사진의 연대와 일본어 독음도 사진 자체에서 읽히지 않는다. 프로그램이나 디스크 이미지를 내려받아 실행한 작업은 없으며, 표에 RPG로 기재되었다는 사실을 본편의 모든 시스템을 검증한 결과로 확대하지 않았다.",
+    "terms": [
+      {
+        "ja": "スコップ―SCOP―",
+        "ko": "스콥",
+        "role": "당대 표에서 직접 연결된 일본어·영문 상품명"
+      },
+      {
+        "ja": "WINDOWS／WIN",
+        "ko": "Windows",
+        "role": "기종 오독을 막기 위해 확인한 구획과 열"
+      },
+      {
+        "ja": "スパイス／SPICE",
+        "ko": "스파이스",
+        "role": "표와 실물에서 대응하는 제작·판매 주체"
+      },
+      {
+        "ja": "SPR-304",
+        "ko": "SPR-304",
+        "role": "Macintosh 원제품 레이블의 식별 코드"
+      }
+    ],
+    "short_quotes": [
+      {
+        "text": "スコップ―SCOP―",
+        "source_key": "scop19941202schedule",
+        "purpose": "일본어 표제가 영문 제품명과 직접 연결됨을 확인"
+      }
+    ],
+    "status": "documented 유지; 원문이 가리키는 특정 OS·출시일은 미확정",
+    "source_metadata": [
+      {
+        "key": "scop19941202schedule",
+        "title": "LOGiN 1994年12月2日号・発売予定表",
+        "publicationDate": "1994-12-02号。掲載予定は11月下旬。",
+        "printedPage": "11",
+        "scanLocator": "PDF 11쪽 / leaf 10, 오른쪽 Windows 구획",
+        "url": "https://archive.org/details/login-december-2nd-1994/page/n10/mode/1up",
+        "localEvidence": "work/research/round4/login-december-2nd-1994-p11.jpg",
+        "directScope": "기종 구획·표제·RPG·회사·가격·예정 월과 시기 판독"
+      },
+      {
+        "key": "scop19941202retail",
+        "title": "LOGiN 1994年12月2日号・BROS!小売広告",
+        "publicationDate": "1994-12-02号",
+        "printedPage": "광고면 쪽수 미표시",
+        "scanLocator": "PDF 354쪽 / leaf 353",
+        "url": "https://archive.org/details/login-december-2nd-1994/page/n353/mode/1up",
+        "localEvidence": "work/research/round4/login-december-2nd-1994-p354.jpg",
+        "directScope": "Mac/Windows 판매표의 표제·WIN·정가와 판매가 열 판독"
+      },
+      {
+        "key": "scop-cd",
+        "title": "SCOP Macintosh CD-ROMの現物写真",
+        "publicationDate": "실물 인쇄일·사진 게시일 미확인",
+        "printedPage": "책 지면이 아닌 실물 레이블",
+        "scanLocator": "공개 사진 / SPR-304",
+        "url": "https://www.macintoshrepository.org/27044-scop",
+        "localEvidence": "work/research/round4/sources-2/scop-cd.jpg",
+        "directScope": "SCOP·SPICE·Macintosh CD-ROM·제품 코드 판독; 실행 없음"
+      }
+    ],
+    "ja_summary_label": "日本語調査要約（編集部要約・原文引用ではない）",
+    "ja_summary_note_ko": "아래 일본어는 원문을 이어 붙인 인용이나 번역이 아니라, 확인한 자료와 조사 판단을 바탕으로 새로 작성한 요약이다.",
+    "images": [
+      {
+        "path": "work/research/round4/scop-table-crop.png",
+        "caption": "LOGiN 소매점 광고의 판매표 발췌. スコップ・SCOP 옆의 WIN 표기를 Macintosh로 읽지 않도록 열을 대조했다.",
+        "url": "https://archive.org/details/login-december-2nd-1994/page/n353/mode/1up",
+        "type": "당대 판매 광고 발췌",
+        "sourceTitle": "LOGiN 1994-12-02 BROS! 광고",
+        "locator": "PDF 354쪽 / 인쇄 쪽수 미표시"
+      },
+      {
+        "path": "work/research/round4/sources-2/scop-cd.jpg",
+        "caption": "후대 보존 사이트에 공개된 원제품 CD 사진. Macintosh판 실재를 확인하지만 일본어 독음이나 연도까지 이 사진에서 읽을 수는 없다.",
+        "url": "https://www.macintoshrepository.org/27044-scop",
+        "type": "후대에 보존된 원제품 사진",
+        "sourceTitle": "SCOP Macintosh CD-ROM 실물",
+        "locator": "SPR-304 레이블"
+      }
+    ],
+    "sources": [
+      {
+        "title": "LOGiN 1994-12-02 발매 예정표",
+        "url": "https://archive.org/details/login-december-2nd-1994/page/n10/mode/1up",
+        "locator": "인쇄 11쪽"
+      },
+      {
+        "title": "최신 게임명 데이터: スコップ",
+        "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+      }
+    ],
+    "sourceLinks": [
+      {
+        "title": "LOGiN 1994年12月2日号・発売予定表",
+        "url": "https://archive.org/details/login-december-2nd-1994/page/n10/mode/1up",
+        "locator": "PDF 11쪽 / leaf 10, 오른쪽 Windows 구획"
+      },
+      {
+        "title": "LOGiN 1994年12月2日号・BROS!小売広告",
+        "url": "https://archive.org/details/login-december-2nd-1994/page/n353/mode/1up",
+        "locator": "PDF 354쪽 / leaf 353"
+      },
+      {
+        "title": "SCOP Macintosh CD-ROMの現物写真",
+        "url": "https://www.macintoshrepository.org/27044-scop",
+        "locator": "공개 사진 / SPR-304"
+      }
+    ],
+    "reviewedAgainst": [
+      "work/portfolio/research-pages.json",
+      "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+    ],
+    "newResearchClaim": false,
+    "searchQueries": [
+      "\"スコップ\" \"マイコン\" ゲーム",
+      "\"スコップ\" \"ベーマガ\"",
+      "\"スコップ\" \"ゲーム\" \"I/O\"",
+      "\"スコップ\" \"FM-7\"",
+      "\"SCOOP\" \"JR-100\"",
+      "スコップ / scoop / schop / scop / sc0p (잡지 OCR)",
+      "\"SCOP\" \"スパイス\"",
+      "\"SCOP\" \"1994\"",
+      "I/O·월간 마이컴·마이컴 BASIC 매거진·LOGiN·Oh!MZ/PC/FM 등 확장 코퍼스의 일본어·영문·구두점 제거 변형 검색. 아카이브 합본의 두 번째 이후 OCR 파일도 추가 검색. 정확한 접근·성공 수는 period-corpus-audit.json 참조.",
+      "검색어: \"スコップ\" \"マイコン\" ゲーム | \"スコップ\" \"ベーマガ\" | \"スコップ\" \"ゲーム\" \"I/O\" | \"スコップ\" \"FM-7\" | \"SCOOP\" \"JR-100\" | スコップ / scoop / schop / scop / sc0p (잡지 OCR) | \"SCOP\" \"スパイス\" | \"SCOP\" \"1994\""
+    ],
+    "searchQueriesBasis": "기존 조사 데이터에 보존된 검색어. 이번 편집 단계에서 새로 실행한 검색이라는 뜻은 아니다.",
+    "originalLocations": [
+      "o.game.etc:551"
+    ],
+    "layoutSuggestion": {
+      "pageA": "일본어 조사 요약·핵심 용어·출처별 서지·원지면 확대",
+      "pageB": "한국어 맥락·증거사슬·경쟁 가설·반영·검증 범위"
+    },
+    "supplementaryImages": [
+      {
+        "path": "work/research/round4/login-december-2nd-1994-p11.jpg",
+        "caption": "발매 예정표의 오른쪽 Windows 구획. Macintosh 구획과 분리되어 있으며 SCOP는 11월 하순 예정으로 적혀 있다.",
+        "url": "https://archive.org/details/login-december-2nd-1994/page/n10/mode/1up",
+        "type": "당대 발매 예정표 원지면",
+        "crop": [
+          0.65,
+          0.23,
+          0.97,
+          0.59
+        ],
+        "sourceTitle": "LOGiN 1994-12-02 발매 예정표",
+        "locator": "인쇄 11쪽 / PDF 11쪽"
+      }
+    ]
+  },
+  {
+    "id": "shingen",
+    "title": "신겐: 제목·상품 사양·주변 배열이 합쳐져 식별을 강화하다",
+    "originalTerm": "信玄",
+    "reading": "しんげん / 신겐. PC-9801 작품의 단독 표제로 확인.",
+    "ja_summary": "歴史上の人物名だけでは、同じ人物を扱う複数のゲームを区別できない。1989年の『LOGiN』一月合併号三十頁は、信玄という独立した題名に加え、ソフトプラン、PC-9801、価格、発売中の表示をまとめて示す。本文と五枚の画面からは、城を単位とする内政、進軍、六角形の区画を使う戦闘が読み取れる。同じ号のメーカー広告も長い商品ロゴと機種を裏付ける。さらに直前の二十九頁はバブルガム・クライシスであり、まゆらの辞書でもこの題名の次に信玄が並ぶ。商品情報を主な根拠とし、配列の一致を補強材料として扱うことで、PC-9801作品への対応を強めた。ただし、配列が似ているだけで原作者がこの雑誌を書き写したと断定せず、発売中の表示から正確な発売月を逆算することもしない。",
+    "ko_context": "원문 o.game.etc:816의 信玄은 인물 이름이라 여러 시대극 게임에 대응할 수 있었다. 제목이 비슷한 FC나 아케이드 작품을 익숙하다는 이유로 택하지 않고, 당시에 단독 信玄으로 소개된 상품이 있는지 찾았다. 확보한 LOGiN 지면에서는 회사·기종·가격·실제 게임 화면이 한 항목에 모여 있었고, 바로 앞 기사와 원사전의 인접 순서도 비교할 수 있었다.",
+    "evidence_chain": "① 실제 표지로 1989년 1/6·1/20 합병호를 특정했다. ② 인쇄 30쪽의 단독 제목, 소프트플랜, PC-9801, 7,800엔, 발매 중을 읽었다. ③ 같은 호 광고의 PC98 디스크 두 장과 긴 상품 로고를 대조했다. ④ 인쇄 29쪽 버블검 크라이시스와 원문 815→816의 순서 일치를 보조 근거로 더했다. 상품 식별을 먼저 세운 뒤 주변 배열의 의미를 판단했다.",
+    "alternatives": "HOT・B의 FC판과 Jaleco/Aicom 계열의 武田信玄 작품도 같은 인물을 다루지만 표제·기종이 다르다. 인물 이름만의 유사성보다 단독 信玄이라는 당대 상품 제목과 인접 순서가 PC-9801 후보에 더 구체적으로 맞는다. 그렇다고 순서 일치만으로 모든 주변 게임이 같은 잡지에서 옮겨졌다고 추정하거나, 동일한 자료를 복수의 독립 출처처럼 세지는 않았다.",
+    "decision": "신겐이라는 한국어 표기는 유지하되 조사 상태를 후보에서 문헌 식별로 바꾼 기존 판단을 유지했다. 해설에는 소프트플랜 PC-9801 전략 게임과 다른 기종의 동명 인물 작품을 구분해 적었다. 기사 속 전투·내정 화면은 작품을 구별하는 내용 근거로 활용했다. 잡지의 선후 배열은 저자의 출처를 확정하는 증거가 아니라 이미 확인한 상품 대응을 보강하는 단서로 제한했다.",
+    "limits": "표시된 발매 중이라는 상태만으로 최초 발매월이나 정확한 날짜를 정하지 않았다. 아카이브의 포괄적 항목명과 실제 표지 호수, 인쇄 쪽과 스캔 순번도 구별했다. 기사와 광고를 읽고 게임 화면을 대조했지만 실제 전략 게임을 실행하거나 캠페인을 끝낸 것은 아니다. 저자가 어떤 목록을 참고했는지에 관한 직접 증언이나 개별 사전 항목의 편집 이력은 확보하지 못했다.",
+    "terms": [
+      {
+        "ja": "信玄",
+        "ko": "신겐",
+        "role": "인물 이름이면서 당대 기사의 단독 상품 표제"
+      },
+      {
+        "ja": "ソフトプラン",
+        "ko": "소프트플랜",
+        "role": "동명 인물 게임을 구별하는 회사 정보"
+      },
+      {
+        "ja": "PC-9801",
+        "ko": "PC-9801",
+        "role": "당대 소개가 명시한 기종"
+      },
+      {
+        "ja": "バブルガム・クライシス",
+        "ko": "버블검 크라이시스",
+        "role": "잡지 직전 페이지와 원문 직전 슬롯의 공통 항목"
+      }
+    ],
+    "short_quotes": [
+      {
+        "text": "信玄 / PC-9801 / 発売中",
+        "source_key": "shingen198901article",
+        "purpose": "단독 표제와 제품 식별 정보를 한 지면에서 확인"
+      }
+    ],
+    "status": "documented 유지; 원문 출처 자체와 정확한 발매월은 미확정",
+    "source_metadata": [
+      {
+        "key": "shingen198901article",
+        "title": "LOGiN 1989年1/6・1/20 No.1・2合併号・新作紹介 信玄",
+        "publicationDate": "표지 1989 1/6・1/20; 표면 발행 표기 1989-01-20",
+        "printedPage": "30",
+        "scanLocator": "LOGIN_JANUARY_1989_0029.jp2 / zero-based leaf 29",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n29/mode/1up",
+        "localEvidence": "work/research-v7/b-sources/shingen-jan1989-final-n29.jpg",
+        "directScope": "표제·사양·기사 본문과 게임 화면 5장 판독"
+      },
+      {
+        "key": "shingen198901previous",
+        "title": "同号・新作紹介 バブルガム・クライシス",
+        "publicationDate": "1989年1/6・1/20合併号",
+        "printedPage": "29",
+        "scanLocator": "LOGIN_JANUARY_1989_0028.jp2 / zero-based leaf 28",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n28/mode/1up",
+        "localEvidence": "work/research-v7/b-sources/shingen-jan1989-final-n28.jpg",
+        "directScope": "표제·인쇄 쪽·기종 확인; 인접 순서 대조"
+      },
+      {
+        "key": "shingen198901ad",
+        "title": "同号・ソフト・プラン原広告",
+        "publicationDate": "1989年1/6・1/20合併号",
+        "printedPage": "광고면 쪽수 미표시",
+        "scanLocator": "LOGIN_JANUARY_1989_0113.jp2 / zero-based leaf 113",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n113/mode/1up",
+        "localEvidence": "work/research-v7/b-sources/shingen-jan1989-final-n113.jpg",
+        "directScope": "긴 상품 로고·PC98·디스크 두 장·7,800엔과 회사명 판독"
+      }
+    ],
+    "ja_summary_label": "日本語調査要約（編集部要約・原文引用ではない）",
+    "ja_summary_note_ko": "아래 일본어는 원문을 이어 붙인 인용이나 번역이 아니라, 확인한 자료와 조사 판단을 바탕으로 새로 작성한 요약이다.",
+    "images": [
+      {
+        "path": "work/research-v7/b-sources/shingen-jan1989-final-n29.jpg",
+        "caption": "LOGiN 인쇄 30쪽 상단 확대. 信玄이라는 단독 표제와 소프트플랜·PC-9801·가격·발매 중을 함께 확인했다.",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n29/mode/1up",
+        "type": "당대 게임 소개 원지면",
+        "crop": [
+          0.04,
+          0.04,
+          0.97,
+          0.33
+        ],
+        "sourceTitle": "LOGiN 1989 No.1·2 新作紹介 信玄",
+        "locator": "인쇄 30쪽 / 정확 파일 leaf 29"
+      },
+      {
+        "path": "work/research-v7/b-sources/shingen-jan1989-final-n29.jpg",
+        "caption": "같은 지면의 전투·내정 화면 확대. 동일한 역사 인물을 소재로 삼은 다른 게임과 플레이 방식도 구분했다.",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n29/mode/1up",
+        "type": "당대 지면에 수록된 실제 게임 화면",
+        "crop": [
+          0.05,
+          0.65,
+          0.95,
+          0.94
+        ],
+        "sourceTitle": "LOGiN 1989 No.1·2 新作紹介 信玄",
+        "locator": "인쇄 30쪽 하단"
+      }
+    ],
+    "sources": [
+      {
+        "title": "직전 지면: バブルガム・クライシス",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n28/mode/1up",
+        "locator": "인쇄 29쪽"
+      },
+      {
+        "title": "신겐 7차 식별과 원문 순서 대조",
+        "path": "work/research-v7/candidates-b.json"
+      }
+    ],
+    "sourceLinks": [
+      {
+        "title": "LOGiN 1989年1/6・1/20 No.1・2合併号・新作紹介 信玄",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n29/mode/1up",
+        "locator": "LOGIN_JANUARY_1989_0029.jp2 / zero-based leaf 29"
+      },
+      {
+        "title": "同号・新作紹介 バブルガム・クライシス",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n28/mode/1up",
+        "locator": "LOGIN_JANUARY_1989_0028.jp2 / zero-based leaf 28"
+      },
+      {
+        "title": "同号・ソフト・プラン原広告",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n113/mode/1up",
+        "locator": "LOGIN_JANUARY_1989_0113.jp2 / zero-based leaf 113"
+      }
+    ],
+    "reviewedAgainst": [
+      "work/portfolio/research-pages.json",
+      "outputs/Mayura-Korean-Research9-Guide/game-research.json"
+    ],
+    "newResearchClaim": false,
+    "searchQueries": [
+      "信玄 ソフトプラン 1988 雑誌",
+      "戦国最強軍団 信玄 PC9801",
+      "LOGiN 1989 信玄 バブルガム クライシス",
+      "login-january-1989 all DjVu XML 信玄 ソフトプラン",
+      "ソフトプラン 信玄 73 108",
+      "武田信玄 HOT B ジャレコ マニュアル 비교"
+    ],
+    "searchQueriesBasis": "기존 조사 데이터에 보존된 검색어. 이번 편집 단계에서 새로 실행한 검색이라는 뜻은 아니다.",
+    "originalLocations": [
+      "o.game.etc:816"
+    ],
+    "layoutSuggestion": {
+      "pageA": "일본어 조사 요약·핵심 용어·출처별 서지·원지면 확대",
+      "pageB": "한국어 맥락·증거사슬·경쟁 가설·반영·검증 범위"
+    },
+    "supplementaryImages": [
+      {
+        "path": "work/research-v7/b-sources/shingen-jan1989-final-n28.jpg",
+        "caption": "신겐 소개 바로 앞의 인쇄 29쪽. 버블검 크라이시스라는 항목의 선후 관계를 원사전 815→816과 비교했다.",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n28/mode/1up",
+        "type": "당대 게임 소개 원지면",
+        "crop": [
+          0.03,
+          0.04,
+          0.96,
+          0.28
+        ],
+        "sourceTitle": "LOGiN 1989 No.1·2 버블검 크라이시스",
+        "locator": "인쇄 29쪽 / leaf 28"
+      },
+      {
+        "path": "work/research-v7/b-sources/shingen-jan1989-final-n113.jpg",
+        "caption": "같은 호의 소프트플랜 원광고 상단. 신겐 로고와 PC98 디스크 두 장, 7,800엔을 직접 확인했다.",
+        "url": "https://archive.org/details/login-january-1989/LOGIN_JANUARY_1989/page/n113/mode/1up",
+        "type": "당대 제작사 광고",
+        "crop": [
+          0.02,
+          0.14,
+          0.5,
+          0.29
+        ],
+        "sourceTitle": "LOGiN 1989 No.1·2 소프트플랜 광고",
+        "locator": "leaf 113 / 인쇄 쪽수 미표시"
+      }
+    ]
+  }
+]

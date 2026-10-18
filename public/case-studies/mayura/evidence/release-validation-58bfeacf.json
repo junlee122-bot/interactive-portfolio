@@ -1,0 +1,21 @@
+{
+  "file": "Mayura-Korean-1.2-Final-Research9.nar",
+  "sha256": "c2f34755bf4e8947f494bd3469285b613b9794744f85e744e54f6424613305b0",
+  "bytes": 4354082,
+  "zipCRC": "pass",
+  "runtimeFilesUnchanged": 71,
+  "noUserSaveInArchive": true,
+  "gameRecords": 1397,
+  "focusedGames": 14,
+  "focusedQuotes": 5,
+  "newConfirmedGames": 0,
+  "allCounts": {
+    "documented": 806,
+    "official": 557,
+    "series": 20,
+    "unresolved": 2,
+    "candidate": 12
+  },
+  "htmlLocalLinks": "pass",
+  "newSSPGuiTest": false
+}

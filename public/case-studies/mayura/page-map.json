@@ -1,0 +1,638 @@
+[
+  {
+    "page": 1,
+    "id": "cover",
+    "title": "마유라 한국어 현지화와 고전 게임 고증",
+    "images": 1
+  },
+  {
+    "page": 2,
+    "id": "contents",
+    "title": "프로젝트를 읽는 순서",
+    "images": 0
+  },
+  {
+    "page": 3,
+    "id": "overview",
+    "title": "무엇을 완성했는가",
+    "images": 0
+  },
+  {
+    "page": 4,
+    "id": "evidence-types",
+    "title": "이미지를 어떻게 읽어야 하는가",
+    "images": 0
+  },
+  {
+    "page": 5,
+    "id": "advanced-reading-guide",
+    "title": "일본어 조사 해설 심화판을 읽는 방법",
+    "images": 0
+  },
+  {
+    "page": 6,
+    "id": "workflow",
+    "title": "요구사항이 작업 흐름이 되기까지",
+    "images": 0
+  },
+  {
+    "page": 7,
+    "id": "translation-voice",
+    "title": "반말 속 존댓말 농담을 보존하기",
+    "images": 0
+  },
+  {
+    "page": 8,
+    "id": "translation-context",
+    "title": "게임을 아는 두 인물의 대화 살리기",
+    "images": 0
+  },
+  {
+    "page": 9,
+    "id": "translation-dynamic",
+    "title": "난수로 바뀌는 단어와 한국어 조사",
+    "images": 0
+  },
+  {
+    "page": 10,
+    "id": "language-register-ja",
+    "title": "말투: 기본 반말과 존댓말 연기",
+    "images": 2
+  },
+  {
+    "page": 11,
+    "id": "language-register-decision",
+    "title": "말투: 기본 반말과 존댓말 연기 · 판단",
+    "images": 0
+  },
+  {
+    "page": 12,
+    "id": "language-idiom-ja",
+    "title": "관용구: 감사와 취향의 방향 보존",
+    "images": 0
+  },
+  {
+    "page": 13,
+    "id": "language-idiom-decision",
+    "title": "관용구: 감사와 취향의 방향 보존 · 판단",
+    "images": 0
+  },
+  {
+    "page": 14,
+    "id": "review-discovery",
+    "title": "발견한 게임명 오류를 실제 배포본에서 수정",
+    "images": 0
+  },
+  {
+    "page": 15,
+    "id": "review13-japanese",
+    "title": "再検証: 표제·번역·실행을 다시 연결하기",
+    "images": 1
+  },
+  {
+    "page": 16,
+    "id": "review13-counts",
+    "title": "오역과 편집 교정을 나누어 집계하기",
+    "images": 0
+  },
+  {
+    "page": 17,
+    "id": "review13-meaning",
+    "title": "행위 주체와 난수 문장의 조사까지",
+    "images": 0
+  },
+  {
+    "page": 18,
+    "id": "review13-spacing",
+    "title": "문장의 공백도 실행 문법의 일부다",
+    "images": 0
+  },
+  {
+    "page": 19,
+    "id": "language-few-friends-ja",
+    "title": "수량 표현: 반대 의미로 읽히지 않게",
+    "images": 0
+  },
+  {
+    "page": 20,
+    "id": "language-few-friends-decision",
+    "title": "수량 표현: 반대 의미로 읽히지 않게 · 판단",
+    "images": 0
+  },
+  {
+    "page": 21,
+    "id": "language-read-menu-ja",
+    "title": "읽기 메뉴: 대사에서 조작으로 연결",
+    "images": 2
+  },
+  {
+    "page": 22,
+    "id": "language-read-menu-decision",
+    "title": "읽기 메뉴: 대사에서 조작으로 연결 · 판단",
+    "images": 0
+  },
+  {
+    "page": 23,
+    "id": "encoding",
+    "title": "한글을 원본 엔진에 연결한 방법",
+    "images": 0
+  },
+  {
+    "page": 24,
+    "id": "encoding-tests",
+    "title": "깨짐 해결을 응답 단위로 확인하기",
+    "images": 0
+  },
+  {
+    "page": 25,
+    "id": "ssp",
+    "title": "실제로 보이는 한국어 메뉴",
+    "images": 1
+  },
+  {
+    "page": 26,
+    "id": "capture-live-dialogue",
+    "title": "실제 SSP에서 다시 확인한 한글 출력",
+    "images": 2
+  },
+  {
+    "page": 27,
+    "id": "capture-live-tips",
+    "title": "읽기와 TIPS를 실제 화면으로 확인하기",
+    "images": 1
+  },
+  {
+    "page": 28,
+    "id": "capture-live-maze",
+    "title": "미궁 시작도 실제 메뉴로 진입했다",
+    "images": 2
+  },
+  {
+    "page": 29,
+    "id": "maze-fix",
+    "title": "이어하기 뒤 처음 입장이 중복된 문제",
+    "images": 0
+  },
+  {
+    "page": 30,
+    "id": "maze-run",
+    "title": "미궁을 선택지 연결로 검수하기",
+    "images": 0
+  },
+  {
+    "page": 31,
+    "id": "review13-regression",
+    "title": "수정본을 다시 실행하고 배포 바이트를 검사",
+    "images": 0
+  },
+  {
+    "page": 32,
+    "id": "research-method",
+    "title": "게임 이름을 번역하기 전에 식별하기",
+    "images": 0
+  },
+  {
+    "page": 33,
+    "id": "catalogue",
+    "title": "표기 수와 슬롯 수를 구분한 목록",
+    "images": 0
+  },
+  {
+    "page": 34,
+    "id": "research-history",
+    "title": "조사 회차마다 무엇이 달라졌는가",
+    "images": 0
+  },
+  {
+    "page": 35,
+    "id": "corpus-search",
+    "title": "넓게 찾고, 단서를 원지면으로 좁혀 읽기",
+    "images": 0
+  },
+  {
+    "page": 36,
+    "id": "siteoku-ja",
+    "title": "시테오쿠: 독자 문화 속에서 표현을 읽기",
+    "images": 1
+  },
+  {
+    "page": 37,
+    "id": "siteoku-decision",
+    "title": "시테오쿠: 독자 문화 속에서 표현을 읽기 · 판단",
+    "images": 0
+  },
+  {
+    "page": 38,
+    "id": "equites-ja",
+    "title": "에퀴테스: 탁점 하나를 교정할 근거",
+    "images": 1
+  },
+  {
+    "page": 39,
+    "id": "equites-decision",
+    "title": "에퀴테스: 탁점 하나를 교정할 근거 · 판단",
+    "images": 0
+  },
+  {
+    "page": 40,
+    "id": "final-furlong-ja",
+    "title": "파이널 펄롱: 일본어·영문 표제 대조",
+    "images": 1
+  },
+  {
+    "page": 41,
+    "id": "final-furlong-decision",
+    "title": "파이널 펄롱: 일본어·영문 표제 대조 · 판단",
+    "images": 0
+  },
+  {
+    "page": 42,
+    "id": "kax-ja",
+    "title": "KAX: 제목·부제·디스크의 연결",
+    "images": 1
+  },
+  {
+    "page": 43,
+    "id": "kax-decision",
+    "title": "KAX: 제목·부제·디스크의 연결 · 판단",
+    "images": 0
+  },
+  {
+    "page": 44,
+    "id": "mr-pac-ja",
+    "title": "MR.PAC!: 광고와 리뷰로 되짚기",
+    "images": 2
+  },
+  {
+    "page": 45,
+    "id": "mr-pac-decision",
+    "title": "MR.PAC!: 광고와 리뷰로 되짚기 · 판단",
+    "images": 0
+  },
+  {
+    "page": 46,
+    "id": "scop-ja",
+    "title": "SCOP: 보통명사와 상품명 구분",
+    "images": 2
+  },
+  {
+    "page": 47,
+    "id": "scop-decision",
+    "title": "SCOP: 보통명사와 상품명 구분 · 판단",
+    "images": 0
+  },
+  {
+    "page": 48,
+    "id": "lovely-angel-ja",
+    "title": "러블리 엔젤: 일영 제목과 동명 제품",
+    "images": 1
+  },
+  {
+    "page": 49,
+    "id": "lovely-angel-decision",
+    "title": "러블리 엔젤: 일영 제목과 동명 제품 · 판단",
+    "images": 0
+  },
+  {
+    "page": 50,
+    "id": "shingen-ja",
+    "title": "신겐: 표제·사양·인접 순서의 결합",
+    "images": 2
+  },
+  {
+    "page": 51,
+    "id": "shingen-decision",
+    "title": "신겐: 표제·사양·인접 순서의 결합 · 판단",
+    "images": 0
+  },
+  {
+    "page": 52,
+    "id": "ilygas-ja",
+    "title": "일리가스 5: 숫자와 바이트 재판독",
+    "images": 2
+  },
+  {
+    "page": 53,
+    "id": "ilygas-decision",
+    "title": "일리가스 5: 숫자와 바이트 재판독 · 판단",
+    "images": 0
+  },
+  {
+    "page": 54,
+    "id": "crusader-ja",
+    "title": "크루세이더: 원상자와 복각 설명서",
+    "images": 2
+  },
+  {
+    "page": 55,
+    "id": "crusader-decision",
+    "title": "크루세이더: 원상자와 복각 설명서 · 판단",
+    "images": 0
+  },
+  {
+    "page": 56,
+    "id": "world-cup-ja",
+    "title": "월드컵: 조작 규칙을 통한 비교",
+    "images": 1
+  },
+  {
+    "page": 57,
+    "id": "world-cup-decision",
+    "title": "월드컵: 조작 규칙을 통한 비교 · 판단",
+    "images": 0
+  },
+  {
+    "page": 58,
+    "id": "gofer-ja",
+    "title": "고퍼의 야망: 약칭으로 남은 판본",
+    "images": 2
+  },
+  {
+    "page": 59,
+    "id": "gofer-decision",
+    "title": "고퍼의 야망: 약칭으로 남은 판본 · 판단",
+    "images": 0
+  },
+  {
+    "page": 60,
+    "id": "necro-ja",
+    "title": "네크로맨서: 공략집 한 항목의 범위",
+    "images": 1
+  },
+  {
+    "page": 61,
+    "id": "necro-decision",
+    "title": "네크로맨서: 공략집 한 항목의 범위 · 판단",
+    "images": 0
+  },
+  {
+    "page": 62,
+    "id": "sengoku-detail-ja",
+    "title": "SENGOKU: 같은 영문명의 두 게임",
+    "images": 2
+  },
+  {
+    "page": 63,
+    "id": "sengoku-detail-decision",
+    "title": "SENGOKU: 같은 영문명의 두 게임 · 판단",
+    "images": 0
+  },
+  {
+    "page": 64,
+    "id": "oil-detail-ja",
+    "title": "오일 필드: 목차와 본문의 경계",
+    "images": 2
+  },
+  {
+    "page": 65,
+    "id": "oil-detail-decision",
+    "title": "오일 필드: 목차와 본문의 경계 · 판단",
+    "images": 0
+  },
+  {
+    "page": 66,
+    "id": "starfighter-detail-ja",
+    "title": "스타파이터: 가나와 목록의 재판독",
+    "images": 1
+  },
+  {
+    "page": 67,
+    "id": "starfighter-detail-decision",
+    "title": "스타파이터: 가나와 목록의 재판독 · 판단",
+    "images": 0
+  },
+  {
+    "page": 68,
+    "id": "darkhorse-detail-ja",
+    "title": "다크호스: 제조사 반복부호 추적",
+    "images": 1
+  },
+  {
+    "page": 69,
+    "id": "darkhorse-detail-decision",
+    "title": "다크호스: 제조사 반복부호 추적 · 판단",
+    "images": 0
+  },
+  {
+    "page": 70,
+    "id": "deadheat-detail-ja",
+    "title": "데드히트: 경주와 색 맞히기의 차이",
+    "images": 1
+  },
+  {
+    "page": 71,
+    "id": "deadheat-detail-decision",
+    "title": "데드히트: 경주와 색 맞히기의 차이 · 판단",
+    "images": 0
+  },
+  {
+    "page": 72,
+    "id": "acrobat-detail-ja",
+    "title": "아크로뱃: 약칭·기체·해외작 구분",
+    "images": 1
+  },
+  {
+    "page": 73,
+    "id": "acrobat-detail-decision",
+    "title": "아크로뱃: 약칭·기체·해외작 구분 · 판단",
+    "images": 0
+  },
+  {
+    "page": 74,
+    "id": "unidentified-detail-ja",
+    "title": "두 미확인 제목: 검색 범위를 명시하기",
+    "images": 1
+  },
+  {
+    "page": 75,
+    "id": "unidentified-detail-decision",
+    "title": "두 미확인 제목: 검색 범위를 명시하기 · 판단",
+    "images": 0
+  },
+  {
+    "page": 76,
+    "id": "quote-wizardry-scope-ja",
+    "title": "위저드리: 분위기와 출전의 구분",
+    "images": 2
+  },
+  {
+    "page": 77,
+    "id": "quote-wizardry-scope-decision",
+    "title": "위저드리: 분위기와 출전의 구분 · 판단",
+    "images": 0
+  },
+  {
+    "page": 78,
+    "id": "quote-dq2-branch-ja",
+    "title": "DQII: 당첨 한 분기의 대사 대조",
+    "images": 2
+  },
+  {
+    "page": 79,
+    "id": "quote-dq2-branch-decision",
+    "title": "DQII: 당첨 한 분기의 대사 대조 · 판단",
+    "images": 0
+  },
+  {
+    "page": 80,
+    "id": "quote-red-steel-ja",
+    "title": "RED·강철: 짧은 문장과 출전 판정",
+    "images": 1
+  },
+  {
+    "page": 81,
+    "id": "quote-red-steel-decision",
+    "title": "RED·강철: 짧은 문장과 출전 판정 · 판단",
+    "images": 0
+  },
+  {
+    "page": 82,
+    "id": "remaining-games",
+    "title": "끝까지 확정하지 않은 게임명",
+    "images": 0
+  },
+  {
+    "page": 83,
+    "id": "remaining-quotes",
+    "title": "출전 미확인 대사도 결과의 일부",
+    "images": 0
+  },
+  {
+    "page": 84,
+    "id": "save-release",
+    "title": "업데이트가 저장값을 지우지 않도록",
+    "images": 0
+  },
+  {
+    "page": 85,
+    "id": "research-ui",
+    "title": "조사 결과를 다시 찾을 수 있게 만들기",
+    "images": 0
+  },
+  {
+    "page": 86,
+    "id": "versions",
+    "title": "번역판과 조사판을 구분해 배포하기",
+    "images": 0
+  },
+  {
+    "page": 87,
+    "id": "scope-decisions",
+    "title": "진행한 일과 남겨 둔 일을 구분하기",
+    "images": 0
+  },
+  {
+    "page": 88,
+    "id": "closing",
+    "title": "이 프로젝트가 보여 주는 역량",
+    "images": 0
+  },
+  {
+    "page": 89,
+    "id": "refs-1",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 90,
+    "id": "refs-2",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 91,
+    "id": "refs-3",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 92,
+    "id": "refs-4",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 93,
+    "id": "refs-5",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 94,
+    "id": "refs-6",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 95,
+    "id": "refs-7",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 96,
+    "id": "refs-8",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 97,
+    "id": "refs-9",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 98,
+    "id": "refs-10",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 99,
+    "id": "refs-11",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 100,
+    "id": "refs-12",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 101,
+    "id": "refs-13",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 102,
+    "id": "refs-14",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 103,
+    "id": "refs-15",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 104,
+    "id": "refs-16",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 105,
+    "id": "refs-17",
+    "title": "출처와 검증 기록",
+    "images": 0
+  },
+  {
+    "page": 106,
+    "id": "refs-18",
+    "title": "출처와 검증 기록",
+    "images": 0
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "scope": "미확인 게임 2개",
+  "newFullGameScripts": 0,
+  "newGuidebookBodies": 0,
+  "newTitleScreensRead": 1,
+  "entries": [
+    {
+      "japanese": "プレス・クラブ",
+      "fullScriptStatus": "미확보. 대본 전체를 읽었다는 주장을 하지 않는다.",
+      "newPrimaryScope": "없음",
+      "limits": [
+        "정확한 표제로 된 원매뉴얼·원게임 전체 문자열을 확보하지 못했다.",
+        "검색 미검출은 부존재나 원문의 오기를 입증하지 않는다.",
+        "이전 판독 지면과 이번 공개 색인 재확인은 새 공략집 열람 수에 포함하지 않는다."
+      ]
+    },
+    {
+      "japanese": "グラフィック野球拳",
+      "fullScriptStatus": "미확보. 대본 전체를 읽었다는 주장을 하지 않는다.",
+      "newPrimaryScope": "허드슨 FM판 타이틀 1장",
+      "limits": [
+        "정확한 표제로 된 원매뉴얼·원게임 전체 문자열을 확보하지 못했다.",
+        "검색 미검출은 부존재나 원문의 오기를 입증하지 않는다.",
+        "이전 판독 지면과 이번 공개 색인 재확인은 새 공략집 열람 수에 포함하지 않는다."
+      ]
+    }
+  ],
+  "fetchAudit": [
+    {
+      "id": "gamepres",
+      "url": "https://www.gamepres.org/catalog-index/",
+      "status": 200,
+      "bytes": 1095149,
+      "sha256": "6b2909c06f1f63b9d2a47b167ec00bca14a847fe23068cb84b9d95f2bc38d7d6",
+      "exactNormalized": {
+        "pressclub": false,
+        "graphicYakyuken": false
+      }
+    },
+    {
+      "id": "fm7fu",
+      "url": "https://fm-7.com/museum/softwares/indexes-28",
+      "status": 200,
+      "bytes": 70789,
+      "sha256": "ff40ab076a03707fb3b08365648b3c5819285ac544692ce731a8d23ecf58b3b8",
+      "exactNormalized": {
+        "pressclub": false,
+        "graphicYakyuken": false
+      }
+    },
+    {
+      "id": "fm7ku",
+      "url": "https://fm-7.com/museum/softwares/indexes-08",
+      "status": 200,
+      "bytes": 47728,
+      "sha256": "97d0b305e2f97e47f1aaf0a4370be7e6f93e11cf4788957d2aed3f14bee84fce",
+      "exactNormalized": {
+        "pressclub": false,
+        "graphicYakyuken": false
+      }
+    },
+    {
+      "id": "fm7ya",
+      "url": "https://fm-7.com/museum/softwares/indexes-36",
+      "status": 200,
+      "bytes": 26053,
+      "sha256": "611404b35d347634ef2126c0caa5256e541bc5930a725b3dfbfc052c564d6330",
+      "exactNormalized": {
+        "pressclub": false,
+        "graphicYakyuken": false
+      }
+    },
+    {
+      "id": "tsukumo",
+      "url": "https://fm-7.com/museum/products/88klrret/gallery",
+      "status": 200,
+      "bytes": 17393,
+      "sha256": "27c397e505b416f136a8f3921d0eba3f1dcb3262450d69e6274ff0a217801c78",
+      "exactNormalized": {
+        "pressclub": false,
+        "graphicYakyuken": false
+      }
+    },
+    {
+      "id": "hudson",
+      "url": "https://fm-7.com/museum/products/r7t6f4t4/gallery",
+      "status": 200,
+      "bytes": 18211,
+      "sha256": "c3262e362214f551bd624ca075efcd148a3dd0ed197cebd69b8617b804b16a6a",
+      "exactNormalized": {
+        "pressclub": false,
+        "graphicYakyuken": false
+      }
+    }
+  ],
+  "method": "검색엔진의 find가 野球拳까지 미검출로 반환한 사례가 있어, 원HTML을 별도로 정규화해 정확 표제 유무를 확인했다. 보존협회 색인은 이전 조사에도 사용되어 신규 자료 수에 합산하지 않는다."
+}

@@ -1,0 +1,188 @@
+[
+  {
+    "sourceId": "v8b-crusader-ds10",
+    "file": "work/research-v8/b-sources/DS_10.pdf",
+    "bytes": 8919109,
+    "sha256": "bbe80aaf01d1b2dcd0e6f8ec8d48c69ff0497363829c934fa742671b065a4b03"
+  },
+  {
+    "sourceId": "v8b-crusader-ds10",
+    "file": "work/research-v8/b-sources/DS_10.pdf-0.png",
+    "bytes": 2304151,
+    "sha256": "c88873c6c2fb304525d8eebdb30dbd34ae49c7a2d062fa2d18b55aeb3ad72f08"
+  },
+  {
+    "sourceId": "v8b-crusader-ds10",
+    "file": "work/research-v8/b-sources/DS_10.pdf-24.png",
+    "bytes": 2472418,
+    "sha256": "322786d918f2c4605795e51739658db54939b6209310504cc90b6dd96fbe6386"
+  },
+  {
+    "sourceId": "v8b-crusader-ds10",
+    "file": "work/research-v8/b-sources/DS_10.pdf-25.png",
+    "bytes": 1186940,
+    "sha256": "06fc748597ca13595e9cc3aa5aad7c0e0e8ac2ef7fd82ae95ac53b7c742bfb62"
+  },
+  {
+    "sourceId": "v8b-crusader-ds10",
+    "file": "work/research-v8/b-sources/DS_10.pdf-31.png",
+    "bytes": 4270098,
+    "sha256": "e5a5877f2910ef57f317ed7c6d21af0d3626029df8c6abd24f8b7baad5f2f266"
+  },
+  {
+    "sourceId": "v8b-crusader-screens",
+    "file": "work/research-v8/b-sources/crusader-title.gif",
+    "bytes": 3667,
+    "sha256": "010dc303685ea25bbe507a14289b5e75f9f1543aec885dbaf16dc0dec527bc22"
+  },
+  {
+    "sourceId": "v8b-crusader-screens",
+    "file": "work/research-v8/b-sources/crusader-title.png",
+    "bytes": 4663,
+    "sha256": "5274700f74ff43a8a18b5e2761a808f9fa05f605a3284c05501b491484614c81"
+  },
+  {
+    "sourceId": "v8b-crusader-screens",
+    "file": "work/research-v8/b-sources/crusader-ending.gif",
+    "bytes": 2909,
+    "sha256": "27e09f620011ccd18da33998daf457e82d07457d1cb0ca5d2f12411059043029"
+  },
+  {
+    "sourceId": "v8b-crusader-screens",
+    "file": "work/research-v8/b-sources/crusader-ending.png",
+    "bytes": 3968,
+    "sha256": "098bcfeec99ac59965a90d377e5b87e3ad4747105e5b1084b07b83b0fa143e23"
+  },
+  {
+    "sourceId": "v8b-lovely-igcc",
+    "file": "work/research-v8/b-sources/lovely-igcc1.png",
+    "bytes": 464891,
+    "sha256": "bb73d9d8f538126bfdb7f9685e57ebe422452ad21ca07556d2e221827faac4c1"
+  },
+  {
+    "sourceId": "v8b-lovely-igcc",
+    "file": "work/research-v8/b-sources/lovely-igcc2.png",
+    "bytes": 498015,
+    "sha256": "6ab1a961269fcf4a2db854e6c1b55751c48184f2751000327139646d7eff599b"
+  },
+  {
+    "sourceId": "v8b-lovely-igcc",
+    "file": "work/research-v8/b-sources/lovely-igcc3.png",
+    "bytes": 437452,
+    "sha256": "791fcbbc4d779bfa899ddfc1163ea0020242398d4953d75a18dade78f58c94e4"
+  },
+  {
+    "sourceId": "v8b-darkhorse-kanaya",
+    "file": "work/research-v8/b-sources/kanaya.html",
+    "bytes": 26600,
+    "sha256": "4a42fec11ba21b29da5b24cfd83a55ceec2ff4b425f1a5e065aba8766ef22d00"
+  },
+  {
+    "sourceId": "v8b-darkhorse-kanaya",
+    "file": "work/research-v8/b-sources/kanaya-dark-1.jpg",
+    "bytes": 28353,
+    "sha256": "c8057653a64dca1c1e234bea18023124a50bff702f7015c9a4ca242d6db74dee"
+  },
+  {
+    "sourceId": "v8b-darkhorse-kanaya",
+    "file": "work/research-v8/b-sources/kanaya-dark-2.jpg",
+    "bytes": 27078,
+    "sha256": "a621e6f9029d48416ebe525cdc2185a9212f6472edfbe4f2f22bf62d19547579"
+  },
+  {
+    "sourceId": "v8b-darkhorse-kanaya",
+    "file": "work/research-v8/b-sources/kanaya-dark-3.jpg",
+    "bytes": 4952,
+    "sha256": "c290b07587ec491bdf03782f9e1db4cb4bed1f32bf0f5862481014fca1965260"
+  },
+  {
+    "sourceId": "v8b-darkhorse-kanaya",
+    "file": "work/research-v8/b-sources/kanaya-dark-4.jpg",
+    "bytes": 23479,
+    "sha256": "a53cdf0b9b21186b0c86c8c4eb631690383c5cd862c6740cc66f5fe6ef4d889f"
+  },
+  {
+    "sourceId": "v8b-deadheat-gm77",
+    "file": "work/research-v8/b-sources/gm19770801.pdf",
+    "bytes": 4344442,
+    "sha256": "b416c2bc8306197e6210e70b0420e960918a26ad2e3e79afbc538f854108b746"
+  },
+  {
+    "sourceId": "v8b-deadheat-gm77",
+    "file": "work/research-v8/b-sources/gm19770801-12.png",
+    "bytes": 9117411,
+    "sha256": "e022e2cbe42a6356bd383234fc2231168ba66024121b8c96a45217c55dace735"
+  },
+  {
+    "sourceId": "v8b-deadheat-gm77",
+    "file": "work/research-v8/b-sources/gm19770801-deadheat-rules.png",
+    "bytes": 665690,
+    "sha256": "2b45bab8c8acfc8f11f1475f5ca5416f294d6d0df044964b84e0ee9a2bdc3d0f"
+  },
+  {
+    "sourceId": "v8b-acrobat-circus-manual",
+    "file": "work/research-v8/b-sources/Circus-exidy.pdf",
+    "bytes": 1493994,
+    "sha256": "c4edf47d0bcd461b55c00177878ca1430e1ad100688d1f16a62e4148d7ee3f63"
+  },
+  {
+    "sourceId": "v8b-acrobat-circus-manual",
+    "file": "work/research-v8/b-sources/Circus-exidy.pdf-0.png",
+    "bytes": 1441815,
+    "sha256": "f3d5dd254017cda1c3864246766c736d8a2ba836262f8fc078355dd650017b09"
+  },
+  {
+    "sourceId": "v8b-acrobat-circus-manual",
+    "file": "work/research-v8/b-sources/Circus-exidy.pdf-1.png",
+    "bytes": 93947,
+    "sha256": "0803c8e494f0f08438c410531658fddfb32e2f1247b30c852b4099e4fa610b97"
+  },
+  {
+    "sourceId": "v8b-acrobat-circus-manual",
+    "file": "work/research-v8/b-sources/Circus-exidy.pdf-3.png",
+    "bytes": 196500,
+    "sha256": "6de274dbf7937306b31fafaea81a3e6f64ec0fd959020cc071449ff4d332543b"
+  },
+  {
+    "sourceId": "v8b-acrobat-circus-manual",
+    "file": "work/research-v8/b-sources/Circus-exidy.pdf-4.png",
+    "bytes": 304418,
+    "sha256": "e8e62fc16ab720e10a668a967aa2a9527254a6bb687053565e7abf79826cc9d2"
+  },
+  {
+    "sourceId": "v8b-acrobat-circus-manual",
+    "file": "work/research-v8/b-sources/Circus-exidy.pdf-5.png",
+    "bytes": 325543,
+    "sha256": "c51491df4943286e96bb3668bf4b0fed3545a7c05e44deac2bd35a405a993b8f"
+  },
+  {
+    "sourceId": "v8b-trampoline-exclusion",
+    "file": "work/research-v8/b-sources/Trampoline-taito.pdf",
+    "bytes": 562005,
+    "sha256": "472b4338513028acf3646ef1d2c08bc8ca6c93d231625668217bf6d1f529a8d8"
+  },
+  {
+    "sourceId": "v8b-trampoline-exclusion",
+    "file": "work/research-v8/b-sources/Trampoline-taito.pdf-0.png",
+    "bytes": 734246,
+    "sha256": "f6ca0d885ae0bbd00489ee8d6db425e3f1a923877fc84ec2a41d69795ddf4a9a"
+  },
+  {
+    "sourceId": "v8b-trampoline-exclusion",
+    "file": "work/research-v8/b-sources/Trampoline-taito.pdf-1.png",
+    "bytes": 129847,
+    "sha256": "1f295a2f92a31051e20d6f721244a8e35a067edf6bcb3796c63f5a92f6b93631"
+  },
+  {
+    "sourceId": "v8b-trampoline-exclusion",
+    "file": "work/research-v8/b-sources/Trampoline-taito.pdf-6.png",
+    "bytes": 220308,
+    "sha256": "5c757eca10088880da62a4d91d86475166710435ab35a2f9cbf27a578fc5a3fe"
+  },
+  {
+    "sourceId": "v8b-worldcup-jp-instruction",
+    "file": "work/research-v8/b-sources/worldcup-card.webp",
+    "bytes": 106266,
+    "sha256": "c9e7287e006b834a47ea70c7e95722d8078aa6e36b30a0aa76fd39bb9e019408"
+  }
+]

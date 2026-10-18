@@ -1,0 +1,26 @@
+[
+  {
+    "key": "adv.start",
+    "before": "adv.start : $(if $([ ${mazesflag} -eq 20 ]) ${adv217})$(if $([ ${mazesflag} -eq 21 ]) ${adv207})$(if $([ ${mazesflag} -eq 40 ]) ${adv401})$(if $([ ${mazesflag} -eq 90 ]) ${adv901})$(if $([ ${mazesflag} -eq 100 ]) ${adv1001} ${adv.start0})",
+    "after": "adv.start : $(if $([ ${mazesflag} -eq 20 ]) ${adv217} $(if $([ ${mazesflag} -eq 21 ]) ${adv207} $(if $([ ${mazesflag} -eq 40 ]) ${adv401} $(if $([ ${mazesflag} -eq 90 ]) ${adv901} $(if $([ ${mazesflag} -eq 100 ]) ${adv1001} ${adv.start0})))))",
+    "reason": "기존 원문에서도 20·21·40·90 저장 지점 스크립트 뒤에 처음 입장 스크립트가 중복 붙음. 실제 엔진 응답으로 재현. 배타적 분기로 각 저장 지점만 출력."
+  },
+  {
+    "key": "adv1013d",
+    "before": "「JORDAN」를",
+    "after": "「JORDAN」을",
+    "reason": "조사 교정"
+  },
+  {
+    "key": "adv14b2",
+    "before": "받침대\\_u[32]재료는\\_u[32]$(? 골판지 귤\\_u[32]상자 흙)이다",
+    "after": "받침대는\\_u[32]$(? 골판지 귤\\_u[32]상자 흙)\\_u[32]재질이다",
+    "reason": "랜덤 명사의 받침에 따른 이다/다 결합 오류를 문장 구조로 해소. 원문의 재료 설명 유지."
+  },
+  {
+    "key": "adv215",
+    "before": "받침대\\_u[32]재료는\\_u[32]$(? 절임돌 묘비)이다",
+    "after": "받침대는\\_u[32]$(? 절임돌 묘비)\\_u[32]재질이다",
+    "reason": "랜덤 명사의 받침에 따른 이다/다 결합 오류를 문장 구조로 해소. 원문의 재료 설명 유지."
+  }
+]

@@ -1,0 +1,151 @@
+{
+  "researchDate": "2026-10-17",
+  "scope": "v7에서 미확인으로 남은 인용 대사 5개를 일본 당시 공략집·원 게임 화면·공개 대사 전사·광고로 추가 대조",
+  "summary": {"reviewed": 5, "newlyAttributed": 0, "stillUnattributed": 5},
+  "method": "단순 완전 일치 검색 외에 실제 공략집 지면과 삽입 게임 화면을 판독하고, 공개 대사 전사 HTML을 CP932로 해독한 뒤 NFKC 정규화·공백 제거 검색을 수행했다. 새로운 자료를 읽었다는 사실과 출전을 찾았다는 결론을 구분한다. 본 작업에서 원 게임을 직접 실행하지는 않았다.",
+  "originalContext": {
+    "files": ["work/decoded/ghost-mayura.dat:66", "work/decoded/dict-oldgame.dat:31"],
+    "finding": "5개는 bootup.etc의 독립 분기이며 o.word 인용 목록에도 존재한다. 16번과 22번은 lword에도 있다. o.word 전체 주변을 다시 확인했으나 서로 다른 게임 인용이 연속하므로 이웃 항목의 출전을 그대로 옮길 수 없다.",
+    "importantAdjacency": "18번 뒤에는 슈트랄 관련으로 확인된 별도 광고 문구가 이어진다. 22번 근처에는 드래곤 퀘스트와 위저드리 인용이 함께 있다. 6번 외에도 독립 항목 CONDITION RED가 따로 있으므로 둘을 같은 문장으로 합치지 않았다.",
+    "translationOrNarModified": false
+  },
+  "globalLimits": [
+    "전체 OCR 검색은 전체 지면의 시각 판독과 다르며 OCR 누락·오독이 있을 수 있다.",
+    "특정 공략집·화면·팬 전사에서 발견하지 못했다고 해당 게임 전체에 문장이 없다고 결론 내리지 않는다.",
+    "현재 다섯 문장과 실제 사용 장면이 함께 맞는 원 출전은 확보하지 못했다. 추측을 확정으로 바꾸거나 일반 대사로 재분류하여 미확인 수를 줄이지 않았다.",
+    "공개 PDF·공개 HTML만 확보했다. 유료 구매·계정 로그인·접근 제한 우회·게임 ROM 입수는 하지 않았다.",
+    "기존 v7 자료는 이번 새로 읽은 자료의 수에 포함하지 않았다. DQ2 가이드 원본·압축본 OCR은 같은 책이므로 1종으로 센다."
+  ],
+  "accessLog": [
+    {"target":"Archive.org DQ2 BookReaderImages 3쪽 이미지 요청", "outcome":"해당 셸 호출은 자동 승인 검토에서 blocked by policy로 거부됨. 구체적인 거부 사유는 제시되지 않음. 동일 요청을 반복하지 않았으며 공개 배포 PDF 정상 다운로드로 p30·67·128 판독 완료."},
+    {"target":"MUGEN1 공개 HTML 이미지 링크 추출과 로컬 OCR 읽기를 묶은 셸 호출", "outcome":"자동 승인 검토에서 blocked by policy로 거부됨. 동일 호출은 반복하지 않음. 웹 도구로 본문을 읽었으나 MUGEN1_CASTLE_s.png 픽셀은 실제 판독하지 못함."},
+    {"target":"GameFAQs DQ2 Japanese script 48108", "url":"https://gamefaqs.gamespot.com/nes/587248-dragon-warrior-ii/faqs/48108", "outcome":"이번 웹 열람도 내부 오류. 전체 대본은 확보하지 못함. v7의 403 실패를 성공한 열람으로 바꾸지 않음."},
+    {"target":"DQ2 공식 가이드 Scribd 공개 OCR", "url":"https://www.scribd.com/document/704938526/Dragon-Quest-II-Official-Guide-Book", "outcome":"공개 텍스트가 매우 조각나 있어 독립적인 전체 대사 대조로 사용하지 않음. Archive.org와 같은 책의 중복 리드로 취급."},
+    {"target":"Wizardry V SOS Book Archive.org 웹 뷰", "outcome":"웹 도구 열기는 내부 오류였으나 공개 PDF 정상 다운로드는 성공. p1–3 직접 판독 완료."},
+    {"target":"シュトラール 후대 블로그", "url":"https://khex.blog42.fc2.com/blog-entry-137.html", "outcome":"웹 본문 열기 내부 오류. root가 검색 색인에서 발견한 ‘鋼鉄は熱いうちに打て 第81夜 鋼鉄要塞シュトラール’는 打/撃 차이와 후대 작성 문제 때문에 원전 확정 근거로 사용하지 않음."}
+  ],
+  "entries": [
+    {
+      "branch": 6,
+      "japanese": "気をつけな、レベルはＲＥＤだ。",
+      "previousStatus": "미확인",
+      "status": "미확인",
+      "verdict": "메탈기어 MSX2 1·2의 공개 일본어 전사에서도 문장과 경계 단계 RED가 결합하는 근거를 찾지 못했다. 특정 작품명을 붙이지 않고 경고 어조를 유지한다.",
+      "newFindings": [
+        "GAME KOMMANDER의 메탈기어1 시나리오 1쪽과 메탈기어2의 ザンジバービル·タワービル·収容所 3쪽을 공개 HTML로 확보했다. 4쪽의 정규화 본문 합계는 32,686자이며 RED·レッド·レベル·LEVEL·気をつけ·キヲツケ를 검색했다.",
+        "4쪽 모두 レベル/LEVEL 일치가 없었다. RED 문자열은 메탈기어2의 RED BLASTER 인물명과 PREDATOR 안의 부분 문자열에 해당했다. 경계 레벨 RED라는 발언으로 해석할 수 없다.",
+        "실제로 전사된 경고들은 발소리·쓰레기 처리기·NIGHT SIGHT의 잠복을 조심하라는 문맥이었다. 대상 문장과 맞지 않는다.",
+        "웹 도구의 일본어 find는 실제 본문에 보이는 気をつけ까지 미검출하는 경우가 있어, 최종 부정 검색 결과는 로컬 CP932 해독 및 정규화 검사로 다시 확인했다."
+      ],
+      "sources": [
+        {"title":"GAME KOMMANDER メタルギア MSX2 シナリオ", "url":"https://www.ne.jp/asahi/hzk/kommander/mg1scr1.html", "date":"게임 1987-07-13; 전사 작성일 미표시", "page":"시나리오 1페이지", "type":"플레이 기반 팬 대사 전사", "directViewingScope":"공개 HTML 전체의 텍스트 검색, 일본어 첫 부분·무선 통신 대사 본문 열람. 원 게임 실행 및 모든 화면의 별도 판독은 하지 않음.", "localEvidence":"work/research-v8/quote-sources/mg1scr1.html"},
+        {"title":"GAME KOMMANDER メタルギア2 ソリッドスネーク シナリオ", "url":"https://www.ne.jp/asahi/hzk/kommander/mg2scr1.html", "date":"게임 1990-07-20; 전사 작성일 미표시", "page":"mg2scr1.html·mg2scr2.html·mg2scr3.html", "relatedUrls":["https://www.ne.jp/asahi/hzk/kommander/mg2scr2.html","https://www.ne.jp/asahi/hzk/kommander/mg2scr3.html"], "type":"플레이 기반 팬 대사 전사", "directViewingScope":"3개 공개 HTML 전체 정규화 검색. ザンジバービル의 경고 대사, タワービル의 RED BLASTER 단락, 収容所의 NIGHT SIGHT 경고 단락을 본문과 대조. 전체 공식 대본 인증이나 원 음성 검수는 아님.", "localEvidence":"work/research-v8/quote-sources/metal-gear-script-audit.json"}
+      ],
+      "candidateComparison": [
+        {"work":"メタルギア / メタルギア2 ソリッドスネーク MSX2", "disposition":"이번 공개 전사 범위에서 미일치; 후보 채택 안 함", "reason":"군사 경고 분위기 외에는 대상 문장을 연결하는 증거 없음. RED BLASTER는 인물명이다."},
+        {"work":"レッドアラート", "disposition":"v7의 미일치 검토 유지", "reason":"이번에 새 원문 일치 증거가 추가되지 않았다."},
+        {"work":"ボスコニアン 등 CONDITION RED 사용 게임", "disposition":"추측으로 남겨 두고 출전으로 미채택", "reason":"원문 목록의 별도 CONDITION RED 항목과 대상 문장을 합칠 근거 없음."}
+      ],
+      "searchQueries": ["ゲーム レベルは RED 気をつけ", "ゲーム キャッチコピー レベル レッド", "ゲーム キャッチコピー 気をつけな", "気をつけな スナッチャー", "レベルは RED アーケード", "공개 메탈기어1·2 전사 4페이지: RED / レッド / レベル / LEVEL / 気をつけ / キヲツケ (NFKC·공백 제거)"],
+      "remainingLimits": ["팬 전사는 누락·전사 오류 가능성이 있으며 게임의 모든 버전·광고를 포괄하지 않음", "마유라가 문장을 개작했을 가능성은 확인도 배제도 할 수 없음"]
+    },
+    {
+      "branch": 12,
+      "japanese": "スコシ ツヨクナッタヨウナキガスル。",
+      "previousStatus": "미확인",
+      "status": "미확인",
+      "verdict": "PC 계열 블랙 오닉스의 실제 레벨 상승 화면을 추가 대조했지만 문장이 다르다. 특정 RPG 출전은 미확인이고 ‘조금 강해진 듯한 기분’이라는 불확실한 말투를 유지한다.",
+      "newFindings": [
+        "새로 찾은 ブラックオニキス 플레이 기록의 레벨 상승 GIF를 직접 판독했다. CONGRATULATIONS와 캐릭터 이름 뒤에 레벨 2가 되었다는 메시지가 보인다. 대상 문장의 スコシ·ヨウナキガスル는 없다.",
+        "기록 본문은 당시 PC-8801을 비롯한 PC판 경험을 설명한다. 그러나 해당 캡처의 정확한 실행 기종·SR 여부는 명확하게 표기되지 않아 화면을 특정 PC88 판본의 완전 대본 증거로 확대하지 않는다. v7의 SG판 화면과 별개의 캡처다.",
+        "夢幻の心臓 PC88 실플레이·프로그램 분석 글의 성장 시스템을 읽었다. 금화로 체력과 능력을 증가시키고 후반에는 경험치를 바꾸는 구조이므로 ‘레벨 상승’만을 전제로 추적하는 것은 좁다는 점을 확인했다. 대상 메시지 자체는 본문에 없고 링크된 성 훈련 이미지 픽셀은 판독하지 못했다.",
+        "해당 작성자는 PCマガジン 1988년 8–10월호에 PC88판 프로그램 목록이 실렸다고 밝힌다. 이는 후속 원문 확인 경로이며 이번에 그 잡지 프로그램 본문까지 확보했다고 세지 않는다."
+      ],
+      "sources": [
+        {"title":"ブラックオニキス 개인 플레이 기록 / 레벨 상승 화면", "url":"https://www.big.or.jp/~hiroshi1/blackonix.html", "date":"게시일 미표시; 회고 대상 1980년대 PC판", "page":"レベルアップ中 설명 및 blackonyx1_3.gif", "relatedUrls":["https://www.big.or.jp/~hiroshi1/blackonyx1_3.gif"], "type":"개인 플레이 기록·원 게임 화면", "directViewingScope":"본문의 레벨 상승 설명과 320×240 GIF 한 장 직접 시각 판독. 게임 실행·다른 상태 메시지 대조는 아님.", "localEvidence":"work/research-v8/quote-sources/blackonyx-pc-level.gif"},
+        {"title":"初代『夢幻の心臓』の紹介", "url":"https://roomhakase.ninja-web.net/PCRPG/MUGEN1.html", "date":"2021-11-21 개설; 2025-12-20 갱신 표기", "page":"이 글을 쓴 경위·多彩なイベント·成長システム", "type":"PC88 실플레이 및 프로그램 분석을 명시한 작성자 글", "directViewingScope":"본문 약 49–55·125–136·237–254행 범위. PCマガジン 프로그램 리스팅과 링크된 훈련 이미지의 실제 문자열은 미열람.", "supports":"상태 강화 방식 및 당시 프로그램 자료의 소재지 리드만 뒷받침함"}
+      ],
+      "candidateComparison": [
+        {"work":"The BLACK ONYX PC 계열 캡처", "disposition":"확인한 레벨 상승 메시지 불일치", "reason":"레벨 수치를 직접 알리는 문장이다. 해당 게임 전체·타 기종·아이템 효과까지 배제하는 증거는 아니다."},
+        {"work":"夢幻の心臓 PC88", "disposition":"메시지 원문 미확보; 후보 채택 안 함", "reason":"성장 방식은 확인했으나 이 문장을 사용하는 화면이나 프로그램 줄은 확보하지 못했다."},
+        {"work":"Rogue·ファンタジアン·リザード 등 초기 RPG", "disposition":"검색 방향으로만 검토, 후보 미채택", "reason":"문체·시대 유사성 외 문장 일치 자료가 없다."}
+      ],
+      "searchQueries": ["ブラックオニキス PC88 レベルアップ メッセージ", "夢幻の心臓 体力増強 メッセージ", "ファンタジアン レベルアップ 宿屋 メッセージ", "スコシ ツヨクナッタ ヨウナ キガスル レトロ", "ツヨクナッタ ローグ", "少し強くなった ゲーム ローグ", "スコシ リザード RPG", "ツヨク 夢幻の心臓", "少し強く ファンタジアン", "スコシ ブラックオニキス"],
+      "remainingLimits": ["장비·약물·훈련 등 레벨 상승 외의 메시지 가능성이 남아 있음", "PCマガジン 1988년 8–10월호 원 프로그램 본문 미확보", "가타카나 표기는 마유라의 재현일 수 있어 원 게임의 글꼴·언어 제약으로 단정하지 않음"]
+    },
+    {
+      "branch": 16,
+      "japanese": "ぐーるちゃんでーーーーす！！",
+      "previousStatus": "미확인",
+      "status": "미확인",
+      "verdict": "당시 위저드리 공략집의 NPC 소개를 추가 판독했으나 이 자기소개 문구는 확인되지 않았다. 구울이라는 몬스터 이름의 존재만으로 위저드리 출전을 확정하지 않는다.",
+      "newFindings": [
+        "POPCOM 1990년 10월호 부록 Wizardry V SOS Book의 공개 PDF 20면 중 인쇄 p1–3(leaf2–4)을 직접 판독했다. B1–B6 NPC 소개 14항목과 첫 페이지의 EVIL EYES 게임 화면을 확인했다.",
+        "이 지면에는 G'BLI GEDOOK·IRONOSE·MAD STOMPER 등 NPC 프로필이 있지만 ぐーるちゃん이라는 별칭이나 해당 자기소개는 없다. 프로필 소개는 게임 전체 회화 대본이 아니므로 대사 전체 부재로 해석하지 않는다.",
+        "같은 부록 OCR 전체와 1998년 NTT出版 リルガミンサーガ 完全攻略ガイド OCR 전체를 NFKC·공백 제거 상태로 グール/ぐーる/グル/ちゃん 등으로 탐색했다. 찾은 グル는 주로 그룹·ぐるぐる에 해당했으며 대상 문장을 뒷받침하지 않았다.",
+        "라플라스의 마·악마의 초대장·섀도게이트·네크로맨서·메르헨 베일 등 괴물 자기소개·호러 농담 가능성으로도 검색했으나 실제 일치 대본은 확보하지 못했다. 새 후보로 승격하지 않는다."
+      ],
+      "sources": [
+        {"title":"Wizardry V SOS Book / POPCOM 1990年10月号付録", "url":"https://archive.org/details/wizardry-v-sos-book", "date":"1990-10; 표지 하단 POPCOM 10월호 부록 표기", "page":"인쇄 p1–3, PDF leaf2–4; OCR 검색은 20면 자료 전체", "relatedUrls":["https://archive.org/download/wizardry-v-sos-book/WizardryVSOSBook.pdf"], "type":"당시 일본 잡지 부록 원지면", "directViewingScope":"NPC 프로필 14항목의 지면을 1900px 렌더로 직접 판독. 전체 20면은 축소 배치 확인과 OCR 검색이며 전면 세밀 시각 판독은 아님.", "localEvidence":"work/research-v8/quote-sources/wiz5-npc-2.png; wiz5-npc-3.png; wiz5-npc-4.png"},
+        {"title":"ウィザードリィ リルガミンサーガ 完全攻略ガイド / NTT出版", "url":"https://archive.org/details/ntt_20230401", "date":"카탈로그 1998-03", "page":"공개 djvu OCR 텍스트 전체", "type":"당시 공략집 공개 OCR", "directViewingScope":"355,774바이트 UTF-8 OCR 파일 확보·표기 정규화 검색. PDF 원지면·게임 화면은 이번에 직접 판독하지 않았음.", "localEvidence":"work/research-v8/quote-sources/ntt_20230401-0.txt"}
+      ],
+      "candidateComparison": [
+        {"work":"Wizardry V", "disposition":"NPC 프로필 지면에서 미일치; 출전 후보로 미채택", "reason":"몬스터 GHOUL의 존재는 자기소개 대사의 근거가 아니다. 확인한 지면은 NPC 프로필이며 모든 회화 분기·농담을 싣지 않는다."},
+        {"work":"Wizardry I–III / リルガミンサーガ", "disposition":"OCR 탐색에서 근거 없음", "reason":"OCR 누락 가능성 및 완전 대본 미확보로 작품 전체를 배제할 수 없음."},
+        {"work":"ホラーADV·게임 관련 잡지 농담", "disposition":"검색 방향; 특정 후보 미채택", "reason":"문장과 발화자가 함께 일치하는 자료가 없다."}
+      ],
+      "searchQueries": ["ぐーるちゃん ゲーム", "グールちゃん レトロゲーム", "ぐーる Wizardry", "ウィザードリィ グール NPC 台詞", "ぐーる ベーマガ", "ぐーる ベニー", "グール ちゃん ログイン", "ぐーる ラプラスの魔", "グール 悪魔の招待状", "ぐーる シャドウゲイト", "ぐーる ネクロマンサー", "ぐーる メルヘンヴェール", "2종 공략집 OCR: グール / ぐーる / グル / ちゃん / ツヨク / 強くな / RED / 当たり / よかった / 気をつけ / 鋼鉄"],
+      "remainingLimits": ["게임 전체 대본·음성·모든 이식판을 확보하지 못함", "구울을 소재로 한 잡지 만화·팬 농담·다른 작품 인용일 가능성은 미해결", "NTT 공략집은 OCR 단계까지이며 원지면 전수 검수로 계산하지 않음"]
+    },
+    {
+      "branch": 18,
+      "japanese": "鋼鉄は熱いうちに撃て！",
+      "previousStatus": "미확인",
+      "status": "미확인",
+      "verdict": "철은 뜨거울 때 두드리라는 속담을 쏘기로 바꾼 표어라는 의미는 분명하지만, 새로 본 전단에도 해당 문구가 없어 게임 출전은 미확인으로 유지한다.",
+      "newFindings": [
+        "root 조사자가 메탈블랙 원전단 앞뒤 2면을 직접 판독했다. 중심 표어는 最終平和兵器와 最終ボタン戦争이고, 레이저·LCOS 조작 설명에서 대상 문장은 확인되지 않았다.",
+        "건프런티어 ©TAITO1990 원전단 1면도 직접 판독했다. 슈팅의 재미, 금괴 BOMB·은화 SHOT, 8방향·샷·봄 조작 설명으로 대상 문장은 없다.",
+        "또 다른 건프런티어 광고는 자료 사이트가 arcade로 묶었어도 실제로는 ©1997/XING 세가 새턴 광고였다. ゲーメストスタッフによる攻略本付き라는 표기가 있으며 1990년 아케이드 광고로 잘못 세지 않았다. 이 면에도 대상 문장은 없다.",
+        "후대 슈트랄 글의 검색 색인 제목에는 鋼鉄は熱いうちに打て라는 유사 표현이 있으나, 마유라의 撃て와 다르고 원 발매 광고를 인용했는지 본문을 확인하지 못했다. 원문 목록에서 슈트랄 표어가 인접한다는 사실과 합쳐도 확정 증거가 되지 않는다."
+      ],
+      "sources": [
+        {"title":"メタルブラック 일본 원전단 앞뒤", "url":"https://flyers.arcade-museum.com/videogame-flyers/4/metal-black-04891-01.jpg", "relatedUrls":["https://flyers.arcade-museum.com/videogame-flyers/4/metal-black-04891-02.jpg"], "date":"©TAITO1991", "page":"앞·뒤 2면", "type":"당시 제작사 광고 원이미지", "directViewingScope":"root 조사자가 2면의 표어와 조작 설명을 직접 시각 판독하고 결과 공유. 이 인용 조사 에이전트의 독립 재판독으로 중복 계산하지 않음.", "localEvidence":"work/research-v8/root-sources/metal-black-front.jpg; metal-black-back.jpg"},
+        {"title":"ガンフロンティア 일본 아케이드 전단", "url":"https://images.launchbox-app.com/03f2a3e9-ccdd-49c5-a698-496558d1be0c.jpg", "date":"©TAITO1990", "page":"1면", "type":"당시 제작사 광고 원이미지", "directViewingScope":"root가 원이미지의 표어·아이템·조작 설명 직접 판독.", "localEvidence":"work/research-v8/root-sources/gun-frontier-b.jpg"},
+        {"title":"ガンフロンティア セガサターン版 광고", "url":"https://images.launchbox-app.com/c423c807-9edc-4d46-a9f6-bdf2108526ab.png", "date":"©1997/XING", "page":"1면", "type":"이식판 당시 광고 원이미지", "directViewingScope":"root가 원이미지의 게임기·연도·공략본 부록 표기를 직접 판독. 1990 아케이드 전단과 구분함.", "localEvidence":"work/research-v8/root-sources/gun-frontier-a.png"}
+      ],
+      "candidateComparison": [
+        {"work":"メタルブラック / ガンフロンティア", "disposition":"확인한 광고 4면은 미일치", "reason":"게임 제목·강철 소재만으로 추정하지 않는다. 다른 광고나 게임 전체 배제는 아님."},
+        {"work":"鋼鉄要塞シュトラール", "disposition":"후대 유사 표제와 이웃 인용만 확인; 후보 확정 안 함", "reason":"打て/撃て 차이, 후대 작성, 본문 미열람 및 원전 광고 일치 미확보."},
+        {"work":"鋼鉄帝国 / スティールガンナー2 / ラストリゾート", "disposition":"v7 검토 결과 유지", "reason":"이번에 새 일치 문장을 확보하지 못했다."}
+      ],
+      "searchQueries": ["鋼鉄 撃て ゲーム コピー", "熱いうちに撃て", "シュトラール チラシ 鋼鉄 撃て", "Strahl arcade flyer UPL", "鋼鉄は ゲーム", "鋼鉄 熱いうち シュトラール", "게임 메탈블랙·건프런티어 원전단 표어 시각 대조"],
+      "remainingLimits": ["이번에 확인한 전단 4면 이외의 잡지·전단·패키지 표어는 미해결", "후대 유사 제목의 원문 인용 여부는 확인하지 못함", "유명 속담의 독립적인 패러디일 가능성도 아직 근거 없이 확정할 수 없음"]
+    },
+    {
+      "branch": 22,
+      "japanese": "当たりぢゃ。よかったのう。",
+      "previousStatus": "미확인",
+      "status": "미확인",
+      "verdict": "DQ2 공식 가이드의 복권 원지면까지 확인했지만 당첨 순간 대사는 실리지 않아 출전 확정에 이르지 못했다. ‘노인 말투+당첨’만으로 드래곤 퀘스트2에 연결하지 않는다.",
+      "newFindings": [
+        "Dragon Quest II 공식 가이드 공개 PDF를 확보해 인쇄 p30(leaf33), p67(leaf70), 판권 p128(leaf131)을 직접 판독했다. p30의 복권 화면은 복권을 할지 묻는 안내문이며, 당첨을 알리는 화면이 아니다.",
+        "p67은 복권 상품·아이템 설명이다. 이 두 관련 지면에 대상 문장은 없지만 실제 당첨 후 회화의 존재를 배제하지도 않는다.",
+        "판권지는 1995-05-25 초판 제45쇄와 ©エニックス1988을 표기한다. 첫 줄은 스캔상 1998-10-01 초판 제1쇄로 보여 둘째 줄보다 늦은 모순이 있다. 카탈로그의 1988-10-01로 임의 교정하지 않았으며 이번 열람본을 1995년 제45쇄 스캔으로 기록한다.",
+        "가이드 원본·압축본 OCR의 福引/ふくびき/よかった/あたり/当たり/おめでとう를 정규화 검색했다. 복권 관련 p30·67로 이어졌지만 당첨 대사 일치는 없었다. 두 OCR은 같은 책의 중복이다.",
+        "추가로 FC판 DQ2 마을 대사 전사에서 ムーンペタ·ルプガナ 복권소의 안내문과 주변 주민 대사를 읽었다. 해당 전사는 안내문까지만 제시해 당첨 장면 검증에는 부족하다.",
+        "源平討魔伝의 황천 복귀 복권·상자 가능성도 조사했으나 실제 음성이나 성공 화면에서 대상 문장을 확보하지 못했다. DQ2나 源平 모두 새 확정·유력 후보로 바꾸지 않았다."
+      ],
+      "sources": [
+        {"title":"ドラゴンクエストII 悪霊の神々 公式ガイドブック", "url":"https://archive.org/details/dragon-quest-ii-official-guide-book-famicom-hiresscan", "date":"열람본 판권 1995-05-25 초판 제45쇄, ©1988; 초판 첫 줄의 1998 표기 모순은 본문에 기록", "page":"인쇄 p30·67·128 / 0기준 PDF leaf33·70·131", "relatedUrls":["https://archive.org/download/dragon-quest-ii-official-guide-book-famicom-hiresscan/Dragon%20Quest%20II%20-%20Official%20Guide%20Book%20%28Compressed%29.pdf"], "type":"에닉스 당시 공식 공략집 원지면·삽입 FC 게임 화면", "directViewingScope":"관련 2쪽과 판권 1쪽 직접 시각 판독. 전체 138면의 OCR 텍스트 검색은 별도이며 모든 면의 이미지 판독은 아님. leaf136은 빈 면임을 확인했으므로 내용 검토 페이지 수에 포함하지 않음.", "localEvidence":"work/research-v8/quote-sources/dq2-guide-leaf33.png; dq2-guide-leaf70.png; dq2-colophon-131.png"},
+        {"title":"ドラクエの町や城 — ドラクエ11発売＆30周年記念", "url":"https://gamers-high.com/dq11/memorial30/dq-town.html", "date":"페이지의 시리즈 회고 자료; 정확한 작성일 미표시", "page":"FC판 DQ2 ムーンペタ·ルプガナ의 福引所 및 주변 NPC 항목", "type":"팬 플레이 기반 대사 전사", "directViewingScope":"웹 본문 약 1063–1191행의 복권소 안내·주변 노인·주민 대사를 열람. 당첨 결과 분기나 전체 페이지의 22,009행을 모두 검수한 것은 아님.", "supports":"복권 안내의 존재와 말투를 비교하지만 당첨 대사 출전은 증명하지 않음"}
+      ],
+      "candidateComparison": [
+        {"work":"ドラゴンクエストII FC", "disposition":"실제 복권 지면 확보, 당첨 문장 미확보", "reason":"안내문과 상품표는 당첨 시 대사의 증거가 아니다. 문장과 장면을 연결하지 못했다."},
+        {"work":"源平討魔伝", "disposition":"복귀 추첨이라는 상황 리드만 있음; 후보 미채택", "reason":"실제 당첨/생환 음성·화면 문장 일치가 없다. 노인 어조만으로 연결할 수 없다."}
+      ],
+      "searchQueries": ["ドラクエ2 台詞集 福引 おめでとう", "ドラクエ2 セリフ集 福引 当たり 外れ", "ドラゴンクエスト2 ふくびき おめでとう", "当たりじゃ ゲーム", "あたりじゃ ゲーム", "よかったのう ファミコン", "源平討魔伝 閻魔 よかった", "源平討魔伝 セリフ 一覧 閻魔", "源平討魔伝 黄泉 セリフ 宝箱 あたり", "よかったのぅ ゲーム", "공식 가이드 OCR: 福引 / ふくびき / よかった / あたり / 当たり / おめでとう"],
+      "remainingLimits": ["FC판 DQ2 당첨 결과 분기의 완전 대본·실제 게임 화면 미확보", "GameFAQs 전체 대본은 접근 오류로 미열람", "현재 공개 가이드의 판권 첫 줄에는 연도 모순이 있어 초판 날짜를 이 스캔 하나로 확정하지 않음", "다른 보드게임·복권 게임·게임 외 인용 가능성은 남아 있음"]
+    }
+  ]
+}

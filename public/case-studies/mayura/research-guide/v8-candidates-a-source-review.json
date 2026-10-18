@@ -1,0 +1,212 @@
+{
+  "reviewVersion": "v8",
+  "date": "2026-10-17",
+  "assignedTitles": [
+    "ＳＥＮＧＯＫＵ",
+    "ゴーファーの野望",
+    "ネクロマンサー",
+    "イリーガス エピソード５",
+    "オイルフィールド",
+    "スターファイター"
+  ],
+  "correctionsAndScope": [
+    "2012-02-08 원저자 글은 재배포판에 일부 수정이 있었음을 명시한다. 최종 NAR의 모든 문자열을 무조건 2002년 이전에 고정할 수 없으나, 이 사실만으로 후기 동명작을 후보에 추가하지도 않는다.",
+    "Bessatsu MSX GAME BOOK은 round4에 알려진 서지였으나 OCR500 실패. v8에서 처음 확보한 OCR 및 선택 페이지 이미지 판독이다.",
+    "게임 실행/완주/전 대본 확보 없음. 지면 속 실제 게임 화면과 후대의 플레이 캡처를 읽은 범위를 별도 기재.",
+    "공략집의 실물 목차/판권만 확인한 것과 공략 본문을 읽은 것을 분리한다."
+  ],
+  "directReadSources": [
+    {
+      "id": "SENGOKU-AES",
+      "title": "戦国伝承 SENGOKU 日本語AES説明書 NGH-017",
+      "url": "https://archive.org/details/sengoku-denshou-manual-japanese-ngh-017",
+      "directlyInspected": "다운로드 ZIP 안의 05-sengoku-story.png 및 06–10 이미지(인쇄 p4–8) 직접 판독. 실제 인게임 그림을 포함한 규칙·컨트롤·테크닉·스테이지 설명.",
+      "localEvidence": "agent-a/sengoku-snk-manual/",
+      "novelty": "v8 신규 원설명서 본문 판독",
+      "scanMapping": "05 이미지: 스토리(인쇄 쪽번호 보이지 않음); 06=p4,07=p5,08=p6,09=p7,10=p8"
+    },
+    {
+      "id": "GOFER-MSX-MANUAL",
+      "title": "ゴーファーの野望 EPISODE II MSX取扱説明書 RC764",
+      "url": "https://archive.org/details/MSXGRADIUSIIUM",
+      "directlyInspected": "박스 및 표지 PDF 1–3; 인쇄 p2–6(PDF4–8),p12(PDF14),p14–17(PDF16–19),p20(PDF22) 실제 지면 판독.",
+      "directPdf": "https://archive.org/download/MSXGRADIUSIIUM/MSX_GRADIUSII_UM.pdf",
+      "localEvidence": "agent-a/gofer-msx-manual.pdf 및 gofer-msx-manual-p*.png",
+      "novelty": "v8 신규 일본어 매뉴얼 본문 판독"
+    },
+    {
+      "id": "GOFER-PCE-BASELINE",
+      "title": "GRADIUS II PCエンジン取扱説明書 (공식 보존)",
+      "url": "https://dds.konami.com/games/manual/pcemini/jp_Gradius2.pdf",
+      "directlyInspected": "이 자료의 가타카나 부제 사용·기체·진행 차이는 v7에서 직접 확인한 기초 근거. v8의 신규 판독으로 계산하지 않음.",
+      "novelty": "기존 근거 유지"
+    },
+    {
+      "id": "NECRO-GUIDE",
+      "title": "邪聖剣ネクロマンサー必勝攻略法（双葉社）実物写真",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z633101464",
+      "directlyInspected": "사진0 앞표지,1 뒤표지,3 판권 직접 판독. 사진2는 책 가장자리와 일부 페이지이며 공략 내용을 읽을 수 없음.",
+      "localEvidence": "agent-a/necro-guide-photo0.jpg–3.jpg; necro-guide-photo-sources.json",
+      "novelty": "v8 신규 실물 표지·판권 판독, 본문 미확보",
+      "edition": "1988-05-01 初版第1刷; ISBN4-575-15102-5"
+    },
+    {
+      "id": "NECRO-PLAY15",
+      "title": "クラシックゲームの塔 邪聖剣ネクロマンサー冒険記 第15回",
+      "url": "https://towerofclassicgame.com/necromancer_p15",
+      "directlyInspected": "본문의 실제 게임 캡처 p15_02–05 직접 판독. 플레이 기록자의 해설과 인게임 메시지를 분리.",
+      "localEvidence": "agent-a/necrom_p15_02.png–05.png",
+      "novelty": "v8 신규 실제 화면 판독; 당대 공략집은 아님"
+    },
+    {
+      "id": "NECRO-PLAY20",
+      "title": "クラシックゲームの塔 最終回（後編）",
+      "url": "https://towerofclassicgame.com/necromancer_p20",
+      "directlyInspected": "실제 화면 p19_03(왕의 감사),p19_04(검 매장 당부),p19_05(크레딧),p19_06(얼굴) 직접 판독.",
+      "localEvidence": "agent-a/necrom_p19_03.png–06.png",
+      "novelty": "v8 신규 실제 화면 판독; 화면은 2013/2023년 보존 플레이 로그"
+    },
+    {
+      "id": "NECRO-CATALOG",
+      "title": "ゲーム保存協会 所蔵『邪聖剣ネクロマンサー必勝攻略法』",
+      "url": "https://www.gamepres.org/catalog/?id=8814004951006",
+      "directlyInspected": "공략집 서지 확인용. 실물 본문의 대체 증거로 쓰지 않음.",
+      "novelty": "v8 서지 대조"
+    },
+    {
+      "id": "MSXBOOK-ILIGKS",
+      "title": "別冊LOGiN 1 MSX GAME BOOK",
+      "url": "https://archive.org/details/bessatsu-login-1-msx-game-book/page/n111/mode/1up",
+      "directlyInspected": "인쇄 p108–116 및 p166. 스캔 leaf111–119,169. p112의 Episode IV·원상품 사진, p115의 Episode I 문구를 실제 지면에서 직접 확인.",
+      "publicationDate": "1985-08-01 (표지 昭和60年8月1日 확인)",
+      "novelty": "round4에 서지 식별자가 있었지만 OCR500으로 실패했던 책. 이번에 IA 직접 서버로 OCR/XML 및 지면 접근 성공. 신규 발굴 권수로 부풀리지 않고 접근 실패 본문 최초 판독으로 기록.",
+      "localEvidence": "agent-a/msxbook-leaf0.jpg; leaf23–24; leaf111–119; leaf169",
+      "scanMapping": {
+        "22": 23,
+        "23": 24,
+        "108": 111,
+        "109": 112,
+        "110": 113,
+        "111": 114,
+        "112": 115,
+        "113": 116,
+        "114": 117,
+        "115": 118,
+        "116": 119,
+        "166": 169
+      }
+    },
+    {
+      "id": "OIL-BOOK-TOC",
+      "title": "I/O別冊11 マイコンゲームの本1 実物目次写真",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/g1086277307",
+      "directlyInspected": "표지·뒷표지 및 목차 실물 사진 직접 판독. 사진3의 목차 MZ-80 부문 OIL FIELD/田中 博/p201 확인. 나머지 사진은 다른 게임 p2–3,8–9,22–23,52–53,86–87,112 등이며 OIL FIELD 본문 없음.",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0403/users/782bc545d4b66d80e080234187a80fa78e46a172/i-img1200x900-1679812209d7vgt4166329.jpg",
+      "localEvidence": "agent-a/oil-book-photo3.jpg; oil-book-toc-detail.png",
+      "novelty": "v8 신규 원본 목차 사진 판독",
+      "limits": "1981년 6월 2판5쇄라는 표기는 판매자 설명; 판권 사진은 없어 날짜 직접 판독으로 취급하지 않음."
+    },
+    {
+      "id": "OIL-RESTORER",
+      "title": "PlayLoud!! OIL FIELD 2014-05-11",
+      "url": "https://keigox68000.hatenablog.com/entry/20140511/p1",
+      "directlyInspected": "MZ-80K/C 입력 덤프의 출처를 マイコンゲームの本1이라고 밝히는 복원자의 본문 재열람.",
+      "novelty": "기존 자료 재열람; 새 책의 위치를 찾는 단서"
+    },
+    {
+      "id": "MSXBOOK-STAR",
+      "title": "別冊LOGiN 1 MSX GAME BOOK",
+      "url": "https://archive.org/details/bessatsu-login-1-msx-game-book/page/n23/mode/1up",
+      "directlyInspected": "인쇄 p22–23(leaf23–24)의 LD게임 특집, 원상품 사진과 7개 진행 단계 설명 및 실제 화면 직접 판독.",
+      "publicationDate": "1985-08-01 (표지 昭和60年8月1日 확인)",
+      "novelty": "round4에 서지 식별자가 있었지만 OCR500으로 실패했던 책. 이번에 IA 직접 서버로 OCR/XML 및 지면 접근 성공. 신규 발굴 권수로 부풀리지 않고 접근 실패 본문 최초 판독으로 기록.",
+      "localEvidence": "agent-a/msxbook-leaf0.jpg; leaf23–24; leaf111–119; leaf169",
+      "scanMapping": {
+        "22": 23,
+        "23": 24,
+        "108": 111,
+        "109": 112,
+        "110": 113,
+        "111": 114,
+        "112": 115,
+        "113": 116,
+        "114": 117,
+        "115": 118,
+        "116": 119,
+        "166": 169
+      }
+    }
+  ],
+  "authorSource": {
+    "id": "MAYURA2012",
+    "title": "夢蛍「まゆらクロニクル ゴースト編」",
+    "url": "https://mayura.neocities.org/mayurablog/blog-entry-118",
+    "directlyInspected": "EUC-JP 보존 HTML의 2012-02-08 본문을 읽음. 2001-03-09 공개, 2002-03-09 종료, 10년 전 고스트에 일부 수정을 가해 재배포했다는 설명.",
+    "originalUrl": "http://mayurablog.blog55.fc2.com/blog-entry-118.html",
+    "preservedCapture": "2012-02-10 09:03:34 Wayback 재현본",
+    "localEvidence": "agent-a/mayura118.html",
+    "limits": "보존 미러이며 원서버의 현재 내용은 아님. 개별 사전 문자열의 추가 시점이나 아래 여섯 게임의 기종을 밝히지 않는다."
+  },
+  "originalCrosscheck": {
+    "method": "work/decoded/*.dat를 UTF-8로 읽고 NFKC 정규화하여 이번 설명서·게임북·실제 화면에서 얻은 고유 단어와 대사를 검색. 결과 문맥을 직접 검토.",
+    "evidenceFile": "agent-a/original-crosscheck.json",
+    "limits": "일치 없음은 저자가 게임을 몰랐다는 증거가 아니다. 사전은 무작위 게임명 목록이며 서로 인접하거나 같은 이름이 다시 등장한다는 이유로 작품을 연결하지 않음.",
+    "falsePositives": "ガウディ·メイガス는 별도 게임명 슬롯, ファルコン·ブローダーバンド는 업체명, ラーズ는 다른 게임명의 부분일치. 매뉴얼 인물이나 적군으로 취급하지 않음."
+  },
+  "accessLimitLog": [
+    {
+      "source": "月刊PCエンジン 1993年1月",
+      "url": "https://archives.tg-16.com/GEKKAN/Gekkan_PC_Engine_1993_January.pdf",
+      "result": "9쪽짜리 공개 발췌 PDF. 9쪽 모두 렌더링 확인했으나 검색에 나온 GradiusII 공략 본문은 이 파일에 없다. 공략 독해 완료로 세지 않음.",
+      "local": "agent-a/gekkan199301.pdf"
+    },
+    {
+      "source": "邪聖剣ネクロマンサー必勝攻略法",
+      "result": "실물 사진 4장: 표지,뒷표지,가장자리,판권. 공략 본문 확보 불가. 일부 경매 링크404.",
+      "url": "https://auctions.yahoo.co.jp/jp/auction/s1086201461"
+    },
+    {
+      "source": "マイコンゲームの本1",
+      "result": "실물 사진 10장: 목차의 OIL FIELD/田中 博/p201 확인. 해당 p201 본문 없음. IA 제목 검색도 공개 전체본을 찾지 못함.",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/g1086277307"
+    },
+    {
+      "source": "PC-98 山科けいすけのSENGOKU",
+      "result": "새 원설명서/게임 시나리오 대본 공개본을 확보하지 못함. 기존 실제 타이틀 화면을 신규로 반복 집계하지 않음."
+    },
+    {
+      "source": "Cypress/HC20/MZ Star Fighter",
+      "result": "새 원설명서/대본을 확보하지 못함. v7 광고 증거를 현상 유지."
+    }
+  ],
+  "searchQueries": [
+    "\"MSX GAME BOOK\" \"イリーガス\"",
+    "\"MSX GAME BOOK\" \"スターファイターズ\"",
+    "\"MSX GRADIUS II\" manual Japanese",
+    "\"OIL FIELD\" \"田中\"",
+    "\"THE OIL FIELD\" \"FM-7\" 攻略",
+    "\"イリーガス\" \"マイクロ\" \"Episode\"",
+    "\"イリーガス\" \"攻略\" \"テセウス\"",
+    "\"イリーガス\" \"説明書\"",
+    "\"オイルフィールド\" \"MZ-80T30P\" 説明書",
+    "\"オイルフィールド\" \"田中\"",
+    "\"グラディウスII\" \"攻略\" \"月刊PCエンジン\"",
+    "\"ゴーファーの野望\" \"ガウディ\" \"まゆら\"",
+    "\"ゴーファーの野望\" \"取扱説明書\"",
+    "\"スターファイター\" \"HC-20\" \"マニュアル\"",
+    "\"スターファイター\" \"サイプレス\" \"説明書\"",
+    "\"スターファイターズ\" \"攻略\"",
+    "\"マイコンゲームの本\" \"OIL\"",
+    "\"マイコンゲームの本1\" \"オイル\"",
+    "\"山科けいすけのSENGOKU\" マニュアル",
+    "\"山科けいすけのSENGOKU\" 攻略",
+    "\"山科けいすけのSENGOKU\" 説明書",
+    "\"邪聖剣ネクロマンサー\" \"エンディング\"",
+    "\"邪聖剣ネクロマンサー\" \"セリフ\"",
+    "\"邪聖剣ネクロマンサー\" \"台詞\"",
+    "\"邪聖剣ネクロマンサー\" \"必勝攻略法\"",
+    "archive.org title:(マイコンゲーム) OR title:(microcomputer game)",
+    "archive.org title:necromancer mediatype:texts",
+    "archive.org title:sengoku mediatype:texts"
+  ]
+}

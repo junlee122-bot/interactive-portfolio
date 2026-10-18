@@ -1,0 +1,4451 @@
+[
+  {
+    "japanese": "プレス・クラブ",
+    "patchKorean": "프레스 클럽",
+    "recommendedKorean": "프레스 클럽",
+    "proposedKorean": "프레스 클럽",
+    "category": "unresolved",
+    "status": "원본 문맥과 일본어 표기 변형 재조사 후에도 게임 표제 미확인",
+    "identity": "プレス・クラブ — 작품 식별 불가",
+    "finalIdentity": "プレス・クラブ — 작품 식별 불가",
+    "confidence": "식별 불가",
+    "reason": "원문은 게임명 선택지 하나뿐이다. PRESS CLUB이라는 잡지 코너는 실제 존재하지만 게임이라는 근거가 없으며, 앞뒤의 작품들과 동일 기종·발행사라는 연결도 없다.",
+    "originalLocations": [
+      "o.game.etc:34"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 34,
+      "before": [
+        "ボンバーマン",
+        "ラビリンスランナー",
+        "コンストラクターズ･グランプリ"
+      ],
+      "after": [
+        "オーサム",
+        "セブンカラーズ",
+        "レミングス"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": null,
+        "accessScope": "제목에 직접 연결되는 원매뉴얼·게임 화면·플레이 기록을 확보하지 못했다.",
+        "identityEffect": "게임 내용을 상상해 식별하지 않음."
+      }
+    ],
+    "newEvidence": [],
+    "evidence": [],
+    "candidateComparison": [
+      {
+        "candidate": "Technopolis의 PRESS CLUB",
+        "platform": "해당 없음 — 잡지 편집 코너",
+        "company": "徳間書店 잡지의 문맥",
+        "yearOrPeriod": "이전 조사 기록; 이번에 새 제품 자료를 확보한 것은 아님",
+        "primaryEvidence": "이전 회차의 코너 배제 기록",
+        "matchingClues": [
+          "영문 문자열이 동일하다."
+        ],
+        "conflicts": [
+          "게임의 제품명·기종·판매 정보가 아니다."
+        ],
+        "remainingQuestion": "이 코너와 마유라 슬롯을 연결할 저자 설명이 없다. 게임 후보에서 제외한다."
+      },
+      {
+        "candidate": "실제 동명 게임 또는 원문의 오기라는 가설",
+        "platform": "미확인",
+        "company": "미확인",
+        "yearOrPeriod": "미확인",
+        "primaryEvidence": "없음",
+        "matchingClues": [
+          "원문 사전의 게임명 목록에 존재한다."
+        ],
+        "conflicts": [
+          "제품 광고·상자·매뉴얼·게임 화면을 하나도 특정하지 못했다."
+        ],
+        "remainingQuestion": "구체적인 게임 후보를 만들 수 없으며, 오기라고 단정할 수도 없다."
+      }
+    ],
+    "notes": [
+      "같은 목록 구간의 복제 원출처도 인접 제목 조합으로 검색했지만 직접 연결되는 자료를 찾지 못했다. 검색 부재는 게임 부존재의 증명이 아니다.",
+      "원문은 게임명 선택지 하나뿐이다. PRESS CLUB이라는 잡지 코너는 실제 존재하지만 게임이라는 근거가 없으며, 앞뒤의 작품들과 동일 기종·발행사라는 연결도 없다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "제공된 원문의 이 표제에 대한 별도 설명·동일 표제 중복 없음.",
+      "정확한 일본어 표제 또는 영문 PRESS CLUB을 게임으로 제시하는 당시 상품 자료 미확보.",
+      "웹 검색에서는 기자클럽·잡지 코너·현대 보도자료가 섞였으며 이를 게임 존재 증거로 사용하지 않았다."
+    ],
+    "searchQueries": [
+      "\"プレスクラブ\" ゲーム パソコン",
+      "\"コンストラクターズ\" \"プレス\" ゲーム",
+      "\"まゆら\" \"プレス・クラブ\"",
+      "\"オーサム\" \"セブンカラーズ\" \"レミングス\""
+    ],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "unresolved",
+      "status": "추가 ASCII·MSX·RAM 검색에서도 게임 표제와 연결할 원자료 미확보",
+      "newEvidenceFromPreviousRound": [],
+      "periodEvidence": []
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "프레스 클럽",
+      "to": "프레스 클럽",
+      "apply": false,
+      "reason": "이번 조사에서는 원문에 없는 기종·부제·숫자를 대사에 덧붙이지 않는다."
+    },
+    "identityCertainty": "식별 불가",
+    "researchLimitations": [
+      "제공된 원문의 이 표제에 대한 별도 설명·동일 표제 중복 없음.",
+      "정확한 일본어 표제 또는 영문 PRESS CLUB을 게임으로 제시하는 당시 상품 자료 미확보.",
+      "웹 검색에서는 기자클럽·잡지 코너·현대 보도자료가 섞였으며 이를 게임 존재 증거로 사용하지 않았다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [],
+    "newSearchLog": [
+      {
+        "query": "\"プレスクラブ\" ゲーム パソコン",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "query": "\"コンストラクターズ\" \"プレス\" ゲーム",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "query": "\"まゆら\" \"プレス・クラブ\"",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "query": "\"オーサム\" \"セブンカラーズ\" \"レミングス\"",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      }
+    ]
+  },
+  {
+    "japanese": "ＬＥＦＴＹ",
+    "patchKorean": "LEFTY",
+    "recommendedKorean": "LEFTY",
+    "proposedKorean": "LEFTY",
+    "category": "documented",
+    "status": "정확한 당시 표제와 이용자 기록 대조로 LEFTY 식별",
+    "identity": "ゲームランド LEFTY — アルシオン의 PC통신 게임 서비스/텍스트 RPG",
+    "finalIdentity": "ゲームランド LEFTY — アルシオン의 PC통신 게임 서비스/텍스트 RPG",
+    "confidence": "높음 — 정확한 명칭 대조",
+    "reason": "1992년 LOGiN이 실제로 LEFTY라는 제목을 사용하며 게임 내 상인·투자자·퀘스트를 설명한다. 원제품명 LEFTY MOUSE를 LEFTY로 줄였다는 자료는 확보되지 않았다. 완전 일치하는 실재 제목을 우선하며 단순 앞부분 일치인 대안을 동등한 후보로 두지 않는다.",
+    "originalLocations": [
+      "o.game.etc:39"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 39,
+      "before": [
+        "セブンカラーズ",
+        "レミングス",
+        "あすか１２０％"
+      ],
+      "after": [
+        "マッドストーカー",
+        "キーパー",
+        "ブレードオブスチール"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": "ゲームランド LEFTY",
+        "url": "https://archive.org/details/login-may-1992-doubleissue_202602/page/n228/mode/1up",
+        "mechanics": "상인 퀘스트, 신문·투자, 주민 이벤트 등이 운영되는 통신 게임.",
+        "accessScope": "이전 조사에서 직접 판독한 1992년 5월 합병호 인쇄 p229 원지면을 재대조.",
+        "identityEffect": "LEFTY가 실제 게임 서비스의 독립 표제라는 근거. 원문을 특정 개별 이벤트까지 지정하지는 않음."
+      },
+      {
+        "candidate": "LEFTY 이용 경험",
+        "url": "https://mixi.jp/view_bbs.pl?comm_id=3645&id=9419",
+        "mechanics": "네트워크 안에 텍스트 RPG와 여러 게임 기획이 있었음.",
+        "accessScope": "이번 조사에서 공개된 이용자 회고를 직접 읽음; 작성자 실명·권한 검증은 하지 않음.",
+        "identityEffect": "당시 LOGiN 자료와 명칭·서비스 성격을 보조 대조. 단독 확정 근거로 삼지 않음."
+      }
+    ],
+    "newEvidence": [
+      {
+        "title": "mixi PC통신 이용자 회고의 LEFTY 언급",
+        "url": "https://mixi.jp/view_bbs.pl?comm_id=3645&id=9419",
+        "sourceType": "first-person retrospective",
+        "accessScope": "공개 댓글 277의 LEFTY 관련 문장 직접 열람. 댓글 작성 연도는 현재 화면에서 확인하지 못함.",
+        "findings": "도쿄의 LEFTY 네트워크와 네임 배틀러·텍스트 RPG 이용 경험을 함께 언급한다."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "LOGiN 1992년 5월 합병호 p229 — LEFTY 住人録",
+        "url": "https://archive.org/details/login-may-1992-doubleissue_202602/page/n228/mode/1up",
+        "sourceType": "contemporary-magazine",
+        "supports": "LEFTY 이용자 소개에서 퀘스트·상점·주식·사용자 행사·별도 주사위 게임을 확인. 연락처는 株式会社アルシオン. 온라인 RPG 및 통신 게임 서비스의 구체적인 기능을 확인했다.",
+        "date": "1992-05 (합병호)",
+        "page": "인쇄 p229 / 스캔 leaf228 / PDF 229쪽",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "localImage": "work/research/round5/agent-1/lefty-199205-leaf228.jpg",
+        "novelty": "이번 회차 신규 열람 출처/지면"
+      },
+      {
+        "title": "LOGiN 1992-04-03, p216–217: ゲームランド LEFTY 인터뷰",
+        "url": "https://archive.org/details/login-april-3rd-1992/page/n215/mode/1up",
+        "sourceType": "contemporary-magazine",
+        "supports": "정확한 LEFTY 서비스명, 알시온 운영사, PC통신 RPG임을 실제 지면으로 확인",
+        "publisher": "株式会社アルシオン",
+        "platform": "PC통신 네트워크",
+        "year": "1992년 기사 시점"
+      },
+      {
+        "title": "Lefty Mouse 일본 패키지 앞면 스캔",
+        "url": "https://www.gamepres.org/pc88/library/1986/lefty03.gif",
+        "sourceType": "publisher-original-artifact-rehosted",
+        "supports": "앞면 픽셀에서 LEFTY MOUSE / レフティマウス, PC-8801SR, Starcraft 확인. LEFTY 단독 약칭은 보이지 않음",
+        "platform": "PC-8801SR",
+        "publisher": "Starcraft"
+      },
+      {
+        "title": "Technopolis 1986년 12월호 vol.53, p59",
+        "url": "https://archive.org/details/technopolis-volume-53-december-1986/page/n60/mode/1up",
+        "sourceType": "contemporary-magazine",
+        "supports": "인쇄 p59 소개 기사 픽셀에서 レフティマウス, Starcraft, PC-8801·PC-9801·FM-7 확인",
+        "locator": "인쇄 p59 / 스캔 leaf60",
+        "year": "1986-12 (잡지 호수)",
+        "publisher": "Starcraft"
+      }
+    ],
+    "candidateComparison": [
+      {
+        "candidate": "ゲームランド LEFTY",
+        "platform": "PC통신 네트워크 서비스; 이번 기사에서는 특정 단일 클라이언트 기종으로 한정하지 않음",
+        "company": "株式会社アルシオン",
+        "yearOrPeriod": "1992년 4–5월 기사에서 운영 확인",
+        "primaryEvidence": [
+          {
+            "title": "LOGiN 1992년 5월 합병호 p229 — LEFTY 住人録",
+            "url": "https://archive.org/details/login-may-1992-doubleissue_202602/page/n228/mode/1up",
+            "sourceType": "contemporary-magazine",
+            "supports": "LEFTY 이용자 소개에서 퀘스트·상점·주식·사용자 행사·별도 주사위 게임을 확인. 연락처는 株式会社アルシオン. 온라인 RPG 및 통신 게임 서비스의 구체적인 기능을 확인했다.",
+            "date": "1992-05 (합병호)",
+            "page": "인쇄 p229 / 스캔 leaf228 / PDF 229쪽",
+            "accessScope": "원지면 픽셀 직접 판독",
+            "localImage": "work/research/round5/agent-1/lefty-199205-leaf228.jpg",
+            "novelty": "이번 회차 신규 열람 출처/지면"
+          },
+          {
+            "title": "LOGiN 1992-04-03, p216–217: ゲームランド LEFTY 인터뷰",
+            "url": "https://archive.org/details/login-april-3rd-1992/page/n215/mode/1up",
+            "sourceType": "contemporary-magazine",
+            "supports": "정확한 LEFTY 서비스명, 알시온 운영사, PC통신 RPG임을 실제 지면으로 확인",
+            "publisher": "株式会社アルシオン",
+            "platform": "PC통신 네트워크",
+            "year": "1992년 기사 시점"
+          }
+        ],
+        "matchingClues": [
+          "원문 LEFTY와 당대 명칭이 그대로 일치",
+          "단독 LEFTY 명칭이 반복 사용됨"
+        ],
+        "conflicts": [
+          "원문에는 네트워크·퀘스트·주식 등 구별 단서가 없음"
+        ],
+        "remainingQuestion": "원문의 LEFTY가 이 통신 서비스를 가리키는지, 다른 긴 이름의 약칭인지",
+        "finalAssessment": "선정: 원문과 정확한 표제 일치, 당시 게임 내용 설명 존재."
+      },
+      {
+        "candidate": "レフティマウス / LEFTY MOUSE",
+        "platform": "PC-8801/PC-9801/FM-7 (종전 당시 기사); PC-8801SR 상자",
+        "company": "Starcraft / 株式会社スタークラフト",
+        "yearOrPeriod": "1986년 당시 기사 및 현물 서지",
+        "primaryEvidence": [
+          {
+            "title": "Lefty Mouse 일본 패키지 앞면 스캔",
+            "url": "https://www.gamepres.org/pc88/library/1986/lefty03.gif",
+            "sourceType": "publisher-original-artifact-rehosted",
+            "supports": "앞면 픽셀에서 LEFTY MOUSE / レフティマウス, PC-8801SR, Starcraft 확인. LEFTY 단독 약칭은 보이지 않음",
+            "platform": "PC-8801SR",
+            "publisher": "Starcraft"
+          },
+          {
+            "title": "Technopolis 1986년 12월호 vol.53, p59",
+            "url": "https://archive.org/details/technopolis-volume-53-december-1986/page/n60/mode/1up",
+            "sourceType": "contemporary-magazine",
+            "supports": "인쇄 p59 소개 기사 픽셀에서 レフティマウス, Starcraft, PC-8801·PC-9801·FM-7 확인",
+            "locator": "인쇄 p59 / 스캔 leaf60",
+            "year": "1986-12 (잡지 호수)",
+            "publisher": "Starcraft"
+          }
+        ],
+        "matchingClues": [
+          "LEFTY라는 구성어가 일치"
+        ],
+        "conflicts": [
+          "당대 상자와 기사 모두 MOUSE/マウス가 붙음",
+          "알시온 온라인 서비스와 제작사·형태가 다름"
+        ],
+        "remainingQuestion": "당시 일본어 자료에서 LEFTY 단독으로 이 퍼즐을 부른 사례가 있는가",
+        "finalAssessment": "낮은 우선순위로 제외: 실재작이지만 원제품명은 LEFTY MOUSE/レフティマウス. LEFTY라는 약칭 사용은 확인하지 못함."
+      }
+    ],
+    "notes": [
+      "1992년 LOGiN이 실제로 LEFTY라는 제목을 사용하며 게임 내 상인·투자자·퀘스트를 설명한다. 원제품명 LEFTY MOUSE를 LEFTY로 줄였다는 자료는 확보되지 않았다. 완전 일치하는 실재 제목을 우선하며 단순 앞부분 일치인 대안을 동등한 후보로 두지 않는다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "서비스 내부의 어떤 게임/버전을 가리켰는지는 원문만으로 정할 수 없다.",
+      "마유라 작가의 직접 지칭 증언은 없지만, 정확한 명칭 대조에 필요 이상의 불확실성을 부여하지 않았다."
+    ],
+    "searchQueries": [
+      "\"LEFTY\" \"アルシオン\" ゲーム",
+      "\"ゲームランド\" \"LEFTY\""
+    ],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "candidate",
+      "status": "후보 유지 — 새 당대 자료로 후보의 차이·판본 관계를 보강",
+      "newEvidenceFromPreviousRound": [
+        {
+          "title": "LOGiN 1992년 5월 합병호 p229 — LEFTY 住人録",
+          "url": "https://archive.org/details/login-may-1992-doubleissue_202602/page/n228/mode/1up",
+          "sourceType": "contemporary-magazine",
+          "supports": "LEFTY 이용자 소개에서 퀘스트·상점·주식·사용자 행사·별도 주사위 게임을 확인. 연락처는 株式会社アルシオン. 온라인 RPG 및 통신 게임 서비스의 구체적인 기능을 확인했다.",
+          "date": "1992-05 (합병호)",
+          "page": "인쇄 p229 / 스캔 leaf228 / PDF 229쪽",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "localImage": "work/research/round5/agent-1/lefty-199205-leaf228.jpg",
+          "novelty": "이번 회차 신규 열람 출처/지면",
+          "locator": "인쇄 p229 / 스캔 leaf228 / PDF 229쪽"
+        }
+      ],
+      "periodEvidence": [
+        {
+          "title": "LOGiN 1992년 5월 합병호 p229 — LEFTY 住人録",
+          "date": "1992-05 (합병호)",
+          "page": "인쇄 p229 / 스캔 leaf228 / PDF 229쪽",
+          "url": "https://archive.org/details/login-may-1992-doubleissue_202602/page/n228/mode/1up",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "supports": "LEFTY 이용자 소개에서 퀘스트·상점·주식·사용자 행사·별도 주사위 게임을 확인. 연락처는 株式会社アルシオン. 온라인 RPG 및 통신 게임 서비스의 구체적인 기능을 확인했다.",
+          "localImage": "work/research/round5/agent-1/lefty-199205-leaf228.jpg"
+        }
+      ]
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "LEFTY",
+      "to": "LEFTY",
+      "apply": false,
+      "reason": "이번 조사에서는 원문에 없는 기종·부제·숫자를 대사에 덧붙이지 않는다."
+    },
+    "identityCertainty": "높음 — 정확한 명칭 대조",
+    "researchLimitations": [
+      "서비스 내부의 어떤 게임/버전을 가리켰는지는 원문만으로 정할 수 없다.",
+      "마유라 작가의 직접 지칭 증언은 없지만, 정확한 명칭 대조에 필요 이상의 불확실성을 부여하지 않았다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [
+      {
+        "title": "LOGiN 1992년 5월 합병호 p229 — LEFTY 住人録",
+        "date": "1992-05 (합병호)",
+        "page": "인쇄 p229 / 스캔 leaf228 / PDF 229쪽",
+        "url": "https://archive.org/details/login-may-1992-doubleissue_202602/page/n228/mode/1up",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "supports": "LEFTY 이용자 소개에서 퀘스트·상점·주식·사용자 행사·별도 주사위 게임을 확인. 연락처는 株式会社アルシオン. 온라인 RPG 및 통신 게임 서비스의 구체적인 기능을 확인했다.",
+        "localImage": "work/research/round5/agent-1/lefty-199205-leaf228.jpg"
+      }
+    ],
+    "newSearchLog": [
+      {
+        "query": "\"LEFTY\" \"アルシオン\" ゲーム",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "query": "\"ゲームランド\" \"LEFTY\"",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "url": "https://mixi.jp/view_bbs.pl?comm_id=3645&id=9419",
+        "scope": "공개 댓글 277의 LEFTY 관련 문장 직접 열람. 댓글 작성 연도는 현재 화면에서 확인하지 못함."
+      }
+    ]
+  },
+  {
+    "japanese": "ＳＥＮＧＯＫＵ",
+    "patchKorean": "SENGOKU",
+    "recommendedKorean": "SENGOKU",
+    "proposedKorean": "SENGOKU",
+    "category": "candidate",
+    "status": "실제 게임 내용이 다른 두 SENGOKU의 지칭 구별 필요",
+    "identity": "山科けいすけのSENGOKU(PC-98 카드 게임) 또는 戦国伝承 / SENGOKU(SNK 액션)",
+    "finalIdentity": "山科けいすけのSENGOKU(PC-98 카드 게임) 또는 戦国伝承 / SENGOKU(SNK 액션)",
+    "confidence": "두 작품의 존재·차이는 높음; 원문 선택은 미정",
+    "reason": "PC-98판은 일본 당시 기사에서 SENGOKU라 표기하고, SNK판도 공식 영문 제목이 정확히 SENGOKU다. 카드 게임과 횡스크롤 액션은 동일 작품의 이식판이 아니다. 원문에 장르나 캐릭터 단서가 없어 하나를 배제할 수 없다.",
+    "originalLocations": [
+      "o.game.etc:48"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 48,
+      "before": [
+        "バンバンカー",
+        "オトッキー",
+        "マスタッシュボーイ"
+      ],
+      "after": [
+        "ミスターバイキング",
+        "レッサーメルン",
+        "緋王伝"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": "山科けいすけのSENGOKU",
+        "url": "https://archive.org/details/login-october-16th-1992-hiresscans/page/n23/mode/1up",
+        "mechanics": "山科けいすけ의 4컷 만화를 원작으로 한 최대 4인 카드 대전.",
+        "accessScope": "이전 조사에서 직접 본 인쇄 p24. 이번에는 원본 문맥과 내용상의 구별을 재대조.",
+        "identityEffect": "일반적인 역사 SLG나 SNK 액션으로 합치지 않음."
+      },
+      {
+        "candidate": "SENGOKU / 戦国伝承",
+        "url": "https://www.snk-corp.co.jp/us/games/acaneogeo/sengoku/",
+        "mechanics": "현대 워싱턴에 부활한 적과 싸우고 늑대·사무라이·닌자로 변신하는 액션.",
+        "accessScope": "이번 조사에서 SNK 공식 소개 본문을 재열람. 원게임 1991, 페이지의 2022-03-31은 해당 재발매일.",
+        "identityEffect": "영문 SENGOKU가 실제 공식 표제라 PC-98판만 남길 수 없음."
+      }
+    ],
+    "newEvidence": [
+      {
+        "title": "SNK SENGOKU 공식 게임 내용과 연도 구분 재대조",
+        "url": "https://www.snk-corp.co.jp/us/games/acaneogeo/sengoku/",
+        "sourceType": "official",
+        "accessScope": "공식 본문 텍스트 재열람; 신규 발견 문서는 아님.",
+        "findings": "일본 PC-98 카드 게임과 게임 내용이 다르며 SENGOKU라는 공식 명칭이 유지된다."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "LOGiN 1992-10-16 p24 — 山科けいすけのSENGOKU 소개",
+        "url": "https://archive.org/details/login-october-16th-1992-hiresscans/page/n23/mode/1up",
+        "sourceType": "contemporary-magazine",
+        "supports": "PC-9801, 브라더공업의 한정 패키지, 9,800엔(세별), 10월30일 발매 예정. 4컷 만화 원작과 카드로 합전·내정·외교를 처리하는 최대 4인 게임임을 확인.",
+        "date": "1992-10-16",
+        "page": "인쇄 p24 / leaf23 / PDF 24쪽",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "localImage": "work/research/round5/agent-1/sengoku-19921016-leaf23.jpg",
+        "novelty": "이번 회차 신규 열람 출처/지면"
+      },
+      {
+        "title": "SNK 공식 ACA NEOGEO SENGOKU 소개",
+        "url": "https://www.snk-corp.co.jp/us/games/acaneogeo/sengoku/",
+        "sourceType": "official-publisher",
+        "supports": "SNK 1991년 액션 게임이며 워싱턴에 나타난 망령과 싸우고 늑대·사무라이·닌자로 변신하는 작품이라고 설명. 2022년 날짜는 해당 재발매일이지 원작 출시일이 아니다.",
+        "date": null,
+        "page": null,
+        "accessScope": "공식 웹페이지 본문 직접 열람",
+        "novelty": "이번 회차 신규 열람 출처/지면"
+      },
+      {
+        "title": "LOGiN 1992-11-06, p32: NEW SOFT 発売日スケジュール表",
+        "url": "https://archive.org/details/login-nov-6-1992/page/n31/mode/1up",
+        "sourceType": "contemporary-magazine",
+        "supports": "FamilySoft의 PC-9801용 山科けいすけのSENGOKU 발매 일정·한정 패키지·가격 확인",
+        "publisher": "ファミリーソフト",
+        "platform": "PC-9801",
+        "year": "1992-10-30 발매 일정; 정보 기준 1992-09-24"
+      },
+      {
+        "title": "SNK NEOGEO MUSEUM: Title Catalogue",
+        "url": "https://neogeomuseum.snk-corp.co.jp/english/catalogue/index.php",
+        "sourceType": "official-publisher",
+        "supports": "SENGOKU의 MVS 1991-02-12·ROM 1991-07-01·CD 1995-03-17을 분리 기록",
+        "platform": "NEOGEO MVS/AES/CD",
+        "publisher": "SNK",
+        "year": "1991 (MVS/AES), 1995 (CD)"
+      }
+    ],
+    "candidateComparison": [
+      {
+        "candidate": "山科けいすけのSENGOKU",
+        "platform": "PC-9801",
+        "company": "FamilySoft (종전 발매표); ブラザー工業 (새 기사 한정 패키지 판매)",
+        "yearOrPeriod": "1992-10-30 발매 예정으로 당시 보도",
+        "primaryEvidence": [
+          {
+            "title": "LOGiN 1992-10-16 p24 — 山科けいすけのSENGOKU 소개",
+            "url": "https://archive.org/details/login-october-16th-1992-hiresscans/page/n23/mode/1up",
+            "sourceType": "contemporary-magazine",
+            "supports": "PC-9801, 브라더공업의 한정 패키지, 9,800엔(세별), 10월30일 발매 예정. 4컷 만화 원작과 카드로 합전·내정·외교를 처리하는 최대 4인 게임임을 확인.",
+            "date": "1992-10-16",
+            "page": "인쇄 p24 / leaf23 / PDF 24쪽",
+            "accessScope": "원지면 픽셀 직접 판독",
+            "localImage": "work/research/round5/agent-1/sengoku-19921016-leaf23.jpg",
+            "novelty": "이번 회차 신규 열람 출처/지면"
+          },
+          {
+            "title": "LOGiN 1992-11-06, p32: NEW SOFT 発売日スケジュール表",
+            "url": "https://archive.org/details/login-nov-6-1992/page/n31/mode/1up",
+            "sourceType": "contemporary-magazine",
+            "supports": "FamilySoft의 PC-9801용 山科けいすけのSENGOKU 발매 일정·한정 패키지·가격 확인",
+            "publisher": "ファミリーソフト",
+            "platform": "PC-9801",
+            "year": "1992-10-30 발매 일정; 정보 기준 1992-09-24"
+          }
+        ],
+        "matchingClues": [
+          "일본 작품 표제에 SENGOKU가 실제 사용",
+          "기사 본문에서 センゴク라는 약칭도 사용"
+        ],
+        "conflicts": [
+          "원문은 山科けいすけの 부분을 생략",
+          "SNK 동명 영문 작품도 존재"
+        ],
+        "remainingQuestion": "원문은 만화·카드 전략 게임인가, SNK 액션인가"
+      },
+      {
+        "candidate": "戦国伝承 / SENGOKU",
+        "platform": "아케이드 NEOGEO MVS/AES; 후대 CD 및 모바일 재발매",
+        "company": "SNK",
+        "yearOrPeriod": "1991 원작; 2022 모바일판은 별도 재발매 시점",
+        "primaryEvidence": [
+          {
+            "title": "SNK 공식 ACA NEOGEO SENGOKU 소개",
+            "url": "https://www.snk-corp.co.jp/us/games/acaneogeo/sengoku/",
+            "sourceType": "official-publisher",
+            "supports": "SNK 1991년 액션 게임이며 워싱턴에 나타난 망령과 싸우고 늑대·사무라이·닌자로 변신하는 작품이라고 설명. 2022년 날짜는 해당 재발매일이지 원작 출시일이 아니다.",
+            "date": null,
+            "page": null,
+            "accessScope": "공식 웹페이지 본문 직접 열람",
+            "novelty": "이번 회차 신규 열람 출처/지면"
+          },
+          {
+            "title": "SNK NEOGEO MUSEUM: Title Catalogue",
+            "url": "https://neogeomuseum.snk-corp.co.jp/english/catalogue/index.php",
+            "sourceType": "official-publisher",
+            "supports": "SENGOKU의 MVS 1991-02-12·ROM 1991-07-01·CD 1995-03-17을 분리 기록",
+            "platform": "NEOGEO MVS/AES/CD",
+            "publisher": "SNK",
+            "year": "1991 (MVS/AES), 1995 (CD)"
+          }
+        ],
+        "matchingClues": [
+          "공식 영문 제목 SENGOKU가 원문과 완전히 일치"
+        ],
+        "conflicts": [
+          "일본어 정식 표제는 戦国伝承",
+          "PC98 카드게임과 내용·회사가 다름"
+        ],
+        "remainingQuestion": "원문의 로마자 표기가 이 해외명을 따른 것인지"
+      }
+    ],
+    "notes": [
+      "PC-98판은 일본 당시 기사에서 SENGOKU라 표기하고, SNK판도 공식 영문 제목이 정확히 SENGOKU다. 카드 게임과 횡스크롤 액션은 동일 작품의 이식판이 아니다. 원문에 장르나 캐릭터 단서가 없어 하나를 배제할 수 없다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "원문에는 카드·만화 원작·변신·워싱턴 등 구별 단서가 없다.",
+      "o.game.etc에는 아케이드 게임도 들어 있으므로 이 분류만으로 SNK를 제외할 수 없다."
+    ],
+    "searchQueries": [
+      "SENGOKU 山科けいすけ カード ゲーム"
+    ],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "candidate",
+      "status": "후보 유지 — 새 당대 자료로 후보의 차이·판본 관계를 보강",
+      "newEvidenceFromPreviousRound": [
+        {
+          "title": "LOGiN 1992-10-16 p24 — 山科けいすけのSENGOKU 소개",
+          "url": "https://archive.org/details/login-october-16th-1992-hiresscans/page/n23/mode/1up",
+          "sourceType": "contemporary-magazine",
+          "supports": "PC-9801, 브라더공업의 한정 패키지, 9,800엔(세별), 10월30일 발매 예정. 4컷 만화 원작과 카드로 합전·내정·외교를 처리하는 최대 4인 게임임을 확인.",
+          "date": "1992-10-16",
+          "page": "인쇄 p24 / leaf23 / PDF 24쪽",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "localImage": "work/research/round5/agent-1/sengoku-19921016-leaf23.jpg",
+          "novelty": "이번 회차 신규 열람 출처/지면",
+          "locator": "인쇄 p24 / leaf23 / PDF 24쪽"
+        },
+        {
+          "title": "SNK 공식 ACA NEOGEO SENGOKU 소개",
+          "url": "https://www.snk-corp.co.jp/us/games/acaneogeo/sengoku/",
+          "sourceType": "official-publisher",
+          "supports": "SNK 1991년 액션 게임이며 워싱턴에 나타난 망령과 싸우고 늑대·사무라이·닌자로 변신하는 작품이라고 설명. 2022년 날짜는 해당 재발매일이지 원작 출시일이 아니다.",
+          "date": null,
+          "page": null,
+          "accessScope": "공식 웹페이지 본문 직접 열람",
+          "novelty": "이번 회차 신규 열람 출처/지면",
+          "locator": ""
+        }
+      ],
+      "periodEvidence": [
+        {
+          "title": "LOGiN 1992-10-16 p24 — 山科けいすけのSENGOKU 소개",
+          "date": "1992-10-16",
+          "page": "인쇄 p24 / leaf23 / PDF 24쪽",
+          "url": "https://archive.org/details/login-october-16th-1992-hiresscans/page/n23/mode/1up",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "supports": "PC-9801, 브라더공업의 한정 패키지, 9,800엔(세별), 10월30일 발매 예정. 4컷 만화 원작과 카드로 합전·내정·외교를 처리하는 최대 4인 게임임을 확인.",
+          "localImage": "work/research/round5/agent-1/sengoku-19921016-leaf23.jpg"
+        }
+      ]
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "SENGOKU",
+      "to": "SENGOKU",
+      "apply": false,
+      "reason": "이번 조사에서는 원문에 없는 기종·부제·숫자를 대사에 덧붙이지 않는다."
+    },
+    "identityCertainty": "두 작품의 존재·차이는 높음; 원문 선택은 미정",
+    "researchLimitations": [
+      "원문에는 카드·만화 원작·변신·워싱턴 등 구별 단서가 없다.",
+      "o.game.etc에는 아케이드 게임도 들어 있으므로 이 분류만으로 SNK를 제외할 수 없다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [
+      {
+        "title": "LOGiN 1992-10-16 p24 — 山科けいすけのSENGOKU 소개",
+        "date": "1992-10-16",
+        "page": "인쇄 p24 / leaf23 / PDF 24쪽",
+        "url": "https://archive.org/details/login-october-16th-1992-hiresscans/page/n23/mode/1up",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "supports": "PC-9801, 브라더공업의 한정 패키지, 9,800엔(세별), 10월30일 발매 예정. 4컷 만화 원작과 카드로 합전·내정·외교를 처리하는 최대 4인 게임임을 확인.",
+        "localImage": "work/research/round5/agent-1/sengoku-19921016-leaf23.jpg"
+      }
+    ],
+    "newSearchLog": [
+      {
+        "query": "SENGOKU 山科けいすけ カード ゲーム",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "url": "https://www.snk-corp.co.jp/us/games/acaneogeo/sengoku/",
+        "scope": "공식 본문 텍스트 재열람; 신규 발견 문서는 아님."
+      }
+    ]
+  },
+  {
+    "japanese": "グラフィック野球拳",
+    "patchKorean": "그래픽 야구권",
+    "recommendedKorean": "그래픽 야구권",
+    "proposedKorean": "그래픽 야구권",
+    "category": "unresolved",
+    "status": "야구권 게임의 실재와 원문 전체 표제 대응은 별개로 유지",
+    "identity": "グラフィック野球拳 — 정확한 상품 표제 미확인",
+    "finalIdentity": "グラフィック野球拳 — 정확한 상품 표제 미확인",
+    "confidence": "식별 불가",
+    "reason": "ツクモ·Hudson의 野球拳 및 美少女ひっぱがしゲーム은 실제 자료가 있으나 グラフィック野球拳이라는 전체 이름이나 약칭 관계를 확인하지 못했다. 화면을 쓴다는 공통점만으로 제목을 동일시하지 않는다.",
+    "originalLocations": [
+      "o.game.etc:133"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 133,
+      "before": [
+        "ファンタジー",
+        "スカイデストロイヤー",
+        "ＤＯＭＥ"
+      ],
+      "after": [
+        "維新の嵐",
+        "パルテナの鏡",
+        "アンジェラス"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": "美少女ひっぱがしゲーム",
+        "url": "https://www.8-bits.info/gamelist/PC88/info/info_zXQWzggq9ivDHmij.php",
+        "mechanics": "플레이어·ゆかり·상대의 3인 가위바위보로 소개됨.",
+        "accessScope": "2차 데이터베이스의 검색 결과 설명을 읽음. 제목 화면 링크는 이번 회차에 열어 보지 않음.",
+        "identityEffect": "장르를 공유한다는 사실은 원문 전체 표제를 입증하지 않는다."
+      }
+    ],
+    "newEvidence": [
+      {
+        "title": "8BITS 美少女ひっぱがしゲーム 게임 설명",
+        "url": "https://www.8-bits.info/gamelist/PC88/info/info_zXQWzggq9ivDHmij.php",
+        "sourceType": "secondary",
+        "accessScope": "이번 웹 검색 결과에 노출된 설명·제품 정보 확인; 플레이 실행이나 매뉴얼을 새로 열람한 것은 아님.",
+        "findings": "3인 가위바위보라는 게임 내용이 설명되지만 표제는 美少女ひっぱがしゲーム이며 グラフィック野球拳과 연결하지 않는다."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "『ハドソン総合型録』 X1용 원카탈로그 — 高橋名人 공개 사진",
+        "url": "https://ameblo.jp/meijin16shot/entry-12664437386.html",
+        "locator": "인쇄 X-9; 게시일 2021-03-25",
+        "supports": "실재 제품 표제는 野球拳임을 확인. 원문의 グラフィック 수식어와의 연결은 입증하지 않는다.",
+        "accessScope": "공개된 원카탈로그 X-9 사진을 직접 판독. 카탈로그 발행 연도는 해당 사진만으로 확정하지 않음.",
+        "sourceType": "당대 원자료"
+      }
+    ],
+    "candidateComparison": [
+      {
+        "candidate": "野球拳 — ツクモ 광고의 PC8801 / FM-8",
+        "platform": "PC-8801, FM-8 (각각 광고)",
+        "company": "ツクモ 오리지널 소프트 광고 문맥",
+        "yearOrPeriod": "1982년 9월호 광고에 존재",
+        "primaryEvidence": [
+          "https://archive.org/download/ascii-1982-09-5/ASCII%201982%E5%B9%B409%E6%9C%88%E5%8F%B7%20%E7%AC%AC5%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_text.pdf#page=254"
+        ],
+        "matchingClues": [
+          "野球拳 부분이 일치한다.",
+          "일본의 초기 PC 게임이라는 범주에 들어간다."
+        ],
+        "conflicts": [
+          "グラフィック이라는 수식어가 없다.",
+          "원문은 PC-8801과 FM-8을 구별하지 않는다."
+        ],
+        "remainingQuestion": "이 제품의 별칭이 グラフィック野球拳임을 보이는 표제·본문이 필요하다."
+      },
+      {
+        "candidate": "美少女ひっぱがしゲーム",
+        "platform": "PC-8801 (표지 확인)",
+        "company": "ツクモオリジナル (표지 브랜드)",
+        "yearOrPeriod": "후대 기사에서 1983년으로 소개; 표지에서 연도 미확인",
+        "primaryEvidence": [
+          "https://asset.watch.impress.co.jp/img/ah/docs/1199/287/kiji_boutou_syasin.jpg",
+          "https://asset.watch.impress.co.jp/img/ah/docs/1199/287/honbun_shita_syasin5.jpg"
+        ],
+        "matchingClues": [
+          "野球拳 계열로 소개되는 옛 PC 제품이다."
+        ],
+        "conflicts": [
+          "실물의 정식 표제가 원문과 크게 다르다.",
+          "장르가 같다는 사실은 제목 동일성의 근거가 아니다."
+        ],
+        "remainingQuestion": "현재는 유사작 대조용이다. 원문과 연결할 별칭 자료가 없어 채택하지 않는다."
+      },
+      {
+        "candidate": "野球拳 — ハドソン X1",
+        "platform": "SHARP X1",
+        "company": "ハドソン 원카탈로그",
+        "yearOrPeriod": "이전 조사에서 원카탈로그 X-9 판독; 해당 사진의 발행 연도 미확정",
+        "primaryEvidence": [
+          "https://ameblo.jp/meijin16shot/entry-12664437386.html"
+        ],
+        "matchingClues": [
+          "野球拳 부분이 일치한다."
+        ],
+        "conflicts": [
+          "제품코드 X-1048-G, 가격 3,200엔이지만 전체 제목 グラフィック野球拳은 아니다."
+        ],
+        "remainingQuestion": "Graphic이라는 별도 명칭 또는 판본 관계를 명시하는 원자료가 필요하다."
+      }
+    ],
+    "notes": [
+      "ツクモ·Hudson의 野球拳 및 美少女ひっぱがしゲーム은 실제 자료가 있으나 グラフィック野球拳이라는 전체 이름이나 약칭 관계를 확인하지 못했다. 화면을 쓴다는 공통점만으로 제목을 동일시하지 않는다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "원문의 다른 야구권 언급은 水晶の龍의 ウソテク 농담이며 이 게임명과 연결되지 않는다.",
+      "ASCII 1982-09 PDF p254에서 읽은 ツクモ 광고의 표제는 野球拳이다. グラフィック이라는 설명을 임의로 보태지 않는다.",
+      "현대 성인 게임이나 무관한 야구권 자료는 연대·전체 제목 불일치로 배제했다."
+    ],
+    "searchQueries": [
+      "\"グラフィック野球拳\" パソコン"
+    ],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "unresolved",
+      "status": "ツクモ PC-8801·FM-8 원광고와 카세트 표제 추가 확인; 전체 제목 대응은 미확인",
+      "newEvidenceFromPreviousRound": [
+        {
+          "title": "ASCII 1982년 9월호 — ツクモ 광고",
+          "url": "https://archive.org/download/ascii-1982-09-5/ASCII%201982%E5%B9%B409%E6%9C%88%E5%8F%B7%20%E7%AC%AC5%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_text.pdf#page=254",
+          "locator": "PDF 254쪽, 하단 オリジナルソフト情報; 해당 이미지에서 인쇄 쪽수는 확인하지 못함",
+          "supports": "PC8801 野球拳과 FM-8 野球拳을 각각 3,000엔으로 광고한다. グラフィック이라는 수식어는 이 항목들에 보이지 않는다.",
+          "sourceType": "당대 원자료",
+          "accessScope": "OCR 문맥에서 위치를 찾은 뒤 PDF 254쪽을 렌더링해 두 표제·기종·가격을 직접 판독했다.",
+          "limitations": "두 기종의 프로그램이 동일 코드인지, 뒤의 美少女ひっぱがしゲーム와 어떤 관계인지는 이 광고만으로 알 수 없다.",
+          "viewed": "2026-10-17",
+          "date": "1982-09"
+        },
+        {
+          "title": "美少女ひっぱがしゲーム 원카세트 상자 사진",
+          "url": "https://asset.watch.impress.co.jp/img/ah/docs/1199/287/kiji_boutou_syasin.jpg",
+          "locator": "AKIBA PC Hotline! 2019-09-03 기사의 원상자 사진",
+          "supports": "표지에 美少女ひっぱがしゲーム / PC-8801 / ツクモオリジナル / 3,000円가 표시되어 있다. 원문의 전체 표제와는 다르다.",
+          "sourceType": "원제품 사진의 후대 공개",
+          "accessScope": "카세트 상자의 제목·기종·브랜드·가격만 직접 판독했다.",
+          "limitations": "기사의 1983년이라는 서술은 후대 설명이다. 이 표지에서 그 연도가 읽히는 것은 아니다.",
+          "viewed": "2026-10-17",
+          "date": "원제품 제작 연도 사진에서 미확인; 2019-09-03 재게시"
+        },
+        {
+          "title": "ツクモ 광고 재수록 사진",
+          "url": "https://asset.watch.impress.co.jp/img/ah/docs/1199/287/honbun_shita_syasin5.jpg",
+          "locator": "AKIBA PC Hotline! 2019-09-03 기사; 원잡지 호수는 해당 기사에서 특정하지 않음",
+          "supports": "PC-8801용 美少女ひっぱがしゲーム 광고가 보인다. 원상자와 같은 표제를 사용하며 グラフィック野球拳이라는 연결은 제시하지 않는다.",
+          "sourceType": "당대 광고의 후대 재수록",
+          "accessScope": "광고 사진을 직접 열어 표제와 PC-8801 표기를 판독했다.",
+          "limitations": "원잡지 발행일을 기사의 게시일이나 게임 발매 연도로 대체하지 않는다.",
+          "viewed": "2026-10-17",
+          "date": "원광고 발행호 미확인; 2019-09-03 재게시"
+        },
+        {
+          "title": "佐々木潤 — 九十九電機の『美少女ひっぱがしゲーム』",
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/1199287.html",
+          "locator": "2019-09-03 기사 본문",
+          "supports": "원상자·광고 사진의 출처. 제목 차이와 별도 PC-8001mkII 대응판이 있다는 후대 회고를 확인했다.",
+          "sourceType": "후대 실물 소개 기사",
+          "accessScope": "본문과 상자·광고를 열람했다. 게임 속 성적 장면은 비교 근거로 사용하지 않았다.",
+          "limitations": "원문 グラフィック野球拳과의 직접 연결은 없다.",
+          "viewed": "2026-10-17",
+          "date": "2019-09-03"
+        }
+      ],
+      "periodEvidence": [
+        {
+          "date": "1982-09",
+          "page": "PDF 254쪽, 하단 オリジナルソフト情報; 해당 이미지에서 인쇄 쪽수는 확인하지 못함",
+          "accessScope": "OCR 문맥에서 위치를 찾은 뒤 PDF 254쪽을 렌더링해 두 표제·기종·가격을 직접 판독했다.",
+          "url": "https://archive.org/download/ascii-1982-09-5/ASCII%201982%E5%B9%B409%E6%9C%88%E5%8F%B7%20%E7%AC%AC5%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_text.pdf#page=254"
+        },
+        {
+          "date": "원제품 제작 연도 사진에서 미확인; 2019-09-03 재게시",
+          "page": "AKIBA PC Hotline! 2019-09-03 기사의 원상자 사진",
+          "accessScope": "카세트 상자의 제목·기종·브랜드·가격만 직접 판독했다.",
+          "url": "https://asset.watch.impress.co.jp/img/ah/docs/1199/287/kiji_boutou_syasin.jpg"
+        },
+        {
+          "date": "원광고 발행호 미확인; 2019-09-03 재게시",
+          "page": "AKIBA PC Hotline! 2019-09-03 기사; 원잡지 호수는 해당 기사에서 특정하지 않음",
+          "accessScope": "광고 사진을 직접 열어 표제와 PC-8801 표기를 판독했다.",
+          "url": "https://asset.watch.impress.co.jp/img/ah/docs/1199/287/honbun_shita_syasin5.jpg"
+        },
+        {
+          "date": "2019-09-03",
+          "page": "2019-09-03 기사 본문",
+          "accessScope": "본문과 상자·광고를 열람했다. 게임 속 성적 장면은 비교 근거로 사용하지 않았다.",
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/1199287.html"
+        }
+      ]
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "그래픽 야구권",
+      "to": "그래픽 야구권",
+      "apply": false,
+      "reason": "이번 조사에서는 원문에 없는 기종·부제·숫자를 대사에 덧붙이지 않는다."
+    },
+    "identityCertainty": "식별 불가",
+    "researchLimitations": [
+      "원문의 다른 야구권 언급은 水晶の龍의 ウソテク 농담이며 이 게임명과 연결되지 않는다.",
+      "ASCII 1982-09 PDF p254에서 읽은 ツクモ 광고의 표제는 野球拳이다. グラフィック이라는 설명을 임의로 보태지 않는다.",
+      "현대 성인 게임이나 무관한 야구권 자료는 연대·전체 제목 불일치로 배제했다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [
+      {
+        "date": "1982-09",
+        "page": "PDF 254쪽, 하단 オリジナルソフト情報; 해당 이미지에서 인쇄 쪽수는 확인하지 못함",
+        "accessScope": "OCR 문맥에서 위치를 찾은 뒤 PDF 254쪽을 렌더링해 두 표제·기종·가격을 직접 판독했다.",
+        "url": "https://archive.org/download/ascii-1982-09-5/ASCII%201982%E5%B9%B409%E6%9C%88%E5%8F%B7%20%E7%AC%AC5%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_text.pdf#page=254"
+      },
+      {
+        "date": "원제품 제작 연도 사진에서 미확인; 2019-09-03 재게시",
+        "page": "AKIBA PC Hotline! 2019-09-03 기사의 원상자 사진",
+        "accessScope": "카세트 상자의 제목·기종·브랜드·가격만 직접 판독했다.",
+        "url": "https://asset.watch.impress.co.jp/img/ah/docs/1199/287/kiji_boutou_syasin.jpg"
+      },
+      {
+        "date": "원광고 발행호 미확인; 2019-09-03 재게시",
+        "page": "AKIBA PC Hotline! 2019-09-03 기사; 원잡지 호수는 해당 기사에서 특정하지 않음",
+        "accessScope": "광고 사진을 직접 열어 표제와 PC-8801 표기를 판독했다.",
+        "url": "https://asset.watch.impress.co.jp/img/ah/docs/1199/287/honbun_shita_syasin5.jpg"
+      },
+      {
+        "date": "2019-09-03",
+        "page": "2019-09-03 기사 본문",
+        "accessScope": "본문과 상자·광고를 열람했다. 게임 속 성적 장면은 비교 근거로 사용하지 않았다.",
+        "url": "https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/1199287.html"
+      }
+    ],
+    "newSearchLog": [
+      {
+        "query": "\"グラフィック野球拳\" パソコン",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "url": "https://www.8-bits.info/gamelist/PC88/info/info_zXQWzggq9ivDHmij.php",
+        "scope": "이번 웹 검색 결과에 노출된 설명·제품 정보 확인; 플레이 실행이나 매뉴얼을 새로 열람한 것은 아님."
+      }
+    ]
+  },
+  {
+    "japanese": "マーキュリー",
+    "patchKorean": "머큐리",
+    "recommendedKorean": "머큐리",
+    "proposedKorean": "머큐리",
+    "category": "documented",
+    "status": "당시 단독 명칭·원게임 타이틀 화면 대조로 Maxima판 식별",
+    "identity": "MERCURY -THE PRIME MASTER- / マーキュリー ザ・プライム・マスター — Maxima, PC-9801/X68000",
+    "finalIdentity": "MERCURY -THE PRIME MASTER- / マーキュリー ザ・プライム・マスター — Maxima, PC-9801/X68000",
+    "confidence": "높음 — 당시 약칭과 제품명 일치",
+    "reason": "당시 PC-98 판매표와 LOGiN이 マーキュリー라는 단독 표제를 사용하며, 제작사 광고·타이틀 화면은 THE PRIME MASTER를 부제로 표시한다. Mercury Special은 별개의 전체 명칭이고 Special을 생략했다는 사용례를 확보하지 못했다.",
+    "originalLocations": [
+      "o.game.etc:209"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 209,
+      "before": [
+        "ソーサリアン",
+        "イーガー皇帝の逆襲",
+        "鋼鉄の騎士"
+      ],
+      "after": [
+        "ブリッツクリーク",
+        "バーンウェルト",
+        "宝ビルアドベンチャー"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": "MERCURY -THE PRIME MASTER-",
+        "url": "https://www.8-bits.info/gamelist/X68K/info/info_vPweNMvrTn5uy1FA.php",
+        "mechanics": "쿼터뷰 필드·실내 이동과 대화 창을 갖는 RPG 화면.",
+        "accessScope": "이번에 3개 타이틀/게임 화면 직접 시각 판독. 실행 플레이 또는 전체 공략 확인은 아님.",
+        "identityEffect": "제작사 광고와 데이터베이스 표제가 같은 게임 화면을 가리키는지 대조했다."
+      },
+      {
+        "candidate": "Mercury Special",
+        "url": "https://generation-msx.nl/software/35inchdo/mercury-special/8766",
+        "mechanics": "목록상 별개 MSX2 액션 작품.",
+        "accessScope": "전 회차에 읽은 2차 목록의 전체 제목만 재대조; 이번에 게임 화면을 직접 열람하지 않음.",
+        "identityEffect": "표제 전체가 달라 원문과의 대등한 후보로 유지할 추가 근거가 부족함."
+      }
+    ],
+    "newEvidence": [
+      {
+        "title": "8BITS X68000 MERCURY 제품 정보와 타이틀·게임 화면",
+        "url": "https://www.8-bits.info/gamelist/X68K/info/info_vPweNMvrTn5uy1FA.php",
+        "sourceType": "original game screenshots on secondary host",
+        "accessScope": "이번에 제품 본문 및 공개된 3개 이미지 픽셀 직접 열람. agent-a/mercury-screen-0~2.jpg 보존.",
+        "findings": "타이틀은 MERCURY / THE PRIME MASTER. 다른 두 화면은 쿼터뷰 필드와 일본어 대화 창을 보여 준다.",
+        "localImages": [
+          "work/final-release/research/agent-a/mercury-screen-0.jpg",
+          "work/final-release/research/agent-a/mercury-screen-1.jpg",
+          "work/final-release/research/agent-a/mercury-screen-2.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "title": "マイコンBASICマガジン 1991-01 — 聖和ライフサービス 판매 광고",
+        "url": "https://archive.org/details/basic-1991-01/page/n314/mode/1up",
+        "sourceType": "contemporary-retailer-advertisement",
+        "supports": "マ行 첫 행에 マーキュリー / 7,480엔 / 98을 직접 확인. 98용 게임을 짧은 일본어 제목으로 판매하던 당대 용례다. 광고만으로 제작사를 단독 입증하지는 않는다.",
+        "date": "1991-01",
+        "page": "leaf314 / PDF 315쪽; 광고 면 인쇄 쪽수 미표시",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "localImage": "work/research/round5/agent-1/mercury-basic199101-leaf314.jpg",
+        "novelty": "이번 회차 신규 열람 출처/지면"
+      },
+      {
+        "title": "マイコンBASICマガジン 1991-01 — アーク株式会社 판매 광고",
+        "url": "https://archive.org/details/basic-1991-01/page/n48/mode/1up",
+        "sourceType": "contemporary-retailer-advertisement",
+        "supports": "PC98 및 X68000 열에 MERCURY ザ・プライム・マスター라는 같은 전체 표제가 보인다. PC98 행은 12/08·8,800엔, X68000 행은 12/08·가격 미정으로 기재. 이 광고는 11월15일 현재 예정 정보이며 확정 발매일로 사용하지 않는다.",
+        "date": "1991-01",
+        "page": "leaf48 / PDF 49쪽; 광고 면 인쇄 쪽수 미표시",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "localImage": "work/research/round5/agent-1/mercury-basic199101-leaf48.jpg",
+        "novelty": "이번 회차 신규 열람 출처/지면"
+      },
+      {
+        "title": "Generation MSX — Mercury Special 및 EX Palace 서지 확인",
+        "url": "https://generation-msx.nl/software/35inchdo/mercury-special/8766",
+        "sourceType": "later-preservation-catalog",
+        "supports": "マーキュリー・スペシャル / 3.5inchDo / MSX2 / 액션·성인 분류를 확인. 연도는 공란. LL Palace18 p122·EX Palace1994-2 p38 광고를 지시하지만 이번에 연결된 미디어 페이지에 스캔이 없어 원광고를 읽지는 못했다.",
+        "date": null,
+        "page": null,
+        "accessScope": "후대 목록 본문 및 연결된 미디어 페이지 열람; 지시된 원광고 미열람",
+        "novelty": "이번 회차 신규 열람 출처/지면"
+      },
+      {
+        "title": "LOGiN 1991-03-01: Maxima MERCURY 제작사 광고",
+        "url": "https://archive.org/details/login-march-1st-1991/page/n108/mode/1up",
+        "sourceType": "contemporary-publisher-advertisement",
+        "supports": "전체 영문·일문 표제, Maxima, PC-9801 발매중·X68000 4월27일 예정 표기 픽셀 확인",
+        "publisher": "マキシマ",
+        "platform": "PC-9801 / X68000 예정"
+      },
+      {
+        "title": "LOGiN 1991-03-01: MERCURY 공략 첫 면",
+        "url": "https://archive.org/details/login-march-1st-1991/page/n141/mode/1up",
+        "sourceType": "contemporary-magazine",
+        "supports": "RPG『マーキュリー』라는 짧은 당대 명칭과 Maxima·PC-9801의 연결 확인"
+      },
+      {
+        "title": "Generation MSX: Mercury Special",
+        "url": "https://www.generation-msx.nl/software/35inchdo/mercury-special/8766/",
+        "sourceType": "later-preservation-catalog",
+        "supports": "별도 작품 3.5inchDo, MSX2, 액션. LL Palace18 p122·EX Palace1994-02 p38 광고 서지로 추적 가능한 다른 후보임을 확인"
+      }
+    ],
+    "candidateComparison": [
+      {
+        "candidate": "MERCURY -THE PRIME MASTER- / マーキュリー ザ・プライム・マスター",
+        "platform": "PC-9801, X68000",
+        "company": "マキシマ / Maxima",
+        "yearOrPeriod": "PC98: 1991-03 광고 당시 발매중; X68: 1991-04-27 예정(종전 제작사 광고). 새 1991-01 판매표의 12/08은 이전 예정 정보",
+        "primaryEvidence": [
+          {
+            "title": "マイコンBASICマガジン 1991-01 — 聖和ライフサービス 판매 광고",
+            "url": "https://archive.org/details/basic-1991-01/page/n314/mode/1up",
+            "sourceType": "contemporary-retailer-advertisement",
+            "supports": "マ行 첫 행에 マーキュリー / 7,480엔 / 98을 직접 확인. 98용 게임을 짧은 일본어 제목으로 판매하던 당대 용례다. 광고만으로 제작사를 단독 입증하지는 않는다.",
+            "date": "1991-01",
+            "page": "leaf314 / PDF 315쪽; 광고 면 인쇄 쪽수 미표시",
+            "accessScope": "원지면 픽셀 직접 판독",
+            "localImage": "work/research/round5/agent-1/mercury-basic199101-leaf314.jpg",
+            "novelty": "이번 회차 신규 열람 출처/지면"
+          },
+          {
+            "title": "マイコンBASICマガジン 1991-01 — アーク株式会社 판매 광고",
+            "url": "https://archive.org/details/basic-1991-01/page/n48/mode/1up",
+            "sourceType": "contemporary-retailer-advertisement",
+            "supports": "PC98 및 X68000 열에 MERCURY ザ・プライム・マスター라는 같은 전체 표제가 보인다. PC98 행은 12/08·8,800엔, X68000 행은 12/08·가격 미정으로 기재. 이 광고는 11월15일 현재 예정 정보이며 확정 발매일로 사용하지 않는다.",
+            "date": "1991-01",
+            "page": "leaf48 / PDF 49쪽; 광고 면 인쇄 쪽수 미표시",
+            "accessScope": "원지면 픽셀 직접 판독",
+            "localImage": "work/research/round5/agent-1/mercury-basic199101-leaf48.jpg",
+            "novelty": "이번 회차 신규 열람 출처/지면"
+          },
+          {
+            "title": "LOGiN 1991-03-01: Maxima MERCURY 제작사 광고",
+            "url": "https://archive.org/details/login-march-1st-1991/page/n108/mode/1up",
+            "sourceType": "contemporary-publisher-advertisement",
+            "supports": "전체 영문·일문 표제, Maxima, PC-9801 발매중·X68000 4월27일 예정 표기 픽셀 확인",
+            "publisher": "マキシマ",
+            "platform": "PC-9801 / X68000 예정"
+          },
+          {
+            "title": "LOGiN 1991-03-01: MERCURY 공략 첫 면",
+            "url": "https://archive.org/details/login-march-1st-1991/page/n141/mode/1up",
+            "sourceType": "contemporary-magazine",
+            "supports": "RPG『マーキュリー』라는 짧은 당대 명칭과 Maxima·PC-9801의 연결 확인"
+          }
+        ],
+        "matchingClues": [
+          "당대 공략과 판매표에 マーキュリー 단독 용례",
+          "동일 전체 표제의 PC98/X68판 확인"
+        ],
+        "conflicts": [
+          "원문에는 Prime Master·Maxima·RPG 단서가 없음",
+          "다른 Mercury 구성어 제목과 약칭 가능성이 남음"
+        ],
+        "remainingQuestion": "원문은 이 RPG의 당대 약칭인가",
+        "finalAssessment": "선정: 당시 マーキュリー 단독 표기와 전체 제목을 연결하는 광고·화면 존재."
+      },
+      {
+        "candidate": "マーキュリー・スペシャル / Mercury Special",
+        "platform": "MSX2; PC98·FM Towns판은 후대 목록에 기재",
+        "company": "3.5inchDo / 3.5インチ堂",
+        "yearOrPeriod": "정확한 발매년 미확인; EX Palace 1994-2 광고라는 후대 서지 단서",
+        "primaryEvidence": [],
+        "matchingClues": [
+          "マーキュリー라는 구성어가 일치"
+        ],
+        "conflicts": [
+          "Special 생략 용례 미확보",
+          "후대 목록은 액션·성인으로 분류하며 Maxima RPG와 다름",
+          "원광고를 직접 읽지 못해 PC98/FMTowns 판본 관계까지 1차 검증되지 않음"
+        ],
+        "remainingQuestion": "원광고의 전체명·제작자·플랫폼·게임 내용과 단독 マーキュリー 약칭 존재 여부",
+        "finalAssessment": "제외: 독립 실재작이지만 Mercury Special을 マーキュリー라고 부른 근거 미확보. 완전 일치 표제를 누를 증거 없음."
+      }
+    ],
+    "notes": [
+      "당시 PC-98 판매표와 LOGiN이 マーキュリー라는 단독 표제를 사용하며, 제작사 광고·타이틀 화면은 THE PRIME MASTER를 부제로 표시한다. Mercury Special은 별개의 전체 명칭이고 Special을 생략했다는 사용례를 확보하지 못했다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "원문이 PC-98과 X68000 중 어느 판을 염두에 두었는지는 지정하지 않는다.",
+      "1991-04-27 X68000 출시일은 2차 목록의 값이며 원문 지칭 판본의 출시일로 확정하지 않는다."
+    ],
+    "searchQueries": [
+      "マーキュリー マキシマ ゲーム ストーリー"
+    ],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "candidate",
+      "status": "후보 유지 — 새 당대 자료로 후보의 차이·판본 관계를 보강",
+      "newEvidenceFromPreviousRound": [
+        {
+          "title": "マイコンBASICマガジン 1991-01 — 聖和ライフサービス 판매 광고",
+          "url": "https://archive.org/details/basic-1991-01/page/n314/mode/1up",
+          "sourceType": "contemporary-retailer-advertisement",
+          "supports": "マ行 첫 행에 マーキュリー / 7,480엔 / 98을 직접 확인. 98용 게임을 짧은 일본어 제목으로 판매하던 당대 용례다. 광고만으로 제작사를 단독 입증하지는 않는다.",
+          "date": "1991-01",
+          "page": "leaf314 / PDF 315쪽; 광고 면 인쇄 쪽수 미표시",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "localImage": "work/research/round5/agent-1/mercury-basic199101-leaf314.jpg",
+          "novelty": "이번 회차 신규 열람 출처/지면",
+          "locator": "leaf314 / PDF 315쪽; 광고 면 인쇄 쪽수 미표시"
+        },
+        {
+          "title": "マイコンBASICマガジン 1991-01 — アーク株式会社 판매 광고",
+          "url": "https://archive.org/details/basic-1991-01/page/n48/mode/1up",
+          "sourceType": "contemporary-retailer-advertisement",
+          "supports": "PC98 및 X68000 열에 MERCURY ザ・プライム・マスター라는 같은 전체 표제가 보인다. PC98 행은 12/08·8,800엔, X68000 행은 12/08·가격 미정으로 기재. 이 광고는 11월15일 현재 예정 정보이며 확정 발매일로 사용하지 않는다.",
+          "date": "1991-01",
+          "page": "leaf48 / PDF 49쪽; 광고 면 인쇄 쪽수 미표시",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "localImage": "work/research/round5/agent-1/mercury-basic199101-leaf48.jpg",
+          "novelty": "이번 회차 신규 열람 출처/지면",
+          "locator": "leaf48 / PDF 49쪽; 광고 면 인쇄 쪽수 미표시"
+        },
+        {
+          "title": "Generation MSX — Mercury Special 및 EX Palace 서지 확인",
+          "url": "https://generation-msx.nl/software/35inchdo/mercury-special/8766",
+          "sourceType": "later-preservation-catalog",
+          "supports": "マーキュリー・スペシャル / 3.5inchDo / MSX2 / 액션·성인 분류를 확인. 연도는 공란. LL Palace18 p122·EX Palace1994-2 p38 광고를 지시하지만 이번에 연결된 미디어 페이지에 스캔이 없어 원광고를 읽지는 못했다.",
+          "date": null,
+          "page": null,
+          "accessScope": "후대 목록 본문 및 연결된 미디어 페이지 열람; 지시된 원광고 미열람",
+          "novelty": "이번 회차 신규 열람 출처/지면",
+          "locator": ""
+        }
+      ],
+      "periodEvidence": [
+        {
+          "title": "マイコンBASICマガジン 1991-01 — 聖和ライフサービス 판매 광고",
+          "date": "1991-01",
+          "page": "leaf314 / PDF 315쪽; 광고 면 인쇄 쪽수 미표시",
+          "url": "https://archive.org/details/basic-1991-01/page/n314/mode/1up",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "supports": "マ行 첫 행에 マーキュリー / 7,480엔 / 98을 직접 확인. 98용 게임을 짧은 일본어 제목으로 판매하던 당대 용례다. 광고만으로 제작사를 단독 입증하지는 않는다.",
+          "localImage": "work/research/round5/agent-1/mercury-basic199101-leaf314.jpg"
+        },
+        {
+          "title": "マイコンBASICマガジン 1991-01 — アーク株式会社 판매 광고",
+          "date": "1991-01",
+          "page": "leaf48 / PDF 49쪽; 광고 면 인쇄 쪽수 미표시",
+          "url": "https://archive.org/details/basic-1991-01/page/n48/mode/1up",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "supports": "PC98 및 X68000 열에 MERCURY ザ・プライム・マスター라는 같은 전체 표제가 보인다. PC98 행은 12/08·8,800엔, X68000 행은 12/08·가격 미정으로 기재. 이 광고는 11월15일 현재 예정 정보이며 확정 발매일로 사용하지 않는다.",
+          "localImage": "work/research/round5/agent-1/mercury-basic199101-leaf48.jpg"
+        }
+      ]
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "머큐리",
+      "to": "머큐리",
+      "apply": false,
+      "reason": "이번 조사에서는 원문에 없는 기종·부제·숫자를 대사에 덧붙이지 않는다."
+    },
+    "identityCertainty": "높음 — 당시 약칭과 제품명 일치",
+    "researchLimitations": [
+      "원문이 PC-98과 X68000 중 어느 판을 염두에 두었는지는 지정하지 않는다.",
+      "1991-04-27 X68000 출시일은 2차 목록의 값이며 원문 지칭 판본의 출시일로 확정하지 않는다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [
+      {
+        "title": "マイコンBASICマガジン 1991-01 — 聖和ライフサービス 판매 광고",
+        "date": "1991-01",
+        "page": "leaf314 / PDF 315쪽; 광고 면 인쇄 쪽수 미표시",
+        "url": "https://archive.org/details/basic-1991-01/page/n314/mode/1up",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "supports": "マ行 첫 행에 マーキュリー / 7,480엔 / 98을 직접 확인. 98용 게임을 짧은 일본어 제목으로 판매하던 당대 용례다. 광고만으로 제작사를 단독 입증하지는 않는다.",
+        "localImage": "work/research/round5/agent-1/mercury-basic199101-leaf314.jpg"
+      },
+      {
+        "title": "マイコンBASICマガジン 1991-01 — アーク株式会社 판매 광고",
+        "date": "1991-01",
+        "page": "leaf48 / PDF 49쪽; 광고 면 인쇄 쪽수 미표시",
+        "url": "https://archive.org/details/basic-1991-01/page/n48/mode/1up",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "supports": "PC98 및 X68000 열에 MERCURY ザ・プライム・マスター라는 같은 전체 표제가 보인다. PC98 행은 12/08·8,800엔, X68000 행은 12/08·가격 미정으로 기재. 이 광고는 11월15일 현재 예정 정보이며 확정 발매일로 사용하지 않는다.",
+        "localImage": "work/research/round5/agent-1/mercury-basic199101-leaf48.jpg"
+      }
+    ],
+    "newSearchLog": [
+      {
+        "query": "マーキュリー マキシマ ゲーム ストーリー",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "url": "https://www.8-bits.info/gamelist/X68K/info/info_vPweNMvrTn5uy1FA.php",
+        "scope": "이번에 제품 본문 및 공개된 3개 이미지 픽셀 직접 열람. agent-a/mercury-screen-0~2.jpg 보존."
+      }
+    ]
+  },
+  {
+    "japanese": "ゴーファーの野望",
+    "patchKorean": "고퍼의 야망",
+    "recommendedKorean": "고퍼의 야망",
+    "proposedKorean": "고퍼의 야망",
+    "category": "candidate",
+    "status": "같은 가타카나 이름을 사용하는 코나미 두 작품 구별 필요",
+    "identity": "ゴーファーの野望・EPISODE II(MSX) 또는 グラディウスII ゴーファーの野望(아케이드 계열/PCE)",
+    "finalIdentity": "ゴーファーの野望・EPISODE II(MSX) 또는 グラディウスII ゴーファーの野望(아케이드 계열/PCE)",
+    "confidence": "두 작품 대응은 높음; 원문 지칭 편은 미정",
+    "reason": "MSX판의 일본 제목과 PCE Gradius II의 일본어 원매뉴얼이 모두 ゴーファーの野望를 사용한다. MSX판은 Vixen과 10스테이지, PCE판은 Vic Viper와 9스테이지로 구별된다. 가타카나·영문 차이만으로 MSX에 독점 연결할 수 없다.",
+    "originalLocations": [
+      "o.game.etc:244"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 244,
+      "before": [
+        "スパンオブドリーム",
+        "アンデッドライン",
+        "熱海温泉アドベンチャー"
+      ],
+      "after": [
+        "Ｚガンダム・ホットスクランブル",
+        "限りなき戦い",
+        "バトルスキンパニック"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [
+        {
+          "file": "work/decoded/sentence-mayura.dat",
+          "line": 426,
+          "text": "sentence : \\0\\s[3]結局、グラディウスの１面はどういう構造なの？\\w8\\1\\s[10]オレに聞くな。\\e"
+        }
+      ],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": "ゴーファーの野望・EPISODE II",
+        "url": "https://www.konami.com/games/jp/ja/products/dl_win_gofernoyabou_egg/",
+        "mechanics": "David Burton이 Vixen을 타고 과거로 향하며, 10스테이지와 무장 게이지 확장을 갖는다.",
+        "accessScope": "이번에 Konami 공식 원작 하드웨어·스토리·시스템 본문 재열람.",
+        "identityEffect": "PCE/아케이드 Gradius II와 서로 다른 설계의 게임임을 구별."
+      },
+      {
+        "candidate": "GRADIUS II ゴーファーの野望",
+        "url": "https://dds.konami.com/games/manual/pcemini/jp_Gradius2.pdf",
+        "mechanics": "Vic Viper를 조종하는 PCE Super CD-ROM²판, 매뉴얼에 9스테이지 소개.",
+        "accessScope": "이전 회차에 PDF 2–3면 원지면 직접 판독; 이번에는 명칭·기체·스테이지 수를 원문과 비교.",
+        "identityEffect": "일본어 원매뉴얼 자체가 ゴーファー의 가타카나 표기를 쓰므로 MSX만의 이름이라고 할 수 없음."
+      }
+    ],
+    "newEvidence": [
+      {
+        "title": "Konami EPISODE II 공식 소개의 기체·스테이지 재대조",
+        "url": "https://www.konami.com/games/jp/ja/products/dl_win_gofernoyabou_egg/",
+        "sourceType": "official",
+        "accessScope": "이번 직접 재열람; 기존 출처의 내용 비교 강화.",
+        "findings": "MSX 원작과 Vixen, 10스테이지를 명시한다. 본문의 1989와 저작권 1988이 함께 있어 연도는 여기서 단정하지 않는다."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "MSX FAN 1990-03 — 코나미/킹레코드 음반·악보집 광고",
+        "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Fan/MSXFAN199003.pdf",
+        "sourceType": "contemporary-publisher-advertisement",
+        "supports": "오른쪽 아래 グラディウス・シリーズ楽譜集II 악보집 수록곡의 원작을 〈アーケード版〉グラディウスII〜GOFERの野望〜와 〈MSX版〉ゴーファーの野望―エピソードII―로 별도 열거. 코나미공업 기획·제작, 킹레코드 제작·발매원 표기도 확인. 두 게임의 구별이 후대 연구자의 추정이 아님을 보여 준다.",
+        "date": "1990-03",
+        "page": "PDF 99쪽; 광고 면 인쇄 쪽수 미표시",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "localImage": "work/research/round5/agent-1/gofer-msxfan199003-p99.png",
+        "novelty": "이번 회차 신규 열람 출처/지면"
+      },
+      {
+        "title": "코나미 공개 PC Engine GRADIUS II 원본 설명서",
+        "url": "https://dds.konami.com/games/manual/pcemini/jp_Gradius2.pdf",
+        "sourceType": "official-reproduction-of-original-manual",
+        "supports": "PDF2의 GRADIUS II ゴーファーの野望 및 ©1992 KONAMI 표기를 확인. PDF3/원설명서p4–5는 Vic Viper, 고퍼 부대, 9개 스테이지와 Super CD-ROM²판 구성을 설명한다. 가타카나 ゴーファー가 MSX판만의 표기는 아니다.",
+        "date": "©1992 (설명서 저작권 표기; 전자 공개일 아님)",
+        "page": "PDF 2–3쪽 / 원설명서의 제목·주의 면 및 p4–5",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "localImage": "work/research/round5/agent-1/gofer-pce-manual.pdf.p2.png",
+        "novelty": "이번 회차 신규 열람 출처/지면"
+      },
+      {
+        "title": "KONAMI: ゴーファーの野望・EPISODE II",
+        "url": "https://www.konami.com/games/jp/ja/products/dl_win_gofernoyabou_egg/",
+        "sourceType": "official-publisher",
+        "supports": "정식 제목, 원기종 MSX; 본문 1989와 copyright 1988의 차이를 보존",
+        "platform": "MSX 원작 / Windows EGG 재배포",
+        "publisher": "KONAMI",
+        "year": "공식 페이지 내부 연도 차이로 유보"
+      }
+    ],
+    "candidateComparison": [
+      {
+        "candidate": "ゴーファーの野望・EPISODE II",
+        "platform": "MSX; EGG는 후대 Windows 제공판",
+        "company": "Konami",
+        "yearOrPeriod": "1988–1989 관련 표기가 기존 자료에 혼재; 이번 1990-03 광고에는 이미 수록 대상으로 존재",
+        "primaryEvidence": [
+          {
+            "title": "MSX FAN 1990-03 — 코나미/킹레코드 음반·악보집 광고",
+            "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Fan/MSXFAN199003.pdf",
+            "sourceType": "contemporary-publisher-advertisement",
+            "supports": "오른쪽 아래 グラディウス・シリーズ楽譜集II 악보집 수록곡의 원작을 〈アーケード版〉グラディウスII〜GOFERの野望〜와 〈MSX版〉ゴーファーの野望―エピソードII―로 별도 열거. 코나미공업 기획·제작, 킹레코드 제작·발매원 표기도 확인. 두 게임의 구별이 후대 연구자의 추정이 아님을 보여 준다.",
+            "date": "1990-03",
+            "page": "PDF 99쪽; 광고 면 인쇄 쪽수 미표시",
+            "accessScope": "원지면 픽셀 직접 판독",
+            "localImage": "work/research/round5/agent-1/gofer-msxfan199003-p99.png",
+            "novelty": "이번 회차 신규 열람 출처/지면"
+          },
+          {
+            "title": "KONAMI: ゴーファーの野望・EPISODE II",
+            "url": "https://www.konami.com/games/jp/ja/products/dl_win_gofernoyabou_egg/",
+            "sourceType": "official-publisher",
+            "supports": "정식 제목, 원기종 MSX; 본문 1989와 copyright 1988의 차이를 보존",
+            "platform": "MSX 원작 / Windows EGG 재배포",
+            "publisher": "KONAMI",
+            "year": "공식 페이지 내부 연도 차이로 유보"
+          }
+        ],
+        "matchingClues": [
+          "가타카나 기본명 ゴーファーの野望가 그대로 일치"
+        ],
+        "conflicts": [
+          "원문에는 EPISODE II 부제가 없음",
+          "아케이드 계열 PCE 설명서에도 같은 가타카나 기본명이 존재"
+        ],
+        "remainingQuestion": "원문의 생략 부제가 EPISODE II인지 GRADIUS II인지"
+      },
+      {
+        "candidate": "グラディウスII -GOFERの野望- / GRADIUS II ゴーファーの野望",
+        "platform": "아케이드 원작; 이번에 직접 읽은 PCE Super CD-ROM²판",
+        "company": "Konami",
+        "yearOrPeriod": "아케이드1988(종전 공식 서지), PCE 설명서©1992",
+        "primaryEvidence": [
+          {
+            "title": "MSX FAN 1990-03 — 코나미/킹레코드 음반·악보집 광고",
+            "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Fan/MSXFAN199003.pdf",
+            "sourceType": "contemporary-publisher-advertisement",
+            "supports": "오른쪽 아래 グラディウス・シリーズ楽譜集II 악보집 수록곡의 원작을 〈アーケード版〉グラディウスII〜GOFERの野望〜와 〈MSX版〉ゴーファーの野望―エピソードII―로 별도 열거. 코나미공업 기획·제작, 킹레코드 제작·발매원 표기도 확인. 두 게임의 구별이 후대 연구자의 추정이 아님을 보여 준다.",
+            "date": "1990-03",
+            "page": "PDF 99쪽; 광고 면 인쇄 쪽수 미표시",
+            "accessScope": "원지면 픽셀 직접 판독",
+            "localImage": "work/research/round5/agent-1/gofer-msxfan199003-p99.png",
+            "novelty": "이번 회차 신규 열람 출처/지면"
+          },
+          {
+            "title": "코나미 공개 PC Engine GRADIUS II 원본 설명서",
+            "url": "https://dds.konami.com/games/manual/pcemini/jp_Gradius2.pdf",
+            "sourceType": "official-reproduction-of-original-manual",
+            "supports": "PDF2의 GRADIUS II ゴーファーの野望 및 ©1992 KONAMI 표기를 확인. PDF3/원설명서p4–5는 Vic Viper, 고퍼 부대, 9개 스테이지와 Super CD-ROM²판 구성을 설명한다. 가타카나 ゴーファー가 MSX판만의 표기는 아니다.",
+            "date": "©1992 (설명서 저작권 표기; 전자 공개일 아님)",
+            "page": "PDF 2–3쪽 / 원설명서의 제목·주의 면 및 p4–5",
+            "accessScope": "원지면 픽셀 직접 판독",
+            "localImage": "work/research/round5/agent-1/gofer-pce-manual.pdf.p2.png",
+            "novelty": "이번 회차 신규 열람 출처/지면"
+          }
+        ],
+        "matchingClues": [
+          "PCE 원설명서가 ゴーファーの野望라는 동일 가타카나 기본명을 사용"
+        ],
+        "conflicts": [
+          "원문에는 GRADIUS II가 없음",
+          "MSX Episode II는 단순 동일작품 이식으로 볼 수 없는 별도 제목·내용"
+        ],
+        "remainingQuestion": "아케이드 또는 PCE판을 원문에서 부제만으로 부른 것인가"
+      }
+    ],
+    "notes": [
+      "MSX판의 일본 제목과 PCE Gradius II의 일본어 원매뉴얼이 모두 ゴーファーの野望를 사용한다. MSX판은 Vixen과 10스테이지, PCE판은 Vic Viper와 9스테이지로 구별된다. 가타카나·영문 차이만으로 MSX에 독점 연결할 수 없다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "원문에는 EPISODE II, Gradius II, 기체·스테이지·기종 단서가 없다.",
+      "다른 대사의 일반적인 グラディウス 1면 질문은 이 표제와 직접 연결되는 근거가 아니다."
+    ],
+    "searchQueries": [],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "candidate",
+      "status": "후보 유지 — 새 당대 자료로 후보의 차이·판본 관계를 보강",
+      "newEvidenceFromPreviousRound": [
+        {
+          "title": "MSX FAN 1990-03 — 코나미/킹레코드 음반·악보집 광고",
+          "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Fan/MSXFAN199003.pdf",
+          "sourceType": "contemporary-publisher-advertisement",
+          "supports": "오른쪽 아래 グラディウス・シリーズ楽譜集II 악보집 수록곡의 원작을 〈アーケード版〉グラディウスII〜GOFERの野望〜와 〈MSX版〉ゴーファーの野望―エピソードII―로 별도 열거. 코나미공업 기획·제작, 킹레코드 제작·발매원 표기도 확인. 두 게임의 구별이 후대 연구자의 추정이 아님을 보여 준다.",
+          "date": "1990-03",
+          "page": "PDF 99쪽; 광고 면 인쇄 쪽수 미표시",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "localImage": "work/research/round5/agent-1/gofer-msxfan199003-p99.png",
+          "novelty": "이번 회차 신규 열람 출처/지면",
+          "locator": "PDF 99쪽; 광고 면 인쇄 쪽수 미표시"
+        },
+        {
+          "title": "코나미 공개 PC Engine GRADIUS II 원본 설명서",
+          "url": "https://dds.konami.com/games/manual/pcemini/jp_Gradius2.pdf",
+          "sourceType": "official-reproduction-of-original-manual",
+          "supports": "PDF2의 GRADIUS II ゴーファーの野望 및 ©1992 KONAMI 표기를 확인. PDF3/원설명서p4–5는 Vic Viper, 고퍼 부대, 9개 스테이지와 Super CD-ROM²판 구성을 설명한다. 가타카나 ゴーファー가 MSX판만의 표기는 아니다.",
+          "date": "©1992 (설명서 저작권 표기; 전자 공개일 아님)",
+          "page": "PDF 2–3쪽 / 원설명서의 제목·주의 면 및 p4–5",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "localImage": "work/research/round5/agent-1/gofer-pce-manual.pdf.p2.png",
+          "novelty": "이번 회차 신규 열람 출처/지면",
+          "locator": "PDF 2–3쪽 / 원설명서의 제목·주의 면 및 p4–5"
+        }
+      ],
+      "periodEvidence": [
+        {
+          "title": "MSX FAN 1990-03 — 코나미/킹레코드 음반·악보집 광고",
+          "date": "1990-03",
+          "page": "PDF 99쪽; 광고 면 인쇄 쪽수 미표시",
+          "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Fan/MSXFAN199003.pdf",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "supports": "오른쪽 아래 グラディウス・シリーズ楽譜集II 악보집 수록곡의 원작을 〈アーケード版〉グラディウスII〜GOFERの野望〜와 〈MSX版〉ゴーファーの野望―エピソードII―로 별도 열거. 코나미공업 기획·제작, 킹레코드 제작·발매원 표기도 확인. 두 게임의 구별이 후대 연구자의 추정이 아님을 보여 준다.",
+          "localImage": "work/research/round5/agent-1/gofer-msxfan199003-p99.png"
+        },
+        {
+          "title": "코나미 공개 PC Engine GRADIUS II 원본 설명서",
+          "date": "©1992 (설명서 저작권 표기; 전자 공개일 아님)",
+          "page": "PDF 2–3쪽 / 원설명서의 제목·주의 면 및 p4–5",
+          "url": "https://dds.konami.com/games/manual/pcemini/jp_Gradius2.pdf",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "supports": "PDF2의 GRADIUS II ゴーファーの野望 및 ©1992 KONAMI 표기를 확인. PDF3/원설명서p4–5는 Vic Viper, 고퍼 부대, 9개 스테이지와 Super CD-ROM²판 구성을 설명한다. 가타카나 ゴーファー가 MSX판만의 표기는 아니다.",
+          "localImage": "work/research/round5/agent-1/gofer-pce-manual.pdf.p2.png"
+        }
+      ]
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "고퍼의 야망",
+      "to": "고퍼의 야망",
+      "apply": false,
+      "reason": "이번 조사에서는 원문에 없는 기종·부제·숫자를 대사에 덧붙이지 않는다."
+    },
+    "identityCertainty": "두 작품 대응은 높음; 원문 지칭 편은 미정",
+    "researchLimitations": [
+      "원문에는 EPISODE II, Gradius II, 기체·스테이지·기종 단서가 없다.",
+      "다른 대사의 일반적인 グラディウス 1면 질문은 이 표제와 직접 연결되는 근거가 아니다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [
+      {
+        "title": "MSX FAN 1990-03 — 코나미/킹레코드 음반·악보집 광고",
+        "date": "1990-03",
+        "page": "PDF 99쪽; 광고 면 인쇄 쪽수 미표시",
+        "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Fan/MSXFAN199003.pdf",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "supports": "오른쪽 아래 グラディウス・シリーズ楽譜集II 악보집 수록곡의 원작을 〈アーケード版〉グラディウスII〜GOFERの野望〜와 〈MSX版〉ゴーファーの野望―エピソードII―로 별도 열거. 코나미공업 기획·제작, 킹레코드 제작·발매원 표기도 확인. 두 게임의 구별이 후대 연구자의 추정이 아님을 보여 준다.",
+        "localImage": "work/research/round5/agent-1/gofer-msxfan199003-p99.png"
+      },
+      {
+        "title": "코나미 공개 PC Engine GRADIUS II 원본 설명서",
+        "date": "©1992 (설명서 저작권 표기; 전자 공개일 아님)",
+        "page": "PDF 2–3쪽 / 원설명서의 제목·주의 면 및 p4–5",
+        "url": "https://dds.konami.com/games/manual/pcemini/jp_Gradius2.pdf",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "supports": "PDF2의 GRADIUS II ゴーファーの野望 및 ©1992 KONAMI 표기를 확인. PDF3/원설명서p4–5는 Vic Viper, 고퍼 부대, 9개 스테이지와 Super CD-ROM²판 구성을 설명한다. 가타카나 ゴーファー가 MSX판만의 표기는 아니다.",
+        "localImage": "work/research/round5/agent-1/gofer-pce-manual.pdf.p2.png"
+      }
+    ],
+    "newSearchLog": [
+      {
+        "url": "https://www.konami.com/games/jp/ja/products/dl_win_gofernoyabou_egg/",
+        "scope": "이번 직접 재열람; 기존 출처의 내용 비교 강화."
+      }
+    ]
+  },
+  {
+    "japanese": "ネクロマンサー",
+    "patchKorean": "네크로맨서",
+    "recommendedKorean": "네크로맨서",
+    "proposedKorean": "네크로맨서",
+    "category": "candidate",
+    "status": "정식 제목의 별도 원문 항목까지 확인했으나 동명 두 게임 구별 미정",
+    "identity": "邪聖剣ネクロマンサー(Hudson RPG)가 일본어 표기상 우세; Synapse NECROMANCER 액션과의 지칭 구별은 남음",
+    "finalIdentity": "邪聖剣ネクロマンサー(Hudson RPG)가 일본어 표기상 우세; Synapse NECROMANCER 액션과의 지칭 구별은 남음",
+    "confidence": "Hudson 우세; 특정작 확정에는 부족",
+    "reason": "Hudson판은 당시 일본 판매표에 ネクロマンサー라는 약칭이 확인된다. Synapse판은 정확한 NECROMANCER라는 실재 원제와 매뉴얼이 있어 단순히 긴 이름의 일부가 같은 대안과 다르다. 원본의 邪聖剣ネクロマンサー 별도 항목도 확인했지만 같은 목록에는 정확한 제목 중복이 56종 있어 별개 게임이라고 단정할 수 없다.",
+    "originalLocations": [
+      "o.game.etc:275"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 275,
+      "before": [
+        "メロンブレイン",
+        "マデリーン",
+        "敵は海賊・海賊版"
+      ],
+      "after": [
+        "ネクタリス",
+        "ヘクター８７",
+        "スターソルジャー"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      },
+      "relatedExactTitle": {
+        "title": "邪聖剣ネクロマンサー",
+        "zeroBasedIndex": 594,
+        "line": 76,
+        "effect": "별도 전체 제목이 존재하지만 중복이 허용된 목록이므로 다른 게임이라는 결정 증거가 아니다."
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": "邪聖剣ネクロマンサー",
+        "url": "https://dds.konami.com/games/manual/pcemini/jp_Necromancer.pdf",
+        "mechanics": "주인공에 동료 둘을 더한 3인 파티, 성검 탐색, HP·MP 기반 전투, 覚醒のことば 저장 방식.",
+        "accessScope": "전 회차 직접 읽은 일본어 원매뉴얼 PDF 2–4면과 원본 제목 중복을 재대조.",
+        "identityEffect": "나무를 키우는 Synapse 액션과 게임 내용이 전혀 다름."
+      },
+      {
+        "candidate": "NECROMANCER by Bill Williams",
+        "url": "https://www.mocagh.org/miscgame/necromancer-manual.pdf",
+        "mechanics": "wisp로 나무 군대를 기르고 오거를 피하는 여러 막의 액션.",
+        "accessScope": "전 회차 직접 본 원매뉴얼 PDF 1–3면. 이번에는 원문 문맥과 이름 대응을 재평가.",
+        "identityEffect": "실제 영어 완전 동명작이므로 존재하지 않는 후보로 지울 수 없다."
+      }
+    ],
+    "newEvidence": [],
+    "evidence": [
+      {
+        "title": "Synapse NECROMANCER by Bill Williams 원본 매뉴얼",
+        "url": "https://www.mocagh.org/miscgame/necromancer-manual.pdf",
+        "sourceType": "publisher-original-manual-rehosted",
+        "supports": "표지에 NECROMANCER, Bill Williams, ©1983 Synapse Software. 다음 면에 Atari 기기 로딩법, PDF3에 마법 나무 군대를 키워 적을 상대하는 Act One와 조이스틱 조작을 설명. Hudson의 검을 찾는 RPG와 다른 작품임을 내용으로 확인.",
+        "date": "©1983 (이 매뉴얼의 저작권 표기)",
+        "page": "PDF 1–3쪽; 열람한 면에서 별도 인쇄 쪽수 미표시",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "localImage": "work/research/round5/agent-1/necromancer-synapse-manual.pdf.p3.png",
+        "novelty": "이번 회차 신규 열람 출처/지면"
+      },
+      {
+        "title": "Hudson 邪聖剣ネクロマンサー 원본 매뉴얼 — 이번에는 게임 설명 추가 판독",
+        "url": "https://dds.konami.com/games/manual/pcemini/jp_Necromancer.pdf",
+        "sourceType": "official-reproduction-of-original-manual",
+        "supports": "이전 판에서는 제목면만 확인. 이번에는 PDF3–4/원p3–6까지 읽어 5명 중 동료2명 선택·3인 파티·覚醒のことば 패스워드·HP/MP·전투 명령을 확인. PDF2의 이야기에는 악과 싸우기 위해 검 네크로맨서를 찾는 목표가 나온다.",
+        "date": null,
+        "page": "새 열람: PDF 3–4쪽 / 인쇄 p3–6; 재검토: PDF2 / p1–2",
+        "accessScope": "원지면 픽셀 직접 판독; 동일 PDF의 신규 면을 이전 제목면 열람과 구별",
+        "localImage": "work/research/round5/agent-1/necromancer-pce-p3.png",
+        "novelty": "기존 출처의 추가 열람·추적; 신규 출처 수에 포함하지 않음"
+      },
+      {
+        "title": "マイコンBASICマガジン 1988-03: NEC PC Engine 광고",
+        "url": "https://archive.org/details/BASIC19883/page/n10/mode/1up",
+        "sourceType": "contemporary-platform-advertisement",
+        "supports": "Hudson 邪聖剣ネクロマンサー의 공식 당시 광고 표제·PC Engine 확인",
+        "publisher": "Hudson / 광고주 NEC",
+        "platform": "PC Engine"
+      },
+      {
+        "title": "マイコンBASICマガジン 1988-03: World In Aoyama X1 twin 광고",
+        "url": "https://archive.org/details/BASIC19883/page/n71/mode/1up",
+        "sourceType": "contemporary-retailer-advertisement",
+        "supports": "X1 twin HE시스템의 IC카드 소프트 목록에 ネクロマンサー 단독 명칭이 있음",
+        "platform": "PC Engine HuCard (X1 twin HE시스템)"
+      }
+    ],
+    "candidateComparison": [
+      {
+        "candidate": "邪聖剣ネクロマンサー",
+        "platform": "PC Engine HuCARD; X1 twin의 HE시스템에서도 사용 가능",
+        "company": "Hudson",
+        "yearOrPeriod": "1988 원작(종전 공식 자료·당시 광고); 매뉴얼 이번 열람면에 발매월 없음",
+        "primaryEvidence": [
+          {
+            "title": "Hudson 邪聖剣ネクロマンサー 원본 매뉴얼 — 이번에는 게임 설명 추가 판독",
+            "url": "https://dds.konami.com/games/manual/pcemini/jp_Necromancer.pdf",
+            "sourceType": "official-reproduction-of-original-manual",
+            "supports": "이전 판에서는 제목면만 확인. 이번에는 PDF3–4/원p3–6까지 읽어 5명 중 동료2명 선택·3인 파티·覚醒のことば 패스워드·HP/MP·전투 명령을 확인. PDF2의 이야기에는 악과 싸우기 위해 검 네크로맨서를 찾는 목표가 나온다.",
+            "date": null,
+            "page": "새 열람: PDF 3–4쪽 / 인쇄 p3–6; 재검토: PDF2 / p1–2",
+            "accessScope": "원지면 픽셀 직접 판독; 동일 PDF의 신규 면을 이전 제목면 열람과 구별",
+            "localImage": "work/research/round5/agent-1/necromancer-pce-p3.png",
+            "novelty": "기존 출처의 추가 열람·추적; 신규 출처 수에 포함하지 않음"
+          },
+          {
+            "title": "マイコンBASICマガジン 1988-03: NEC PC Engine 광고",
+            "url": "https://archive.org/details/BASIC19883/page/n10/mode/1up",
+            "sourceType": "contemporary-platform-advertisement",
+            "supports": "Hudson 邪聖剣ネクロマンサー의 공식 당시 광고 표제·PC Engine 확인",
+            "publisher": "Hudson / 광고주 NEC",
+            "platform": "PC Engine"
+          },
+          {
+            "title": "マイコンBASICマガジン 1988-03: World In Aoyama X1 twin 광고",
+            "url": "https://archive.org/details/BASIC19883/page/n71/mode/1up",
+            "sourceType": "contemporary-retailer-advertisement",
+            "supports": "X1 twin HE시스템의 IC카드 소프트 목록에 ネクロマンサー 단독 명칭이 있음",
+            "platform": "PC Engine HuCard (X1 twin HE시스템)"
+          }
+        ],
+        "matchingClues": [
+          "당대 일본 소매 광고에 ネクロマンサー 단독명",
+          "일본어 제목의 핵심 단어가 그대로 일치"
+        ],
+        "conflicts": [
+          "원문에는 邪聖剣·검·파티라는 구별 정보가 없음"
+        ],
+        "remainingQuestion": "원문이 일본에서 널리 쓰인 이 RPG의 짧은 이름인지"
+      },
+      {
+        "candidate": "NECROMANCER by Bill Williams",
+        "platform": "Atari 8-bit (이번 원매뉴얼 직접 확인); C64 등 다른 판은 이번 매뉴얼로 입증하지 않음",
+        "company": "Synapse Software; 후대 Atari 재발매는 별도",
+        "yearOrPeriod": "이번 매뉴얼©1983; 최초 출시1982는 종전 보존 서지, 매뉴얼로 재확인한 날짜 아님",
+        "primaryEvidence": [
+          {
+            "title": "Synapse NECROMANCER by Bill Williams 원본 매뉴얼",
+            "url": "https://www.mocagh.org/miscgame/necromancer-manual.pdf",
+            "sourceType": "publisher-original-manual-rehosted",
+            "supports": "표지에 NECROMANCER, Bill Williams, ©1983 Synapse Software. 다음 면에 Atari 기기 로딩법, PDF3에 마법 나무 군대를 키워 적을 상대하는 Act One와 조이스틱 조작을 설명. Hudson의 검을 찾는 RPG와 다른 작품임을 내용으로 확인.",
+            "date": "©1983 (이 매뉴얼의 저작권 표기)",
+            "page": "PDF 1–3쪽; 열람한 면에서 별도 인쇄 쪽수 미표시",
+            "accessScope": "원지면 픽셀 직접 판독",
+            "localImage": "work/research/round5/agent-1/necromancer-synapse-manual.pdf.p3.png",
+            "novelty": "이번 회차 신규 열람 출처/지면"
+          }
+        ],
+        "matchingClues": [
+          "영문 Necromancer를 일본어로 읽으면 같은 기본명"
+        ],
+        "conflicts": [
+          "당대 일본 가타카나 판매명·약칭 용례 미확보",
+          "나무 군대 액션으로 Hudson RPG와 별개"
+        ],
+        "remainingQuestion": "당시 일본 독자가 이 작품을 ネクロマンサー로 지칭한 구체적 판매·리뷰 자료가 있는가"
+      }
+    ],
+    "notes": [
+      "Hudson판은 당시 일본 판매표에 ネクロマンサー라는 약칭이 확인된다. Synapse판은 정확한 NECROMANCER라는 실재 원제와 매뉴얼이 있어 단순히 긴 이름의 일부가 같은 대안과 다르다. 원본의 邪聖剣ネクロマンサー 별도 항목도 확인했지만 같은 목록에는 정확한 제목 중복이 56종 있어 별개 게임이라고 단정할 수 없다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "Synapse판을 가리키는 당시 일본어 ネクロマンサー 인쇄 표제는 이번까지 직접 확보하지 못했다.",
+      "현재 웹의 일본어 자동번역 위키 미러는 당대 일본어 사용례로 채택하지 않았다.",
+      "원문은 파티·성검·나무·wisp 등 구별 내용을 말하지 않는다."
+    ],
+    "searchQueries": [
+      "\"ネクロマンサー\" \"Synapse\" ゲーム"
+    ],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "candidate",
+      "status": "후보 유지 — 새 당대 자료로 후보의 차이·판본 관계를 보강",
+      "newEvidenceFromPreviousRound": [
+        {
+          "title": "Synapse NECROMANCER by Bill Williams 원본 매뉴얼",
+          "url": "https://www.mocagh.org/miscgame/necromancer-manual.pdf",
+          "sourceType": "publisher-original-manual-rehosted",
+          "supports": "표지에 NECROMANCER, Bill Williams, ©1983 Synapse Software. 다음 면에 Atari 기기 로딩법, PDF3에 마법 나무 군대를 키워 적을 상대하는 Act One와 조이스틱 조작을 설명. Hudson의 검을 찾는 RPG와 다른 작품임을 내용으로 확인.",
+          "date": "©1983 (이 매뉴얼의 저작권 표기)",
+          "page": "PDF 1–3쪽; 열람한 면에서 별도 인쇄 쪽수 미표시",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "localImage": "work/research/round5/agent-1/necromancer-synapse-manual.pdf.p3.png",
+          "novelty": "이번 회차 신규 열람 출처/지면",
+          "locator": "PDF 1–3쪽; 열람한 면에서 별도 인쇄 쪽수 미표시"
+        },
+        {
+          "title": "Hudson 邪聖剣ネクロマンサー 원본 매뉴얼 — 이번에는 게임 설명 추가 판독",
+          "url": "https://dds.konami.com/games/manual/pcemini/jp_Necromancer.pdf",
+          "sourceType": "official-reproduction-of-original-manual",
+          "supports": "이전 판에서는 제목면만 확인. 이번에는 PDF3–4/원p3–6까지 읽어 5명 중 동료2명 선택·3인 파티·覚醒のことば 패스워드·HP/MP·전투 명령을 확인. PDF2의 이야기에는 악과 싸우기 위해 검 네크로맨서를 찾는 목표가 나온다.",
+          "date": null,
+          "page": "새 열람: PDF 3–4쪽 / 인쇄 p3–6; 재검토: PDF2 / p1–2",
+          "accessScope": "원지면 픽셀 직접 판독; 동일 PDF의 신규 면을 이전 제목면 열람과 구별",
+          "localImage": "work/research/round5/agent-1/necromancer-pce-p3.png",
+          "novelty": "기존 출처의 추가 열람·추적; 신규 출처 수에 포함하지 않음",
+          "locator": "새 열람: PDF 3–4쪽 / 인쇄 p3–6; 재검토: PDF2 / p1–2"
+        }
+      ],
+      "periodEvidence": [
+        {
+          "title": "Synapse NECROMANCER by Bill Williams 원본 매뉴얼",
+          "date": "©1983 (이 매뉴얼의 저작권 표기)",
+          "page": "PDF 1–3쪽; 열람한 면에서 별도 인쇄 쪽수 미표시",
+          "url": "https://www.mocagh.org/miscgame/necromancer-manual.pdf",
+          "accessScope": "원지면 픽셀 직접 판독",
+          "supports": "표지에 NECROMANCER, Bill Williams, ©1983 Synapse Software. 다음 면에 Atari 기기 로딩법, PDF3에 마법 나무 군대를 키워 적을 상대하는 Act One와 조이스틱 조작을 설명. Hudson의 검을 찾는 RPG와 다른 작품임을 내용으로 확인.",
+          "localImage": "work/research/round5/agent-1/necromancer-synapse-manual.pdf.p3.png"
+        }
+      ]
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "네크로맨서",
+      "to": "네크로맨서",
+      "apply": false,
+      "reason": "이번 조사에서는 원문에 없는 기종·부제·숫자를 대사에 덧붙이지 않는다."
+    },
+    "identityCertainty": "Hudson 우세; 특정작 확정에는 부족",
+    "researchLimitations": [
+      "Synapse판을 가리키는 당시 일본어 ネクロマンサー 인쇄 표제는 이번까지 직접 확보하지 못했다.",
+      "현재 웹의 일본어 자동번역 위키 미러는 당대 일본어 사용례로 채택하지 않았다.",
+      "원문은 파티·성검·나무·wisp 등 구별 내용을 말하지 않는다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [
+      {
+        "title": "Synapse NECROMANCER by Bill Williams 원본 매뉴얼",
+        "date": "©1983 (이 매뉴얼의 저작권 표기)",
+        "page": "PDF 1–3쪽; 열람한 면에서 별도 인쇄 쪽수 미표시",
+        "url": "https://www.mocagh.org/miscgame/necromancer-manual.pdf",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "supports": "표지에 NECROMANCER, Bill Williams, ©1983 Synapse Software. 다음 면에 Atari 기기 로딩법, PDF3에 마법 나무 군대를 키워 적을 상대하는 Act One와 조이스틱 조작을 설명. Hudson의 검을 찾는 RPG와 다른 작품임을 내용으로 확인.",
+        "localImage": "work/research/round5/agent-1/necromancer-synapse-manual.pdf.p3.png"
+      }
+    ],
+    "newSearchLog": [
+      {
+        "query": "\"ネクロマンサー\" \"Synapse\" ゲーム",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      }
+    ]
+  },
+  {
+    "japanese": "イリーガス エピソード５",
+    "patchKorean": "일리가스 에피소드 5",
+    "recommendedKorean": "일리가스 에피소드 5",
+    "proposedKorean": "일리가스 에피소드 5",
+    "category": "candidate",
+    "status": "공식 게임 화면까지 IV 확인; 원문의 5는 교정 근거 부족",
+    "identity": "イリーガス Episode IV(MSX/ASCII)의 숫자 오기 가능성이 높음; Episode V 실재는 미확인",
+    "finalIdentity": "イリーガス Episode IV(MSX/ASCII)의 숫자 오기 가능성이 높음; Episode V 실재는 미확인",
+    "confidence": "Iligks 계열은 높음; 5→IV 교정은 추정",
+    "reason": "1986년 당시 카탈로그, D4 공식 재발매 자료, 게임 제목 화면을 대조했으며 알려진 해당 미로 게임은 Episode IV다. 그렇지만 원문은 분명 ５이며 Episode V를 설명하는 실물이나 원저자의 교정 기록은 없다. 게임 내용 단서가 없는 한 숫자 교정은 추론으로 남긴다.",
+    "originalLocations": [
+      "o.game.etc:479"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 479,
+      "before": [
+        "シムシティー",
+        "ぱのらま島",
+        "エテミブル"
+      ],
+      "after": [
+        "ウォーク･ワン",
+        "ムー大陸の謎",
+        "ニコニコ"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": "イリーガス Episode IV",
+        "url": "https://www.d4e.co.jp/info/media/20240924_d4e_newsrelease.pdf",
+        "mechanics": "시간 표시와 방향·탐색 요소를 가진 3D 미로 탈출 게임.",
+        "accessScope": "공식 보도자료 PDF 1면의 화면과 짧은 게임 설명 직접 판독; 실시간 실행 플레이는 하지 않음.",
+        "identityEffect": "해당 실재작의 게임 내용은 확인했으나 원문 숫자 5를 설명해 주지는 않는다."
+      }
+    ],
+    "newEvidence": [
+      {
+        "title": "D4 Enterprise 2024-09-24 공식 보도자료 PDF",
+        "url": "https://www.d4e.co.jp/info/media/20240924_d4e_newsrelease.pdf",
+        "sourceType": "official",
+        "accessScope": "이번에 PDF를 내려받아 1면 픽셀 직접 판독. 2–3면은 이 항목의 화면 증거에 사용하지 않음.",
+        "findings": "표제는 イリーガス EpisodeIV (MSX版). 첫 면의 4개 게임 화면에 ASCII 1983 저작권과 3D 미로·시계·함정 화면이 보인다.",
+        "date": "2024-09-24",
+        "page": "PDF 1",
+        "localImage": "work/final-release/research/agent-a/iligks-p1.png"
+      },
+      {
+        "title": "Tagoo イリーガスエピソードIV 상세",
+        "url": "https://msx.jpn.org/tagoo/s_check.cgi?LINE=98",
+        "sourceType": "secondary",
+        "accessScope": "이번 EUC-JP 원문 HTML을 직접 읽음. 리뷰의 별도 페이지는 읽지 않음.",
+        "findings": "표제 IV와 3D 미로라는 설명은 공식 자료와 맞는다. 링크 제목 マイクロ・イリーガス만으로 Episode V를 주장하지 않는다."
+      }
+    ],
+    "evidence": [],
+    "candidateComparison": [
+      {
+        "candidate": "イリーガス EpisodeIV",
+        "platform": "MSX / ROM",
+        "company": "ASCII(1986년 당시 카탈로그); D4/MSX Licensing Corporation(2024 복각 권리표기)",
+        "yearOrPeriod": "공식 복각 사양은 원작 1983; 당시 카탈로그 1986-01",
+        "primaryEvidence": [
+          "https://download.file-hunter.com/Magazines/JP/MSX%20Magazine/Supplement/MsxMagazine198601-MsxSoftCatalog.pdf",
+          "https://prtimes.jp/main/html/rd/p/000000330.000069696.html"
+        ],
+        "matchingClues": [
+          "고유명 イリーガス와 Episode 형식 일치",
+          "당시 패키지와 복각 표제가 모두 IV"
+        ],
+        "conflicts": [
+          "원문은 ５, 제품은 IV"
+        ],
+        "remainingQuestion": "원문 5가 오기인지, 별도 기획·패러디·미발표 제목인지"
+      },
+      {
+        "candidate": "イリーガス Episode V / エピソード５",
+        "platform": "미확인",
+        "company": "미확인",
+        "yearOrPeriod": "미확인",
+        "primaryEvidence": [],
+        "matchingClues": [
+          "원문 숫자와 문자 그대로 일치하는 가설"
+        ],
+        "conflicts": [
+          "독립 제품·광고·설명서 근거를 찾지 못함"
+        ],
+        "remainingQuestion": "실제 V 표제 제품이나 개발자 설명이 있는가"
+      }
+    ],
+    "notes": [
+      "1986년 당시 카탈로그, D4 공식 재발매 자료, 게임 제목 화면을 대조했으며 알려진 해당 미로 게임은 Episode IV다. 그렇지만 원문은 분명 ５이며 Episode V를 설명하는 실물이나 원저자의 교정 기록은 없다. 게임 내용 단서가 없는 한 숫자 교정은 추론으로 남긴다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "제작자 Akira Takiguchi의 명명 회고 검색 단서는 있었지만 원 게시물 직접 열람은 확보하지 못하여 확정 근거로 채택하지 않았다.",
+      "공식 문서는 IV의 존재를 입증하며 V의 부존재를 입증하지 않는다.",
+      "목록/게임 화면의 ASCII 1983은 저작권 표기다. 판매 연월을 새로 확정하지 않았다."
+    ],
+    "searchQueries": [
+      "\"イリーガス\" \"Episode V\""
+    ],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "candidate",
+      "status": "후보 유지: IV 실물·당시 표제 확인, 원문 5의 대응은 미확정",
+      "newEvidenceFromPreviousRound": [
+        {
+          "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Magazine/Supplement/MsxMagazine198601-MsxSoftCatalog.pdf",
+          "title": "MSX Magazine 1986년 1월호 별책부록 MSX SOFT CATALOG, p124",
+          "sourceType": "contemporaneous-software-catalog",
+          "date": "1986-01-01",
+          "page": "인쇄 124 / PDF 130번째(0-based129)",
+          "accessScope": "표지의 발행일과 p124 전체, イリーガス 항목·상자 사진 직접 시각 판독",
+          "supports": "イリーガスEpisodeIV 표제와 패키지, ROM 16K, 4,800엔, アスキー, 3차원 미로 게임 설명을 확인했다. 원문의 숫자 5는 이 자료에 없다.",
+          "limitations": "카탈로그는 원작 출시 연월이나 Episode V 부재를 증명하지 않는다.",
+          "localEvidence": "agent-3/msxcat-129.png",
+          "locator": "인쇄 124 / PDF 130번째(0-based129)"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000330.000069696.html",
+          "title": "D4 Enterprise: イリーガス EpisodeIV（MSX版）복각 발표",
+          "sourceType": "rights-holder-publisher-press-release",
+          "date": "2024-09-24",
+          "page": "웹 본문/상품 사양",
+          "accessScope": "발표 본문과 사양을 직접 열람",
+          "supports": "공식 복각 상품명 EpisodeIV, MSX, 오리지널 출시 연도 1983을 사양에서 확인했다.",
+          "limitations": "현재 권리표기 MSX Licensing Corporation을 1983년 출시사로 옮기지 않는다. 본문에는 1980년이라고 적힌 대목이 사양의 1983년과 충돌한다. 당시 출시사는 p124의 ASCII로 확인하며, 1983년은 공식 사양의 표기라고 한정한다.",
+          "localEvidence": null,
+          "locator": "웹 본문/상품 사양"
+        }
+      ],
+      "periodEvidence": [
+        {
+          "date": "1986-01-01",
+          "page": "인쇄 124 / PDF 130번째(0-based129)",
+          "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Magazine/Supplement/MsxMagazine198601-MsxSoftCatalog.pdf",
+          "accessScope": "표지의 발행일과 p124 전체, イリーガス 항목·상자 사진 직접 시각 판독",
+          "publication": "MSX Magazine 제4권1호·통권27호 별책부록",
+          "printedPage": "124",
+          "pdfIndexZeroBased": 129,
+          "pdfPageOneBased": 130
+        }
+      ]
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "일리가스 에피소드 5",
+      "to": "일리가스 에피소드 5",
+      "apply": false,
+      "reason": "원문 ５를 IV로 바꿀 직접 교정 근거가 없어 일리가스 에피소드 5를 유지하고 주석에서 IV 가능성을 설명한다."
+    },
+    "identityCertainty": "Iligks 계열은 높음; 5→IV 교정은 추정",
+    "researchLimitations": [
+      "제작자 Akira Takiguchi의 명명 회고 검색 단서는 있었지만 원 게시물 직접 열람은 확보하지 못하여 확정 근거로 채택하지 않았다.",
+      "공식 문서는 IV의 존재를 입증하며 V의 부존재를 입증하지 않는다.",
+      "목록/게임 화면의 ASCII 1983은 저작권 표기다. 판매 연월을 새로 확정하지 않았다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [
+      {
+        "date": "1986-01-01",
+        "page": "인쇄 124 / PDF 130번째(0-based129)",
+        "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Magazine/Supplement/MsxMagazine198601-MsxSoftCatalog.pdf",
+        "accessScope": "표지의 발행일과 p124 전체, イリーガス 항목·상자 사진 직접 시각 판독",
+        "publication": "MSX Magazine 제4권1호·통권27호 별책부록",
+        "printedPage": "124",
+        "pdfIndexZeroBased": 129,
+        "pdfPageOneBased": 130
+      }
+    ],
+    "newSearchLog": [
+      {
+        "query": "\"イリーガス\" \"Episode V\"",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "url": "https://www.d4e.co.jp/info/media/20240924_d4e_newsrelease.pdf",
+        "scope": "이번에 PDF를 내려받아 1면 픽셀 직접 판독. 2–3면은 이 항목의 화면 증거에 사용하지 않음."
+      },
+      {
+        "url": "https://msx.jpn.org/tagoo/s_check.cgi?LINE=98",
+        "scope": "이번 EUC-JP 원문 HTML을 직접 읽음. 리뷰의 별도 페이지는 읽지 않음."
+      }
+    ]
+  },
+  {
+    "japanese": "サイバーシティー",
+    "patchKorean": "사이버 시티",
+    "recommendedKorean": "사이버 시티",
+    "proposedKorean": "사이버 시티",
+    "category": "documented",
+    "status": "원제품 표제·당시 판매표·실제 플레이 기록 대조로 FM TOWNS판 식별",
+    "identity": "CYBERCITY / サイバーシティ — 日本テレネット, FM TOWNS 3D 슈팅",
+    "finalIdentity": "CYBERCITY / サイバーシティ — 日本テレネット, FM TOWNS 3D 슈팅",
+    "confidence": "높음 — 독립 제목 및 장음 변형 확인",
+    "reason": "원제품 표지의 サイバーシティ, 당시 광고의 サイバーシティー, 후대 실제 플레이 기록이 같은 Telenet 게임을 가리킨다. サイバーシティOEDO808 獣の属性는 별개의 더 긴 제품명이며 이 이름을 전부 생략한 원문이라고 판단할 단서가 없다.",
+    "originalLocations": [
+      "o.game.etc:582"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 582,
+      "before": [
+        "ガンヘッド",
+        "ぺったんピュー",
+        "スペランカー"
+      ],
+      "after": [
+        "ヴェインドリーム",
+        "改造町人シュビビンマン",
+        "オイルフィールド"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": "CYBERCITY / サイバーシティ",
+        "url": "https://www.purose.net/befis/towns/soft.shtml",
+        "mechanics": "전방 진행형 3D 슈팅으로 설명되며 장면은 정지 셀화이고 중간 저장을 지원한다.",
+        "accessScope": "이번에 직접 읽은 플레이 경험 글. 실제 프로그램을 실행한 검증은 하지 않음.",
+        "identityEffect": "OEDO808의 캐릭터 기반 어드벤처와 동일 이식작이 아니라는 구별을 보강."
+      },
+      {
+        "candidate": "CYBERCITY 초기 FM TOWNS 플레이 기록",
+        "url": "https://buiin.exblog.jp/46133/",
+        "mechanics": "TOWNS 초기 3D 슈팅으로 소개하고 Marty에서 자기가 표시되지 않는 경험을 보고한다.",
+        "accessScope": "기존 자료의 일본어 표제와 설명 재확인. 기술적 호환성 문제를 독립 재현하지는 않음.",
+        "identityEffect": "장음付き サイバーシティー라는 표제가 이 작품을 가리키는 사용례."
+      }
+    ],
+    "newEvidence": [
+      {
+        "title": "Towns Soft Review — サイバーシティ 항목",
+        "url": "https://www.purose.net/befis/towns/soft.shtml",
+        "sourceType": "first-person gameplay review",
+        "accessScope": "이번에 해당 항목 본문 직접 열람. 게시 연도는 확인하지 못함.",
+        "findings": "일본 테레넷의 TOWNS 3D 슈팅, 정지 셀화 장면과 중간 저장을 직접 사용한 사람의 설명이 있다."
+      },
+      {
+        "title": "CYBERCITY 원제품 앞표지 재판독",
+        "url": "https://www.suruga-ya.jp/product/detail/127000350",
+        "sourceType": "original packaging on retailer site",
+        "accessScope": "기존에 확보한 원제품 사진을 이번에 직접 시각 판독; 새로 발견한 사진은 아님.",
+        "findings": "영문 CYBERCITY / THE GOLDEN AGE OF CYBERNETICS와 일본어 サイバーシティ가 함께 표시된다.",
+        "localImage": "work/research/round5/agent-2/cyber-box.jpg"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "CYBERCITY 원제품 앞표지와 일본 판매 서지",
+        "url": "https://www.suruga-ya.jp/product/detail/127000350",
+        "date": "사진 자체 연월 없음; 판매 서지의 기종·제작사 참조",
+        "page": "원상자 앞면 1장",
+        "accessScope": "상품 웹 본문과 480×502 제품 사진 직접 판독. 상자 뒷면·설명서는 미열람.",
+        "finding": "앞표지에는 CYBERCITY / THE GOLDEN AGE OF CYBERNETICS / サイバーシティ. 웹 상품 정보는 FMT 소프트·日本テレネット. 기종·제작사까지 앞표지에서 읽었다고 하지 않는다.",
+        "sourceGrade": "원제품 사진 + 후대 판매 서지",
+        "localCache": "work/research/round5/agent-2/cyber-box.jpg",
+        "imageURL": "https://cdn.suruga-ya.jp/database/pics_webp/game/127000350.jpg.webp"
+      }
+    ],
+    "candidateComparison": [
+      {
+        "candidate": "CYBERCITY / サイバーシティ",
+        "platform": "FM TOWNS",
+        "company": "日本テレネット",
+        "yearOrPeriod": "1989; 새 상자에 연도 없음",
+        "primaryEvidence": [
+          "https://www.suruga-ya.jp/product/detail/127000350",
+          "https://archive.org/details/BASIC198911/page/n81/mode/1up"
+        ],
+        "matchingClues": [
+          "당시 판매표의 장음형 표제와 원상자 표제·영문명이 대응"
+        ],
+        "conflicts": [
+          "새 앞표지에는 발매 연월·기종 표기가 보이지 않음"
+        ],
+        "remainingQuestion": "마유라 문맥이 3D 슈팅 TOWNS판을 지칭하는지",
+        "finalAssessment": "선정: 원제품명, 당시 장음 표기, 독립 플레이 기록이 같은 작품에 연결됨."
+      },
+      {
+        "candidate": "サイバーシティOEDO808 獣の属性",
+        "platform": "PC Engine CD-ROM²",
+        "company": "Masaya / 日本コンピュータシステム",
+        "yearOrPeriod": "1991",
+        "primaryEvidence": [],
+        "matchingClues": [
+          "기본 제목 サイバーシティ를 공유"
+        ],
+        "conflicts": [
+          "원문의 OEDO808·獣の属性 생략을 직접 뒷받침하는 해당 마유라 문맥 없음",
+          "이번 새 1차자료가 아니라 이전 회차의 플레이·유통 서지로 실재 확인"
+        ],
+        "remainingQuestion": "원문의 단독 제목이 이 작품의 생략형인지",
+        "priorSecondaryEvidence": [
+          {
+            "url": "https://shamirgame.blog.fc2.com/blog-entry-1035.html",
+            "sourceGrade": "일본 개인 플레이·화면 기록; 이전 회차 확인"
+          },
+          {
+            "url": "https://game.web-sales.jp/tyukogame/?id=1088&view=1",
+            "sourceGrade": "실물 유통 서지; 이전 회차 확인"
+          }
+        ],
+        "finalAssessment": "제외: 별개 작품의 전체 제목 중 첫 단어만 같음. OEDO808를 생략한 사용례나 마유라 문맥상 연결 없음."
+      }
+    ],
+    "notes": [
+      "원제품 표지의 サイバーシティ, 당시 광고의 サイバーシティー, 후대 실제 플레이 기록이 같은 Telenet 게임을 가리킨다. サイバーシティOEDO808 獣の属性는 별개의 더 긴 제품명이며 이 이름을 전부 생략한 원문이라고 판단할 단서가 없다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "일본어 장음의 차이는 실제 사용례로 대조했지만 발매일·세부 빌드는 여기서 지정하지 않는다.",
+      "대사에는 원문에 없는 부제를 덧붙이지 않는다."
+    ],
+    "searchQueries": [
+      "\"サイバーシティー\" \"テレネット\" ゲーム"
+    ],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "candidate",
+      "status": "새 원자료 대조·동명 또는 판본 후보 유지",
+      "newEvidenceFromPreviousRound": [
+        {
+          "title": "CYBERCITY 원제품 앞표지와 일본 판매 서지",
+          "url": "https://www.suruga-ya.jp/product/detail/127000350",
+          "date": "사진 자체 연월 없음; 판매 서지의 기종·제작사 참조",
+          "page": "원상자 앞면 1장",
+          "accessScope": "상품 웹 본문과 480×502 제품 사진 직접 판독. 상자 뒷면·설명서는 미열람.",
+          "finding": "앞표지에는 CYBERCITY / THE GOLDEN AGE OF CYBERNETICS / サイバーシティ. 웹 상품 정보는 FMT 소프트·日本テレネット. 기종·제작사까지 앞표지에서 읽었다고 하지 않는다.",
+          "sourceGrade": "원제품 사진 + 후대 판매 서지",
+          "localCache": "work/research/round5/agent-2/cyber-box.jpg",
+          "imageURL": "https://cdn.suruga-ya.jp/database/pics_webp/game/127000350.jpg.webp",
+          "locator": "원상자 앞면 1장",
+          "supports": "앞표지에는 CYBERCITY / THE GOLDEN AGE OF CYBERNETICS / サイバーシティ. 웹 상품 정보는 FMT 소프트·日本テレネット. 기종·제작사까지 앞표지에서 읽었다고 하지 않는다.",
+          "sourceType": "원제품 사진 + 후대 판매 서지"
+        }
+      ],
+      "periodEvidence": [
+        {
+          "title": "CYBERCITY 원제품 앞표지와 일본 판매 서지",
+          "url": "https://www.suruga-ya.jp/product/detail/127000350",
+          "date": "사진 자체 연월 없음; 판매 서지의 기종·제작사 참조",
+          "page": "원상자 앞면 1장",
+          "accessScope": "상품 웹 본문과 480×502 제품 사진 직접 판독. 상자 뒷면·설명서는 미열람.",
+          "finding": "앞표지에는 CYBERCITY / THE GOLDEN AGE OF CYBERNETICS / サイバーシティ. 웹 상품 정보는 FMT 소프트·日本テレネット. 기종·제작사까지 앞표지에서 읽었다고 하지 않는다.",
+          "sourceGrade": "원제품 사진 + 후대 판매 서지",
+          "localCache": "work/research/round5/agent-2/cyber-box.jpg",
+          "imageURL": "https://cdn.suruga-ya.jp/database/pics_webp/game/127000350.jpg.webp"
+        }
+      ]
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "사이버 시티",
+      "to": "사이버 시티",
+      "apply": false,
+      "reason": "이번 조사에서는 원문에 없는 기종·부제·숫자를 대사에 덧붙이지 않는다."
+    },
+    "identityCertainty": "높음 — 독립 제목 및 장음 변형 확인",
+    "researchLimitations": [
+      "일본어 장음의 차이는 실제 사용례로 대조했지만 발매일·세부 빌드는 여기서 지정하지 않는다.",
+      "대사에는 원문에 없는 부제를 덧붙이지 않는다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [
+      {
+        "title": "CYBERCITY 원제품 앞표지와 일본 판매 서지",
+        "url": "https://www.suruga-ya.jp/product/detail/127000350",
+        "date": "사진 자체 연월 없음; 판매 서지의 기종·제작사 참조",
+        "page": "원상자 앞면 1장",
+        "accessScope": "상품 웹 본문과 480×502 제품 사진 직접 판독. 상자 뒷면·설명서는 미열람.",
+        "finding": "앞표지에는 CYBERCITY / THE GOLDEN AGE OF CYBERNETICS / サイバーシティ. 웹 상품 정보는 FMT 소프트·日本テレネット. 기종·제작사까지 앞표지에서 읽었다고 하지 않는다.",
+        "sourceGrade": "원제품 사진 + 후대 판매 서지",
+        "localCache": "work/research/round5/agent-2/cyber-box.jpg",
+        "imageURL": "https://cdn.suruga-ya.jp/database/pics_webp/game/127000350.jpg.webp"
+      }
+    ],
+    "newSearchLog": [
+      {
+        "query": "\"サイバーシティー\" \"テレネット\" ゲーム",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "url": "https://www.purose.net/befis/towns/soft.shtml",
+        "scope": "이번에 해당 항목 본문 직접 열람. 게시 연도는 확인하지 못함."
+      },
+      {
+        "url": "https://www.suruga-ya.jp/product/detail/127000350",
+        "scope": "기존에 확보한 원제품 사진을 이번에 직접 시각 판독; 새로 발견한 사진은 아님."
+      }
+    ]
+  },
+  {
+    "japanese": "オイルフィールド",
+    "patchKorean": "오일 필드",
+    "recommendedKorean": "오일 필드",
+    "proposedKorean": "오일 필드",
+    "category": "candidate",
+    "status": "동명 MZ판과 ASCII판의 게임 내용 차이를 확인; 원문 지칭 미정",
+    "identity": "SHARP/MZ 계열 OIL FIELD(시추 게임) 또는 ASCII THE OIL FIELD(국가 경영 전략 게임)",
+    "finalIdentity": "SHARP/MZ 계열 OIL FIELD(시추 게임) 또는 ASCII THE OIL FIELD(국가 경영 전략 게임)",
+    "confidence": "별개 게임의 구별은 높음; 원문 판별은 미정",
+    "reason": "새로 읽은 Oh!FM-7 상세는 ASCII판이 중동 국가의 대통령으로 다른 나라를 침략·통합하는 게임이며 원작 PC-8001, 저자 池柳忠治, FM 이식 藤原敏樹라고 기록한다. MZ 복원 화면은 분석기와 BORING 명령을 갖는 시추 게임이다. 이 둘을 하나의 이식 계보로 합칠 수 없다.",
+    "originalLocations": [
+      "o.game.etc:585"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 585,
+      "before": [
+        "サイバーシティー",
+        "ヴェインドリーム",
+        "改造町人シュビビンマン"
+      ],
+      "after": [
+        "メガトンアームズ",
+        "ビルディングホッパー",
+        "オーバードライブ"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": "MZ 복원 OIL FIELD",
+        "url": "https://keigox68000.hatenablog.com/entry/20140514/p1",
+        "mechanics": "격자 위 이동과 분석기·시추(BORING) 명령을 사용하는 자원 탐색 화면.",
+        "accessScope": "이번에 복원 실행 화면 픽셀 직접 판독. 원본 테이프와의 바이너리 비교는 하지 않음.",
+        "identityEffect": "국가 경영을 설명하는 ASCII판과 서로 다른 게임 내용."
+      },
+      {
+        "candidate": "ASCII OIL FIELD",
+        "url": "https://fm-7.com/museum/products/ogw7y6tz/",
+        "mechanics": "중동 국가의 대통령으로 주변국을 침략·통합하는 시뮬레이션.",
+        "accessScope": "이번에 전문 보존 목록의 설명을 읽음. 원게임 화면은 그 페이지에 나타나지 않아 직접 게임 화면 검증으로 표현하지 않음.",
+        "identityEffect": "ASCII와 SHARP를 동일 작품으로 합치는 가정을 배제."
+      }
+    ],
+    "newEvidence": [
+      {
+        "title": "Oh!FM-7 — OIL FIELD (ASCII/1984)",
+        "url": "https://fm-7.com/museum/products/ogw7y6tz/",
+        "sourceType": "specialist preservation catalog",
+        "accessScope": "이번 원문 HTML 상세 전체 직접 읽음. 연결된 프로그램 실행이나 원잡지 본문을 직접 확인한 것은 아님.",
+        "findings": "표시 제목 THE OIL FIELD, 중동 국가 경영·침략 전략, 원작 PC-8001, 저자 池柳忠治, 이식 藤原敏樹, FM-8/FM-7 대응을 목록이 기록한다."
+      },
+      {
+        "title": "MZ OIL FIELD 복원 제목·게임 화면 재판독",
+        "url": "https://keigox68000.hatenablog.com/entry/20140514/p1",
+        "sourceType": "first-person restoration screenshots",
+        "accessScope": "기존 로컬 oil-title.jpg와 oilrobot.jpg를 이번에 직접 시각 판독.",
+        "findings": "제목 화면 OIL FIELD / SHARP CORP., 게임 화면 격자·분석기·BORING 명령을 확인.",
+        "localImages": [
+          "work/research/round5/agent-2/oil-title.jpg",
+          "work/research/round5/agent-2/oilrobot.jpg"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "title": "공학사 MZ-80K/C OIL FIELD 재입력 기록의 제목 화면",
+        "url": "https://keigox68000.hatenablog.com/entry/20140514/p1",
+        "date": "2014-05-14 게시; 재현 대상은 구형 MZ 프로그램",
+        "page": "웹 사진: 제목 화면·플레이 화면 각 1장",
+        "accessScope": "웹 전체 HTML과 연결된 제목·게임 화면 사진을 직접 열람. 2014년 재입력 및 에뮬레이터 실행 결과로, 원카세트 실기 화면이라고 하지 않는다.",
+        "finding": "제목 화면 하단에 SHARP CORP.가 보인다. 플레이 화면에는 로봇·유전 탐사 격자와 BORING 명령이 있어 공학사 목록과 샤프 계열의 연결을 뒷받침한다.",
+        "sourceGrade": "후대 복원 실행 기록; 복원된 프로그램 내부 크레딧",
+        "localCache": "work/research/round5/agent-2/oil-title.jpg",
+        "imageURL": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kei-go/20140512/20140512224056.jpg",
+        "additionalImageURL": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kei-go/20140512/20140512224057.jpg"
+      },
+      {
+        "title": "マイコンゲームの本1 실물 사진과 재입력 경위",
+        "url": "https://keigox68000.hatenablog.com/entry/20140511/p1",
+        "date": "2014-05-11 게시; 책의 발행연월은 이번 사진에서 미확인",
+        "page": "원책 표지 및 덤프·체크섬 지면 사진 3장",
+        "accessScope": "후대 글 본문과 실물 표지, 덤프 목록, CHECKSUM CALCULATE FOR MZ-80K 사진을 직접 판독. 나머지 모니터 사진은 원책 지면으로 세지 않음.",
+        "finding": "게시자는 マイコンゲームの本1의 MZ80K/C OIL FIELD를 재입력했다고 설명한다. 사진의 체크섬 범위는 1800–50A0. 게임 첫머리·저자명·판권면은 사진에 없어 원제품 번호와 직접 연결할 수 없다.",
+        "sourceGrade": "원책 일부 사진 + 후대 작성자의 복원 경위",
+        "localCache": "work/research/round5/agent-2/oil-book-0.jpg",
+        "imageURL": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kei-go/20140515/20140515095608.jpg"
+      },
+      {
+        "title": "MSX Magazine 1984年11月号: ASCII/TAPE ASCII 11월호 광고",
+        "url": "https://archive.org/details/msx-magazine-1984-11-ascii-jp/page/n45/mode/1up",
+        "date": "1984-11",
+        "page": "0기준 leaf45 / PDF46; 광고 인쇄 쪽번호 없음",
+        "accessScope": "정확한 호의 DjVu XML 적중을 찾은 뒤 JP2 지면 1장을 내려받아 육안 판독.",
+        "finding": "オイル・フィールド가 ASCII 11월호 프로그램 및 TAPE ASCII 동시수록 대상으로 광고된다. PC-9801/E/F·8801/mkII·PC-8001·FM-7 대응과 국가·유전 소재 시뮬레이션 설명이 보인다. MZ-80T30P와의 이식 관계는 적혀 있지 않다.",
+        "sourceGrade": "당시 출판사 자체 광고 원지면",
+        "localCache": "work/research/round5/agent-2/msx-magazine-1984-11-ascii-jp-leaf45.jpg"
+      }
+    ],
+    "candidateComparison": [
+      {
+        "candidate": "オイルフィールド MZ-80T30P",
+        "platform": "원광고 MZ-1200",
+        "company": "SHARP",
+        "yearOrPeriod": "1982-11 광고; 출시연도 미확정",
+        "primaryEvidence": [
+          "https://archive.org/download/oh-mz-1982-11/Oh%21MZ_1982-11.pdf#page=7"
+        ],
+        "matchingClues": [
+          "동일 일본어 표제",
+          "복원 제목 화면의 SHARP CORP."
+        ],
+        "conflicts": [
+          "원제품 매뉴얼·매체의 저자나 이식 크레딧 미확인"
+        ],
+        "remainingQuestion": "COM PAC 130/공학사 수록본과 동일 프로그램 또는 개량판인가"
+      },
+      {
+        "candidate": "OIL FIELD / COM PAC 상품130",
+        "platform": "MZ80; 복원 기록은 MZ80K/C",
+        "company": "COM PAC 유통; 복원 프로그램 표시는 SHARP CORP.",
+        "yearOrPeriod": "1981-03 광고; 2014년 복원",
+        "primaryEvidence": [
+          "https://archive.org/download/io-198103/IO_198103.pdf#page=138",
+          "https://keigox68000.hatenablog.com/entry/20140514/p1",
+          "https://keigox68000.hatenablog.com/entry/20140511/p1"
+        ],
+        "matchingClues": [
+          "유전 탐사·굴착 소재",
+          "MZ 계열",
+          "공학사 수록 복원 제목의 SHARP 크레딧"
+        ],
+        "conflicts": [
+          "상품130의 원카세트와 복원본 코드 동등성 미검증",
+          "서로 다른 가격·품번만으로 별개 개발작이라 할 수도 없음"
+        ],
+        "remainingQuestion": "저작·판매 허락·이식 경로 및 샤프 제품과의 버전 관계"
+      },
+      {
+        "candidate": "オイル・フィールド / ASCII·TAPE ASCII 11월호",
+        "platform": "PC-9801/E/F, PC-8801/mkII, PC-8001, FM-7",
+        "company": "ASCII 발행; 게임 저자 이번 광고에 미표시",
+        "yearOrPeriod": "1984-11",
+        "primaryEvidence": [
+          "https://archive.org/details/msx-magazine-1984-11-ascii-jp/page/n45/mode/1up"
+        ],
+        "matchingClues": [
+          "공백·중점만 다른 동일 제목",
+          "유전 소재 시뮬레이션"
+        ],
+        "conflicts": [
+          "MZ 대상이 아니며 국가를 움직이는 유전 설명을 사용",
+          "샤프·COM PAC·원작 이식 문구 없음"
+        ],
+        "remainingQuestion": "ASCII 본문에 저자·출전·MZ판 이식 여부가 있는가",
+        "newDetail": "Oh!FM-7은 저자 池柳忠治, FM 이식 藤原敏樹, PC-8001 원작을 기록한다. 이 정보는 전문 2차 목록의 주장으로 분리."
+      }
+    ],
+    "notes": [
+      "새로 읽은 Oh!FM-7 상세는 ASCII판이 중동 국가의 대통령으로 다른 나라를 침략·통합하는 게임이며 원작 PC-8001, 저자 池柳忠治, FM 이식 藤原敏樹라고 기록한다. MZ 복원 화면은 분석기와 BORING 명령을 갖는 시추 게임이다. 이 둘을 하나의 이식 계보로 합칠 수 없다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "SHARP MZ-80T30P와 COM PAC 상품130의 동일 프로그램 여부는 여전히 직접 대조하지 못했다.",
+      "ASCII 목록의 광범위한 호환 기종 전부를 실제 별도 출시판으로 세지 않는다.",
+      "원문은 석유 시추·국가 경영 어느 쪽도 설명하지 않는다."
+    ],
+    "searchQueries": [
+      "\"オイルフィールド\" \"MZ\""
+    ],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "candidate",
+      "status": "새 원자료 대조·동명 또는 판본 후보 유지",
+      "newEvidenceFromPreviousRound": [
+        {
+          "title": "공학사 MZ-80K/C OIL FIELD 재입력 기록의 제목 화면",
+          "url": "https://keigox68000.hatenablog.com/entry/20140514/p1",
+          "date": "2014-05-14 게시; 재현 대상은 구형 MZ 프로그램",
+          "page": "웹 사진: 제목 화면·플레이 화면 각 1장",
+          "accessScope": "웹 전체 HTML과 연결된 제목·게임 화면 사진을 직접 열람. 2014년 재입력 및 에뮬레이터 실행 결과로, 원카세트 실기 화면이라고 하지 않는다.",
+          "finding": "제목 화면 하단에 SHARP CORP.가 보인다. 플레이 화면에는 로봇·유전 탐사 격자와 BORING 명령이 있어 공학사 목록과 샤프 계열의 연결을 뒷받침한다.",
+          "sourceGrade": "후대 복원 실행 기록; 복원된 프로그램 내부 크레딧",
+          "localCache": "work/research/round5/agent-2/oil-title.jpg",
+          "imageURL": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kei-go/20140512/20140512224056.jpg",
+          "additionalImageURL": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kei-go/20140512/20140512224057.jpg",
+          "locator": "웹 사진: 제목 화면·플레이 화면 각 1장",
+          "supports": "제목 화면 하단에 SHARP CORP.가 보인다. 플레이 화면에는 로봇·유전 탐사 격자와 BORING 명령이 있어 공학사 목록과 샤프 계열의 연결을 뒷받침한다.",
+          "sourceType": "후대 복원 실행 기록; 복원된 프로그램 내부 크레딧"
+        },
+        {
+          "title": "マイコンゲームの本1 실물 사진과 재입력 경위",
+          "url": "https://keigox68000.hatenablog.com/entry/20140511/p1",
+          "date": "2014-05-11 게시; 책의 발행연월은 이번 사진에서 미확인",
+          "page": "원책 표지 및 덤프·체크섬 지면 사진 3장",
+          "accessScope": "후대 글 본문과 실물 표지, 덤프 목록, CHECKSUM CALCULATE FOR MZ-80K 사진을 직접 판독. 나머지 모니터 사진은 원책 지면으로 세지 않음.",
+          "finding": "게시자는 マイコンゲームの本1의 MZ80K/C OIL FIELD를 재입력했다고 설명한다. 사진의 체크섬 범위는 1800–50A0. 게임 첫머리·저자명·판권면은 사진에 없어 원제품 번호와 직접 연결할 수 없다.",
+          "sourceGrade": "원책 일부 사진 + 후대 작성자의 복원 경위",
+          "localCache": "work/research/round5/agent-2/oil-book-0.jpg",
+          "imageURL": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/kei-go/20140515/20140515095608.jpg",
+          "locator": "원책 표지 및 덤프·체크섬 지면 사진 3장",
+          "supports": "게시자는 マイコンゲームの本1의 MZ80K/C OIL FIELD를 재입력했다고 설명한다. 사진의 체크섬 범위는 1800–50A0. 게임 첫머리·저자명·판권면은 사진에 없어 원제품 번호와 직접 연결할 수 없다.",
+          "sourceType": "원책 일부 사진 + 후대 작성자의 복원 경위"
+        },
+        {
+          "title": "MSX Magazine 1984年11月号: ASCII/TAPE ASCII 11월호 광고",
+          "url": "https://archive.org/details/msx-magazine-1984-11-ascii-jp/page/n45/mode/1up",
+          "date": "1984-11",
+          "page": "0기준 leaf45 / PDF46; 광고 인쇄 쪽번호 없음",
+          "accessScope": "정확한 호의 DjVu XML 적중을 찾은 뒤 JP2 지면 1장을 내려받아 육안 판독.",
+          "finding": "オイル・フィールド가 ASCII 11월호 프로그램 및 TAPE ASCII 동시수록 대상으로 광고된다. PC-9801/E/F·8801/mkII·PC-8001·FM-7 대응과 국가·유전 소재 시뮬레이션 설명이 보인다. MZ-80T30P와의 이식 관계는 적혀 있지 않다.",
+          "sourceGrade": "당시 출판사 자체 광고 원지면",
+          "localCache": "work/research/round5/agent-2/msx-magazine-1984-11-ascii-jp-leaf45.jpg",
+          "locator": "0기준 leaf45 / PDF46; 광고 인쇄 쪽번호 없음",
+          "supports": "オイル・フィールド가 ASCII 11월호 프로그램 및 TAPE ASCII 동시수록 대상으로 광고된다. PC-9801/E/F·8801/mkII·PC-8001·FM-7 대응과 국가·유전 소재 시뮬레이션 설명이 보인다. MZ-80T30P와의 이식 관계는 적혀 있지 않다.",
+          "sourceType": "당시 출판사 자체 광고 원지면"
+        }
+      ],
+      "periodEvidence": [
+        {
+          "title": "MSX Magazine 1984年11月号: ASCII/TAPE ASCII 11월호 광고",
+          "url": "https://archive.org/details/msx-magazine-1984-11-ascii-jp/page/n45/mode/1up",
+          "date": "1984-11",
+          "page": "0기준 leaf45 / PDF46; 광고 인쇄 쪽번호 없음",
+          "accessScope": "정확한 호의 DjVu XML 적중을 찾은 뒤 JP2 지면 1장을 내려받아 육안 판독.",
+          "finding": "オイル・フィールド가 ASCII 11월호 프로그램 및 TAPE ASCII 동시수록 대상으로 광고된다. PC-9801/E/F·8801/mkII·PC-8001·FM-7 대응과 국가·유전 소재 시뮬레이션 설명이 보인다. MZ-80T30P와의 이식 관계는 적혀 있지 않다.",
+          "sourceGrade": "당시 출판사 자체 광고 원지면",
+          "localCache": "work/research/round5/agent-2/msx-magazine-1984-11-ascii-jp-leaf45.jpg"
+        }
+      ]
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "오일 필드",
+      "to": "오일 필드",
+      "apply": false,
+      "reason": "이번 조사에서는 원문에 없는 기종·부제·숫자를 대사에 덧붙이지 않는다."
+    },
+    "identityCertainty": "별개 게임의 구별은 높음; 원문 판별은 미정",
+    "researchLimitations": [
+      "SHARP MZ-80T30P와 COM PAC 상품130의 동일 프로그램 여부는 여전히 직접 대조하지 못했다.",
+      "ASCII 목록의 광범위한 호환 기종 전부를 실제 별도 출시판으로 세지 않는다.",
+      "원문은 석유 시추·국가 경영 어느 쪽도 설명하지 않는다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [
+      {
+        "title": "MSX Magazine 1984年11月号: ASCII/TAPE ASCII 11월호 광고",
+        "url": "https://archive.org/details/msx-magazine-1984-11-ascii-jp/page/n45/mode/1up",
+        "date": "1984-11",
+        "page": "0기준 leaf45 / PDF46; 광고 인쇄 쪽번호 없음",
+        "accessScope": "정확한 호의 DjVu XML 적중을 찾은 뒤 JP2 지면 1장을 내려받아 육안 판독.",
+        "finding": "オイル・フィールド가 ASCII 11월호 프로그램 및 TAPE ASCII 동시수록 대상으로 광고된다. PC-9801/E/F·8801/mkII·PC-8001·FM-7 대응과 국가·유전 소재 시뮬레이션 설명이 보인다. MZ-80T30P와의 이식 관계는 적혀 있지 않다.",
+        "sourceGrade": "당시 출판사 자체 광고 원지면",
+        "localCache": "work/research/round5/agent-2/msx-magazine-1984-11-ascii-jp-leaf45.jpg"
+      }
+    ],
+    "newSearchLog": [
+      {
+        "query": "\"オイルフィールド\" \"MZ\"",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "url": "https://fm-7.com/museum/products/ogw7y6tz/",
+        "scope": "이번 원문 HTML 상세 전체 직접 읽음. 연결된 프로그램 실행이나 원잡지 본문을 직접 확인한 것은 아님."
+      },
+      {
+        "url": "https://keigox68000.hatenablog.com/entry/20140514/p1",
+        "scope": "기존 로컬 oil-title.jpg와 oilrobot.jpg를 이번에 직접 시각 판독."
+      }
+    ]
+  },
+  {
+    "japanese": "スターファイター",
+    "patchKorean": "스타 파이터",
+    "recommendedKorean": "스타 파이터",
+    "proposedKorean": "스타 파이터",
+    "category": "candidate",
+    "status": "원매뉴얼의 게임 내용까지 구분했으나 복수 동명작 지칭은 미정",
+    "identity": "SystemSoft PC-6001 계열 / Hudson HC-20 H2-A603 / MZ-700 3562 / ASCII MSX-LD STARFIGHTERS 중 미정",
+    "finalIdentity": "SystemSoft PC-6001 계열 / Hudson HC-20 H2-A603 / MZ-700 3562 / ASCII MSX-LD STARFIGHTERS 중 미정",
+    "confidence": "복수 실재 제목 확인; 개별 지칭 미정",
+    "reason": "SystemSoft·Hudson 및 MZ 표에 スターファイター라는 완전 동명작이 있고, MSX-LD판도 당시 인터뷰에서 단수로 불린다. 새로 읽은 LD 원매뉴얼은 Orphe 요새와 Horizon·F/A-9를 설명하지만 원문에는 그 설정이 없다. 복수 동명작을 기종 미지정만으로 하나로 고를 수 없다.",
+    "originalLocations": [
+      "o.game.etc:646"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 646,
+      "before": [
+        "プロヴィデンス",
+        "頭脳戦艦ガル",
+        "ウシャス"
+      ],
+      "after": [
+        "ヴァクソル",
+        "ロックンボルト",
+        "ピットフォール"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "gameplayEvidence": [
+      {
+        "candidate": "ASCII MSX-LD STARFIGHTERS",
+        "url": "https://archive.org/details/Starfighters_1984_ASCII_JP",
+        "mechanics": "Horizon과 SWACS를 써서 Orphe를 탐지하고 F/A-9를 출격시키는 설정·전자전·무장 선택.",
+        "accessScope": "이번에 원매뉴얼 PDF 2–4면 픽셀 직접 판독; 실제 LD 재생·플레이는 하지 않음.",
+        "identityEffect": "단순한 우주 슈팅이라는 설명보다 구별 가능한 내용은 확보했으나 원문에는 대응 단서가 없다."
+      }
+    ],
+    "newEvidence": [
+      {
+        "title": "STARFIGHTERS 일본어 원매뉴얼 내용 추가 판독",
+        "url": "https://archive.org/details/Starfighters_1984_ASCII_JP",
+        "sourceType": "original manual scan",
+        "accessScope": "기존에 확보한 PDF의 2–4면을 이번에 새로 렌더링하여 픽셀 직접 읽음. 인쇄 쪽수도 각각 2–4.",
+        "findings": "Orphe 요새 요격전, 전자전 작전, Horizon 지휘함, SWACS 정찰, F/A-9 전투기 및 무장 선택을 명시한다.",
+        "page": "PDF/인쇄 2–4",
+        "localImages": [
+          "work/final-release/research/agent-a/star-p2.png",
+          "work/final-release/research/agent-a/star-p3.png",
+          "work/final-release/research/agent-a/star-p4.png"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "title": "STARFIGHTERS 일본어 원매뉴얼",
+        "url": "https://archive.org/details/Starfighters_1984_ASCII_JP",
+        "date": "1984는 보존 서지 귀속; 판독면에는 연도 없음",
+        "page": "제공 PDF 1기준9면",
+        "accessScope": "10면 PDF를 확보하고 9면 제품 개요를 렌더링해 직접 판독. 다른 렌더링 파일이 있어도 전 면 정독을 뜻하지 않음.",
+        "finding": "STARFIGHTERS / スターファイターズ, SS098-0002, Computer and LaserDisc Game. 대응 PX-7·PX-V7·LD-7000·ER-101, 프로그램 STARFT, 32K, 기계어+BASIC를 확인했다.",
+        "sourceGrade": "원매뉴얼 보존 PDF",
+        "localCache": "work/research/round5/agent-2/star-p9.png",
+        "downloadURL": "https://archive.org/download/Starfighters_1984_ASCII_JP/Starfighters_1984_ASCII_JP_text.pdf"
+      },
+      {
+        "title": "MSX Magazine 1985年1月号: LD 음악담당 大森俊之 인터뷰",
+        "url": "https://archive.org/details/msx-magazine-1985-01-ascii-jp_2/page/n94/mode/1up",
+        "date": "1985-01",
+        "page": "인쇄93쪽 / 0기준 leaf94 / PDF95",
+        "accessScope": "정확한 호의 XML 적중 후 해당 JP2 면을 직접 내려받아 육안 확인.",
+        "finding": "기사 제목은 レーザーディスク「スターファイター」이며 본문도 スター・ファイター로 부른다. 制作 レーザーディスク社・(株)アスキー와 음악담당 大森俊之 인터뷰가 실려 LD판의 당대 단수형 사용을 확인한다.",
+        "sourceGrade": "당시 잡지 제작 참여자 인터뷰 원지면",
+        "localCache": "work/research/round5/agent-2/msx-magazine-1985-01-ascii-jp_2-leaf94.jpg"
+      },
+      {
+        "title": "マイコン博物館 개발 회고를 인용한 후대 기사",
+        "url": "https://note.com/cyborgmsx/n/na3f758bd394b",
+        "date": "삽입 인용 원글 2021-12-30; 회고는 1983–1984 제작",
+        "page": "웹 삽입 인용",
+        "accessScope": "note 본문 HTML의 @Dream_Library_ 트윗 인용문을 읽음. X 원문 본체는 직접 열람되지 않았고 개발 사진도 이번에 직접 판독하지 않음.",
+        "finding": "박물관 계정은 Pioneer용 STARFIGHTERS 제작과 ASCII 3DCG팀·VAX-11/780을 회고한다. 동시대 인터뷰·매뉴얼을 보충하되 동시대 자료로 분류하지 않는다.",
+        "sourceGrade": "후대 개발 회고의 재인용",
+        "localCache": "work/research/round5/agent-2/starnote.html",
+        "originalURL": "https://twitter.com/Dream_Library_/status/1476553882105188354"
+      }
+    ],
+    "candidateComparison": [
+      {
+        "candidate": "スターファイター",
+        "platform": "PC-6001 등 SystemSoft 광고 대상",
+        "company": "SystemSoft",
+        "yearOrPeriod": "1983-01 당시 광고",
+        "primaryEvidence": [
+          "https://archive.org/details/technopolis-volume-6-january-1983/page/n15/mode/1up"
+        ],
+        "matchingClues": [
+          "원문과 같은 단수 일본어 표제"
+        ],
+        "conflicts": [
+          "LD·HC-20판과 서로 동일하다는 자료 없음"
+        ],
+        "remainingQuestion": "게임 화면·제작 크레딧과 원문 연관 단서"
+      },
+      {
+        "candidate": "スターファイター H2-A603",
+        "platform": "EPSON HC-20",
+        "company": "Hudson Soft",
+        "yearOrPeriod": "1982-09 광고",
+        "primaryEvidence": [
+          "https://archive.org/details/oh-mz-1982-09/page/n69/mode/1up"
+        ],
+        "matchingClues": [
+          "원문과 같은 일본어 표제",
+          "기종·품번·가격 확인"
+        ],
+        "conflicts": [
+          "다른 동명 상품과 이식 관계 미확인"
+        ],
+        "remainingQuestion": "SystemSoft/MZ판과의 관계 및 마유라의 지칭"
+      },
+      {
+        "candidate": "スターファイター 3562",
+        "platform": "MZ-700",
+        "company": "당시 표 한 면에서 개발사 미확정",
+        "yearOrPeriod": "1983-06 광고",
+        "primaryEvidence": [
+          "https://archive.org/details/19836/page/n445/mode/1up"
+        ],
+        "matchingClues": [
+          "표제 일치·품번3562·2,800엔"
+        ],
+        "conflicts": [
+          "개발사·게임 내용이 그 가격표에 불충분"
+        ],
+        "remainingQuestion": "별도 개발작인지 기존작 이식인지"
+      },
+      {
+        "candidate": "STARFIGHTERS / スターファイターズ / 기사 약칭 スターファイター",
+        "platform": "MSX + LaserDisc",
+        "company": "ASCII·レーザーディスク社; Pioneer 대응 제품",
+        "yearOrPeriod": "1984 보존 서지; 1985-01 당대 인터뷰",
+        "primaryEvidence": [
+          "https://archive.org/details/Starfighters_1984_ASCII_JP",
+          "https://archive.org/details/msx-magazine-1985-01-ascii-jp_2/page/n94/mode/1up"
+        ],
+        "matchingClues": [
+          "당시 인터뷰에 원문과 같은 단수형 사용",
+          "원매뉴얼 SS098-0002 확인"
+        ],
+        "conflicts": [
+          "원문의 LD·음악·3DCG 단서 없음"
+        ],
+        "remainingQuestion": "마유라가 LD판을 뜻했는지 다른 동명 게임인지"
+      }
+    ],
+    "notes": [
+      "SystemSoft·Hudson 및 MZ 표에 スターファイター라는 완전 동명작이 있고, MSX-LD판도 당시 인터뷰에서 단수로 불린다. 새로 읽은 LD 원매뉴얼은 Orphe 요새와 Horizon·F/A-9를 설명하지만 원문에는 그 설정이 없다. 복수 동명작을 기종 미지정만으로 하나로 고를 수 없다.",
+      "작품 식별 신뢰도와 당시 발매일·판본 확정 범위를 분리했다. 직접 게임을 실행했다는 뜻의 플레이 검증은 수행하지 않았다."
+    ],
+    "remainingLimits": [
+      "LD판 매뉴얼을 읽은 사실은 SystemSoft·Hudson판의 부존재나 오표기를 뜻하지 않는다.",
+      "MZ-700 상품3562의 제작사는 당시 판매표 한 면만으로 확정하지 않는다.",
+      "스타 파이터라는 짧은 한국어는 어느 후보에도 불필요한 부제·기종을 붙이지 않으므로 유지한다."
+    ],
+    "searchQueries": [
+      "スターファイター システムソフト PC6001"
+    ],
+    "priorResearch": {
+      "input": "work/final-release/research/input-21.json",
+      "category": "candidate",
+      "status": "새 원자료 대조·동명 또는 판본 후보 유지",
+      "newEvidenceFromPreviousRound": [
+        {
+          "title": "STARFIGHTERS 일본어 원매뉴얼",
+          "url": "https://archive.org/details/Starfighters_1984_ASCII_JP",
+          "date": "1984는 보존 서지 귀속; 판독면에는 연도 없음",
+          "page": "제공 PDF 1기준9면",
+          "accessScope": "10면 PDF를 확보하고 9면 제품 개요를 렌더링해 직접 판독. 다른 렌더링 파일이 있어도 전 면 정독을 뜻하지 않음.",
+          "finding": "STARFIGHTERS / スターファイターズ, SS098-0002, Computer and LaserDisc Game. 대응 PX-7·PX-V7·LD-7000·ER-101, 프로그램 STARFT, 32K, 기계어+BASIC를 확인했다.",
+          "sourceGrade": "원매뉴얼 보존 PDF",
+          "localCache": "work/research/round5/agent-2/star-p9.png",
+          "downloadURL": "https://archive.org/download/Starfighters_1984_ASCII_JP/Starfighters_1984_ASCII_JP_text.pdf",
+          "locator": "제공 PDF 1기준9면",
+          "supports": "STARFIGHTERS / スターファイターズ, SS098-0002, Computer and LaserDisc Game. 대응 PX-7·PX-V7·LD-7000·ER-101, 프로그램 STARFT, 32K, 기계어+BASIC를 확인했다.",
+          "sourceType": "원매뉴얼 보존 PDF"
+        },
+        {
+          "title": "MSX Magazine 1985年1月号: LD 음악담당 大森俊之 인터뷰",
+          "url": "https://archive.org/details/msx-magazine-1985-01-ascii-jp_2/page/n94/mode/1up",
+          "date": "1985-01",
+          "page": "인쇄93쪽 / 0기준 leaf94 / PDF95",
+          "accessScope": "정확한 호의 XML 적중 후 해당 JP2 면을 직접 내려받아 육안 확인.",
+          "finding": "기사 제목은 レーザーディスク「スターファイター」이며 본문도 スター・ファイター로 부른다. 制作 レーザーディスク社・(株)アスキー와 음악담당 大森俊之 인터뷰가 실려 LD판의 당대 단수형 사용을 확인한다.",
+          "sourceGrade": "당시 잡지 제작 참여자 인터뷰 원지면",
+          "localCache": "work/research/round5/agent-2/msx-magazine-1985-01-ascii-jp_2-leaf94.jpg",
+          "locator": "인쇄93쪽 / 0기준 leaf94 / PDF95",
+          "supports": "기사 제목은 レーザーディスク「スターファイター」이며 본문도 スター・ファイター로 부른다. 制作 レーザーディスク社・(株)アスキー와 음악담당 大森俊之 인터뷰가 실려 LD판의 당대 단수형 사용을 확인한다.",
+          "sourceType": "당시 잡지 제작 참여자 인터뷰 원지면"
+        },
+        {
+          "title": "マイコン博物館 개발 회고를 인용한 후대 기사",
+          "url": "https://note.com/cyborgmsx/n/na3f758bd394b",
+          "date": "삽입 인용 원글 2021-12-30; 회고는 1983–1984 제작",
+          "page": "웹 삽입 인용",
+          "accessScope": "note 본문 HTML의 @Dream_Library_ 트윗 인용문을 읽음. X 원문 본체는 직접 열람되지 않았고 개발 사진도 이번에 직접 판독하지 않음.",
+          "finding": "박물관 계정은 Pioneer용 STARFIGHTERS 제작과 ASCII 3DCG팀·VAX-11/780을 회고한다. 동시대 인터뷰·매뉴얼을 보충하되 동시대 자료로 분류하지 않는다.",
+          "sourceGrade": "후대 개발 회고의 재인용",
+          "localCache": "work/research/round5/agent-2/starnote.html",
+          "originalURL": "https://twitter.com/Dream_Library_/status/1476553882105188354",
+          "locator": "웹 삽입 인용",
+          "supports": "박물관 계정은 Pioneer용 STARFIGHTERS 제작과 ASCII 3DCG팀·VAX-11/780을 회고한다. 동시대 인터뷰·매뉴얼을 보충하되 동시대 자료로 분류하지 않는다.",
+          "sourceType": "후대 개발 회고의 재인용"
+        }
+      ],
+      "periodEvidence": [
+        {
+          "title": "STARFIGHTERS 일본어 원매뉴얼",
+          "url": "https://archive.org/details/Starfighters_1984_ASCII_JP",
+          "date": "1984는 보존 서지 귀속; 판독면에는 연도 없음",
+          "page": "제공 PDF 1기준9면",
+          "accessScope": "10면 PDF를 확보하고 9면 제품 개요를 렌더링해 직접 판독. 다른 렌더링 파일이 있어도 전 면 정독을 뜻하지 않음.",
+          "finding": "STARFIGHTERS / スターファイターズ, SS098-0002, Computer and LaserDisc Game. 대응 PX-7·PX-V7·LD-7000·ER-101, 프로그램 STARFT, 32K, 기계어+BASIC를 확인했다.",
+          "sourceGrade": "원매뉴얼 보존 PDF",
+          "localCache": "work/research/round5/agent-2/star-p9.png",
+          "downloadURL": "https://archive.org/download/Starfighters_1984_ASCII_JP/Starfighters_1984_ASCII_JP_text.pdf"
+        },
+        {
+          "title": "MSX Magazine 1985年1月号: LD 음악담당 大森俊之 인터뷰",
+          "url": "https://archive.org/details/msx-magazine-1985-01-ascii-jp_2/page/n94/mode/1up",
+          "date": "1985-01",
+          "page": "인쇄93쪽 / 0기준 leaf94 / PDF95",
+          "accessScope": "정확한 호의 XML 적중 후 해당 JP2 면을 직접 내려받아 육안 확인.",
+          "finding": "기사 제목은 レーザーディスク「スターファイター」이며 본문도 スター・ファイター로 부른다. 制作 レーザーディスク社・(株)アスキー와 음악담당 大森俊之 인터뷰가 실려 LD판의 당대 단수형 사용을 확인한다.",
+          "sourceGrade": "당시 잡지 제작 참여자 인터뷰 원지면",
+          "localCache": "work/research/round5/agent-2/msx-magazine-1985-01-ascii-jp_2-leaf94.jpg"
+        }
+      ]
+    },
+    "researchRound": "final-release-a",
+    "checkedDate": "2026-10-17",
+    "patchRecommendation": {
+      "from": "스타 파이터",
+      "to": "스타 파이터",
+      "apply": false,
+      "reason": "이번 조사에서는 원문에 없는 기종·부제·숫자를 대사에 덧붙이지 않는다."
+    },
+    "identityCertainty": "복수 실재 제목 확인; 개별 지칭 미정",
+    "researchLimitations": [
+      "LD판 매뉴얼을 읽은 사실은 SystemSoft·Hudson판의 부존재나 오표기를 뜻하지 않는다.",
+      "MZ-700 상품3562의 제작사는 당시 판매표 한 면만으로 확정하지 않는다.",
+      "스타 파이터라는 짧은 한국어는 어느 후보에도 불필요한 부제·기종을 붙이지 않으므로 유지한다."
+    ],
+    "verificationScope": "일본어 원본 사전 전체 문맥, 정확한 제목/약칭, 당대 지면·원제품·매뉴얼·공개 게임 화면·플레이 경험 자료의 차이를 대조. 신규 자료와 이전 회차 재열람을 각 accessScope에서 구분.",
+    "periodEvidence": [
+      {
+        "title": "STARFIGHTERS 일본어 원매뉴얼",
+        "url": "https://archive.org/details/Starfighters_1984_ASCII_JP",
+        "date": "1984는 보존 서지 귀속; 판독면에는 연도 없음",
+        "page": "제공 PDF 1기준9면",
+        "accessScope": "10면 PDF를 확보하고 9면 제품 개요를 렌더링해 직접 판독. 다른 렌더링 파일이 있어도 전 면 정독을 뜻하지 않음.",
+        "finding": "STARFIGHTERS / スターファイターズ, SS098-0002, Computer and LaserDisc Game. 대응 PX-7·PX-V7·LD-7000·ER-101, 프로그램 STARFT, 32K, 기계어+BASIC를 확인했다.",
+        "sourceGrade": "원매뉴얼 보존 PDF",
+        "localCache": "work/research/round5/agent-2/star-p9.png",
+        "downloadURL": "https://archive.org/download/Starfighters_1984_ASCII_JP/Starfighters_1984_ASCII_JP_text.pdf"
+      },
+      {
+        "title": "MSX Magazine 1985年1月号: LD 음악담당 大森俊之 인터뷰",
+        "url": "https://archive.org/details/msx-magazine-1985-01-ascii-jp_2/page/n94/mode/1up",
+        "date": "1985-01",
+        "page": "인쇄93쪽 / 0기준 leaf94 / PDF95",
+        "accessScope": "정확한 호의 XML 적중 후 해당 JP2 면을 직접 내려받아 육안 확인.",
+        "finding": "기사 제목은 レーザーディスク「スターファイター」이며 본문도 スター・ファイター로 부른다. 制作 レーザーディスク社・(株)アスキー와 음악담당 大森俊之 인터뷰가 실려 LD판의 당대 단수형 사용을 확인한다.",
+        "sourceGrade": "당시 잡지 제작 참여자 인터뷰 원지면",
+        "localCache": "work/research/round5/agent-2/msx-magazine-1985-01-ascii-jp_2-leaf94.jpg"
+      }
+    ],
+    "newSearchLog": [
+      {
+        "query": "スターファイター システムソフト PC6001",
+        "scope": "이번 최종 재조사에서 실제 실행한 웹 검색. 정확한 표제와 관계없는 결과는 근거로 채택하지 않음."
+      },
+      {
+        "url": "https://archive.org/details/Starfighters_1984_ASCII_JP",
+        "scope": "기존에 확보한 PDF의 2–4면을 이번에 새로 렌더링하여 픽셀 직접 읽음. 인쇄 쪽수도 각각 2–4."
+      }
+    ]
+  },
+  {
+    "japanese": "クルセイダー",
+    "category": "candidate",
+    "status": "우선 해석 제시·동명 작품 구별 한계 유지",
+    "finalIdentity": "クルセーダー / CRUSADER (Pony·Compile의 MSX 작품)을 문맥상 우선; クルセイダー：ノーリモース(Origin/EA)의 축약 가능성은 남음",
+    "identity": "クルセーダー / CRUSADER (Pony·Compile의 MSX 작품)을 문맥상 우선; クルセイダー：ノーリモース(Origin/EA)의 축약 가능성은 남음",
+    "recommendedKorean": "크루세이더",
+    "patchKorean": "크루세이더",
+    "confidence": "중간",
+    "reason": "MSX 작품은 단독 기본 제목이 맞고 1980년대 PC/MSX 작품이 많은 주변 맥락과 잘 맞는다. 그러나 당시 EA 일본 제품에도 원문의 クルセイダー가 정확히 쓰이며 원문에는 시대·게임 방식 단서가 없다.",
+    "newEvidence": [
+      {
+        "title": "D4: クルセーダー(MSX版) 정식 재배포 공지",
+        "url": "https://d4e.co.jp/20240702/4529",
+        "sourceType": "권리사 공식 공지",
+        "date": "2024-07-02",
+        "page": "",
+        "accessScope": "직접 열람",
+        "finding": "현재 권리사 공지가 MSX판과 Compile을 직접 연결한다. 마유라 원문이 이 작품이라는 당사자 설명은 아니다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      },
+      {
+        "title": "Generation MSX 보존 게임 화면",
+        "url": "https://generation-msx.nl/software/compile-ai-inc/crusader/456",
+        "sourceType": "실제 게임 화면의 후대 보존",
+        "date": "화면 제품1985, 열람2026-10-17",
+        "page": "타이틀 및 게임 화면",
+        "accessScope": "이미지 직접 판독",
+        "finding": "MSX 게임 화면에서 가로 플랫폼층과 무기·적 캐릭터를 확인했다. EA의 쿼터뷰 화면과 구조가 다르다.",
+        "localFile": "agent-b/crusader-play.png",
+        "novelty": "이번 회차 새 열람"
+      },
+      {
+        "title": "クルセイダー ノーリモース 일본 Windows95 체험판 CD 표지",
+        "url": "https://www.suruga-ya.jp/kaitori/kaitori_detail/145033440",
+        "date": "제품 이미지에 연월 미표시",
+        "page": "체험판 앞표지 1장",
+        "accessScope": "384×329 원제품 사진을 직접 판독. 정식판 매뉴얼·뒷면은 미열람.",
+        "finding": "クルセイダー ノーリモース / CRUSADER NO REMORSE, Windows95専用, 非売品, EMW-4022DEMO 및 EA 로고가 보인다.",
+        "sourceGrade": "원제품 체험판 표지 사진",
+        "localCache": "work/research/round5/agent-2/crusader-demo.webp",
+        "imageURL": "https://cdn.suruga-ya.jp/database/pics_webp/game/145033440.jpg.webp",
+        "locator": "체험판 앞표지 1장",
+        "supports": "クルセイダー ノーリモース / CRUSADER NO REMORSE, Windows95専用, 非売品, EMW-4022DEMO 및 EA 로고가 보인다.",
+        "sourceType": "원제품 체험판 표지 사진",
+        "novelty": "이전 회차 자료 재대조; 신규 출처로 세지 않음"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "MSX FAN 1990-03: Disk Station #10의 레트로 수록작 소개",
+        "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Fan/MSXFAN199003.pdf#page=130",
+        "sourceType": "당시 게임 잡지",
+        "date": "1990-03",
+        "page": "인쇄124쪽 / PDF130쪽(0기준129)",
+        "accessScope": "해당 지면만 이미지 직접 판독",
+        "finding": "인쇄124쪽의 レトロ(クルセーダー)는 ポニーキャニオン 작품으로 표시되며 주인공 ザック이 아이템을 모아 마왕을 쓰러뜨리고 티아라를 구하는 액션이라고 설명한다. 제목/플레이 화면 두 장을 직접 대조했다.",
+        "localFile": "agent-b/crusader-msxfan-129.png",
+        "novelty": "이번 회차 새 열람"
+      },
+      {
+        "title": "PC Watch 1997-05-09 일본판 소개",
+        "url": "https://pc.watch.impress.co.jp/docs/article/970509/game.htm",
+        "sourceType": "당시 전문매체 기사",
+        "date": "1997-05-09",
+        "page": "웹 본문 クルセイダー 단락",
+        "accessScope": "본문 직접 열람",
+        "finding": "EA 일본판은 근미래 쿼터뷰 미션 액션이며 엄폐·조준과 IntelliMouse 조작을 설명한다. 같은 기사 안에서도 クルセーダー와 クルセイダー가 섞여 있다. 따라서 장음/イ 차이 하나만으로 두 작품을 구별할 수 없다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "contextualEvidence": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:672"
+      ],
+      "localContext": [
+        {
+          "index": 664,
+          "japanese": "ウットイ"
+        },
+        {
+          "index": 665,
+          "japanese": "ザイオン"
+        },
+        {
+          "index": 666,
+          "japanese": "バグ・アタック"
+        },
+        {
+          "index": 667,
+          "japanese": "指輪物語"
+        },
+        {
+          "index": 668,
+          "japanese": "うっでぃぽこ"
+        },
+        {
+          "index": 669,
+          "japanese": "ナイトフライト"
+        },
+        {
+          "index": 670,
+          "japanese": "ディスクウォーリア"
+        },
+        {
+          "index": 671,
+          "japanese": "サラダの国のトマト姫"
+        },
+        {
+          "index": 672,
+          "japanese": "クルセイダー"
+        },
+        {
+          "index": 673,
+          "japanese": "キングスナイト"
+        },
+        {
+          "index": 674,
+          "japanese": "パワードナイト"
+        },
+        {
+          "index": 675,
+          "japanese": "ワニワニパニック"
+        },
+        {
+          "index": 676,
+          "japanese": "クリスタルチェイサー"
+        },
+        {
+          "index": 677,
+          "japanese": "魔法使いの妹子"
+        },
+        {
+          "index": 678,
+          "japanese": "冒険浪漫"
+        },
+        {
+          "index": 679,
+          "japanese": "ラビアン"
+        },
+        {
+          "index": 680,
+          "japanese": "タイムトレック"
+        }
+      ],
+      "interpretation": [
+        "672 앞뒤는 ディスクウォーリア／サラダの国のトマト姫／キングスナイト／パワードナイト. 고전 PC/MSX 연상을 보강하지만 675에는 ワニワニパニック, 676에는 クリスタルチェイサー도 있어 단일 기종 목록은 아니다.",
+        "627 ウイングコマンダー도 같은 풀에 있어 Origin 계열이 목록 범위 밖이라고 할 수 없다. 원문에 ノーリモース의 별도 슬롯은 발견하지 못했다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "remainingLimits": [
+      "원문에는 주인공·플랫폼·부제가 없다. MSX와 EA는 서로 다른 작품이므로 하나로 합치지 않는다.",
+      "MSX FAN 기사는 원발매를1986으로 회고한다. ©1985/다른 서지와 차이가 있어 이 지면만으로 정확 출시일을 재확정하지 않았다.",
+      "무료 재배포 페이지의 실제 게임 실행은 하지 않았다."
+    ],
+    "notes": [
+      "부제를 임의로 덧붙이지 않고 크루세이더를 유지한다.",
+      "당시 기사에서 실제 표기 변이가 확인되므로 イ의 정확 일치만으로 EA판에 확정하던 논리를 약화한다.",
+      "추천 한국어는 공식 한국어 현지화명이 확인되었다는 주장이 아니라, 일본어 원문을 보존하면서 자연스럽게 옮기기 위한 편집 권고다."
+    ],
+    "searchQueries": [
+      "クルセーダー MSX マニュアル",
+      "クルセイダー ディスクウォーリア",
+      "PC Watch 970509 game",
+      "MSX FAN 1990-03 クルセーダー"
+    ],
+    "method": "원본 게임의 화면 캡처·원설명서·당시 플레이 기사 대조. 해당 상업 게임을 직접 설치하거나 조작한 검증은 아니다. 마유라 NAR/미궁의 실제 실행 검수는 루트 작업과 별도.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "ウイングス",
+    "category": "documented",
+    "status": "작품 식별 확인·판본 미지정",
+    "finalIdentity": "ウイングス / WINGS — Brøderbund Japan의 일본 PC판(Wings of Fury 계열); PC-98/X68000 중 원문 판본 미지정",
+    "identity": "ウイングス / WINGS — Brøderbund Japan의 일본 PC판(Wings of Fury 계열); PC-98/X68000 중 원문 판본 미지정",
+    "recommendedKorean": "윙스",
+    "patchKorean": "윙스",
+    "confidence": "높음(일본 발매 작품 대응), 판본 미지정",
+    "reason": "일본어 ウイングス가 원상자·당시 일본 판매표·일본판 게임 타이틀 화면에 모두 직접 대응한다. Cinemaware의 영어 WINGS만 겹치는 대안은 일본어 표제 대응 근거가 없는 약한 가설로 낮춘다.",
+    "newEvidence": [
+      {
+        "title": "駿河屋・WINGS 일본 PC-98판 원제품 상자 사진",
+        "url": "https://www.suruga-ya.jp/product/detail/155006462",
+        "sourceGrade": "당시 원제품 상자의 현재 판매용 재현 사진",
+        "finding": "원상자의 WINGS/ウイングス 로고와 Brøderbund Japan 로고, 3.5인치 2HD 표기를 직접 확인했다.",
+        "accessScope": "271×384 픽셀 상자 앞면만 직접 열람. 설명서·뒷면·판권 전체는 미열람.",
+        "imageURL": "https://cdn.suruga-ya.jp/database/pics_webp/game/155006462.jpg.webp",
+        "localCache": "work/research/round4/sources-2/wings-box.webp",
+        "date": "원제품 사진에 연월 미표시",
+        "page": "상자 앞면 1장",
+        "locator": "상자 앞면 1장",
+        "supports": "원상자의 WINGS/ウイングス 로고와 Brøderbund Japan 로고, 3.5인치 2HD 표기를 직접 확인했다.",
+        "sourceType": "당시 원제품 상자의 현재 판매용 재현 사진",
+        "novelty": "이전 회차 자료 재대조; 신규 출처로 세지 않음"
+      },
+      {
+        "title": "マイコンBASICマガジン 1989年11月号・SOFT ARDEN 판매표",
+        "date": "1989-11",
+        "page": "0기준 leaf82 (디지털면83); 인쇄쪽수 없음",
+        "url": "https://archive.org/details/BASIC198911/page/n82/mode/1up",
+        "accessScope": "해당 DJVU XML에서 적중 위치를 찾은 뒤, 지정 JP2 원지면 이미지를 내려받아 직접 육안 대조. 다른 면 전체를 정독했다는 뜻은 아님.",
+        "sourceGrade": "당시 잡지 원지면의 보존 스캔",
+        "finding": "X68000 시리즈 표에 ウイングス, 5HD, 정가7,800엔·할인가6,630엔이 실린다. PC-98 상품명/매체도 인접 leaf81에서 별도로 확인했으나 이 기록은 X68000 행을 기준으로 한다.",
+        "archiveItem": "BASIC198911",
+        "sourceFile": "マイコンBASICマガジン 1989年11月号_djvu.xml",
+        "imageArchive": "マイコンBASICマガジン 1989年11月号_jp2.zip",
+        "leafZeroBased": 82,
+        "imageURL": "https://ia600602.us.archive.org/BookReader/BookReaderImages.php?zip=%2F7%2Fitems%2FBASIC198911%2F%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3BASIC%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3+1989%E5%B9%B411%E6%9C%88%E5%8F%B7_jp2.zip&file=%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3BASIC%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3+1989%E5%B9%B411%E6%9C%88%E5%8F%B7_jp2%2F%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3BASIC%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3+1989%E5%B9%B411%E6%9C%88%E5%8F%B7_0082.jp2&id=BASIC198911&scale=2&rotate=0",
+        "localCache": "work/research/round4/sources-2/BASIC198911-leaf82.jpg",
+        "locator": "0기준 leaf82 (디지털면83); 인쇄쪽수 없음",
+        "supports": "X68000 시리즈 표에 ウイングス, 5HD, 정가7,800엔·할인가6,630엔이 실린다. PC-98 상품명/매체도 인접 leaf81에서 별도로 확인했으나 이 기록은 X68000 행을 기준으로 한다.",
+        "sourceType": "당시 잡지 원지면의 보존 스캔",
+        "novelty": "이전 회차 자료 재대조; 신규 출처로 세지 않음"
+      },
+      {
+        "title": "8BITS의 일본판 실화면 대조",
+        "url": "https://www.8-bits.info/gamelist/X68K/info/info_amdzdPVxGB0LEE73.php",
+        "sourceType": "실제 게임 화면",
+        "date": "열람2026-10-17",
+        "page": "",
+        "accessScope": "직접 열람",
+        "finding": "원상자·당시 판매표의 WINGS/ウイングス와 같은 표제의 일본 게임 화면을 이번에 직접 읽었다. DB의 날짜/개발사 필드는 화면 자체의 표기와 별도로 취급했다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "일본 X68000판 WINGS 실제 타이틀·무장선택 화면",
+        "url": "https://www.8-bits.info/gamelist/X68K/info/info_amdzdPVxGB0LEE73.php",
+        "sourceType": "실제 게임 화면의 후대 보존",
+        "date": "제품 시기는 이전1989 판매표로 확인",
+        "page": "타이틀 이미지0·1·2",
+        "accessScope": "220×146 게임 이미지 세 장을 직접 판독",
+        "finding": "타이틀은 WINGS／ウイングス. 다음 화면은 항공모함 옆의 ロケット弾／爆弾／魚雷 무장선택과 연료계. 제1차대전 복엽기 조종의 Cinemaware 게임과 구별되는 일본판 게임 화면이다.",
+        "localFile": "agent-b/wings-0.png; agent-b/wings-1.png",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "contextualEvidence": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:748"
+      ],
+      "localContext": [
+        {
+          "index": 740,
+          "japanese": "ＩＮＳＩＤＥＲＳ"
+        },
+        {
+          "index": 741,
+          "japanese": "ディガンの魔石"
+        },
+        {
+          "index": 742,
+          "japanese": "ハイパーラリー"
+        },
+        {
+          "index": 743,
+          "japanese": "ピポルス"
+        },
+        {
+          "index": 744,
+          "japanese": "ロードファイター"
+        },
+        {
+          "index": 745,
+          "japanese": "ガリウスの迷宮"
+        },
+        {
+          "index": 746,
+          "japanese": "王家の谷"
+        },
+        {
+          "index": 747,
+          "japanese": "ウイバーン"
+        },
+        {
+          "index": 748,
+          "japanese": "ウイングス"
+        },
+        {
+          "index": 749,
+          "japanese": "マジカルツリー"
+        },
+        {
+          "index": 750,
+          "japanese": "聖女伝説"
+        },
+        {
+          "index": 751,
+          "japanese": "シュヴァルツシルト"
+        },
+        {
+          "index": 752,
+          "japanese": "けっきょく南極大冒険"
+        },
+        {
+          "index": 753,
+          "japanese": "聖戦士伝承"
+        },
+        {
+          "index": 754,
+          "japanese": "ミッド・ガルツ"
+        },
+        {
+          "index": 755,
+          "japanese": "かぐや姫伝説"
+        },
+        {
+          "index": 756,
+          "japanese": "バーニングポイント"
+        }
+      ],
+      "interpretation": [
+        "748 전후에 MSX 작품이 많지만 聖女伝説／シュヴァルツシルト 등도 섞여 있다. 따라서 MSX판이라는 추론은 하지 않는다.",
+        "일본에서 실제 ウイングス로 판매된 제품을 우선하며, 동일 영어 단어의 모든 해외 작품을 영구적으로 동등 후보로 늘리지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "remainingLimits": [
+      "일본 PC-98와 X68000 중 어느 판을 회상한 것인지는 원문에서 구별 불가. 이 판본 한계는 작품명 미확인과 다르다.",
+      "Cinemaware WINGS는 별개 작품으로 실재한다. 마유라가 해외판을 영어에서 임의 음역했을 가능성까지 논리적으로0으로 만든 것은 아니다.",
+      "Wings of Fury 원작과 일본판의 전체 프로그램/매뉴얼을 바이너리 대조한 검증은 아니다."
+    ],
+    "notes": [
+      "정식 한국어 발매명 확인이 아니라 일본어 표제의 자연스러운 음역 ‘윙스’를 권고한다.",
+      "과거 후보 유지 사유였던 ‘영어 동명작이 존재함’ 자체를 동등한 일본어 제목 근거로 보지 않는다.",
+      "추천 한국어는 공식 한국어 현지화명이 확인되었다는 주장이 아니라, 일본어 원문을 보존하면서 자연스럽게 옮기기 위한 편집 권고다."
+    ],
+    "searchQueries": [
+      "ウイングス MSX",
+      "ウイングス ブローダーバンド マニュアル",
+      "ウイングス WINGS OF FURY 説明書"
+    ],
+    "method": "원본 게임의 화면 캡처·원설명서·당시 플레이 기사 대조. 해당 상업 게임을 직접 설치하거나 조작한 검증은 아니다. 마유라 NAR/미궁의 실제 실행 검수는 루트 작업과 별도.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "ラブリーエンジェル",
+    "category": "candidate",
+    "status": "우선 해석 제시·동명 작품 구별 한계 유지",
+    "finalIdentity": "悪戯天使 / LOVELY ANGEL (日本物産, 1984 아케이드)을 우선; CASIO CG-128 LOVELY ANGEL이라는 별개 LCD 제품 존재",
+    "identity": "悪戯天使 / LOVELY ANGEL (日本物産, 1984 아케이드)을 우선; CASIO CG-128 LOVELY ANGEL이라는 별개 LCD 제품 존재",
+    "recommendedKorean": "러블리 엔젤",
+    "patchKorean": "러블리 엔젤",
+    "confidence": "중간",
+    "reason": "일본 동시대 광고·순위표에서 LOVELY ANGEL이 悪戯天使와 직접 대응하므로 아케이드 쪽 근거가 더 가깝다. 그러나 원문은 영어 이름의 가타카나화이며 CASIO 원상자도 동일 영어 제목이므로 완전 구별하지 못한다.",
+    "newEvidence": [
+      {
+        "title": "HAMSTER의 원작·플레이 설명",
+        "url": "https://www.arcadearchives.com/title/aca-230/",
+        "sourceType": "권리사 공식 자료",
+        "date": "",
+        "page": "",
+        "accessScope": "직접 열람",
+        "finding": "현재 공식 복각 설명에서 원작 회사·연도 및 별자리 액션을 확인했다. 기존1984 순위표의 일영 표제 대응과 결합한다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      },
+      {
+        "title": "Game Machine 1984-12-15 No.250 — Best Hit Games 25",
+        "url": "https://onitama.tv/gamemachine/pdf/19841215p.pdf#page=15",
+        "locator": "인쇄 29쪽 / PDF 15쪽의 왼쪽 지면, TVゲーム機 테이블형 순위 6위",
+        "supports": "같은 행에 悪戯天使（日本物産）와 Lovely Angel（Nichibutsu）가 병기되어 회사와 두 표제의 대응을 직접 확인한다.",
+        "sourceType": "당대 원자료",
+        "accessScope": "원지면/원제품 사진을 직접 열어 제목과 주변 문맥을 판독했다.",
+        "limitations": "",
+        "viewed": "2026-10-17",
+        "date": "1984-12-15",
+        "novelty": "이전 회차 자료 재대조; 신규 출처로 세지 않음"
+      },
+      {
+        "title": "CASIO Lovely Angel CG-128 원상자 앞면",
+        "url": "https://handheldempire.com/game_images/464_1256470270576_Casio_Lovely_Angel.jpg",
+        "locator": "원상자 앞면 사진; 소장품 페이지 https://handheldempire.com/game.jsp?game=464",
+        "supports": "CASIO / GAME CG-128 / LOVELY ANGEL 표기가 보인다. 일본물산 아케이드와 다른 휴대용 제품이 같은 영문 제목을 사용한다.",
+        "sourceType": "원제품 사진의 후대 공개",
+        "accessScope": "앞면 사진 315×400픽셀을 직접 판독. 웹사이트 설명과 실물 표기를 구분했다.",
+        "limitations": "이 사진으로 일본 발매명·발매연도·마유라의 의도는 확인할 수 없다.",
+        "viewed": "2026-10-17",
+        "date": "원상자 제작 연도 미확인; 웹 공개 사진",
+        "novelty": "이전 회차 자료 재대조; 신규 출처로 세지 않음"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "カワクス 판매광고의 悪戯天使 / LOVELY ANGEL",
+        "url": "https://onitama.tv/gamemachine/pdf/19841201p.pdf#page=6",
+        "sourceType": "당시 판매사 광고",
+        "date": "1984-12-01",
+        "page": "인쇄11쪽 / PDF6쪽 왼쪽",
+        "accessScope": "지면 하단 광고 직접 판독",
+        "finding": "별에서 별로 이동하며 별자리를 그린다는 설명과 별자리 게임 화면, LOVELY ANGEL 표제를 읽었다. 광고주는 株式会社カワクス다. 일본물산 자체광고라고 하지 않는다.",
+        "localFile": "agent-b/lovely-ad.png",
+        "novelty": "이전 회차 출처의 발행주체 정정 및 화면 재대조"
+      },
+      {
+        "title": "HAMSTER 공식 悪戯天使 제품 소개",
+        "url": "https://www.arcadearchives.com/title/aca-230/",
+        "sourceType": "현재 권리사 공식 게임 설명",
+        "date": "2022-11-04 재배포작",
+        "page": "제품 본문",
+        "accessScope": "본문 열람; 게임 직접 조작은 하지 않음",
+        "finding": "1984년 Nichibutsu 아케이드로 소개. 천사가 별자리를 완성하며 활로 적을 물리치고, 완료 후 ラン과ラム을 만나게 하는 보너스가 있다. 당시 광고의 별자리 화면과 같은 게임 방식이다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "contextualEvidence": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:773"
+      ],
+      "localContext": [
+        {
+          "index": 765,
+          "japanese": "エボリューション"
+        },
+        {
+          "index": 766,
+          "japanese": "ザ・ブラックバス"
+        },
+        {
+          "index": 767,
+          "japanese": "マカダム"
+        },
+        {
+          "index": 768,
+          "japanese": "バトルシップクラプトン"
+        },
+        {
+          "index": 769,
+          "japanese": "ＥＭＭＹ"
+        },
+        {
+          "index": 770,
+          "japanese": "ファイナルロリータ"
+        },
+        {
+          "index": 771,
+          "japanese": "ソード オブ レジェンド"
+        },
+        {
+          "index": 772,
+          "japanese": "天使たちの午後"
+        },
+        {
+          "index": 773,
+          "japanese": "ラブリーエンジェル"
+        },
+        {
+          "index": 774,
+          "japanese": "ロストパワー"
+        },
+        {
+          "index": 775,
+          "japanese": "ＣＯＳＭＩＣ ＣＨＡＳＭ"
+        },
+        {
+          "index": 776,
+          "japanese": "ライナス"
+        },
+        {
+          "index": 777,
+          "japanese": "マリオブラザーズ"
+        },
+        {
+          "index": 778,
+          "japanese": "マンハッタン"
+        },
+        {
+          "index": 779,
+          "japanese": "ライレーン"
+        },
+        {
+          "index": 780,
+          "japanese": "カラテカ"
+        },
+        {
+          "index": 781,
+          "japanese": "インビテーション"
+        }
+      ],
+      "interpretation": [
+        "773은 天使たちの午後 뒤, ロストパワー 앞. PC 성인물·고전 아케이드가 함께 들어 있어 이름 속 ‘천사’ 연상으로 모였을 가능성도 있으나 작성 의도는 확인되지 않았다.",
+        "다른 사전에 러블리 엔젤의 게임방식을 특정하는 대사는 없었다. 悪戯天使의 별도 게임 슬롯도 발견하지 못했지만 중복 허용 목록이므로 부재를 결정 근거로 삼지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "remainingLimits": [
+      "CASIO CG-128의 당시 일본 유통 가타카나명·연도·설명서 내부는 미확인. 이 제품을 일본물산 게임의 이식이라고 합칠 근거도 없다.",
+      "공식 아케이드 설명은 悪戯天使라는 게임의 식별을 확실히 해 주지만, 마유라 작성자가 어느 동명제품을 뜻했는지는 직접 말하지 않는다."
+    ],
+    "notes": [
+      "‘장난꾸러기 천사’로 대체하지 않고 원문이 선택한 러블리 엔젤을 유지한다.",
+      "확인된 두 게임의 근거 강도가 같지는 않다. 아케이드가 우선이다.",
+      "Katamari 음악 트랙·2024년 이후 Tamagotchi 디자인명·성인영화 제목은 당시 게임 후보에 추가하지 않는다.",
+      "추천 한국어는 공식 한국어 현지화명이 확인되었다는 주장이 아니라, 일본어 원문을 보존하면서 자연스럽게 옮기기 위한 편집 권고다."
+    ],
+    "searchQueries": [
+      "ラブリーエンジェル 日本物産",
+      "ラブリーエンジェル カシオ ゲーム",
+      "casio lovely angel CG-128 manual instructions",
+      "site.arcadearchives.com 悪戯天使"
+    ],
+    "method": "원본 게임의 화면 캡처·원설명서·당시 플레이 기사 대조. 해당 상업 게임을 직접 설치하거나 조작한 검증은 아니다. 마유라 NAR/미궁의 실제 실행 검수는 루트 작업과 별도.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "ダークホース",
+    "category": "candidate",
+    "status": "우선 해석 제시·동명 작품 구별 한계 유지",
+    "finalIdentity": "タイトー DARK HORSE / ダーク・ホース(1975 메달 경마)를 우선; 東和物産 판매 소형 동명기 및 Champion Soft PC 경마 소프트웨어는 별개 비교 대상",
+    "identity": "タイトー DARK HORSE / ダーク・ホース(1975 메달 경마)를 우선; 東和物産 판매 소형 동명기 및 Champion Soft PC 경마 소프트웨어는 별개 비교 대상",
+    "recommendedKorean": "다크 호스",
+    "patchKorean": "다크 호스",
+    "confidence": "중간 이상(타이토 우선 해석)",
+    "reason": "원문에 ナンバーマッチ→ダークホース→デッドヒート가 연속되어 초기 타이토 메달제품 묶음이라는 해석이 유력해진다. 다만 그 회사 표제가 원문에 없고 실재 동명제품을 완전히 배제할 직접 단서는 부족하다.",
+    "newEvidence": [
+      {
+        "url": "https://onitama.tv/gamemachine/pdf/19750410p.pdf",
+        "title": "ゲームマシン 제21·22합병호, 東和物産 ダークホース 광고",
+        "sourceType": "seller-advertisement-in-contemporaneous-press",
+        "date": "1975-04-10",
+        "page": "인쇄 3 / PDF 2번째 펼침 왼쪽",
+        "accessScope": "인쇄 날짜·쪽수·광고 전체와 회사 표기 직접 판독",
+        "supports": "DARK HORSE / ダークホース 소형 기계와 チャンスメーカー를 함께 광고한다. 광고·문의처는 株式会社 東和物産. 약 780mm 높이의 작은 세로형 기계 사진이 기존 타이토 5인용과 다르다.",
+        "limitations": "문의·광고 회사는 확인했지만 실제 제조사·개발사·타이토와의 라이선스 관계는 광고에 없다.",
+        "localEvidence": "agent-3/gm19750410-1.png",
+        "locator": "인쇄 3 / PDF 2번째 펼침 왼쪽",
+        "novelty": "이전 회차 자료 재대조; 신규 출처로 세지 않음"
+      },
+      {
+        "title": "Oh!FM-7 상세 서지의 범위 재확인",
+        "url": "https://fm-7.com/museum/products/1f4cwocj/",
+        "sourceType": "후대 보존 서지",
+        "date": "",
+        "page": "",
+        "accessScope": "직접 열람",
+        "finding": "보존 사이트도 PC판 화면명과 개발사를 미상으로 남긴다. 서지 정보만으로 플레이 장르·구현을 확대하지 않았다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "타이토 DARK HORSE 원제품 전단",
+        "url": "https://stat.ameba.jp/user_images/20250519/15/nazox2016/ba/d0/j/o0480064015598705280.jpg",
+        "sourceType": "제조사 원전단의 후대 공개",
+        "date": "전단에 날짜 미표시; 1975 문맥은 별도 동시대 기사",
+        "page": "전단1면",
+        "accessScope": "사진/遊び方 직접 재판독",
+        "finding": "6마리의 말 가운데 두 마리 조합15통리에 메달을 거는 방식과 승패·배당 표시를 확인했다. ‘5인용’은 플레이어 수이며 말 수6과 다르다.",
+        "localFile": "work/research/round4/sources-3/darkhorse-taito-flyer.jpg",
+        "novelty": "기존 원전단 재대조"
+      },
+      {
+        "title": "Oh!FM-7의 Champion Soft 제품 서지",
+        "url": "https://fm-7.com/museum/products/1f4cwocj/",
+        "sourceType": "후대 보존 서지",
+        "date": "2022-01-20 공개",
+        "page": "상세정보",
+        "accessScope": "본문 열람",
+        "finding": "PC 후보는 경마 실용 소프트웨어로 분류되고 실제 화면 표기는 미상이다. 아케이드 경마게임과 같은 방식으로 단정할 수 없으며 이 후보의 직접 플레이 증거는 확보하지 못했다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "contextualEvidence": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:794"
+      ],
+      "localContext": [
+        {
+          "index": 786,
+          "japanese": "デビルワールド"
+        },
+        {
+          "index": 787,
+          "japanese": "スタートリングオデッセィ"
+        },
+        {
+          "index": 788,
+          "japanese": "エキサイトバイク"
+        },
+        {
+          "index": 789,
+          "japanese": "未来戦史ライオス"
+        },
+        {
+          "index": 790,
+          "japanese": "ディスコナンバーワン"
+        },
+        {
+          "index": 791,
+          "japanese": "Ｆ１レース"
+        },
+        {
+          "index": 792,
+          "japanese": "サムライメック"
+        },
+        {
+          "index": 793,
+          "japanese": "ナンバーマッチ"
+        },
+        {
+          "index": 794,
+          "japanese": "ダークホース"
+        },
+        {
+          "index": 795,
+          "japanese": "デッドヒート"
+        },
+        {
+          "index": 796,
+          "japanese": "東海道五十三次"
+        },
+        {
+          "index": 797,
+          "japanese": "ベトナム1968"
+        },
+        {
+          "index": 798,
+          "japanese": "シルフィア"
+        },
+        {
+          "index": 799,
+          "japanese": "アルビオン"
+        },
+        {
+          "index": 800,
+          "japanese": "ワイルドガンマン"
+        },
+        {
+          "index": 801,
+          "japanese": "ホーガンズアレイ"
+        },
+        {
+          "index": 802,
+          "japanese": "東京ナンパストリート"
+        }
+      ],
+      "interpretation": [
+        "793~795의 세 제목은 실제 타이토 초기 메달제품에 대응하는 작은 묶음이다. 이 연결은 이번에 전체 원문 슬롯과 대조해 명시한 문맥상의 추론이다.",
+        "앞뒤의 サムライメック／東海道五十三次／ベトナム1968／シルフィア는 혼합 목록이다. 세 제목을 근거로 더 넓은 구간까지 타이토나1975년으로 묶지 않는다.",
+        "Number Match의 새 제품기사는1976년이다. 세 항목 모두1975년이라는 연대 주장은 하지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다.",
+      "newObservation": "ナンバーマッチ→ダークホース→デッドヒート 연속. 타이토가 세 제품 모두를 취급했다는 이전 원자료와 대조하면 타이토 우선 해석을 보강한다. 이는 저자 의도를 직접 증명한 외부 원자료가 아니라 문맥 추론이다.",
+      "sourceFile": "work/decoded/dict-oldgame.dat, o.game.etc의793~795"
+    },
+    "remainingLimits": [
+      "東和物産 원광고는 판매사/문의 회사를 확인할 뿐 독립 제조사를 입증하지 않는다. 타이토와의 OEM 관계도 미상.",
+      "원문에 기체·메달·회사 설명이 없어 식별 확정으로 승격하지 않는다.",
+      "PC 후보의 원설명서/실행화면은 미확보. 이 자료 부족을 작품 부재로 바꾸지 않는다."
+    ],
+    "notes": [
+      "다크 호스 유지. ‘더 다크 호스’나 타이토라는 회사명을 대사에 덧붙이지 않는다.",
+      "원지면의5인용과 전단 속6마리는 서로 모순이 아니다.",
+      "추천 한국어는 공식 한국어 현지화명이 확인되었다는 주장이 아니라, 일본어 원문을 보존하면서 자연스럽게 옮기기 위한 편집 권고다."
+    ],
+    "searchQueries": [
+      "ナンバーマッチ ダークホース デッドヒート",
+      "ダークホース デッドヒート タイトー",
+      "ザ・ダークホース チャンピオンソフト 競馬"
+    ],
+    "method": "원본 게임의 화면 캡처·원설명서·당시 플레이 기사 대조. 해당 상업 게임을 직접 설치하거나 조작한 검증은 아니다. 마유라 NAR/미궁의 실제 실행 검수는 루트 작업과 별도.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "デッドヒート",
+    "category": "candidate",
+    "status": "우선 해석 제시·동명 작품 구별 한계 유지",
+    "finalIdentity": "タイトー DEAD HEAT / デット・ヒート(1975의6인용 비디오 메달 레이스)를 우선; 日本物産의1977 동명 경품기를 구별",
+    "identity": "タイトー DEAD HEAT / デット・ヒート(1975의6인용 비디오 메달 레이스)를 우선; 日本物産의1977 동명 경품기를 구별",
+    "recommendedKorean": "데드 히트",
+    "patchKorean": "데드 히트",
+    "confidence": "중간 이상(타이토 우선 해석)",
+    "reason": "바로 앞의 다크호스와 실제 동시 발표된 타이토 제품이며 원문3항목 묶음이 이를 보강한다. 일본물산 동명기 역시 원광고가 존재하므로 제목만으로 단일작 확정을 만들지는 않는다.",
+    "newEvidence": [
+      {
+        "title": "원문 연속 슬롯과 동시 발표 기사 대조",
+        "url": "https://onitama.tv/gamemachine/pdf/19750228p.pdf#page=2",
+        "sourceType": "당시 업계 기사",
+        "date": "1975-02-28",
+        "page": "인쇄3쪽 / PDF2쪽 왼쪽",
+        "accessScope": "원지면 직접 재판독",
+        "finding": "인쇄3쪽 타이토 신제품 기사에서 DEAD HEAT6인용, DARK HORSE5인용을 함께 확인했다. 원문 바로 이어지는 두 이름에 대한 우선 해석을 보강한다.",
+        "localFile": "work/research/round3-period/19750228-article.png",
+        "novelty": "새 출처가 아니라 이번 문맥 재평가"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "타이토 DEAD HEAT 원전단",
+        "url": "https://stat.ameba.jp/user_images/20250519/15/nazox2016/7f/49/j/o0456064015598707905.jpg",
+        "sourceType": "제조사 원전단",
+        "date": "전단에 날짜 미표시",
+        "page": "1면",
+        "accessScope": "사진/遊び方 직접 재판독",
+        "finding": "1~6번 메달 투입구에 번호별1~5장을 걸고, 결승에 들어온 차 번호와 맞으면 배당률에 따라 메달을 받는 방식. 플레이어가 핸들로 직접 운전하는 레이싱게임으로 설명하면 틀리다.",
+        "localFile": "work/research/round5/agent-3/deadheat-flyer.jpg",
+        "novelty": "기존 원전단 재대조"
+      },
+      {
+        "title": "日本物産 デッドヒート 광고",
+        "url": "https://onitama.tv/gamemachine/pdf/19771015p.pdf#page=13",
+        "sourceType": "제조사 원광고",
+        "date": "1977-10-15",
+        "page": "인쇄25쪽 / PDF13쪽 왼쪽",
+        "accessScope": "이전 판독 원지면과 대조",
+        "finding": "Standard/Deluxe의 슈퍼카 로고·색상 맞추기 경품기. 컬러 플레이트 지급으로 광고되며 타이토 비디오 메달 베팅기와 같지 않다.",
+        "localFile": "work/research/round4/sources-3/19771015-12.png",
+        "novelty": "이전 회차 자료 재대조"
+      }
+    ],
+    "contextualEvidence": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:795"
+      ],
+      "localContext": [
+        {
+          "index": 787,
+          "japanese": "スタートリングオデッセィ"
+        },
+        {
+          "index": 788,
+          "japanese": "エキサイトバイク"
+        },
+        {
+          "index": 789,
+          "japanese": "未来戦史ライオス"
+        },
+        {
+          "index": 790,
+          "japanese": "ディスコナンバーワン"
+        },
+        {
+          "index": 791,
+          "japanese": "Ｆ１レース"
+        },
+        {
+          "index": 792,
+          "japanese": "サムライメック"
+        },
+        {
+          "index": 793,
+          "japanese": "ナンバーマッチ"
+        },
+        {
+          "index": 794,
+          "japanese": "ダークホース"
+        },
+        {
+          "index": 795,
+          "japanese": "デッドヒート"
+        },
+        {
+          "index": 796,
+          "japanese": "東海道五十三次"
+        },
+        {
+          "index": 797,
+          "japanese": "ベトナム1968"
+        },
+        {
+          "index": 798,
+          "japanese": "シルフィア"
+        },
+        {
+          "index": 799,
+          "japanese": "アルビオン"
+        },
+        {
+          "index": 800,
+          "japanese": "ワイルドガンマン"
+        },
+        {
+          "index": 801,
+          "japanese": "ホーガンズアレイ"
+        },
+        {
+          "index": 802,
+          "japanese": "東京ナンパストリート"
+        },
+        {
+          "index": 803,
+          "japanese": "ウィンズオブサンダー"
+        }
+      ],
+      "interpretation": [
+        "794 ダークホース 바로 뒤795 デッドヒート. 1975-02-28 Game Machine 인쇄3쪽은 두 타이토 제품을 같은 신제품 발표 기사 안에서 설명한다.",
+        "원문 표제 デッドヒート와 타이토 원전단 デット・ヒート에는 탁점 차이가 있으나 영문 DEAD HEAT·기체·동시 기사로 타이토 제품 자체의 대응이 확인된다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "remainingLimits": [
+      "원문이 메달 베팅기인지 경품기인지 직접 설명하지 않는다.",
+      "전단에 スピードレース를 썼다는 설명은 없다. 수집가의 추측을 제조사 확인으로 옮기지 않는다.",
+      "1985 スーパー・デッド・ヒート는 접두어가 다른 별도 게임이므로 단축 용례 없이 경쟁 후보로 확대하지 않는다."
+    ],
+    "notes": [
+      "데드 히트 유지. 플랫폼이나 Super를 덧붙이지 않는다.",
+      "추천 한국어는 공식 한국어 현지화명이 확인되었다는 주장이 아니라, 일본어 원문을 보존하면서 자연스럽게 옮기기 위한 편집 권고다."
+    ],
+    "searchQueries": [
+      "ナンバーマッチ デッド",
+      "ダークホース デッドヒート タイトー",
+      "DEAD HEAT Taito flyer rules"
+    ],
+    "method": "원본 게임의 화면 캡처·원설명서·당시 플레이 기사 대조. 해당 상업 게임을 직접 설치하거나 조작한 검증은 아니다. 마유라 NAR/미궁의 실제 실행 검수는 루트 작업과 별도.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "信玄",
+    "category": "candidate",
+    "status": "우선 해석 제시·동명 작품 구별 한계 유지",
+    "finalIdentity": "信玄: ソフトプラン의 戦国最強軍団 信玄(PC-98)도 직접 제목 후보. HOT・B 武田信玄(FC)과 Jaleco/AICOM 액션 계열의 약칭 가능성 역시 남음",
+    "identity": "信玄: ソフトプラン의 戦国最強軍団 信玄(PC-98)도 직접 제목 후보. HOT・B 武田信玄(FC)과 Jaleco/AICOM 액션 계열의 약칭 가능성 역시 남음",
+    "recommendedKorean": "신겐",
+    "patchKorean": "신겐",
+    "confidence": "낮음~중간(한 작품의 선택); 각 실재 작품 자체는 확인",
+    "reason": "이번 원상자와 타이틀 화면에서 주표제 信玄, 부제 戦国最強軍団을 직접 확인했다. 이전 두 계열만 비교한 범위가 불완전했다. 원문에 武田가 없다는 점은 소프트플랜 쪽에 유리하나 인물명의 약칭도 가능해 단독 확정은 못 한다.",
+    "newEvidence": [
+      {
+        "title": "소프트플랜 PC-98 戦国最強軍団 信玄 원상자",
+        "url": "https://www.suruga-ya.jp/kaitori/kaitori_detail/155008084",
+        "sourceType": "당시 제품의 현재 실물 사진",
+        "date": "상자 연월 판독 불가",
+        "page": "상자 앞면",
+        "accessScope": "348×512 원사진 직접 판독",
+        "finding": "원상자에 戦国最強軍団／信玄, SOFTPLAN 로고가 보인다. 게임 상품 자체가 존재함을 확인하며 판매페이지의3.5인치 PC-9801 정보는 사진상의 회사/표제와 구분한다.",
+        "localFile": "agent-b/shingen-box.webp",
+        "novelty": "이번 회차 새 열람"
+      },
+      {
+        "title": "소프트플랜판 플레이 기록",
+        "url": "https://saitamat.blog.fc2.com/blog-entry-325.html",
+        "sourceType": "플레이 당사자 기록",
+        "date": "2022-12-21",
+        "page": "",
+        "accessScope": "직접 열람",
+        "finding": "원상자 주표제가 실제 게임 타이틀 화면과도 일치한다. 발매1988/12는 글쓴이 서지이며 이번 원상자에서 직접 읽은 날짜가 아니다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "戦国最強軍団 信玄 PC-98 실제 타이틀·지도 화면",
+        "url": "https://saitamat.blog.fc2.com/blog-entry-325.html",
+        "sourceType": "플레이 당사자의 기록과 게임 화면",
+        "date": "2022-12-21 게시",
+        "page": "본문 및 처음3장 이미지",
+        "accessScope": "타이틀·지도 이미지를 직접 보고 본문 대조",
+        "finding": "실제 타이틀 화면에 戦国最強軍団／信玄이 보이며, 지도와 내정 선택·전투부대 화면을 수록한 플레이 기록이다. PCE의 칼싸움 액션과 구별되는 전략게임이다.",
+        "localFile": "agent-b/shingen-title.png; agent-b/shingen-map.png",
+        "novelty": "이번 회차 새 열람"
+      },
+      {
+        "title": "AICOM PC Engine 武田信玄 원설명서",
+        "url": "https://gamemanual.midnightmeattrain.com/entry/%E6%AD%A6%E7%94%B0%E4%BF%A1%E7%8E%84",
+        "sourceType": "원설명서 보존 사진",
+        "date": "©1989 AICOM 표기는 이전 표지에서 확인",
+        "page": "첫 내부 펼침",
+        "accessScope": "스토리·플레이 그림 직접 재판독",
+        "finding": "원설명서의 エイコム/HuCARD 표기와 신겐이 각 적장을 물리치는 액션 이야기·플레이 화면을 재대조했다. 이 설명서만으로 Jaleco 아케이드와의 이식 계약 관계를 확정하지 않는다.",
+        "localFile": "work/research/round5/agent-3/shingen-manual-1.jpg",
+        "novelty": "이전 원설명서 재대조"
+      }
+    ],
+    "contextualEvidence": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:816"
+      ],
+      "localContext": [
+        {
+          "index": 808,
+          "japanese": "バーガータイム"
+        },
+        {
+          "index": 809,
+          "japanese": "ダイナミックスキー"
+        },
+        {
+          "index": 810,
+          "japanese": "ビックリマンワールド"
+        },
+        {
+          "index": 811,
+          "japanese": "死体置き場で夕食を"
+        },
+        {
+          "index": 812,
+          "japanese": "頭脳４９８９"
+        },
+        {
+          "index": 813,
+          "japanese": "ブラウンズラン"
+        },
+        {
+          "index": 814,
+          "japanese": "スカイスクレーパー"
+        },
+        {
+          "index": 815,
+          "japanese": "バブルガムクライシス"
+        },
+        {
+          "index": 816,
+          "japanese": "信玄"
+        },
+        {
+          "index": 817,
+          "japanese": "ドラゴン"
+        },
+        {
+          "index": 818,
+          "japanese": "ポップバルーン"
+        },
+        {
+          "index": 819,
+          "japanese": "ルーサイト"
+        },
+        {
+          "index": 820,
+          "japanese": "レリクス"
+        },
+        {
+          "index": 821,
+          "japanese": "ファイナルソルジャー"
+        },
+        {
+          "index": 822,
+          "japanese": "バルダーダッシュ"
+        },
+        {
+          "index": 823,
+          "japanese": "パズルパニック"
+        },
+        {
+          "index": 824,
+          "japanese": "ＴＮＴバンバン"
+        }
+      ],
+      "interpretation": [
+        "816 앞뒤는 バブルガムクライシス／ドラゴン／ポップバルーン 등이다. 같은 구간에 PC·PCE가 섞여 원문 배치로FC나PCE를 특정할 수 없다.",
+        "다른 사전 대사에 信玄의 조작·플랫폼·시나리오 설명이 없다. 따라서 인물명이 겹친다는 이유로 모든 다케다 신겐 등장 게임을 후보로 추가하지 않는다. 실제 주표제/통상 제목에 신겐이 있는 세 계열만 비교한다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "remainingLimits": [
+      "소프트플랜의1988/12라는 정확 발매월은 당시 발매기사까지 새로 독립 확인하지 않았다.",
+      "HOT・B FC 전략게임은 이전 당시 기사와 원제품으로 확인된 별개 게임이다. 소프트플랜과 같은 전략 장르라는 이유로 합치지 않는다.",
+      "마유라가 특정한 작품을 고를 단서가 없다. ‘신겐’이라는 원문 음역은 어느 경우에도 유지 가능하다."
+    ],
+    "notes": [
+      "소프트플랜 후보의 추가는 단어만 겹치는 무한 후보 확장이 아니다. 원상자와 실제 타이틀의 주표제가 信玄으로 직접 일치한다.",
+      "이름을 다케다 신겐으로 늘리거나 PCE로 확정하지 않는다.",
+      "추천 한국어는 공식 한국어 현지화명이 확인되었다는 주장이 아니라, 일본어 원문을 보존하면서 자연스럽게 옮기기 위한 편집 권고다."
+    ],
+    "searchQueries": [
+      "信玄 PC-88",
+      "信玄 ソフトプラン ゲーム",
+      "信玄 ソフトプラン 1988 雑誌",
+      "戦国最強軍団 信玄 PC9801"
+    ],
+    "method": "원본 게임의 화면 캡처·원설명서·당시 플레이 기사 대조. 해당 상업 게임을 직접 설치하거나 조작한 검증은 아니다. 마유라 NAR/미궁의 실제 실행 검수는 루트 작업과 별도.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "ＴＮＴバンバン",
+    "category": "documented",
+    "status": "작품 식별 확인·판본 미지정",
+    "finalIdentity": "T.N.T. Bomb Bomb — Thinking Rabbit의1984 퍼즐 작품과 FM-7/PC-8801/MKII/PC-8001MKII 이식 계열",
+    "identity": "T.N.T. Bomb Bomb — Thinking Rabbit의1984 퍼즐 작품과 FM-7/PC-8801/MKII/PC-8001MKII 이식 계열",
+    "recommendedKorean": "TNT 뱅뱅",
+    "patchKorean": "TNT 뱅뱅",
+    "confidence": "높음(작품 식별); 일본어 독음 근거는 제한",
+    "reason": "TNT 접두어·Bomb Bomb 반복·당시 퍼즐 작품의 고유 조합이 대응하고, 다른 유력 TNT 동명작 근거가 없다. バンバン 독음을 제조사 인쇄물에서 못 찾았다는 문제만으로 작품 전체를 미확인에 남길 필요는 없다.",
+    "newEvidence": [
+      {
+        "title": "Oh!FM-7 보존 원매뉴얼 이미지의 독음 한계",
+        "url": "https://fm-7.com/museum/products/zg9kx6g8/gallery",
+        "sourceType": "원제품 표지 이미지",
+        "date": "제품1984, 웹 갱신2023-02-01",
+        "page": "매뉴얼 표지 이미지2장",
+        "accessScope": "480×306 및320×204 직접 판독",
+        "finding": "이번에 공개 매뉴얼 이미지 두 장을 열었다. 둘 다TNT/BombBomb 로고를 보이는 표지 계열이며 내부 조작 설명이나 카타카나 독음을 읽은 것은 아니다. 실제 내부 매뉴얼 확보로 과장하지 않는다.",
+        "localFile": "agent-b/tnt-manual.jpg; agent-b/tnt-manual-back.jpg",
+        "novelty": "이번 회차 새 열람"
+      },
+      {
+        "title": "독음 설명의 원출처 범위",
+        "url": "https://fm-7.com/museum/products/zg9kx6g8/",
+        "sourceType": "보존사이트 편찬자 설명",
+        "date": "",
+        "page": "",
+        "accessScope": "직접 열람",
+        "finding": "편찬자는 ボンボン 독음을 당시 TV방송의 기억으로 정했다고 밝힌다. 이를 제조사 공식 표기로 재분류하지 않는다. 작품 대응과 독음의 근거 수준을 분리했다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "Oh!PC1984-11 T.N.T. Bomb Bomb 플레이 화면",
+        "url": "https://archive.org/details/oh-pc-1984-11/page/n96/mode/1up",
+        "sourceType": "당시 게임 공략/소개",
+        "date": "1984-11",
+        "page": "인쇄95쪽 / leaf96(PDF97쪽)",
+        "accessScope": "해당 면 이미지 직접 재판독",
+        "finding": "인쇄95쪽에서 블록을 밀어 도선을 연결해 신관의＋와－를 이어 폭발시키는 퍼즐을 설명한다. 스테이지1·2·3·4·6의 시작/진행 화면이 실려 있다. 화면 옆1~8은 이미지 번호라서 ‘1~6 모든 스테이지 화면’이라고 쓰지 않는다.",
+        "localFile": "agent-b/tnt-period-gameplay.jpg",
+        "novelty": "이전 지면 재대조; 세부 판독 정정"
+      },
+      {
+        "title": "Oh!PC 1984-11 p154 — T.N.T. Bomb Bomb 이식 설명 본문",
+        "url": "https://archive.org/details/oh-pc-1984-11/page/n155/mode/1up",
+        "sourceType": "contemporary-creator-article",
+        "supports": "FM-7판에서 PC-88판으로의 이식 계통을 직접 밝힌 면. 이식판 작성자의 설명이며 서로 다른 플랫폼판을 별개 동명작으로 세지 않을 근거가 된다. バンバン 가타카나 독음은 확인되지 않는다.",
+        "date": "1984-11",
+        "page": "인쇄 p154 / leaf155 / PDF156쪽",
+        "accessScope": "원지면 픽셀 직접 판독",
+        "localImage": "work/research/round5/agent-1/tnt-ohpc198411-leaf155.jpg",
+        "novelty": "이전 회차 자료 재대조; 신규 출처로 세지 않음",
+        "locator": "인쇄 p154 / leaf155 / PDF156쪽"
+      }
+    ],
+    "contextualEvidence": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:824"
+      ],
+      "localContext": [
+        {
+          "index": 816,
+          "japanese": "信玄"
+        },
+        {
+          "index": 817,
+          "japanese": "ドラゴン"
+        },
+        {
+          "index": 818,
+          "japanese": "ポップバルーン"
+        },
+        {
+          "index": 819,
+          "japanese": "ルーサイト"
+        },
+        {
+          "index": 820,
+          "japanese": "レリクス"
+        },
+        {
+          "index": 821,
+          "japanese": "ファイナルソルジャー"
+        },
+        {
+          "index": 822,
+          "japanese": "バルダーダッシュ"
+        },
+        {
+          "index": 823,
+          "japanese": "パズルパニック"
+        },
+        {
+          "index": 824,
+          "japanese": "ＴＮＴバンバン"
+        },
+        {
+          "index": 825,
+          "japanese": "ゼクサス光速２０００光年"
+        },
+        {
+          "index": 826,
+          "japanese": "ＡＥ"
+        },
+        {
+          "index": 827,
+          "japanese": "ジャングラー"
+        },
+        {
+          "index": 828,
+          "japanese": "団地妻の誘惑"
+        },
+        {
+          "index": 829,
+          "japanese": "レッドスタック"
+        },
+        {
+          "index": 830,
+          "japanese": "ＶＡＤＥＲ"
+        },
+        {
+          "index": 831,
+          "japanese": "舞臓魔"
+        },
+        {
+          "index": 832,
+          "japanese": "ＥＲＦ"
+        }
+      ],
+      "interpretation": [
+        "824는 バルダーダッシュ／パズルパニック 뒤. 같은 시대 퍼즐 게임의 소묶음 해석을 보강하지만 플랫폼을 특정하지는 않는다.",
+        "PiO의 별도 BOMB BOMB 투고작은TNT 접두어와Thinking Rabbit 대응 근거가 없어 같은 작품으로 합치지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "remainingLimits": [
+      "バンバン이 실제 당시 유통 독음인지 마유라 작성자의 의성어식 변형인지는 미확인.",
+      "원문이 어느 PC판을 가리키는지는 특정하지 않는다. 해당 이식 관계는 이전1984 제작자 설명으로 같은 작품임이 확인되어 별개 후보가 아니다.",
+      "이번 작업은 당대 화면/설명을 읽은 것이며 퍼즐 전20면을 직접 실행한 것은 아니다."
+    ],
+    "notes": [
+      "사용자가 일본어 원문을 기준으로 요청했으므로 TNT 뱅뱅을 유지한다. 불확실한 ボンボン으로 무조건 교정하지 않는다.",
+      "보고서의 정규화 원제는 T.N.T. Bomb Bomb으로 병기한다.",
+      "추천 한국어는 공식 한국어 현지화명이 확인되었다는 주장이 아니라, 일본어 원문을 보존하면서 자연스럽게 옮기기 위한 편집 권고다."
+    ],
+    "searchQueries": [
+      "TNTバンバン ゲーム",
+      "ＴＮＴバンバン",
+      "T.N.T. Bomb Bomb FM7 manual"
+    ],
+    "method": "원본 게임의 화면 캡처·원설명서·당시 플레이 기사 대조. 해당 상업 게임을 직접 설치하거나 조작한 검증은 아니다. 마유라 NAR/미궁의 실제 실행 검수는 루트 작업과 별도.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "クレイジーランド",
+    "category": "documented",
+    "status": "작품 식별 확인·판본 미지정",
+    "finalIdentity": "クレイジーランド / クレージーランド / CRAZY LAND — パックスソフトニカ의1985 PC 퍼즐액션",
+    "identity": "クレイジーランド / クレージーランド / CRAZY LAND — パックスソフトニカ의1985 PC 퍼즐액션",
+    "recommendedKorean": "크레이지랜드",
+    "patchKorean": "크레이지랜드",
+    "confidence": "높음",
+    "reason": "당대 표의 완전 일치 일본어 제목과 실제 게임 화면의 회사/영문명이 결합된다. VAP의 ドキ!ドキ!遊園地 긴 부제 일부만 일치하는 경우를 동등한 후보로 유지한 이전 판단은 과도했다.",
+    "newEvidence": [
+      {
+        "title": "Pax회사와1985저작권이 함께 있는 실게임 화면",
+        "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/g16/20250413/20250413001801.png",
+        "sourceType": "실제 게임 화면",
+        "date": "1985",
+        "page": "",
+        "accessScope": "직접 열람",
+        "finding": "이전에는 제목화면 위주로 확인했으나 이번 설명 화면에서Pax와조작방식까지 직접 연결했다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      },
+      {
+        "url": "https://archive.org/details/technopolis-volume-37-august-1985/page/n69/mode/1up",
+        "title": "Technopolis 1985년8월(Vol.37) 이식판 Coming Soon p68",
+        "sourceType": "contemporaneous-magazine-product-list",
+        "date": "1985-08",
+        "page": "인쇄68 / 스캔 leaf69",
+        "accessScope": "해당 지면 전체와 표의 두 행 직접 판독; 단일 PDF 파일명 metadata 확인",
+        "supports": "クレイジーランド를 パックスソフトニカ의 PC-6601 시리즈 및 FM-7 시리즈 테이프 3,800엔으로 나란히 표기한다. 기존 1985-10 p67의 クレージーランド와 비교하면 당시에도 イ를 쓰는 원문 동일 표기가 있었다.",
+        "limitations": "이번에 처음 원이미지를 읽은 이전 OCR 단서이다. Coming Soon 표는 실제 발매 완료일을 증명하지 않는다.",
+        "localEvidence": "agent-3/technopolis198508-leaf69.jpg",
+        "archiveFile": "Technopolis - Volume 37 - August 1985.pdf",
+        "locator": "인쇄68 / 스캔 leaf69",
+        "novelty": "이전 회차 자료 재대조; 신규 출처로 세지 않음"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "PC-88 CRAZY LAND 실제 게임 설명 화면",
+        "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/g/g16/20250413/20250413001801.png",
+        "sourceType": "게임 화면의 후대 플레이 기록",
+        "date": "©1985 화면; 게시2025-04-13",
+        "page": "게임 내 설명 화면1장",
+        "accessScope": "560×350 직접 판독",
+        "finding": "CRAZY LAND, ZUTTKUN, 적3종, 이동2468 및 SPACE GET SHOT OPEN, PRODUCE BY PAX SOFTONICA, COPYRIGHT©1985BY F.SATO, MUSIC Y.SATO를 직접 읽었다. 같은 작품의 조작·제작표시가 한 화면에 있다.",
+        "localFile": "agent-b/crazyland-play.png",
+        "novelty": "이번 회차 새 열람"
+      },
+      {
+        "title": "PC-88 플레이 기록",
+        "url": "https://g16.hatenablog.com/entry/2025/04/13/002902",
+        "sourceType": "플레이 당사자 기록",
+        "date": "2025-04-13",
+        "page": "본문·화면",
+        "accessScope": "본문 및 실제 설명 화면 대조",
+        "finding": "한 화면에서 아이템을 사용해 출구로 가며, 한 번에 한 아이템을 들 수 있어 순서를 틀리면 막히는 퍼즐 구조. 글쓴이는3라운드까지 플레이했다고 밝힌다. FC VAP판의 여자친구 구출 횡스크롤과 다르다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "contextualEvidence": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:903"
+      ],
+      "localContext": [
+        {
+          "index": 895,
+          "japanese": "妖怪探偵ちまちま"
+        },
+        {
+          "index": 896,
+          "japanese": "ＷＩＬＬ"
+        },
+        {
+          "index": 897,
+          "japanese": "ＥＧＧＹ"
+        },
+        {
+          "index": 898,
+          "japanese": "ザ・キャッスル"
+        },
+        {
+          "index": 899,
+          "japanese": "ローリングペーパーズ"
+        },
+        {
+          "index": 900,
+          "japanese": "ハーベスト"
+        },
+        {
+          "index": 901,
+          "japanese": "トランシルバニア"
+        },
+        {
+          "index": 902,
+          "japanese": "ムクの郵便屋さん"
+        },
+        {
+          "index": 903,
+          "japanese": "クレイジーランド"
+        },
+        {
+          "index": 904,
+          "japanese": "デストラップ"
+        },
+        {
+          "index": 905,
+          "japanese": "帝王の涙"
+        },
+        {
+          "index": 906,
+          "japanese": "セイバー"
+        },
+        {
+          "index": 907,
+          "japanese": "アステカ"
+        },
+        {
+          "index": 908,
+          "japanese": "道化師殺人事件"
+        },
+        {
+          "index": 909,
+          "japanese": "鍵穴殺人事件"
+        },
+        {
+          "index": 910,
+          "japanese": "オホーツクに消ゆ"
+        },
+        {
+          "index": 911,
+          "japanese": "英雄伝説サーガ"
+        }
+      ],
+      "interpretation": [
+        "903 앞뒤는 ムクの郵便屋さん／デストラップ／帝王の涙／セイバー 등1980년대PC 작품들. 이는 직접 제목 대응을 보강하는 주변 문맥이며 이 목록만으로 특정 기종을 결정하지 않는다.",
+        "원문에는 ドキ!ドキ!遊園地나 大作戦이 없다. 원제 그대로 맞는Pax 게임이 확인된 상황에서 근거 없는 축약 가능성만으로 식별을 영구 보류하지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "remainingLimits": [
+      "PC-88·FM-7·PC-6001/6601 중 원문의 판본은 미지정. 당시 Coming Soon 표의 이식 예정이 실제 발매 완료까지 증명하는 것은 아니다.",
+      "VAP게임은 별개로 실재하지만 クレイジーランド만을 통용 제목으로 불렀다는 근거를 확보하지 못했다. 그 가설을 완전히 논리적으로 부정한 것이 아니라 우선순위를 낮춘다."
+    ],
+    "notes": [
+      "크레이지랜드 유지. 원문에 없는 놀이공원 대작전 부제를 붙이지 않는다.",
+      "동일 작품의 クレイジー／クレージー 표기변이는 당대 자료에서 이미 확인된다.",
+      "추천 한국어는 공식 한국어 현지화명이 확인되었다는 주장이 아니라, 일본어 원문을 보존하면서 자연스럽게 옮기기 위한 편집 권고다."
+    ],
+    "searchQueries": [
+      "クレイジーランド パックス 遊び方",
+      "クレイジーランド パックスソフトニカ 1985"
+    ],
+    "method": "원본 게임의 화면 캡처·원설명서·당시 플레이 기사 대조. 해당 상업 게임을 직접 설치하거나 조작한 검증은 아니다. 마유라 NAR/미궁의 실제 실행 검수는 루트 작업과 별도.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "アクロバット",
+    "category": "candidate",
+    "status": "우선 해석 제시·동명 작품 구별 한계 유지",
+    "finalIdentity": "タイトー アクロバットTV/TTアクロバット(Circus 계열)을 우선; 三共의 기계식 동명기와 富士音響RAM Basic Master JR 소프트웨어는 구별",
+    "identity": "タイトー アクロバットTV/TTアクロバット(Circus 계열)을 우선; 三共의 기계식 동명기와 富士音響RAM Basic Master JR 소프트웨어는 구별",
+    "recommendedKorean": "아크로뱃",
+    "patchKorean": "아크로뱃",
+    "confidence": "중간",
+    "reason": "타이토 TV/TT의 관계와 실제 놀이방식은 당대 기사로 확인되며 단순 판형 차이를 별개 작품으로 세지 않는다. 하지만 삼쿄 기계와RAM JR 판매제품도 실제 제목이 같아 기종 없는 원문만으로 하나를 배제할 수 없다.",
+    "newEvidence": [
+      {
+        "title": "GAME ON 공식 전시 타이틀 목록",
+        "url": "https://www.fujitv.co.jp/events/gameon/pdf/gamelist.pdf",
+        "sourceType": "전시 주최측1차 목록",
+        "date": "2016-05-11",
+        "page": "PDF1쪽",
+        "accessScope": "해당 항목 텍스트 열람; 전시기체를 직접 방문/플레이한 것은 아님",
+        "finding": "2016 전시의 컴퓨터게임 초기 역사 구역에 アクロバットTV(1977/アーケード)를 적는다. 작품의 아케이드용 통용 표제를 보강하지만 마유라의 アクロバット가 그것이라는 증거는 아니다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      },
+      {
+        "title": "坂本慎一 본인의 어린 시절 플레이 회고",
+        "url": "https://igcc.jp/%E5%9D%82%E6%9C%AC%E6%85%8E%E4%B8%801/",
+        "sourceType": "플레이 당사자 구술 인터뷰",
+        "date": "2019-02-03",
+        "page": "초반 小学生でゲームにハマって 단락",
+        "accessScope": "본문 열람",
+        "finding": "본인이 アクロバットTV를 인베이더 이전부터 즐겼다고 인터뷰에서 말한다. 당시 플레이 경험자의 구술이지만 2019년의 회고이며 단독 アクロバット의 저자 의도를 밝히지는 않는다.",
+        "localFile": "",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "Game Machine1978-03-01의 타이토 TT아크로뱃 소개",
+        "url": "https://onitama.tv/gamemachine/pdf/19780301p.pdf#page=8",
+        "sourceType": "당시 제품 소개",
+        "date": "1978-03-01",
+        "page": "인쇄15쪽 / PDF8쪽 왼쪽; 별도 카탈로그는 인쇄16쪽/PDF9쪽 오른쪽",
+        "accessScope": "이전 직접 판독 자료와 대조",
+        "finding": "인쇄15쪽은 기존アクロバットTV의 테이블형을TTアクロバット로 소개. 시소에서 곡예사를 튀겨 올려 풍선을 터뜨리는 Circus 계열이며1/2인용으로 설명한다. TV/TT를 별개 동명작으로 세지 않을 직접 근거다.",
+        "localFile": "work/research/round5/agent-3/gm19780301-7.png",
+        "novelty": "이전 회차 지면 재대조"
+      },
+      {
+        "title": "삼쿄에 귀속된 アクロバット 실물",
+        "url": "https://thetastates.com/eremeka/1976acrobatsankyo.jpg",
+        "sourceType": "원제품 실물 사진",
+        "date": "촬영연도 미상;1976은DB귀속정보",
+        "page": "기체 정면",
+        "accessScope": "사진 직접 재판독",
+        "finding": "아크로뱃 제목과10엔 표시, TV화면 대신 물리적인 공 이동 경로가 있는 기체를 확인. 기존 삼쿄 광고와 대응하는 기계식 후보이며 타이토 비디오게임과 구별된다. 작은 설명글은 충분히 판독하지 못해 구체 규칙을 새로 전사하지 않았다.",
+        "localFile": "work/research/round5/agent-3/acrobat-sankyo.jpg",
+        "novelty": "기존 사진 재대조"
+      }
+    ],
+    "contextualEvidence": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:938"
+      ],
+      "localContext": [
+        {
+          "index": 930,
+          "japanese": "ハイドライド３"
+        },
+        {
+          "index": 931,
+          "japanese": "夢幻の心臓"
+        },
+        {
+          "index": 932,
+          "japanese": "ファンタジアン"
+        },
+        {
+          "index": 933,
+          "japanese": "ブラックオニキス"
+        },
+        {
+          "index": 934,
+          "japanese": "ファイヤークリスタル"
+        },
+        {
+          "index": 935,
+          "japanese": "アニマルランド殺人事件"
+        },
+        {
+          "index": 936,
+          "japanese": "ポートマン"
+        },
+        {
+          "index": 937,
+          "japanese": "ウルティマ"
+        },
+        {
+          "index": 938,
+          "japanese": "アクロバット"
+        },
+        {
+          "index": 939,
+          "japanese": "ベリコーサ"
+        },
+        {
+          "index": 940,
+          "japanese": "蒼き狼と白き牝鹿"
+        },
+        {
+          "index": 941,
+          "japanese": "信長の野望"
+        },
+        {
+          "index": 942,
+          "japanese": "現代大戦略"
+        },
+        {
+          "index": 943,
+          "japanese": "南海の標的"
+        },
+        {
+          "index": 944,
+          "japanese": "サンダーストーム"
+        },
+        {
+          "index": 945,
+          "japanese": "水道管パニック"
+        },
+        {
+          "index": 946,
+          "japanese": "ＭＩＮＥ ＳＴＯＲＭ"
+        }
+      ],
+      "interpretation": [
+        "938 앞뒤는 ウルティマ／ベリコーサ／蒼き狼と白き牝鹿. PC 작품 맥락은 있으나 바로936 ポートマン과944 サンダーストーム,946 MINE STORM 등도 섞인다. RAM JR로의 단정도 타이토로의 단정도 배열만으로는 부족하다.",
+        "o.game.ac:200에는 アクロバットミッション이 별도로 있다. 같은 기본 단어가 있다는 이유로 이 슈팅을 アクロバット의 유력 후보로 추가하지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "remainingLimits": [
+      "RAM JR의 アクロバット는 당시 광고에서 판매명·기종·가격까지만 확인. 실행 화면이나 설명서가 없어 타이토 Circus 계열의 이식인지 독립작인지 단정하지 않는다.",
+      "삼쿄와 타이토를 같은 게임의 기체 형태 차이로 합치지 않는다.",
+      "1977/1978 연도 차이는 후대 목록과 당시 기사의 지칭 범위를 구분하며 정확한 출시일의 재확정에 쓰지 않는다."
+    ],
+    "notes": [
+      "원문 그대로 아크로뱃 유지. TV나 미션을 임의로 보충하지 않는다.",
+      "2026년의 일반 공략 검색 결과는 1차 자료가 없고 인쇄 광고보다 낫지 않아 핵심 근거로 채택하지 않았다.",
+      "추천 한국어는 공식 한국어 현지화명이 확인되었다는 주장이 아니라, 일본어 원문을 보존하면서 자연스럽게 옮기기 위한 편집 권고다."
+    ],
+    "searchQueries": [
+      "アクロバット RAM JR 富士音響 ゲーム",
+      "アクロバット ベーシックマスター ゲーム",
+      "アクロバットTV サーカス 遊び方",
+      "アクロバット 三共 ゲーム 遊び方"
+    ],
+    "method": "원본 게임의 화면 캡처·원설명서·당시 플레이 기사 대조. 해당 상업 게임을 직접 설치하거나 조작한 검증은 아니다. 마유라 NAR/미궁의 실제 실행 검수는 루트 작업과 별도.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "ワールド・カップ",
+    "category": "candidate",
+    "status": "우선 해석 제시·동명 작품 구별 한계 유지",
+    "finalIdentity": "テーカン／テクモ World Cup(1985–1986)을 우선; SEGA World Cup(1978)도 실제 아케이드 동명작으로 남음",
+    "identity": "テーカン／テクモ World Cup(1985–1986)을 우선; SEGA World Cup(1978)도 실제 아케이드 동명작으로 남음",
+    "recommendedKorean": "월드컵",
+    "patchKorean": "월드컵",
+    "confidence": "중간 이상(테크모 우선 해석)",
+    "reason": "원문은 아케이드 풀이고 당시 순위표의 ワールド・カップ(テクモ)가 가운데점까지 완전히 일치한다. 그러나 SEGA 아케이드 역시 기본 제목이 같고 가운데점만으로 저자의 의도를 확정할 수는 없다.",
+    "newEvidence": [
+      {
+        "title": "Game Machine Best Hit Games 25의 정확한 표제",
+        "url": "https://onitama.tv/gamemachine/pdf/19860915p.pdf#page=11",
+        "sourceType": "당시 업계순위표",
+        "date": "1986-09-15 No292",
+        "page": "인쇄21쪽 / PDF11쪽 왼쪽",
+        "accessScope": "원지면 이미지 직접 판독",
+        "finding": "테이블형 TV 게임 순위8위에 ワールド・カップ(テクモ)／World Cup(Tecmo)가 같은 행에 직접 인쇄되어 있다. テーカン 접두어를 생략한 동시대 일본어 용례가 실제로 있음을 이번에 원지면으로 확인했다.",
+        "localFile": "agent-b/worldcup-period-10.png",
+        "novelty": "이번 회차 새 열람"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "SEGA World Cup 원전단",
+        "url": "https://segaretro.org/images/d/dc/WorldCup_DiscreteLogic_US_Flyer.pdf",
+        "sourceType": "제조사 원전단 보존PDF",
+        "date": "전단에 날짜 미표시; 공식 SEGA 연혁은1978/03",
+        "page": "양면 전단",
+        "accessScope": "이전에 직접 판독한 자료와 대조",
+        "finding": "공 모양 조작기로 선수를 움직이고 별도의 노브로 공 방향을 돌려 누르면 패스/슛을 하는 축구 기체. 화면과 조작기 설명은 테크모 제품과 구별하는 단서다.",
+        "localFile": "work/research/round5/agent-3/worldcup-flyer-0.png; worldcup-flyer-1.png",
+        "novelty": "이전 회차 자료"
+      },
+      {
+        "title": "TEHKAN WORLD CUP 테이블형 원광고",
+        "url": "https://onitama.tv/gamemachine/pdf/19860101p.pdf#page=6",
+        "sourceType": "제조사 원광고",
+        "date": "1986-01-01",
+        "page": "인쇄10쪽 / PDF6쪽 오른쪽",
+        "accessScope": "이전 원광고 판독과 대조",
+        "finding": "TEHKAN WORLD CUP/テーカンワールドカップ 표제, ©1985 TEHKAN 및 트랙볼 테이블 기체. SEGA 원전단의 방향 노브와 다른 조작기 구성을 보여 준다.",
+        "localFile": "work/research/round5/agent-3/gm19860101-5-right.png",
+        "novelty": "이전 회차 자료"
+      }
+    ],
+    "contextualEvidence": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.ac:225"
+      ],
+      "localContext": [
+        {
+          "index": 217,
+          "japanese": "べんべろべえ"
+        },
+        {
+          "index": 218,
+          "japanese": "スクランブル"
+        },
+        {
+          "index": 219,
+          "japanese": "エイリアンシンドローム"
+        },
+        {
+          "index": 220,
+          "japanese": "ヴォルフィード"
+        },
+        {
+          "index": 221,
+          "japanese": "キャメルトライ"
+        },
+        {
+          "index": 222,
+          "japanese": "ジャイロダイン"
+        },
+        {
+          "index": 223,
+          "japanese": "ミズバク大冒険"
+        },
+        {
+          "index": 224,
+          "japanese": "リターンオブインベーダー"
+        },
+        {
+          "index": 225,
+          "japanese": "ワールド・カップ"
+        },
+        {
+          "index": 226,
+          "japanese": "スラップファイト"
+        },
+        {
+          "index": 227,
+          "japanese": "Ｐ－４７"
+        },
+        {
+          "index": 228,
+          "japanese": "ダブルドラゴン"
+        },
+        {
+          "index": 229,
+          "japanese": "ジェミニウイング"
+        },
+        {
+          "index": 230,
+          "japanese": "アクトフェンサー"
+        },
+        {
+          "index": 231,
+          "japanese": "ファイターズヒストリー"
+        },
+        {
+          "index": 232,
+          "japanese": "シルクワーム"
+        },
+        {
+          "index": 233,
+          "japanese": "ワンダーモモ"
+        }
+      ],
+      "interpretation": [
+        "o.game.ac:225는 아케이드 범주가 직접 주어진다. FC의 테크모 월드컵 사커나 현대 FIFA 콘솔작을 동등 후보로 추가하지 않는다.",
+        "224 リターンオブインベーダー→225 ワールド・カップ→226 スラップファイト처럼 타이토 타이틀이 인접하지만 227 P-47·228 ダブルドラゴン·229 ジェミニウイング 등도 있어 회사별 목록이 아니다.",
+        "テーカン과 Tecmo는 회사명 변경 및 같은 작품의 제품 형태 차이로 묶고 별개의 동명작으로 세지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "remainingLimits": [
+      "SEGA와 테크모 모두 트랙볼 축구게임이므로 ‘트랙볼’만으로 구별했다고 쓰지 않는다.",
+      "월드컵은 일반명사여서 완전 일치가 절대적인 고유 식별자는 아니다. 원문의 구체적인 화면·조작 단서가 추가되지 않았다.",
+      "1986년 테크모 음반에도 동일 표제가 검색되나 이번에는 원음반 레이블 사진까지 읽지 않아 그 판매목록을 1차 근거로 추가하지 않았다."
+    ],
+    "notes": [
+      "월드컵 유지. 테크모나 세가를 대사에 강제 삽입하지 않는다.",
+      "추천 한국어는 공식 한국어 현지화명이 확인되었다는 주장이 아니라, 일본어 원문을 보존하면서 자연스럽게 옮기기 위한 편집 권고다."
+    ],
+    "searchQueries": [
+      "ワールド・カップ テクモ・ゲーム・ミュージック",
+      "ワールド・カップ アルファ テクモ CD",
+      "ワールド・カップ セガ 1978"
+    ],
+    "method": "원본 게임의 화면 캡처·원설명서·당시 플레이 기사 대조. 해당 상업 게임을 직접 설치하거나 조작한 검증은 아니다. 마유라 NAR/미궁의 실제 실행 검수는 루트 작업과 별도.",
+    "checkedDate": "2026-10-17"
+  }
+]

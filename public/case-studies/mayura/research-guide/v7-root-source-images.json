@@ -1,0 +1,50 @@
+[
+  {
+    "filename": "fm7-baseball-play.png",
+    "bytes": 3477,
+    "sha256": "ce1a508b9071da1501e12bdd150a0dd24d4baab6981cf6445368dd5db5809616",
+    "viewedThisRound": true
+  },
+  {
+    "filename": "fm7-baseball-title.png",
+    "bytes": 1029,
+    "sha256": "31838d5771793d085e6bffb51e5930da429cf87d05f97c7e16c3511af3c2f9fc",
+    "viewedThisRound": true
+  },
+  {
+    "filename": "hudson-actual-title.jpg",
+    "bytes": 9159,
+    "sha256": "52a51b2ec9dddd31c11b5bb007ae441ec72b4e33f27f12cc86cf880eb3a07dc2",
+    "viewedThisRound": true
+  },
+  {
+    "filename": "hudson-cassette.jpg",
+    "bytes": 17555,
+    "sha256": "9f7e88da11b931c6ef9b9dde6151c52859d6cbb6abb4ae398cfc2a5e62fb323e",
+    "viewedThisRound": true
+  },
+  {
+    "filename": "hudson-title.jpg",
+    "bytes": 9394,
+    "sha256": "d123598718938b1da06099b2dce5c5402da502af70d534740874508334b6a9c0",
+    "viewedThisRound": true
+  },
+  {
+    "filename": "micom-1979-11-leaf188.jpg",
+    "bytes": 814662,
+    "sha256": "02fc3bba442990833a3adfc7ce9757d601845c67eb68314064ca0b9d2f46cd6b",
+    "viewedThisRound": true
+  },
+  {
+    "filename": "micom-1983-08-leaf205.jpg",
+    "bytes": 1596740,
+    "sha256": "9a61013476cd50f23600b82ec2385cf0c29f2c5ccc201a0ad2a41dcb8fe1e9f3",
+    "viewedThisRound": true
+  },
+  {
+    "filename": "tsukumo-title.gif",
+    "bytes": 3727,
+    "sha256": "1e5d89a082806e84cedf6b6624388e9cc05edc3fa217ac364a78e39aff78a089",
+    "viewedThisRound": true
+  }
+]

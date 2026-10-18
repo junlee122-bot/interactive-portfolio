@@ -1,0 +1,6 @@
+{
+  "reason": "기존 NAR은 초기 mayura.ini를 포함하여 덮어쓰기 업데이트 시 저장값을 초기화할 위험이 있음.",
+  "change": "초기 상태를 mayura-default.ini로 분리. load에서 기본값을 읽은 뒤 기존 mayura.ini로 덮어씀. NAR에는 mayura.ini와 mayura.bak를 포함하지 않음.",
+  "newInstall": "저장 파일이 없으면 원본과 동일한 기본값을 사용하고 정상 종료 때 생성.",
+  "update": "기존 mayura.ini는 NAR에서 덮어쓰지 않으며 기존 이름·재산·아이템·미궁 저장값이 기본값보다 우선."
+}

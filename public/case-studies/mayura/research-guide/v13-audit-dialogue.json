@@ -1,0 +1,300 @@
+{
+  "scope": {
+    "date": "2026-10-18",
+    "task": "게임명 외 본문 번역 감사: ghost-mayura.dat 중심. 기존에 알려진 테그저 오기 1건은 중복 확인용으로 포함.",
+    "method": "일본어 CP932 원본과 UTF-8 최종 소스를 key 및 동일 key의 등장 순서로 대조. 일본어 내용과 SakuraScript 출력/선택지를 포함한 406개 정의를 모두 순차 판독하고, 누락된 보조 출력·리소스 정의도 별도 확인. 아래 확정 before 8개는 Research9 NAR의 대응 정의에서도 확인.",
+    "findingCount": 8,
+    "sourceOrPackageModified": false,
+    "narSha256": "c2f34755bf4e8947f494bd3469285b613b9794744f85e744e54f6424613305b0",
+    "sourceSha256": "7d57ed94b796dda15ec952c8ff9a5c8579a17df481fe0c6dd01b8971323857c7"
+  },
+  "findings": [
+    {
+      "id": "known-thexder",
+      "file": "ghost-mayura.dat",
+      "key": "rs.ゲームアーツ",
+      "occurrence": 1,
+      "original": "テグザー",
+      "before": "덱스터",
+      "after": "테그저",
+      "reason": "일본 원문의 테그저(Thexder)가 다른 이름인 덱스터로 옮겨져 있다. 이 항목은 이미 알려진 확정 교정이며, 게임명 담당자의 최종 표기와 맞춰 한 번만 반영한다.",
+      "confidence": 1.0,
+      "category": "고유명사 오기",
+      "sourceLine": 1055,
+      "originalLine": 1054,
+      "patchMode": "해당 key의 지정 occurrence 값 안에서 before 조각을 after로 치환",
+      "narBeforeConfirmed": true,
+      "sources": [
+        {
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "CP932 1054행 / rs.ゲームアーツ"
+        },
+        {
+          "path": "work/final-release/source/ghost-mayura.dat",
+          "locator": "UTF-8 1055행 / rs.ゲームアーツ"
+        },
+        {
+          "path": "outputs/Mayura-Korean-1.2-Final-Research9.nar",
+          "locator": "ghost/master/ghost-mayura.dat; CP932를 읽고 \\_u[정수]를 복원해 동일 before를 확인"
+        }
+      ]
+    },
+    {
+      "id": "sun-aji",
+      "file": "ghost-mayura.dat",
+      "key": "rs.サン電子",
+      "occurrence": 1,
+      "original": "味があると言え。",
+      "before": "맛이 있다고 해.",
+      "after": "매력이 있다고 해.",
+      "reason": "마유라가 선소프트 게임을 이상한 게임이라고 하자, 운뉴가 독특한 재미와 매력이 있는 게임이라고 좋게 표현하라고 되받는 문맥이다. 味がある의 비유적 의미를 음식 맛으로만 읽히는 번역 대신 매력으로 옮겨 응수의 의도를 살린다.",
+      "confidence": 0.99,
+      "category": "관용구 직역",
+      "sourceLine": 1061,
+      "originalLine": 1060,
+      "patchMode": "해당 key의 지정 occurrence 값 안에서 before 조각을 after로 치환",
+      "narBeforeConfirmed": true,
+      "sources": [
+        {
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "CP932 1060행 / rs.サン電子"
+        },
+        {
+          "path": "work/final-release/source/ghost-mayura.dat",
+          "locator": "UTF-8 1061행 / rs.サン電子"
+        },
+        {
+          "path": "outputs/Mayura-Korean-1.2-Final-Research9.nar",
+          "locator": "ghost/master/ghost-mayura.dat; CP932를 읽고 \\_u[정수]를 복원해 동일 before를 확인"
+        },
+        {
+          "url": "https://kotobank.jp/word/%E5%91%B3-424333",
+          "title": "味 — 精選版 日本国語大辞典 외 사전 수록",
+          "locator": "味의 비유적 의미: 좋거나 흥미로운 맛과 정취. 표제 사전 설명을 참고했으며 장문 원문 인용은 하지 않음."
+        }
+      ]
+    },
+    {
+      "id": "item-cut-result",
+      "file": "ghost-mayura.dat",
+      "key": "menu.item",
+      "occurrence": 2,
+      "original": "${o.name}$(? を刺した を切った が持っていた から没収した)$(? ナイフ 果物ナイフ 包丁)",
+      "before": "\"에게 휘둘렀던 \"",
+      "after": "\"의 몸을 벤 \"",
+      "reason": "切った는 대상의 몸을 실제로 베었다는 뜻인데, 휘둘렀던은 접촉이나 상처가 없었을 수도 있는 동작으로 의미를 약화한다. 이름 뒤에 의 몸을 벤을 붙이면 의미를 복원하면서 랜덤 이름의 받침에 따른 을/를 오류도 피할 수 있다. 예: 아돌 크리스틴의 몸을 벤 과도.",
+      "confidence": 0.99,
+      "category": "행위 결과 누락",
+      "sourceLine": 610,
+      "originalLine": 610,
+      "patchMode": "해당 key의 지정 occurrence 값 안에서 before 조각을 after로 치환",
+      "narBeforeConfirmed": true,
+      "sources": [
+        {
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "CP932 610행 / menu.item"
+        },
+        {
+          "path": "work/final-release/source/ghost-mayura.dat",
+          "locator": "UTF-8 610행 / menu.item"
+        },
+        {
+          "path": "outputs/Mayura-Korean-1.2-Final-Research9.nar",
+          "locator": "ghost/master/ghost-mayura.dat; CP932를 읽고 \\_u[정수]를 복원해 동일 before를 확인"
+        },
+        {
+          "path": "work/final-release/source/dict-oldgame.dat",
+          "locator": "10행 o.name: 랜덤 인명 풀"
+        }
+      ]
+    },
+    {
+      "id": "item-name-particle",
+      "file": "ghost-mayura.dat",
+      "key": "menu.item",
+      "occurrence": 2,
+      "original": "が持っていた",
+      "before": "\"가 갖고 있던 \"",
+      "after": "\" 소유의 \"",
+      "reason": "같은 소지품 분기에서 이름 뒤에 가를 고정해 아돌 크리스틴가, 하곤가, 켄가 같은 문장이 실제 인명 풀로 생성될 수 있다. 이름 뒤 소유의를 사용해 소지했다는 정보를 유지하고 이름 받침에 따른 주격 조사 오류를 제거한다.",
+      "confidence": 0.99,
+      "category": "랜덤 조사 오류",
+      "sourceLine": 610,
+      "originalLine": 610,
+      "patchMode": "해당 key의 지정 occurrence 값 안에서 before 조각을 after로 치환",
+      "narBeforeConfirmed": true,
+      "sources": [
+        {
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "CP932 610행 / menu.item"
+        },
+        {
+          "path": "work/final-release/source/ghost-mayura.dat",
+          "locator": "UTF-8 610행 / menu.item"
+        },
+        {
+          "path": "outputs/Mayura-Korean-1.2-Final-Research9.nar",
+          "locator": "ghost/master/ghost-mayura.dat; CP932를 읽고 \\_u[정수]를 복원해 동일 before를 확인"
+        },
+        {
+          "path": "work/final-release/source/dict-oldgame.dat",
+          "locator": "10행 o.name: 아돌 크리스틴·하곤·켄 등이 포함된 랜덤 인명 풀"
+        }
+      ]
+    },
+    {
+      "id": "food-answer-particle",
+      "file": "ghost-mayura.dat",
+      "key": "timemes.15",
+      "occurrence": 1,
+      "original": "${o.food}だ。",
+      "before": "${o.food}야.",
+      "after": "${o.food}.",
+      "reason": "오늘 간식은 뭐야라는 물음에 음식 이름을 답하는 분기다. 실제 음식 풀에 딸기맛 멜론빵·최면 버섯·라멘과 밥·마리모 양갱처럼 받침으로 끝나는 항목이 있어 고정된 야가 잘못 붙는다. 음식 이름만 짧게 답하게 하면 의미와 운뉴의 간결한 말투를 유지하면서 모든 음식 이름에 대응한다.",
+      "confidence": 0.99,
+      "category": "랜덤 서술격 조사 오류",
+      "sourceLine": 151,
+      "originalLine": 151,
+      "patchMode": "해당 key의 지정 occurrence 값 안에서 before 조각을 after로 치환",
+      "narBeforeConfirmed": true,
+      "sources": [
+        {
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "CP932 151행 / timemes.15"
+        },
+        {
+          "path": "work/final-release/source/ghost-mayura.dat",
+          "locator": "UTF-8 151행 / timemes.15"
+        },
+        {
+          "path": "outputs/Mayura-Korean-1.2-Final-Research9.nar",
+          "locator": "ghost/master/ghost-mayura.dat; CP932를 읽고 \\_u[정수]를 복원해 동일 before를 확인"
+        },
+        {
+          "path": "work/final-release/source/dict-oldgame.dat",
+          "locator": "53행 o.food: 실제 음식 이름 풀"
+        }
+      ]
+    },
+    {
+      "id": "ac-number-particle",
+      "file": "ghost-mayura.dat",
+      "key": "terminate",
+      "occurrence": 1,
+      "original": "今回のアーマークラスはＡＣ-${extime}でした。",
+      "before": "이번 아머 클래스는 AC-${extime}였어.",
+      "after": "이번 아머 클래스: AC-${extime}.",
+      "reason": "아머 클래스 뒤의 수치는 extime 값에 따라 달라진다. 예를 들어 1(일), 3(삼)처럼 받침이 있는 수를 읽을 때 고정된 였어는 맞지 않는다. 결과 표시를 콜론 형식으로 바꾸면 AC와 음수 표기, 수치, 게임 패러디 정보를 유지하면서 조사 분기를 추가하지 않아도 된다.",
+      "confidence": 0.99,
+      "category": "가변 숫자 뒤 서술격 조사 오류",
+      "sourceLine": 421,
+      "originalLine": 421,
+      "patchMode": "해당 key의 지정 occurrence 값 안에서 before 조각을 after로 치환",
+      "narBeforeConfirmed": true,
+      "sources": [
+        {
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "CP932 421행 / terminate"
+        },
+        {
+          "path": "work/final-release/source/ghost-mayura.dat",
+          "locator": "UTF-8 421행 / terminate"
+        },
+        {
+          "path": "outputs/Mayura-Korean-1.2-Final-Research9.nar",
+          "locator": "ghost/master/ghost-mayura.dat; CP932를 읽고 \\_u[정수]를 복원해 동일 before를 확인"
+        }
+      ]
+    },
+    {
+      "id": "willow-space",
+      "file": "ghost-mayura.dat",
+      "key": "rs.サクセス",
+      "occurrence": 1,
+      "original": "WILLOW食いたいな。",
+      "before": "WILLOW먹고 싶군.",
+      "after": "WILLOW 먹고 싶군.",
+      "reason": "명사 WILLOW와 먹고가 붙어 있다. 게임 내 표기 WILLOW는 그대로 두고 한국어 어절 경계만 복원한다.",
+      "confidence": 1.0,
+      "category": "띄어쓰기",
+      "sourceLine": 1067,
+      "originalLine": 1066,
+      "patchMode": "해당 key의 지정 occurrence 값 안에서 before 조각을 after로 치환",
+      "narBeforeConfirmed": true,
+      "sources": [
+        {
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "CP932 1066행 / rs.サクセス"
+        },
+        {
+          "path": "work/final-release/source/ghost-mayura.dat",
+          "locator": "UTF-8 1067행 / rs.サクセス"
+        },
+        {
+          "path": "outputs/Mayura-Korean-1.2-Final-Research9.nar",
+          "locator": "ghost/master/ghost-mayura.dat; CP932를 읽고 \\_u[정수]를 복원해 동일 before를 확인"
+        }
+      ]
+    },
+    {
+      "id": "gamex-sentence-space",
+      "file": "ghost-mayura.dat",
+      "key": "rs.GameX-Game．excite",
+      "occurrence": 1,
+      "original": "サイトだ。SEGAのゲーム",
+      "before": "사이트다.SEGA 게임",
+      "after": "사이트다. SEGA 게임",
+      "reason": "한국어 문장 종결 뒤 다음 문장이 바로 붙어 있다. 마침표 뒤 공백을 추가한다. 당시 사이트의 서비스 설명이나 시제는 바꾸지 않는다.",
+      "confidence": 1.0,
+      "category": "문장 경계 공백",
+      "sourceLine": 1096,
+      "originalLine": 1095,
+      "patchMode": "해당 key의 지정 occurrence 값 안에서 before 조각을 after로 치환",
+      "narBeforeConfirmed": true,
+      "sources": [
+        {
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "CP932 1095행 / rs.GameX-Game．excite"
+        },
+        {
+          "path": "work/final-release/source/ghost-mayura.dat",
+          "locator": "UTF-8 1096행 / rs.GameX-Game．excite"
+        },
+        {
+          "path": "outputs/Mayura-Korean-1.2-Final-Research9.nar",
+          "locator": "ghost/master/ghost-mayura.dat; CP932를 읽고 \\_u[정수]를 복원해 동일 before를 확인"
+        }
+      ]
+    }
+  ],
+  "checkedFiles": [
+    {
+      "path": "work/original/ghost/master/ghost-mayura.dat",
+      "coverage": "일본어 표시 대사·메뉴·보조 출력·추천 사이트 대사 전체 판독; 코드와 변수 정의는 문맥 확인 범위에서 검토"
+    },
+    {
+      "path": "work/final-release/source/ghost-mayura.dat",
+      "coverage": "원문 대응 번역 대조. 원본 및 소스 수정 없음."
+    },
+    {
+      "path": "outputs/Mayura-Korean-1.2-Final-Research9.nar",
+      "coverage": "ghost/master/ghost-mayura.dat의 제안 8개 before 존재를 복원 문자열에서 확인. 전체 NAR 재검증 아님."
+    },
+    {
+      "path": "work/final-release/source/dict-oldgame.dat",
+      "coverage": "o.name 10행과 o.food 53행만 조사 결합 문맥 확인"
+    },
+    {
+      "path": "work/final-release/source/ko-guide.dat",
+      "coverage": "한국어 추가 안내 4개 정의를 읽었으며 확정 교정 없음"
+    }
+  ],
+  "limits": [
+    "sentence-mayura.dat와 미궁 번역은 다른 담당자의 범위이므로 본 보고서의 감사 대상에서 제외했다.",
+    "이번 감사에서 SSP GUI를 새로 실행하거나 모든 난수 조합을 열거하지 않았다. 실제 인명·음식 풀과 문자열 결합 구조로 특정 조사 오류가 발생함을 확인했다.",
+    "사용자가 자유롭게 바꿀 수 있는 sakuraname/keroname을 포함한 모든 변수 뒤 한국어 조사를 포괄적으로 고친 것은 아니다.",
+    "역사적 회사·사이트 설명과 확인되지 않은 인용의 출처는 이번 본문 교정에서 새롭게 확정하거나 현대 정보로 바꾸지 않았다.",
+    "ポートピア→포토피아, トップルジップ→토플 집, はーりぃふぉっくす→해리 폭스 표기는 게임명 담당자에게 교차 확인 요청했으며 이 확정 교정 목록에는 넣지 않았다.",
+    "의도적 로봇 말투, 특이한 말버릇과 장문 게임 패러디는 문법 오류로 단정하지 않았다. 傘張り 번역은 직업명 표현 선택의 여지가 있어 확정 교정에서 제외했다."
+  ]
+}

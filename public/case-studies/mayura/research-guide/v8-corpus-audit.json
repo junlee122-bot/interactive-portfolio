@@ -1,0 +1,93 @@
+{
+  "version": 8,
+  "date": "2026-10-17",
+  "rootBooksOcrSearched": 4,
+  "newOcrContents": 4,
+  "tocBooksVisuallyRead": 3,
+  "tocImagesVisuallyRead": 4,
+  "exactMatchesForUnknownTitles": 0,
+  "searchNormalization": "Unicode NFKC, 공백·일부 문장부호 제거, 영문 소문자",
+  "limits": [
+    "공개 목록 검색은 서지 탐색이며 본문을 읽은 책 수에 합산하지 않음.",
+    "각 서지 검색 결과가 1000건을 넘는 경우 첫1000건만 확보했으므로 전체 목록을 조사했다고 주장하지 않음.",
+    "3개 프로그램집의 목차, 4권 OCR을 확인한 범위다. 모든 수록 프로그램이나 게임 대본을 판독한 것이 아님.",
+    "MSXゲームプログラム은 표지/서지 업로드 날짜와 초판 날짜를 구분해야 하며 OCR 서문은1984년4월이다."
+  ],
+  "books": [
+    {
+      "id": "Bishoujo-Pasocon-Game-Research-AVG-1993",
+      "title": "美少女パソコンゲーム大研究’93総集編 上巻 AVG＆攻略法 [Bishoujo Pasocon Research '93 Compilation Vol. 1 AVG & Strategy] (600DPI)",
+      "metadataDate": "1994-04-15",
+      "files": [
+        {
+          "url": "https://archive.org/download/Bishoujo-Pasocon-Game-Research-AVG-1993/Bishoujo%20Pasocom%20Research%20AVG%201993_djvu.txt",
+          "name": "Bishoujo Pasocom Research AVG 1993_djvu.txt",
+          "local": "work\\research-v8\\root-sources\\Bishoujo-Pasocon-Game-Research-AVG-1993.txt",
+          "bytes": 411467,
+          "sha256": "ac548025aec83368d619596e8783a63d0f7599b90f8ec13eaf7245e930a56df9",
+          "hits": [],
+          "priorIdenticalContent": []
+        }
+      ],
+      "restricted": false,
+      "scope": "전체 OCR 검색. 3개 프로그램집의 목차 원지면은 별도 육안 확인. OCR 미검출은 부존재 증명이 아니다.",
+      "catalogDateIsPublicationProof": false
+    },
+    {
+      "id": "pcgamesyoucanbuildyourselfpc98",
+      "title": "自分で作れるパソコンゲーム―ゲーム作家があかすスーパー・テクの秘密  (PC-98 Gamedev) (PC Games You Can Build Yourself: A Game Creator Reveals the Secrets of Super Techniques)",
+      "files": [
+        {
+          "url": "https://archive.org/download/pcgamesyoucanbuildyourselfpc98/%E8%87%AA%E5%88%86%E3%81%A7%E4%BD%9C%E3%82%8C%E3%82%8B%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E2%80%95%E3%82%B2%E3%83%BC%E3%83%A0%E4%BD%9C%E5%AE%B6%E3%81%8C%E3%81%82%E3%81%8B%E3%81%99%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%83%86%E3%82%AF%E3%81%AE%E7%A7%98%E5%AF%86_djvu.txt",
+          "name": "自分で作れるパソコンゲーム―ゲーム作家があかすスーパー・テクの秘密_djvu.txt",
+          "local": "work\\research-v8\\root-sources\\pcgamesyoucanbuildyourselfpc98.txt",
+          "bytes": 227793,
+          "sha256": "c213f26328755b3a406b9ed1c3f334fcfbc4c419eb448d2ad41a676e19a0988a",
+          "hits": [],
+          "priorIdenticalContent": []
+        }
+      ],
+      "restricted": false,
+      "scope": "전체 OCR 검색. 3개 프로그램집의 목차 원지면은 별도 육안 확인. OCR 미검출은 부존재 증명이 아니다.",
+      "catalogDateIsPublicationProof": false
+    },
+    {
+      "id": "msx_20250726",
+      "title": "MSXゲームプログラム",
+      "metadataDate": "1985-04-01",
+      "files": [
+        {
+          "url": "https://archive.org/download/msx_20250726/MSX%E3%82%B2-%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0_djvu.txt",
+          "name": "MSXゲ-ムプログラム_djvu.txt",
+          "local": "work\\research-v8\\root-sources\\msx_20250726.txt",
+          "bytes": 208028,
+          "sha256": "09ab59e9ec6c1d5b87082722a61ea48be7e980e011f91b03005e69e0ed1a1584",
+          "hits": [],
+          "priorIdenticalContent": []
+        }
+      ],
+      "restricted": false,
+      "scope": "전체 OCR 검색. 3개 프로그램집의 목차 원지면은 별도 육안 확인. OCR 미검출은 부존재 증명이 아니다.",
+      "catalogDateIsPublicationProof": false
+    },
+    {
+      "id": "msx_kaisoku_games",
+      "title": "MSX快速マシン語ゲーム集",
+      "metadataDate": "1984-08-05",
+      "files": [
+        {
+          "url": "https://archive.org/download/msx_kaisoku_games/MSX%E5%BF%AB%E9%80%9F%E3%83%9E%E3%82%B7%E3%83%B3%E8%AA%9E%E3%82%B2%E3%83%BC%E3%83%A0%E9%9B%86_djvu.txt",
+          "name": "MSX快速マシン語ゲーム集_djvu.txt",
+          "local": "work\\research-v8\\root-sources\\msx_kaisoku_games.txt",
+          "bytes": 219246,
+          "sha256": "b15d839a25f7ce7800cfc8b7501583a7da9fb859105b48e0a26d934c770b1990",
+          "hits": [],
+          "priorIdenticalContent": []
+        }
+      ],
+      "restricted": false,
+      "scope": "전체 OCR 검색. 3개 프로그램집의 목차 원지면은 별도 육안 확인. OCR 미검출은 부존재 증명이 아니다.",
+      "catalogDateIsPublicationProof": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "name": "metal-black-front.jpg",
+      "url": "https://flyers.arcade-museum.com/videogame-flyers/4/metal-black-04891-01.jpg",
+      "local": "work\\research-v8\\root-sources\\metal-black-front.jpg",
+      "status": 200
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "name": "metal-black-back.jpg",
+      "url": "https://flyers.arcade-museum.com/videogame-flyers/4/metal-black-04891-02.jpg",
+      "local": "work\\research-v8\\root-sources\\metal-black-back.jpg",
+      "status": 200
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "name": "gun-frontier-a.png",
+      "url": "https://images.launchbox-app.com/c423c807-9edc-4d46-a9f6-bdf2108526ab.png",
+      "local": "work\\research-v8\\root-sources\\gun-frontier-a.png",
+      "status": 200
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "name": "gun-frontier-b.jpg",
+      "url": "https://images.launchbox-app.com/03f2a3e9-ccdd-49c5-a698-496558d1be0c.jpg",
+      "local": "work\\research-v8\\root-sources\\gun-frontier-b.jpg",
+      "status": 200
+    }
+  }
+]

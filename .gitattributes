@@ -1,0 +1,3 @@
+# Preserve the audited bytes and hashes of published research artifacts.
+/public/case-studies/mayura/** -text
+/docs/mayura/*.json -text

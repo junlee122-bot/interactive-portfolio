@@ -1,0 +1,91 @@
+{
+  "id": "review-discovery-thexder",
+  "checkedAt": "2026-10-17T22:35:10.882305+09:00",
+  "mode": "read-only archive/source verification; only this report and its audit script were created",
+  "status": "confirmed-in-distributed-nar",
+  "finding": "일본어 원문의 テグザー가 실제 배포 Research9 NAR의 게임아츠 응답에서 덱스터로 남아 있다.",
+  "key": "rs.ゲームアーツ",
+  "original": {
+    "path": "inputs/mayura_final.nar",
+    "narSha256": "0b882f2007a14f75db40248467b9531cc6e743bde7715b4b6a1d931b7602cde7",
+    "member": "ghost/master/ghost-mayura.dat",
+    "memberSha256": "e3d86fbaad9e399380cda242e1767857c69bc9d7dffcf0a81b2baeda4ee59bc4",
+    "encoding": "CP932",
+    "line": 1054,
+    "titleToken": "テグザー",
+    "lineText": "rs.ゲームアーツ : \\0\\s[5]テグザーやりたくて８８買ったよね。\\w8\\1\\s[10]ここには足向けて寝られん。\\e"
+  },
+  "translationSource": {
+    "path": "work/final-release/source/ghost-mayura.dat",
+    "sha256": "7d57ed94b796dda15ec952c8ff9a5c8579a17df481fe0c6dd01b8971323857c7",
+    "encoding": "UTF-8-sig read; Python text universal-newline conversion as in existing compiler",
+    "line": 1055,
+    "titleToken": "덱스터",
+    "lineText": "rs.ゲームアーツ : \\0\\s[5]덱스터 하고 싶어서 88을 샀지.\\w8\\1\\s[10]이 회사엔 신세를 많이 졌지.\\e"
+  },
+  "distributed": {
+    "path": "outputs/Mayura-Korean-1.2-Final-Research9.nar",
+    "narSha256Before": "c2f34755bf4e8947f494bd3469285b613b9794744f85e744e54f6424613305b0",
+    "narSha256After": "c2f34755bf4e8947f494bd3469285b613b9794744f85e744e54f6424613305b0",
+    "narUnmodified": true,
+    "member": "ghost/master/ghost-mayura.dat",
+    "memberSha256": "ad194c656d9a442bbd197511fa072a25f5299010f0cbc14def512dbb1e171e67",
+    "memberCRC32": "461fd8e3",
+    "line": 1055,
+    "encoding": "CP932 with decimal SakuraScript Unicode escapes for Korean",
+    "encodedLine": "rs.ゲームアーツ : \\0\\s[5]\\_u[45937]\\_u[49828]\\_u[53552] \\_u[54616]\\_u[44256] \\_u[49910]\\_u[50612]\\_u[49436] 88\\_u[51012] \\_u[49344]\\_u[51648].\\w8\\1\\s[10]\\_u[51060] \\_u[54924]\\_u[49324]\\_u[50644] \\_u[49888]\\_u[49464]\\_u[47484] \\_u[47566]\\_u[51060] \\_u[51276]\\_u[51648].\\e",
+    "decodedLine": "rs.ゲームアーツ : \\0\\s[5]덱스터 하고 싶어서 88을 샀지.\\w8\\1\\s[10]이 회사엔 신세를 많이 졌지.\\e",
+    "dictionaryListedInKawariIni": true,
+    "lineStartByteOffsetZeroBased": 189133,
+    "titleTokenByteOffsetZeroBased": 189158,
+    "escapedTitleToken": "\\_u[45937]\\_u[49828]\\_u[53552]",
+    "escapedTitleBytesHex": "5c5f755b34353933375d5c5f755b34393832385d5c5f755b35333535325d",
+    "unicodeCodePoints": [
+      {
+        "character": "덱",
+        "decimal": 45937,
+        "hex": "U+B371"
+      },
+      {
+        "character": "스",
+        "decimal": 49828,
+        "hex": "U+C2A4"
+      },
+      {
+        "character": "터",
+        "decimal": 53552,
+        "hex": "U+D130"
+      }
+    ]
+  },
+  "byteComparison": {
+    "entireSourceCompiledMatchesDistributedMember": true,
+    "encodedSourceSha256": "ad194c656d9a442bbd197511fa072a25f5299010f0cbc14def512dbb1e171e67",
+    "method": "For each Unicode character: retain it if encodable in CP932, otherwise emit ASCII \\_u[decimal code point]; finally encode CP932. Reconstructed only in memory. This is the encode function read from prepare-tests.py lines 5–10; compile-final.py calls it for each source dictionary.",
+    "reverseMethod": "Decode distributed member with CP932, then replace literal \\_u[digits] by the corresponding Unicode scalar. The target line equals the UTF-8 translation source line.",
+    "relatedFiles": [
+      "work/final-release/prepare-tests.py",
+      "work/final-release/compile-final.py",
+      "work/final-release/validate-final.py"
+    ]
+  },
+  "portfolioDeliverableCopy": {
+    "path": "outputs/Mayura-Portfolio/deliverables/Mayura-Korean-1.2-Final-Research9.nar",
+    "exists": true,
+    "sha256": "c2f34755bf4e8947f494bd3469285b613b9794744f85e744e54f6424613305b0",
+    "identicalToMainNar": true
+  },
+  "scope": [
+    "일본어 원본 NAR와 실제 배포 Research9 NAR의 동일 ZIP member를 직접 읽었다.",
+    "최종 한국어 소스 전체를 기존 변환 규칙으로 메모리에서 재인코딩하여 배포 member 전체 바이트와 일치함을 확인했다.",
+    "kawari.ini가 해당 사전을 로드 목록에 포함하는 사실을 확인했다.",
+    "대상 NAR의 검사 전후 SHA-256이 같으며 패키지·번역 소스를 수정하지 않았다."
+  ],
+  "notPerformed": [
+    "해당 게임아츠 응답을 SSP에서 새로 호출하거나 화면 캡처하지 않았다.",
+    "NAR/DLL/사전/사용자 저장 파일을 수정하지 않았다.",
+    "다른 모든 고유명의 번역 정확성을 이 검사로 인증하지 않았다."
+  ],
+  "portfolioRecommendation": "추가 교정 과제로 명시: 배포 사전의 게임아츠 응답에 남은 작품명 덱스터를 원문 テグザー와 대조해 통일해야 한다. 이번 포트폴리오는 발견과 바이트 검증을 기록하며 수정 배포가 완료되었다고 주장하지 않는다.",
+  "interpretation": "뒤 문장의 감사 관용구 교정은 실제 반영되었지만, 같은 응답 앞부분의 작품명 오류는 별도다. 인코딩 변환 과정에서 생긴 글자 깨짐이 아니라 번역 소스에 있는 문자열이 그대로 배포된 경우다."
+}

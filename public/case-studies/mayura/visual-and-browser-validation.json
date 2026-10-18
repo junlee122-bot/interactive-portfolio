@@ -1,0 +1,675 @@
+{
+  "date": "2026-10-18",
+  "edition": "1.3 translation correction and portfolio revision",
+  "pdf": {
+    "pages": 106,
+    "bodyPages": 88,
+    "referencePages": 18,
+    "rendering": "Poppler PNG, 1440 px longest edge",
+    "visualReview": [
+      {
+        "passed": true,
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "findings": [],
+        "method": "직접 이미지 열람",
+        "tool": "tools.view_image; 각 PNG를 실제 열어 페이지 전체를 확인. 텍스트 추출로 대체하지 않음.",
+        "date": "2026-10-18",
+        "reviewer": "portfolio_audit",
+        "checks": [
+          "한글·일본어·숫자·SakuraScript 표기의 글리프 깨짐",
+          "제목·본문·표·캡션·각주의 잘림과 겹침",
+          "본문 열과 이미지·표의 경계",
+          "의도하지 않은 과도한 빈 공간",
+          "신규 14~18쪽 교정 사례와 31쪽 회귀 검증 표 집중 확인",
+          "기존 1.2 캡처 날짜 및 1.3 GUI 미완료 구분의 실제 표시"
+        ],
+        "notes": [
+          "1~36쪽에서 수정이 필요한 시각 결함을 발견하지 못했다.",
+          "15쪽 THEXDER 타이틀 이미지의 낮은 해상도는 제공 원본의 한계이며 캡션에 명시되어 있다.",
+          "10·21·25~28쪽의 SSP 그림은 기존 창 캡처의 해상도와 말풍선 여백을 보존한 것이다. 문서 본문 및 캡션의 잘림·인코딩 깨짐과 구분했다.",
+          "21쪽의 작은 TIPS 미리보기는 27쪽에 크게 재수록되어 있다."
+        ],
+        "inspectedImages": [
+          {
+            "page": 1,
+            "path": "work/portfolio/qa/review13-final-001.png",
+            "sha256": "2dbf00307b6fe175f8e8f09339b58ebe632c481358a4fa79dc267fbd9cf427f2"
+          },
+          {
+            "page": 2,
+            "path": "work/portfolio/qa/review13-final-002.png",
+            "sha256": "fce0f88d8eefd9b94817a7a1bac6deea3c63703bca90d0eded90e137c8fd9238"
+          },
+          {
+            "page": 3,
+            "path": "work/portfolio/qa/review13-final-003.png",
+            "sha256": "2b98647937fb9e969ad56ff7dba352a26ece32cf5a8ccecdc35b75c95ec01395"
+          },
+          {
+            "page": 4,
+            "path": "work/portfolio/qa/review13-final-004.png",
+            "sha256": "bc17bc10d254c4c621fb9ddc711d146492e761583fec7482f8900614331ec982"
+          },
+          {
+            "page": 5,
+            "path": "work/portfolio/qa/review13-final-005.png",
+            "sha256": "690b2bb8549e80209164163bb2ea1f2df884f3a465ecc1d82b66c5390c1d55b4"
+          },
+          {
+            "page": 6,
+            "path": "work/portfolio/qa/review13-final-006.png",
+            "sha256": "a446a21a5c1c66f32353370aadad87b6a76de4f7a5bed4e30fb92f8ff102d8a9"
+          },
+          {
+            "page": 7,
+            "path": "work/portfolio/qa/review13-final-007.png",
+            "sha256": "36c5890237aaebbc8bdc9c03345693c5886239fc470cd878b630322805d1a691"
+          },
+          {
+            "page": 8,
+            "path": "work/portfolio/qa/review13-final-008.png",
+            "sha256": "9ae92c0cb96ae8abdd2f34ba6fca446d385ddab1a5adb41752620479892065ae"
+          },
+          {
+            "page": 9,
+            "path": "work/portfolio/qa/review13-final-009.png",
+            "sha256": "0df659be245b7355a714c6bfd11ff52c1e8200196652f9235f99002de0d567c2"
+          },
+          {
+            "page": 10,
+            "path": "work/portfolio/qa/review13-final-010.png",
+            "sha256": "5c22f7665a8105a6a01c9ec58fc52e87bc873aeb50d7ca930796d102d9160714"
+          },
+          {
+            "page": 11,
+            "path": "work/portfolio/qa/review13-final-011.png",
+            "sha256": "e8a935773a9e18dfcd85506b90927bd7d359875e0e7904eb017f2761f3a7ac81"
+          },
+          {
+            "page": 12,
+            "path": "work/portfolio/qa/review13-final-012.png",
+            "sha256": "18d33940bc2ab7df06e1db9dfe030ec66b35ee2653088764bcd6e6472748696b"
+          },
+          {
+            "page": 13,
+            "path": "work/portfolio/qa/review13-final-013.png",
+            "sha256": "d3c209713f82d2962e84c075482dd81f6545f5e24d46ae4bf26bd54651bb3848"
+          },
+          {
+            "page": 14,
+            "path": "work/portfolio/qa/review13-final-014.png",
+            "sha256": "615fe4223eb827d7383e5424a4446b36ff07c2abaec3d69c15d02c049d26d311"
+          },
+          {
+            "page": 15,
+            "path": "work/portfolio/qa/review13-final-015.png",
+            "sha256": "859278216e1cf703521deda9f294077438bf7b380d9688775404a80319d57d73"
+          },
+          {
+            "page": 16,
+            "path": "work/portfolio/qa/review13-final-016.png",
+            "sha256": "3636c816d58844231e401f983eacdb6cf25b643e5248fa96125d5420e76db2a6"
+          },
+          {
+            "page": 17,
+            "path": "work/portfolio/qa/review13-final-017.png",
+            "sha256": "877ef0ec5c866f860a2e12e6ce0c2c605da27458ff7dbe0bddf8f578ef5c07fc"
+          },
+          {
+            "page": 18,
+            "path": "work/portfolio/qa/review13-final-018.png",
+            "sha256": "2ed95d2b4fcc8477bf8fea94226ee52ae7cd2ffef437d5073de31750e7d65dae"
+          },
+          {
+            "page": 19,
+            "path": "work/portfolio/qa/review13-final-019.png",
+            "sha256": "e51ea36ca9ccc23391cf251178569b130b927209f0848c73da5a78974d5786bf"
+          },
+          {
+            "page": 20,
+            "path": "work/portfolio/qa/review13-final-020.png",
+            "sha256": "1564e69c7b89d666c3dc694e7320718ff1deb3d6ba4638c82e605f53e42c9ac3"
+          },
+          {
+            "page": 21,
+            "path": "work/portfolio/qa/review13-final-021.png",
+            "sha256": "a067c65366958e713e4f4f691c99257126a94c13a52bc0296da1e357e7a9069b"
+          },
+          {
+            "page": 22,
+            "path": "work/portfolio/qa/review13-final-022.png",
+            "sha256": "9e5d9930849cf68b78aabb804c2068c3bc9309d20a53f92471d3518b558039b2"
+          },
+          {
+            "page": 23,
+            "path": "work/portfolio/qa/review13-final-023.png",
+            "sha256": "aff6d4bb69cf9f57558b5155903752d537550a2cbfbb698e150f0e726457a3e8"
+          },
+          {
+            "page": 24,
+            "path": "work/portfolio/qa/review13-final-024.png",
+            "sha256": "58b4c81d1bd0127ffeff6f9cf492fa6bb576ebd2a1e843ca03973db708fa8f49"
+          },
+          {
+            "page": 25,
+            "path": "work/portfolio/qa/review13-final-025.png",
+            "sha256": "98d1e16fef4af21f5c77da6d1b66f7f1ab0cbece465484e98732e982612fbeb3"
+          },
+          {
+            "page": 26,
+            "path": "work/portfolio/qa/review13-final-026.png",
+            "sha256": "f8d7714327116dc6230542aaa7756be8bfd4a4fbae6bac39a1da5f71e80b4edb"
+          },
+          {
+            "page": 27,
+            "path": "work/portfolio/qa/review13-final-027.png",
+            "sha256": "66563b6389f458e8c0bfa68b4e381d69d9dbddfa2a056c264709ee276a09a579"
+          },
+          {
+            "page": 28,
+            "path": "work/portfolio/qa/review13-final-028.png",
+            "sha256": "9a42ffd9a8cbf9e0eb3fb2e0ff245a58be4be5b6628769ae65072f06a29db3da"
+          },
+          {
+            "page": 29,
+            "path": "work/portfolio/qa/review13-final-029.png",
+            "sha256": "0c18829413ae2e17fe258cc1c3805bb365dc29842db9c0f0b7b37679e9703e67"
+          },
+          {
+            "page": 30,
+            "path": "work/portfolio/qa/review13-final-030.png",
+            "sha256": "6b76bbbc4f1571331c85c6a0c366cc4576d956615a4cab245cf5cd5ed1a9f5f4"
+          },
+          {
+            "page": 31,
+            "path": "work/portfolio/qa/review13-final-031.png",
+            "sha256": "ccc91a75cd29c37345450957b01c662263384005e5ee55066883c40710dc77b4"
+          },
+          {
+            "page": 32,
+            "path": "work/portfolio/qa/review13-final-032.png",
+            "sha256": "28d824aed6d00e1aeee0de69f80cc7c91e69f3d215d38a51360ad0a9e68b7e4b"
+          },
+          {
+            "page": 33,
+            "path": "work/portfolio/qa/review13-final-033.png",
+            "sha256": "92c1ad97b3f7a4180dd1921723af566060b32c531f939cd9fe92a256256f3bba"
+          },
+          {
+            "page": 34,
+            "path": "work/portfolio/qa/review13-final-034.png",
+            "sha256": "b83bd2f356d179745fdcc130f4799085fa658034eb96beff8f0fa0555ed8d1dc"
+          },
+          {
+            "page": 35,
+            "path": "work/portfolio/qa/review13-final-035.png",
+            "sha256": "e0cbbb8927ab650a6ae05c2d2d05492a73dba11cd0fee290856dd6cb591a2667"
+          },
+          {
+            "page": 36,
+            "path": "work/portfolio/qa/review13-final-036.png",
+            "sha256": "c9b7fca5434d799fb448b8d15a8df0b2de1137ca0a579ba14592e758c9ecd09a"
+          }
+        ]
+      },
+      {
+        "passed": true,
+        "pages": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ],
+        "findings": [],
+        "method": "직접 이미지열람",
+        "reviewedFiles": "review13-final-037.png ~ review13-final-072.png의 36개 PNG를 각각 view_image로 직접 열람",
+        "checks": [
+          "한글 및 일본어 글리프 표시",
+          "본문·제목·캡션의 잘림",
+          "요소 겹침",
+          "하단 용어 상자와 페이지 번호 배치",
+          "자료 이미지와 캡션의 대응"
+        ],
+        "observations": [
+          "37~72쪽 전체에서 본문·제목·캡션·용어 상자의 글자 깨짐, 클리핑 또는 레이아웃 겹침을 발견하지 못했다.",
+          "70쪽 데드히트 광고의 흐릿한 글자는 보존 원자료 자체의 해상도 한계이며, 새 PDF의 렌더 오류로 분류하지 않았다.",
+          "52쪽 바이트 목록, 54쪽 세로 기사, 58쪽 공략 항목 등 좁은 원자료는 원래 비율을 유지하고 있다. 이미지와 별도로 한국어 설명 및 판독 범위가 제공된다.",
+          "46쪽 SCOP CD의 어두운 사진과 오래된 지면의 인쇄 품질은 원자료의 특성이며, 새 클리핑·캡션 잘림은 없다."
+        ]
+      },
+      {
+        "passed": true,
+        "pages": [
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106
+        ],
+        "findings": [],
+        "method": "직접 이미지열람",
+        "date": "2026-10-18",
+        "renderPrefix": "review13-final",
+        "pagesInspected": 34,
+        "checks": [
+          "한국어·일본어 글꼴과 기호의 깨짐·대체 네모 없음",
+          "본문·표·이미지 캡션의 잘림과 겹침 없음",
+          "긴 참고문헌 제목·URL·로컬 경로가 본문 폭 안에 표시됨",
+          "출처 번호와 하단 선·쪽수 사이 충돌 없음",
+          "본문 마지막은 88쪽, 참고문헌은 89~106쪽의 18쪽으로 표시됨",
+          "76~81쪽의 공략집·실제 게임 화면·표지 캡션이 실제 확인 범위와 미확인 상태를 구분함"
+        ],
+        "pageGroups": [
+          {
+            "pages": [
+              73,
+              74,
+              75
+            ],
+            "observed": "아크로뱃 및 미확인 두 제목의 판단·일본어 해설·그림 캡션 정상"
+          },
+          {
+            "pages": [
+              76,
+              77,
+              78,
+              79,
+              80,
+              81
+            ],
+            "observed": "미확인 인용 5개의 해설·비교 화면·한계 설명 정상; 일본어 글리프와 이중 이미지 캡션 여백 확보"
+          },
+          {
+            "pages": [
+              82,
+              83
+            ],
+            "observed": "미확인 게임 14항목과 대사 5항목 표의 모든 행이 표시됨"
+          },
+          {
+            "pages": [
+              84,
+              85,
+              86,
+              87,
+              88
+            ],
+            "observed": "배포·검증·한계·크레딧의 본문과 하단 출처 정상"
+          },
+          {
+            "pages": [
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106
+            ],
+            "observed": "출처와 검증 기록 1~18을 전부 직접 확인; 긴 URL·경로·일본어 제목 잘림 없음"
+          }
+        ],
+        "imageEvidence": [
+          {
+            "page": 73,
+            "path": "work\\portfolio\\qa\\review13-final-073.png",
+            "sha256": "c4a974428211697efe946c087802d772401ba3152b9e80fbece9ea3ed3e6311e"
+          },
+          {
+            "page": 74,
+            "path": "work\\portfolio\\qa\\review13-final-074.png",
+            "sha256": "799a53e17de766a21259f3b29390c66494f1e98eec0066d86b19e915b3905245"
+          },
+          {
+            "page": 75,
+            "path": "work\\portfolio\\qa\\review13-final-075.png",
+            "sha256": "caea74d4cca2a9dd31c426551d5f004a450fe4d9862b9f610388ab0fe85639e6"
+          },
+          {
+            "page": 76,
+            "path": "work\\portfolio\\qa\\review13-final-076.png",
+            "sha256": "8e55150a7e73bfed6f6c91d14ea9b017ee2ad6399485633a4f708f61dd7184e9"
+          },
+          {
+            "page": 77,
+            "path": "work\\portfolio\\qa\\review13-final-077.png",
+            "sha256": "eca221a06609c7451e0f3006123bc85d62ec7fd10ef4c3b35f92bc239c447a73"
+          },
+          {
+            "page": 78,
+            "path": "work\\portfolio\\qa\\review13-final-078.png",
+            "sha256": "164fc9bfcdad0c7e9037de917b15e72b7a58b64237a7acd1a1dcb3a3399479ee"
+          },
+          {
+            "page": 79,
+            "path": "work\\portfolio\\qa\\review13-final-079.png",
+            "sha256": "414eec6e7481cec59508d99f9f3e1b0763c282a364c86cc081973fb90581d1b4"
+          },
+          {
+            "page": 80,
+            "path": "work\\portfolio\\qa\\review13-final-080.png",
+            "sha256": "afc24ee38d59da5d9c0f2fbf95ab4297e33a1039263ceb602b20813792e6b119"
+          },
+          {
+            "page": 81,
+            "path": "work\\portfolio\\qa\\review13-final-081.png",
+            "sha256": "c03cbe3bcda3080fbdef1e5e1678a145db6efb196ff86b61cec855580effcbd3"
+          },
+          {
+            "page": 82,
+            "path": "work\\portfolio\\qa\\review13-final-082.png",
+            "sha256": "165abe7ceeb981a60f7a7cc5a40dd12199a9df645ed0dcf8b97ea836881ad39c"
+          },
+          {
+            "page": 83,
+            "path": "work\\portfolio\\qa\\review13-final-083.png",
+            "sha256": "dbe86b8341ac13a947c490be7bcf5011365c9364f42ee64f0f020e835054994b"
+          },
+          {
+            "page": 84,
+            "path": "work\\portfolio\\qa\\review13-final-084.png",
+            "sha256": "65ec4453b67d5a53763a5b0df97e2f26e95d294eba8304ce719b53573e048ec6"
+          },
+          {
+            "page": 85,
+            "path": "work\\portfolio\\qa\\review13-final-085.png",
+            "sha256": "e61546d1c1dcb6cbfc66e12a0428f88fed84f277102507a52680e00076de19ac"
+          },
+          {
+            "page": 86,
+            "path": "work\\portfolio\\qa\\review13-final-086.png",
+            "sha256": "168b6c65707af8ce9b42aa95b54d7933bd50cdc1fb6adc6d46f4ce58be9ce4c6"
+          },
+          {
+            "page": 87,
+            "path": "work\\portfolio\\qa\\review13-final-087.png",
+            "sha256": "7664d2615d98d8748609d2a71fa5c832656d1294afaa8c22331ab1d22d43fbe2"
+          },
+          {
+            "page": 88,
+            "path": "work\\portfolio\\qa\\review13-final-088.png",
+            "sha256": "fbafb22cdf3f3b4690129757de7616fd03f33a4c196e10d6d88b2bfe382593c4"
+          },
+          {
+            "page": 89,
+            "path": "work\\portfolio\\qa\\review13-final-089.png",
+            "sha256": "06430aebfa73c3097c104ae6bff20d097398da064c2c99c101e8336cfce59d3f"
+          },
+          {
+            "page": 90,
+            "path": "work\\portfolio\\qa\\review13-final-090.png",
+            "sha256": "28caf12e5fc6d3a7a78c88237ddd4a0fe253fc98fde7c8b6067f32767ca6ada0"
+          },
+          {
+            "page": 91,
+            "path": "work\\portfolio\\qa\\review13-final-091.png",
+            "sha256": "1e45e02a75222c389fa9da9841a2a5ff5e3110fd6fa49e602a0d1d1f62c34807"
+          },
+          {
+            "page": 92,
+            "path": "work\\portfolio\\qa\\review13-final-092.png",
+            "sha256": "81e9cadc9e07536dc26edec78ded30b717855678e7383d5e7152e33347332219"
+          },
+          {
+            "page": 93,
+            "path": "work\\portfolio\\qa\\review13-final-093.png",
+            "sha256": "0c89173ef5d6292ef5acf7181fcdae2f26262230886157ce69d1af8d79e5d5c7"
+          },
+          {
+            "page": 94,
+            "path": "work\\portfolio\\qa\\review13-final-094.png",
+            "sha256": "b34b141bfc3f4c7e2aa8842802ebbce8e899d2a599c9a755225009e8c0bba874"
+          },
+          {
+            "page": 95,
+            "path": "work\\portfolio\\qa\\review13-final-095.png",
+            "sha256": "e6cd4bc19ae6dba8844f32d06beae3ab8f9e8e3dec243294f99aabe003602f06"
+          },
+          {
+            "page": 96,
+            "path": "work\\portfolio\\qa\\review13-final-096.png",
+            "sha256": "5f882e45e556ad45186e8703c229564a23a87cc777f865c28d5d9977ad14c713"
+          },
+          {
+            "page": 97,
+            "path": "work\\portfolio\\qa\\review13-final-097.png",
+            "sha256": "7393301da81864d63209f3a924a31d688cbd72976f47c8b09f324cf4d45c2354"
+          },
+          {
+            "page": 98,
+            "path": "work\\portfolio\\qa\\review13-final-098.png",
+            "sha256": "86d5d6d60800603ac0e76e0486958ea5219fb38a8326defb78ff2a6a007a4795"
+          },
+          {
+            "page": 99,
+            "path": "work\\portfolio\\qa\\review13-final-099.png",
+            "sha256": "f336737e2bd56f2adbfb9b0d1d237315e54e8ad30a3727122828d74f543bdc92"
+          },
+          {
+            "page": 100,
+            "path": "work\\portfolio\\qa\\review13-final-100.png",
+            "sha256": "f97d50a38063d356b35396d58fbd5eed9c0352d50d2417f2930e5c4fcf52903a"
+          },
+          {
+            "page": 101,
+            "path": "work\\portfolio\\qa\\review13-final-101.png",
+            "sha256": "0cc04c799a3bd84edd32773223dd3aad5a1dc0db60a2a8e65cd9d3b03ac3a4a5"
+          },
+          {
+            "page": 102,
+            "path": "work\\portfolio\\qa\\review13-final-102.png",
+            "sha256": "08b962e38228422de7a03a248c2142c762b93b9df125e7fff71efc8f2444a7c9"
+          },
+          {
+            "page": 103,
+            "path": "work\\portfolio\\qa\\review13-final-103.png",
+            "sha256": "b27635941fb65234bb41f96ed4711cd5f1f8327fe964dfbbbcf4d8e4064bfac3"
+          },
+          {
+            "page": 104,
+            "path": "work\\portfolio\\qa\\review13-final-104.png",
+            "sha256": "affffcca0c6019dced75501b39e20775804ecfa68aa9577ffe472a3297d90f84"
+          },
+          {
+            "page": 105,
+            "path": "work\\portfolio\\qa\\review13-final-105.png",
+            "sha256": "319969423dedfbec994d71084cfdb4e8aa9c30dcd5da335087fe269ef0cebfde"
+          },
+          {
+            "page": 106,
+            "path": "work\\portfolio\\qa\\review13-final-106.png",
+            "sha256": "c253a78af9f1c6a0f52f70805c3874d435ece56fc6885beccdfa92d6916116f3"
+          }
+        ],
+        "limits": [
+          "73~106쪽의 렌더 이미지에 대한 시각 검수이며, 1~72쪽의 검수 결과를 대신하지 않는다.",
+          "텍스트 추출이나 파일 존재만으로 PASS를 판정하지 않았으며 34개 이미지를 모두 열람했다.",
+          "참고 링크의 네트워크 재접속 및 전체 일본어 원자료 재조사는 이 시각 검수의 범위 밖이다."
+        ]
+      }
+    ],
+    "sha256": "c98cc33fa4cfaf9e420081657c4e46d1c1a62903d9012a3f3cf0c3be9f8e4806"
+  },
+  "browser": {
+    "date": "2026-10-18",
+    "environment": "Codex in-app browser, background localhost preview",
+    "passed": true,
+    "checked": [
+      "Current body count is 88 and new review pages appear in navigation.",
+      "Searching 再検証 returns the new Japanese review page (1/88).",
+      "The reading-to-evidence link reveals and navigates to the corrected THEXDER comparison while a filter is active.",
+      "The installation link targets deliverables/Mayura-Korean-1.3-Final.nar.",
+      "Reset restores the portfolio; halfwidth ｼﾃｵｸ returns the two existing research pages (2/88).",
+      "Guide navigation opens the current 1.3 banner and installation filename.",
+      "The 131-item correction page displays Japanese evidence, individual reasons and source-comparison disclosure controls.",
+      "Selecting all 1,397 game names and searching トップルジップ yields one current result, 토플 집."
+    ],
+    "scope": "Targeted browser regression for changed content and navigation; final PDF layout is reviewed separately. Earlier browser checks are retained as dated historical evidence.",
+    "temporaryTabClosed": true,
+    "temporaryLocalServerStopped": true
+  },
+  "provenance": {
+    "uniqueImagesAcrossPdfAndHtml": 43,
+    "historicalSspScreenshots": 7,
+    "newValidSspScreenshotsThisRevision": 0,
+    "references": 123,
+    "deepDossiers": 27,
+    "additionalReviewBodyPages": 5,
+    "japaneseAnalysis": "Editorial Japanese analysis distinguished from source quotations.",
+    "researchStatusUnchanged": {
+      "candidateGames": 12,
+      "unresolvedGames": 2,
+      "unresolvedQuotations": 5
+    }
+  },
+  "releaseAudit": {
+    "narModified": true,
+    "narVersion": "1.3 Final",
+    "sha256": "bc8c963b3259c5b82834232b56f88343b47b0b7a49fedd302702f89072e9c2be",
+    "correctionFragments": 131,
+    "changedSourceLines": 115,
+    "boundarySpaceCorrections": 101,
+    "nativeResponses": 3236,
+    "targetedResponses": 265,
+    "mazeResponses": 278,
+    "mazeChoiceEdges": 262,
+    "sidepathResponses": 37,
+    "independentArchiveAudit": "release-1.3-final-archive-audit.json"
+  },
+  "sspGui": {
+    "date": "2026-10-18",
+    "version": "1.3 Final",
+    "attempted": true,
+    "performed": false,
+    "status": "incomplete",
+    "observations": [
+      "Isolated SSP launched with a test menu calling unchanged distribution response keys.",
+      "The beginning of the corrected Game Arts response, 테그저 하고 싶어서, was observed.",
+      "A complete representative response and its layout were not captured or verified."
+    ],
+    "reason": "Another active foreground application occluded the SSP capture regions. Further foreground interaction was stopped to avoid interrupting the user.",
+    "newValidCaptures": 0,
+    "portfolioImages": [],
+    "historicalImagesRetained": 7,
+    "fixtureRecord": "gui-fixture.json",
+    "shutdown": {
+      "method": "SSP Control+Q through the targeted window",
+      "confirmed": true,
+      "evidence": "A fresh sky.list_windows result contained no window from the isolated release-1.3 SSP path."
+    },
+    "limits": [
+      "This attempt is not a completed 1.3 GUI regression.",
+      "Native SHIORI response tests are separately recorded and are not GUI captures.",
+      "Existing portfolio screenshots are historical evidence and are not relabeled as version 1.3 screenshots."
+    ]
+  }
+}

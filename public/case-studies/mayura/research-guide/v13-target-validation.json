@@ -1,0 +1,816 @@
+{
+  "passed": true,
+  "mode": "Actual 32-bit SHIORI engine; isolated fixture aliases evaluate the final revised dictionary expressions. Game Arts and Chunsoft responses also invoked by their actual distribution keys.",
+  "testedLines": 115,
+  "responses": 265,
+  "tests": [
+    {
+      "key": "qa.revised.0",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "rs.ゲームアーツ",
+      "sourceLine": 1055,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.1",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "rs.チュンソフト",
+      "sourceLine": 1083,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.2",
+      "file": "dict-oldgame.dat",
+      "sourceKey": "o.pc",
+      "sourceLine": 15,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.3",
+      "file": "dict-oldgame.dat",
+      "sourceKey": "o.game.etc",
+      "sourceLine": 76,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.4",
+      "file": "dict-oldgame.dat",
+      "sourceKey": "o.veh",
+      "sourceLine": 57,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.5",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "rs.マイクロキャビン",
+      "sourceLine": 1071,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.6",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "rs.マイクロネット",
+      "sourceLine": 1085,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.7",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "rs.テクノソフト",
+      "sourceLine": 1090,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.8",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "rs.バンゲリング帝国復興計画",
+      "sourceLine": 1121,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.9",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "rs.ジャレコ",
+      "sourceLine": 1057,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.10",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "rs.サン電子",
+      "sourceLine": 1061,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.11",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "menu.item",
+      "sourceLine": 610,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.12",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "timemes.15",
+      "sourceLine": 151,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.13",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "terminate",
+      "sourceLine": 421,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.14",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "rs.サクセス",
+      "sourceLine": 1067,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.15",
+      "file": "ghost-mayura.dat",
+      "sourceKey": "rs.GameX-Game．excite",
+      "sourceLine": 1096,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.16",
+      "file": "maze.dat",
+      "sourceKey": "adv.opening",
+      "sourceLine": 11,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.17",
+      "file": "maze.dat",
+      "sourceKey": "adv10b",
+      "sourceLine": 57,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.18",
+      "file": "maze.dat",
+      "sourceKey": "adv13b4",
+      "sourceLine": 73,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.19",
+      "file": "maze.dat",
+      "sourceKey": "adv14c",
+      "sourceLine": 87,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.20",
+      "file": "maze.dat",
+      "sourceKey": "adv15",
+      "sourceLine": 91,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.21",
+      "file": "maze.dat",
+      "sourceKey": "adv206c",
+      "sourceLine": 109,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.22",
+      "file": "maze.dat",
+      "sourceKey": "adv213",
+      "sourceLine": 149,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.23",
+      "file": "maze.dat",
+      "sourceKey": "adv218",
+      "sourceLine": 161,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.24",
+      "file": "maze.dat",
+      "sourceKey": "adv220",
+      "sourceLine": 165,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.25",
+      "file": "maze.dat",
+      "sourceKey": "adv402",
+      "sourceLine": 183,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.26",
+      "file": "maze.dat",
+      "sourceKey": "adv404",
+      "sourceLine": 189,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.27",
+      "file": "maze.dat",
+      "sourceKey": "adv405",
+      "sourceLine": 191,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.28",
+      "file": "maze.dat",
+      "sourceKey": "adv411",
+      "sourceLine": 203,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.29",
+      "file": "maze.dat",
+      "sourceKey": "adv412",
+      "sourceLine": 205,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.30",
+      "file": "maze.dat",
+      "sourceKey": "adv903",
+      "sourceLine": 215,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.31",
+      "file": "maze.dat",
+      "sourceKey": "adv1001",
+      "sourceLine": 227,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.32",
+      "file": "maze.dat",
+      "sourceKey": "adv1002",
+      "sourceLine": 233,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.33",
+      "file": "maze.dat",
+      "sourceKey": "adv1005",
+      "sourceLine": 239,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.34",
+      "file": "maze.dat",
+      "sourceKey": "adv1008",
+      "sourceLine": 245,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.35",
+      "file": "maze.dat",
+      "sourceKey": "adv1010",
+      "sourceLine": 249,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.36",
+      "file": "maze.dat",
+      "sourceKey": "adv1011",
+      "sourceLine": 251,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.37",
+      "file": "maze.dat",
+      "sourceKey": "adv1013",
+      "sourceLine": 257,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.38",
+      "file": "maze.dat",
+      "sourceKey": "adv1013c",
+      "sourceLine": 261,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.39",
+      "file": "maze.dat",
+      "sourceKey": "adv1013d",
+      "sourceLine": 263,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.40",
+      "file": "maze.dat",
+      "sourceKey": "adv1015",
+      "sourceLine": 267,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.41",
+      "file": "maze.dat",
+      "sourceKey": "adv1019",
+      "sourceLine": 275,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.42",
+      "file": "maze.dat",
+      "sourceKey": "adv1022",
+      "sourceLine": 281,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.43",
+      "file": "maze.dat",
+      "sourceKey": "adv1031",
+      "sourceLine": 299,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.44",
+      "file": "maze.dat",
+      "sourceKey": "adv.ending",
+      "sourceLine": 301,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.45",
+      "file": "maze.dat",
+      "sourceKey": "advx01",
+      "sourceLine": 303,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.46",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 50,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.47",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 58,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.48",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 106,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.49",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 128,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.50",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 168,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.51",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 188,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.52",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 230,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.53",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 292,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.54",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 294,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.55",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 316,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.56",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 318,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.57",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 320,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.58",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 322,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.59",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 324,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.60",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 326,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.61",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 328,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.62",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 330,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.63",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 332,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.64",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 334,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.65",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 336,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.66",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 338,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.67",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 340,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.68",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 342,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.69",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 344,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.70",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 346,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.71",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 348,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.72",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 350,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.73",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 352,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.74",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 354,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.75",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 356,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.76",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 358,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.77",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 360,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.78",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 362,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.79",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 364,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.80",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 366,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.81",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 368,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.82",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 370,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.83",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 372,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.84",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 374,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.85",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 376,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.86",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 378,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.87",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 380,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.88",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 382,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.89",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 384,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.90",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 386,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.91",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 388,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.92",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 390,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.93",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 392,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.94",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 394,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.95",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 396,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.96",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 398,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.97",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 400,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.98",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 402,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.99",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 412,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.100",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 421,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.101",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 457,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.102",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 474,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.103",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 525,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.104",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 526,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.105",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 627,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.106",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 651,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.107",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 665,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.108",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 681,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.109",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 683,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.110",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 685,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.111",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 744,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.112",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 762,
+      "repetitions": 1
+    },
+    {
+      "key": "qa.revised.113",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 772,
+      "repetitions": 8
+    },
+    {
+      "key": "qa.revised.114",
+      "file": "sentence-mayura.dat",
+      "sourceKey": "sentence",
+      "sourceLine": 774,
+      "repetitions": 8
+    }
+  ],
+  "noUnresolvedVariablesOrUnicodeEscapes": true,
+  "noUnexpectedKana": true,
+  "limits": "Eight samples per revised random expression, not all combinations. This is engine output verification, not a GUI screenshot."
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "initialSaveAbsent": true,
+  "originalDefaultsLoaded": true,
+  "firstBootAndMenus": true,
+  "newSaveCreated": true,
+  "checkpointSurvivesRestart": true,
+  "narDoesNotOverwriteMayuraIni": true
+}

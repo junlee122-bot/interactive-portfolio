@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "selfTest": "COMPLETE: 385 assertions; 128 protocol responses.",
+  "dictionaryTests": {
+    "sentence-mayura.dat": {
+      "definitions": 405,
+      "responses": 1215
+    },
+    "maze.dat": {
+      "definitions": 150,
+      "responses": 450
+    }
+  },
+  "allGameSlots": 1562,
+  "nativeResponses": 3236,
+  "unexpectedKanaInDisplayedResponses": 0,
+  "intentionalKanaException": "드래곤 퀘스트 부활의 주문의 원작 히라가나 암호만 제외",
+  "unresolvedVariablesOrUnicodeEscapes": 0,
+  "invalidChoiceFieldCounts": 0,
+  "sourceCompilationByteMatch": true,
+  "guiCheck": "별도 quality 문서 참조",
+  "limits": "난수 대사는 정의당 3회 실행. 모든 가능한 단어 조합을 완전 열거한 것은 아님. 미궁 연속 진행은 별도 playthrough-result.json."
+}

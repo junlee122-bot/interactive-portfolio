@@ -1,0 +1,219 @@
+[
+  {
+    "japanese": "プレス・クラブ",
+    "patchKorean": "프레스 클럽",
+    "originalLocations": [
+      "o.game.etc:34"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 34,
+      "before": [
+        "ボンバーマン",
+        "ラビリンスランナー",
+        "コンストラクターズ･グランプリ"
+      ],
+      "after": [
+        "オーサム",
+        "セブンカラーズ",
+        "レミングス"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "category": "unresolved",
+    "beforeCategory": "unresolved",
+    "checkedDate": "2026-10-17",
+    "researchRound": 7,
+    "status": "108호 OCR 재검색과 표기·주변 제목 조사 후에도 상품 자료 미확보",
+    "identity": "プレス・クラブ — 작품 식별 불가",
+    "reason": "원문에 회사·기종·등장인물·조작 설명이 없고 정확한 제목의 제품 자료도 확보하지 못했다. 기자클럽·잡지 코너라는 용례를 게임의 증거로 사용할 수 없다.",
+    "newEvidence": [],
+    "gameplayEvidence": [],
+    "searchQueries": [
+      "\"プレス・クラブ\" ゲーム マイコン",
+      "\"プレスクラブ\" ゲーム パソコン",
+      "\"プレス\" \"クラブ\" \"ゲーム\" \"X1\"",
+      "\"プレスクラブ\" \"ソフト\"",
+      "\"PRESS CLUB\" videogame computer 1983",
+      "\"プレス・クラブ\" \"ソフトウェア\"",
+      "\"プレスクラブ\" アドベンチャー",
+      "\"プレス\" \"クラブ\" \"テクノポリス\"",
+      "\"まゆら\" \"古いゲーム\" 辞書",
+      "\"まゆら\" \"プレス\" ゲーム",
+      "\"プレスクラブ\" \"ボンバーマン\"",
+      "\"プレスクラブ\" \"レミングス\"",
+      "\"プレスクラブ\" X68000",
+      "\"プレス・クラブ\" パソコン",
+      "\"プレスクラブ\" アダルト",
+      "\"コンストラクターズグランプリ\" \"セブンカラーズ\"",
+      "\"プレス\" \"クラブ\" \"X68000\" ゲーム",
+      "\"プレスクラブ\" \"LOGIN\""
+    ],
+    "remainingLimits": [
+      "이번에도 원작의 표제 화면·설명서·대본을 식별하지 못했다.",
+      "인접한 콘스트럭터즈 그랑프리·오섬·세븐 컬러즈의 기종을 이 표제로 옮길 근거가 없다.",
+      "제목 오기나 비게임 코너명 혼입이라는 가설은 가능하지만 직접 근거가 없어 확정하지 않는다."
+    ],
+    "changes": [
+      "새 작품을 확인했다는 주장을 추가하지 않음.",
+      "초기 코퍼스 중복 집계 오류를 SHA256으로 정정하고 신규3호·기존105호 재검색으로 기록."
+    ],
+    "corpusAudit": "corpus-audit.json"
+  },
+  {
+    "japanese": "グラフィック野球拳",
+    "patchKorean": "그래픽 야구권",
+    "originalLocations": [
+      "o.game.etc:133"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 133,
+      "before": [
+        "ファンタジー",
+        "スカイデストロイヤー",
+        "ＤＯＭＥ"
+      ],
+      "after": [
+        "維新の嵐",
+        "パルテナの鏡",
+        "アンジェラス"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      }
+    },
+    "category": "unresolved",
+    "beforeCategory": "unresolved",
+    "checkedDate": "2026-10-17",
+    "researchRound": 7,
+    "status": "허드슨 당대 광고·실물·원화면을 추가 확인했지만 전체 표제 연결 미확보",
+    "identity": "グラフィック野球拳 — 정확한 상품 표제 미확인",
+    "reason": "허드슨·츠쿠모의 여러 野球拳 제품과는 단어 일부만 일치한다. 새로 찾은 グラフィック野球ゲーム은 실제 야구 시뮬레이션이므로 다른 작품이다. 전체 제목 또는 별칭 관계를 입증하는 자료가 필요하다.",
+    "newEvidence": [
+      {
+        "title": "月刊マイコン 1979년 11월호 — 허드슨 MZ-80K 원광고",
+        "url": "https://archive.org/details/micom-1979-11/page/n188/mode/1up",
+        "locator": "인쇄183쪽 / MICOM_1979_11 파일 leaf188",
+        "supports": "MZ-80K용 목록의 野球拳을 2,800엔으로 제시한다. グラフィック이라는 단어는 해당 표제에 없다.",
+        "accessScope": "OCR에서 찾은 뒤 원지면 전체를 직접 판독. 이전 코퍼스와 같은 호이므로 신규 호 확보로 세지 않음.",
+        "newThisRound": true
+      },
+      {
+        "title": "月刊マイコン 1983년 8월호 — 허드슨 X1·PC-8001mkII·FM-7 목록",
+        "url": "https://archive.org/details/micom-1983-08/page/n205/mode/1up",
+        "locator": "인쇄202쪽 / MICOM_1983_08 파일 leaf205",
+        "supports": "野球拳의 X1 제품코드는 X-1048-G, FM-7은 LA-1021, 각각 3,200엔. 위 행의 グラフィック 설명은 4人マージャン에 붙는다. 두 행을 합쳐 グラフィック野球拳이라는 제목으로 만들 수 없다.",
+        "accessScope": "표의 행·제품코드·기종 열을 원지면으로 판독. 기존 호의 신규 지면 판독.",
+        "newThisRound": true
+      },
+      {
+        "title": "BEEP — MZ-700 HuPACK #2 실물 및 구동 사진",
+        "url": "https://www.beep-shop.com/blog/5921/",
+        "locator": "2015-10-07 공개. 카세트 사진, 제목/초기 설정 화면, 메구미 첫 인사 화면",
+        "supports": "테이프는 ローディボール・野球拳 묶음이며 MZ-700 표기. 게임 초기 화면은 やきゅうけん으로 표시하고 플레이어 의복 수를 묻는다. 이름이 グラフィック野球拳이라는 증거는 없다.",
+        "accessScope": "이전 회차에 확보하지 못했던 실물·초기 화면을 이번에 직접 열람. 후대의 실기 구동 사진이며 내가 직접 실행한 것은 아님.",
+        "newThisRound": true
+      },
+      {
+        "title": "Oh!FM-7 — グラフィック野球ゲーム 보존 화면",
+        "url": "https://fm-7.com/museum/products/1v0q8wul/gallery",
+        "locator": "표제 화면과 투구 화면 2장",
+        "supports": "표제 화면은 SUPER BASEBALL SIMULATION, GIANTS vs TIGERS를 표시한다. 경기장은 투구·타격·스트라이크/볼/아웃 표시가 있는 실제 야구 경기다. 野球拳와 다른 野球ゲーム이므로 비슷한 검색 결과를 배제한다.",
+        "accessScope": "두 보존 스크린샷을 직접 판독. DB의 1983년·ComPac 발매 정보는 후대 분류이며 원화면 자체의 발행일로 주장하지 않음.",
+        "newThisRound": true
+      },
+      {
+        "title": "8BITS — 美少女ひっぱがしゲーム 첫 화면",
+        "url": "https://www.8-bits.info/gamelist/PC88/info/info_zXQWzggq9ivDHmij.php",
+        "locator": "이미지 No.0, Input 1–2 Key / Midori / Mayumi 선택 화면",
+        "supports": "선택 화면에 Midori와 Mayumi가 보인다. 이 화면에는 グラフィック野球拳이라는 표제가 없고, 상세한 3인 가위바위보 설명은 별도의 후대 DB 본문에 있다.",
+        "accessScope": "지난 회차는 검색 결과 설명만 읽었으나 이번에는 연결된 첫 이미지를 직접 열람. 전체 게임 대본이나 엔딩은 보지 않음.",
+        "newThisRound": true
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "title": "BEEP — MZ-700 HuPACK #2 실물 및 구동 사진",
+        "url": "https://www.beep-shop.com/blog/5921/",
+        "locator": "2015-10-07 공개. 카세트 사진, 제목/초기 설정 화면, 메구미 첫 인사 화면",
+        "supports": "테이프는 ローディボール・野球拳 묶음이며 MZ-700 표기. 게임 초기 화면은 やきゅうけん으로 표시하고 플레이어 의복 수를 묻는다. 이름이 グラフィック野球拳이라는 증거는 없다.",
+        "accessScope": "이전 회차에 확보하지 못했던 실물·초기 화면을 이번에 직접 열람. 후대의 실기 구동 사진이며 내가 직접 실행한 것은 아님.",
+        "newThisRound": true
+      },
+      {
+        "title": "Oh!FM-7 — グラフィック野球ゲーム 보존 화면",
+        "url": "https://fm-7.com/museum/products/1v0q8wul/gallery",
+        "locator": "표제 화면과 투구 화면 2장",
+        "supports": "표제 화면은 SUPER BASEBALL SIMULATION, GIANTS vs TIGERS를 표시한다. 경기장은 투구·타격·스트라이크/볼/아웃 표시가 있는 실제 야구 경기다. 野球拳와 다른 野球ゲーム이므로 비슷한 검색 결과를 배제한다.",
+        "accessScope": "두 보존 스크린샷을 직접 판독. DB의 1983년·ComPac 발매 정보는 후대 분류이며 원화면 자체의 발행일로 주장하지 않음.",
+        "newThisRound": true
+      },
+      {
+        "title": "8BITS — 美少女ひっぱがしゲーム 첫 화면",
+        "url": "https://www.8-bits.info/gamelist/PC88/info/info_zXQWzggq9ivDHmij.php",
+        "locator": "이미지 No.0, Input 1–2 Key / Midori / Mayumi 선택 화면",
+        "supports": "선택 화면에 Midori와 Mayumi가 보인다. 이 화면에는 グラフィック野球拳이라는 표제가 없고, 상세한 3인 가위바위보 설명은 별도의 후대 DB 본문에 있다.",
+        "accessScope": "지난 회차는 검색 결과 설명만 읽었으나 이번에는 연결된 첫 이미지를 직접 열람. 전체 게임 대본이나 엔딩은 보지 않음.",
+        "newThisRound": true
+      }
+    ],
+    "searchQueries": [
+      "\"グラフィック野球拳\"",
+      "\"GRAPHIC\" \"野球拳\"",
+      "\"グラフィック\" \"野球拳\" \"MZ\"",
+      "\"グラフィック\" \"野球拳\" \"PC-8001\"",
+      "\"グラフィック野球\" ゲーム",
+      "\"グラフィック\" \"野球拳\" \"1982\"",
+      "\"グラフィック\" \"野球拳\" \"1981\"",
+      "\"グラフィック野球拳\" \"まゆら\"",
+      "\"グラフィック\" \"野球拳\" \"ハドソン\"",
+      "\"グラフィック\" \"野球拳\" \"ツクモ\"",
+      "\"野球拳\" \"グラフィック版\"",
+      "\"野球拳\" \"グラフィック・\"",
+      "\"グラフィックヤキュウケン\"",
+      "\"野球拳\" \"ポニー\" ゲーム",
+      "\"野球拳\" \"グラフィック\" \"I/O\""
+    ],
+    "remainingLimits": [
+      "그림이 있는 가위바위보라는 장르 공통점만으로 한 제품에 귀속하지 않는다.",
+      "이번 확인은 광고·보존된 초기 화면 열람이며 게임을 직접 실행하거나 전체 대본을 읽었다는 뜻이 아니다."
+    ],
+    "changes": [
+      "MZ-700 HuPACK #2의 실물과 초기 화면을 이번에는 실제로 판독했다.",
+      "비슷한 표제 グラフィック野球ゲーム을 경기 화면으로 배제했다.",
+      "1983년 광고에서 그래픽 설명이 붙은 행은 야구권이 아니라 4인 마작임을 확인했다."
+    ],
+    "corpusAudit": "corpus-audit.json"
+  }
+]

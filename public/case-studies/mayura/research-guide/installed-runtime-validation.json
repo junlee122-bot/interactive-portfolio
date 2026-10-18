@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "runtimeFilesByteEqual": 12,
+  "version": "1.2 Final",
+  "installedFrom": "test-install.nar",
+  "userSaveExistsAfterUpdate": true
+}

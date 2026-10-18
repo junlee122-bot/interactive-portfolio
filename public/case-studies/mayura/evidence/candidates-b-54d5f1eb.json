@@ -1,0 +1,1130 @@
+[
+  {
+    "japanese": "クルセイダー",
+    "previousCategory": "candidate",
+    "category": "candidate",
+    "verdict": "작품 정보·규칙·화면 원문 보강, 마유라 원저자의 지칭 대상을 유일하게 확정할 단서 없음",
+    "preferredIdentity": "クルセーダー / CRUSADER (Pony·Compile의 MSX 작품)을 문맥상 우선; クルセイダー：ノーリモース(Origin/EA)의 축약 가능성은 남음",
+    "recommendedKorean": "크루세이더",
+    "originalContext": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:672"
+      ],
+      "localContext": [
+        {
+          "index": 664,
+          "japanese": "ウットイ"
+        },
+        {
+          "index": 665,
+          "japanese": "ザイオン"
+        },
+        {
+          "index": 666,
+          "japanese": "バグ・アタック"
+        },
+        {
+          "index": 667,
+          "japanese": "指輪物語"
+        },
+        {
+          "index": 668,
+          "japanese": "うっでぃぽこ"
+        },
+        {
+          "index": 669,
+          "japanese": "ナイトフライト"
+        },
+        {
+          "index": 670,
+          "japanese": "ディスクウォーリア"
+        },
+        {
+          "index": 671,
+          "japanese": "サラダの国のトマト姫"
+        },
+        {
+          "index": 672,
+          "japanese": "クルセイダー"
+        },
+        {
+          "index": 673,
+          "japanese": "キングスナイト"
+        },
+        {
+          "index": 674,
+          "japanese": "パワードナイト"
+        },
+        {
+          "index": 675,
+          "japanese": "ワニワニパニック"
+        },
+        {
+          "index": 676,
+          "japanese": "クリスタルチェイサー"
+        },
+        {
+          "index": 677,
+          "japanese": "魔法使いの妹子"
+        },
+        {
+          "index": 678,
+          "japanese": "冒険浪漫"
+        },
+        {
+          "index": 679,
+          "japanese": "ラビアン"
+        },
+        {
+          "index": 680,
+          "japanese": "タイムトレック"
+        }
+      ],
+      "interpretation": [
+        "672 앞뒤는 ディスクウォーリア／サラダの国のトマト姫／キングスナイト／パワードナイト. 고전 PC/MSX 연상을 보강하지만 675에는 ワニワニパニック, 676에는 クリスタルチェイサー도 있어 단일 기종 목록은 아니다.",
+        "627 ウイングコマンダー도 같은 풀에 있어 Origin 계열이 목록 범위 밖이라고 할 수 없다. 원문에 ノーリモース의 별도 슬롯은 발견하지 못했다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "newFindings": [
+      "공식 복각 설명서가 주인공 ザーバック·왕녀 ティアラ와 봉인/장면 통과 아이템을 구분한다. 기존 소개 기사보다 이야기와 조작 근거가 구체화됐다.",
+      "실게임 타이틀의 ©1985와 구출 엔딩의 짧은 영어 문구를 새로 직접 확인했다. DS 설명서의 출시연도 회고 1986과 저작권연도 1985는 구별한다.",
+      "이러한 고유 인물명·아이템·구출 문구는 마유라 원문의 제목 한 줄에는 없다. 따라서 EA/Origin 작품의 축약 가능성을 외부 매뉴얼만으로 제거하지 않는다."
+    ],
+    "sources": [
+      {
+        "id": "v8b-crusader-ds10",
+        "title": "COMPILE Disc Station #10 1990년 3월호 USER’S MANUAL — レトロゲーム クルセーダー",
+        "url": "https://download.file-hunter.com/Manuals/Disc%20Station%20Manuals/DS_10.pdf#page=25",
+        "originalPublicationDate": "1990-03 (표지 ©1990·MARCH·DS#10 직접 확인)",
+        "scanOrWebPublicationDate": "스캔일 불명. 서버 HTTP Last-Modified 2023-11-17은 보관 파일의 메타데이터이며 1990년 책 발행일/정확 스캔일로 취급하지 않음.",
+        "language": "ja",
+        "sourceType": "primary",
+        "pagesActuallyRead": {
+          "printed": [
+            25
+          ],
+          "pdfOneBased": [
+            1,
+            25,
+            26,
+            32
+          ],
+          "pdfZeroBased": [
+            0,
+            24,
+            25,
+            31
+          ]
+        },
+        "directVerificationScope": "해당 게임 설명 25쪽 전체와 앞·뒤 표지 및 다음 쪽의 다른 코너를 직접 이미지 판독. 전체 32쪽 중 이 범위만 정독. 1985 초판 패키지 설명서가 아니라 1990년 복각 수록판의 발매사 설명서.",
+        "findings": [
+          "주인공 ザーバック와 왕녀 ティアラ를 명시한다. 마왕을 쓰러뜨리고 구출하려면 아이템을 모아야 하며, 부족하면 반복하게 된다고 설명한다.",
+          "좌우 이동, Z/스페이스/트리거1 점프, X/아래/트리거2 검. 체력이 소진되면 잔기 손실, 장면 통과나 아이템으로 회복.",
+          "마왕 봉인용 여섯 아이템과 장면 통과용 다섯 아이템을 구분하고, 이동을 도와주는 백마·빗자루·요정을 공격하지 말라고 안내한다.",
+          "설명서 본문은 최초 출시를 1986년으로 회고한다. 아래 실제 게임 타이틀 화면의 ©1985와 서로 다른 종류의 날짜이므로 하나를 임의로 삭제하지 않는다."
+        ],
+        "novelty": "v8 새 직접 열람",
+        "isFullGameScript": false,
+        "localEvidence": [
+          "work/research-v8/b-sources/DS_10.pdf",
+          "work/research-v8/b-sources/DS_10.pdf-0.png",
+          "work/research-v8/b-sources/DS_10.pdf-24.png",
+          "work/research-v8/b-sources/DS_10.pdf-25.png",
+          "work/research-v8/b-sources/DS_10.pdf-31.png"
+        ],
+        "entryComplete": true
+      },
+      {
+        "id": "v8b-crusader-screens",
+        "title": "チラ裏げーむ録 — クルセーダー; 작성자 직접 재플레이의 타이틀·구출 엔딩 화면",
+        "url": "https://iza-namakura.hateblo.jp/entry/2018/08/22/200000",
+        "originalPublicationDate": "게임 화면 ©1985 PONY INC.; 블로그 글 2018-08-22",
+        "scanOrWebPublicationDate": "2018-08-22 게시; 1985 당시 잡지/공략집으로 세지 않음.",
+        "language": "게임 화면 en / 글 ja",
+        "sourceType": "실게임 화면은 1차 시각 자료; 설명은 2018년 직접 플레이 보고",
+        "pagesActuallyRead": {
+          "web": "본문 전체 및 타이틀/마지막 엔딩의 정지 GIF 2장"
+        },
+        "directVerificationScope": "자기 소유 게임을 플레이했다는 작성자의 게시물과 게임 화면 두 장 직접 판독. 글의 모든 스크린샷·연속 영상·ROM을 본 것은 아니다. GIF 2개 모두 1프레임 정지 이미지.",
+        "findings": [
+          "타이틀 화면에 Crusader, WRITTEN BY COMPILE, PRODUCED BY AI, COPYRIGHT 1985 PONY INC.가 보인다.",
+          "마지막 화면에 7번째 장면, 여섯 아이템 아이콘, 공주와 주인공 및 CONGRATULATIONS! YOU SAVE PRINCESS라는 짧은 구출 문구가 보인다.",
+          "저자의 진엔딩/반복 종료 설명은 플레이 보고에 해당하며, 정지 화면만으로 반복 종료 동작까지 검증했다고 하지 않는다."
+        ],
+        "novelty": "v8 새 직접 열람",
+        "isFullGameScript": false,
+        "localEvidence": [
+          "work/research-v8/b-sources/crusader-title.gif",
+          "work/research-v8/b-sources/crusader-title.png",
+          "work/research-v8/b-sources/crusader-ending.gif",
+          "work/research-v8/b-sources/crusader-ending.png"
+        ],
+        "imageURLs": [
+          "https://cdn-ak.f.st-hatena.com/images/fotolife/i/iza_namakura/20180819/20180819220113.gif",
+          "https://cdn-ak.f.st-hatena.com/images/fotolife/i/iza_namakura/20180820/20180820100957.gif"
+        ]
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "sourceId": "v8b-crusader-ds10",
+        "observed": "조작키, 체력·잔기, 아이템에 따른 반복, 장면 이동 동료를 설명서에서 확인.",
+        "limit": "구체적인 모든 아이템 출현 조건과 적 전체 목록/완주 검증은 하지 않음."
+      },
+      {
+        "sourceId": "v8b-crusader-screens",
+        "observed": "타이틀·크레디트와 7면 구출 엔딩 정지 화면.",
+        "limit": "다른 사람이 게시한 실제 플레이 화면의 판독. 자체 조작/영상 전체 시청 아님."
+      }
+    ],
+    "alternatives": [
+      {
+        "identity": "クルセーダー / CRUSADER — PONY·Compile MSX",
+        "assessment": "단독 기본 제목과 인접 PC/MSX 맥락이 맞아 우선."
+      },
+      {
+        "identity": "クルセイダー：ノーリモース — Origin/EA Windows95",
+        "assessment": "일본 체험판 원표지와 1997년 기사에서 실제 존재. 부제 생략 가능성을 원문만으로 배제할 수 없음."
+      },
+      {
+        "identity": "フライングクルセイダー / クルセーダー作戦",
+        "assessment": "MICOM OCR에서 찾은 자작게임의 헬리콥터명·별도 전쟁 시나리오명은 단어가 겹친다는 이유만으로 추가 후보로 삼지 않음. 이번 원이미지 판독 근거는 아님."
+      }
+    ],
+    "remainingLimits": [
+      "1985 최초 패키지 설명서 전체·일본어 완전 공략집을 확보하지 못했다. 1990 제작사 설명서의 해당 항목 전체는 읽었다.",
+      "게임의 실제 고유명사는 확인되지만 마유라 목록과 연결되는 고유 문구가 없다.",
+      "일본 제목의 クルセイダー/クルセーダー 표기 변이는 양 후보를 배제하는 단서로 쓰지 않는다."
+    ],
+    "searchQueries": [
+      "クルセーダー 攻略 MSXマガジン",
+      "Crusader MSX manual Disc Station",
+      "クルセイダー ポニカ 説明書",
+      "MSX クルセーダー エンディング"
+    ],
+    "searchAndAccessLimits": [
+      "Generation MSX의 잡지 서지는 탐색 단서로만 사용; MSX Extra45 p16 힌트·MSX Gids13 p50 리뷰는 이번에 원지면을 읽지 않았으므로 새 공략 근거로 세지 않음.",
+      "2020 니코동 플레이 설명의 아이템 순서만 읽었으며 영상을 완주한 것으로 세지 않음."
+    ],
+    "fullScriptStatus": "전체 대본 미확보. 이번에 실제 판독한 매뉴얼/게임 화면 문구의 범위를 개별 출처에 한정함.",
+    "method": "v7 및 누적 game-research 기록과 대조. 문서 이미지·실게임 정지화면 직접 열람, 현대 플레이 보고와 당대 제조사 자료 구별. 조사자가 게임을 직접 실행/조작한 작업은 아님.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "ラブリーエンジェル",
+    "previousCategory": "candidate",
+    "category": "candidate",
+    "verdict": "작품 정보·규칙·화면 원문 보강, 마유라 원저자의 지칭 대상을 유일하게 확정할 단서 없음",
+    "preferredIdentity": "悪戯天使 / LOVELY ANGEL (日本物産, 1984 아케이드)을 우선; CASIO CG-128 LOVELY ANGEL이라는 별개 LCD 제품 존재",
+    "recommendedKorean": "러블리 엔젤",
+    "originalContext": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:773"
+      ],
+      "localContext": [
+        {
+          "index": 765,
+          "japanese": "エボリューション"
+        },
+        {
+          "index": 766,
+          "japanese": "ザ・ブラックバス"
+        },
+        {
+          "index": 767,
+          "japanese": "マカダム"
+        },
+        {
+          "index": 768,
+          "japanese": "バトルシップクラプトン"
+        },
+        {
+          "index": 769,
+          "japanese": "ＥＭＭＹ"
+        },
+        {
+          "index": 770,
+          "japanese": "ファイナルロリータ"
+        },
+        {
+          "index": 771,
+          "japanese": "ソード オブ レジェンド"
+        },
+        {
+          "index": 772,
+          "japanese": "天使たちの午後"
+        },
+        {
+          "index": 773,
+          "japanese": "ラブリーエンジェル"
+        },
+        {
+          "index": 774,
+          "japanese": "ロストパワー"
+        },
+        {
+          "index": 775,
+          "japanese": "ＣＯＳＭＩＣ ＣＨＡＳＭ"
+        },
+        {
+          "index": 776,
+          "japanese": "ライナス"
+        },
+        {
+          "index": 777,
+          "japanese": "マリオブラザーズ"
+        },
+        {
+          "index": 778,
+          "japanese": "マンハッタン"
+        },
+        {
+          "index": 779,
+          "japanese": "ライレーン"
+        },
+        {
+          "index": 780,
+          "japanese": "カラテカ"
+        },
+        {
+          "index": 781,
+          "japanese": "インビテーション"
+        }
+      ],
+      "interpretation": [
+        "773은 天使たちの午後 뒤, ロストパワー 앞. PC 성인물·고전 아케이드가 함께 들어 있어 이름 속 ‘천사’ 연상으로 모였을 가능성도 있으나 작성 의도는 확인되지 않았다.",
+        "다른 사전에 러블리 엔젤의 게임방식을 특정하는 대사는 없었다. 悪戯天使의 별도 게임 슬롯도 발견하지 못했지만 중복 허용 목록이므로 부재를 결정 근거로 삼지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "newFindings": [
+      "현대 직접 재플레이의 게임 화면 3장을 통해 별자리 이름/점수 및 보너스 실패 실제 문자열을 추가했다.",
+      "2025 직접 플레이 해설은 14개 별자리와 만남 보너스, 발사/가속 버튼 및 지도 경계를 설명해, Casio CG-128 전자게임과 다른 게임 내용을 분명히 한다.",
+      "원문 제목 외에 별자리·인물·보너스 문구가 없어 Nichibutsu를 우선하는 기존 판정은 유지한다."
+    ],
+    "sources": [
+      {
+        "id": "v8b-lovely-igcc",
+        "title": "見城こうじのアケアカ千夜一夜 第49夜『悪戯天使』（1984年・ニチブツ）",
+        "url": "https://igcc.jp/senya-049/",
+        "originalPublicationDate": "1984년 게임을 2025-11-28에 재플레이해 작성한 글",
+        "scanOrWebPublicationDate": "2025-11-28 게시. 게임 발매 1984년과 명확히 구별.",
+        "language": "ja",
+        "sourceType": "실게임 화면 1차 시각자료 및 2025년 직접 플레이 보고",
+        "pagesActuallyRead": {
+          "web": "본문 및 게임 화면 3장(오리온, 이동, 보너스 실패)"
+        },
+        "directVerificationScope": "필자가 다시 플레이했다고 밝힌 글과 그 실게임 화면을 직접 읽었다. 당시 잡지·원 설명서·전체 대본으로 분류하지 않는다.",
+        "findings": [
+          "화면1에서 オリオン 2400과 2열×7행의 별자리 지도를, 화면2에서 별을 선으로 잇는 장면을 직접 확인했다.",
+          "화면3에 떨어진 두 인물·깨진 하트와 A BROKEN HEART! / BONUS 00라는 보너스 실패 문구가 보인다. 게임의 실제 짧은 문구이지 번역자가 만들어 낸 설명이 아니다.",
+          "필자의 플레이 설명은 8방향 이동, 발사/가속 겸용 버튼, 14개 구역, 좌우 연결·상하 경계, 모든 별자리 후 두 인물을 만나게 하는 보너스를 설명한다. 이는 현대 직접 플레이 보고 범위다."
+        ],
+        "novelty": "v8 새 직접 열람",
+        "isFullGameScript": false,
+        "localEvidence": [
+          "work/research-v8/b-sources/lovely-igcc1.png",
+          "work/research-v8/b-sources/lovely-igcc2.png",
+          "work/research-v8/b-sources/lovely-igcc3.png"
+        ],
+        "imageURLs": [
+          "https://igcc.jp/wp-content/uploads/2025/11/79950f90e84b74df6217867975a4ee28.png",
+          "https://igcc.jp/wp-content/uploads/2025/11/7e4353d38d82ebb2c88664f1596a2861.png",
+          "https://igcc.jp/wp-content/uploads/2025/11/c17300d8a9c3697281b9b0104ca86435.png"
+        ]
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "sourceId": "v8b-lovely-igcc",
+        "observed": "オリオン2400, 14칸 지도, 별 잇기, A BROKEN HEART! / BONUS00를 정지 화면에서 확인.",
+        "limit": "세 스크린샷과 플레이 보고. 전체 14개 성좌/모든 성공·실패 메시지나 직접 완주 아님."
+      }
+    ],
+    "alternatives": [
+      {
+        "identity": "悪戯天使 / Lovely Angel — Nichibutsu 아케이드",
+        "assessment": "일본 당대 일영 제목 대응과 이번 공식 실게임 화면이 있어 우선."
+      },
+      {
+        "identity": "CASIO CG-128 LOVELY ANGEL LCD",
+        "assessment": "동일 영문명을 가진 별개 실물제품. 당시 일본어 표제를 못 찾았으므로 아케이드와 동등한 강도라고 하지 않지만 존재 자체는 배제 불가."
+      }
+    ],
+    "remainingLimits": [
+      "1984 일본 원 설명서나 동시대 공략집의 해당 항목을 확보하지 못했다.",
+      "Casio CG-128의 원 일본어 제품명·매뉴얼 내지를 확인하지 못했으므로 같은 영문 제목 실물을 임의로 제외하지 않는다.",
+      "화면의 영어 몇 줄은 전체 대본이 아니며 당시 대본 출판물이 존재했다는 증거도 아니다."
+    ],
+    "searchQueries": [
+      "悪戯天使 説明書",
+      "悪戯天使 インスト",
+      "ラブリーエンジェル 攻略 雑誌",
+      "悪戯天使 攻略 1985",
+      "Casio CG128 Lovely Angel manual"
+    ],
+    "searchAndAccessLimits": [
+      "HandheldEmpire의 CG128 페이지에 Manuals라는 표제가 있어도 실제 매뉴얼 파일이 확인되지 않았다.",
+      "공식 Arcade Archives 소개/세 화면은 v7 기존 근거라 새 자료로 재계산하지 않음.",
+      "YouTube 플레이 영상 j4OJ8A6DqYA의 설명은 탐색했으나 실제 전편 시청으로 기록하지 않음."
+    ],
+    "fullScriptStatus": "전체 대본 미확보. 이번에 실제 판독한 매뉴얼/게임 화면 문구의 범위를 개별 출처에 한정함.",
+    "method": "v7 및 누적 game-research 기록과 대조. 문서 이미지·실게임 정지화면 직접 열람, 현대 플레이 보고와 당대 제조사 자료 구별. 조사자가 게임을 직접 실행/조작한 작업은 아님.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "ダークホース",
+    "previousCategory": "candidate",
+    "category": "candidate",
+    "verdict": "작품 정보·규칙·화면 원문 보강, 마유라 원저자의 지칭 대상을 유일하게 확정할 단서 없음",
+    "preferredIdentity": "タイトー DARK HORSE / ダーク・ホース(1975 메달 경마)를 우선; 東和物産 판매 소형 동명기 및 Champion Soft PC 경마 소프트웨어는 별개 비교 대상",
+    "recommendedKorean": "다크 호스",
+    "originalContext": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:794"
+      ],
+      "localContext": [
+        {
+          "index": 786,
+          "japanese": "デビルワールド"
+        },
+        {
+          "index": 787,
+          "japanese": "スタートリングオデッセィ"
+        },
+        {
+          "index": 788,
+          "japanese": "エキサイトバイク"
+        },
+        {
+          "index": 789,
+          "japanese": "未来戦史ライオス"
+        },
+        {
+          "index": 790,
+          "japanese": "ディスコナンバーワン"
+        },
+        {
+          "index": 791,
+          "japanese": "Ｆ１レース"
+        },
+        {
+          "index": 792,
+          "japanese": "サムライメック"
+        },
+        {
+          "index": 793,
+          "japanese": "ナンバーマッチ"
+        },
+        {
+          "index": 794,
+          "japanese": "ダークホース"
+        },
+        {
+          "index": 795,
+          "japanese": "デッドヒート"
+        },
+        {
+          "index": 796,
+          "japanese": "東海道五十三次"
+        },
+        {
+          "index": 797,
+          "japanese": "ベトナム1968"
+        },
+        {
+          "index": 798,
+          "japanese": "シルフィア"
+        },
+        {
+          "index": 799,
+          "japanese": "アルビオン"
+        },
+        {
+          "index": 800,
+          "japanese": "ワイルドガンマン"
+        },
+        {
+          "index": 801,
+          "japanese": "ホーガンズアレイ"
+        },
+        {
+          "index": 802,
+          "japanese": "東京ナンパストリート"
+        }
+      ],
+      "interpretation": [
+        "793~795의 세 제목은 실제 타이토 초기 메달제품에 대응하는 작은 묶음이다. 이 연결은 이번에 전체 원문 슬롯과 대조해 명시한 문맥상의 추론이다.",
+        "앞뒤의 サムライメック／東海道五十三次／ベトナム1968／シルフィア는 혼합 목록이다. 세 제목을 근거로 더 넓은 구간까지 타이토나1975년으로 묶지 않는다.",
+        "Number Match의 새 제품기사는1976년이다. 세 항목 모두1975년이라는 연대 주장은 하지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다.",
+      "newObservation": "ナンバーマッチ→ダークホース→デッドヒート 연속. 타이토가 세 제품 모두를 취급했다는 이전 원자료와 대조하면 타이토 우선 해석을 보강한다. 이는 저자 의도를 직접 증명한 외부 원자료가 아니라 문맥 추론이다.",
+      "sourceFile": "work/decoded/dict-oldgame.dat, o.game.etc의793~795"
+    },
+    "newFindings": [
+      "일본 판매점의 실물 사진에서 Dark Horse 게임보드 취급설명서와 전용 베팅패널을 새로 발견했다. 설명서가 실재한다는 근거와 그 내지를 읽었다는 주장을 구별한다.",
+      "나스카 제조라는 판매자 표기는 추가 대안 대조 대상이다. 제조사의 법인/시기와 기존 세 동명제품과의 관계는 판명되지 않았다.",
+      "원문 ナンバーマッチ→ダークホース→デッドヒート의 타이토 초기 메달제품 묶음은 여전히 강한 우선 근거지만 유일한 직접 증명은 아니다."
+    ],
+    "sources": [
+      {
+        "id": "v8b-darkhorse-kanaya",
+        "title": "カナヤ商会 판매 실물 — Dark Horse 인스트·ゲームボード取扱説明書·전용 패널",
+        "url": "https://www.game-kanaya.com/osusume1/osusume1.html",
+        "originalPublicationDate": "원 매뉴얼·기판의 발행연대 미상",
+        "scanOrWebPublicationDate": "페이지 작성일 불명. 사이트 저작권 구간 2002–2018은 게임 출시연대가 아님.",
+        "language": "ja",
+        "sourceType": "원 문서·기판의 실물 사진 / 제조사 표시는 판매자 서지",
+        "pagesActuallyRead": {
+          "web": "맨 아래 ダークホース 항목 및 dark-1~4 사진. 설명서 표지 1면만 공개."
+        },
+        "directVerificationScope": "원 기판/문서의 판매자 사진 직접 확인. 인스트는 컬러 복사본, 매뉴얼은 복사본이라고 판매자가 명시한다. 해상도 작은 표지·인스트이므로 내지나 세부 배당표를 읽은 것으로 주장하지 않는다.",
+        "findings": [
+          "Dark Horse라는 영문 제목의 인스트, 일본어 게임보드 취급설명서 표지, 베팅 버튼 전용 패널과 기판이 함께 실재한다.",
+          "판매자는 제조사를 ナスカ로 표시한다. 작은 표지에도 나스카 계열로 보이는 로고가 있으나 회사 법인·개발사·연대·기존 동명작과의 계보는 확정하지 않는다.",
+          "현재 자료는 기존 타이토1975/동와물산1975/ChampionSoft PC 동명작만으로 후보군이 완결됐다고 장담할 수 없음을 보여 준다. 우선 해석은 타이토1975 유지."
+        ],
+        "novelty": "v8 새 직접 열람",
+        "isFullGameScript": false,
+        "localEvidence": [
+          "work/research-v8/b-sources/kanaya.html",
+          "work/research-v8/b-sources/kanaya-dark-1.jpg",
+          "work/research-v8/b-sources/kanaya-dark-2.jpg",
+          "work/research-v8/b-sources/kanaya-dark-3.jpg",
+          "work/research-v8/b-sources/kanaya-dark-4.jpg"
+        ],
+        "imageURLs": [
+          "https://www.game-kanaya.com/osusume1/dark/dark-2.jpg",
+          "https://www.game-kanaya.com/osusume1/dark/dark-3.jpg",
+          "https://www.game-kanaya.com/osusume1/dark/dark-4.jpg"
+        ]
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "sourceId": "v8b-darkhorse-kanaya",
+        "observed": "베팅용 여러 버튼의 패널, 영문 인스트와 일본어 설명서 표지.",
+        "limit": "원본 사진이 작아 세부 배당·전체 조작 방법은 판독하지 않음. 동작/게임 화면 직접 검증 없음."
+      }
+    ],
+    "alternatives": [
+      {
+        "identity": "Taito DARK HORSE / ダーク・ホース 1975",
+        "assessment": "원문 793ナンバーマッチ→794ダークホース→795デッドヒート의 초기 타이토 메달제품 묶음이 강한 맥락 보조. 우선 해석 유지."
+      },
+      {
+        "identity": "東和物産 판매 ダークホース",
+        "assessment": "실재 소형 동명기. 제조사/판매사와 기체를 타이토에 합치지 않음."
+      },
+      {
+        "identity": "Champion Soft ザ・ダークホース / ダークホース",
+        "assessment": "당대 무접두어 제목도 실재. 게임으로서의 성격 및 원저자가 포함했는지는 따로 미확인."
+      },
+      {
+        "identity": "Dark Horse — カナヤ商会가 ナスカ로 표시한 게임보드 제품",
+        "assessment": "일본어 설명서 표지·기판·인스트·패널 실물 사진 확인. 발행연대와 기존 동명작 계보 미확인. 목록 저자와 연결되는 근거 없어 우선 후보로 승격하지 않음."
+      }
+    ],
+    "remainingLimits": [
+      "타이토1975, 동와물산1975, Champion Soft PC 제품의 설명서 전체나 게임 내부 텍스트가 이번에도 확보되지 않았다.",
+      "현대 판매자의 ナスカ 표기를 1994 설립 Nazca 개발로 즉시 동치화하지 않는다. 발매연대도 미상이다.",
+      "1975 타이토 가격표는 회고자가 비공개라고 명시한 자료이므로 원 가격표를 직접 읽었다고 하지 않는다.",
+      "서지와 제목의 실재만 늘어날 수 있다. 후보 0개라는 목표에 맞춰 물증을 숨기거나 강제 확정하지 않는다."
+    ],
+    "searchQueries": [
+      "ダークホース チャンピオンソフト 説明書",
+      "ダークホース タイトー 攻略",
+      "ダークホース 競馬予想 1983",
+      "ダークホース 取扱説明書 ゲーム",
+      "ナスカ ダークホース 競馬 ゲーム 1994",
+      "ダークホース ナスカ マニュアル"
+    ],
+    "searchAndAccessLimits": [
+      "Internet Archive의 Dark Horse 매뉴얼 검색에서 후대 Jockey Club 계열로 보이는 제목 결과를 원1975판으로 채택하지 않음.",
+      "Oh!MZ1984-09 p156 및 타이토/동와물산 원광고는 앞선 직접 열람 자료라 새 근거로 세지 않음.",
+      "PC 소프트를 競馬予想로 분류한 후대 DB/위키는 조작 설명서나 프로그램 실행을 대신하지 못함."
+    ],
+    "fullScriptStatus": "전체 대본 미확보. 이번에 실제 판독한 매뉴얼/게임 화면 문구의 범위를 개별 출처에 한정함.",
+    "method": "v7 및 누적 game-research 기록과 대조. 문서 이미지·실게임 정지화면 직접 열람, 현대 플레이 보고와 당대 제조사 자료 구별. 조사자가 게임을 직접 실행/조작한 작업은 아님.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "デッドヒート",
+    "previousCategory": "candidate",
+    "category": "candidate",
+    "verdict": "작품 정보·규칙·화면 원문 보강, 마유라 원저자의 지칭 대상을 유일하게 확정할 단서 없음",
+    "preferredIdentity": "タイトー DEAD HEAT / デット・ヒート(1975의6인용 비디오 메달 레이스)를 우선; 日本物産의1977 동명 경품기를 구별",
+    "recommendedKorean": "데드 히트",
+    "originalContext": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:795"
+      ],
+      "localContext": [
+        {
+          "index": 787,
+          "japanese": "スタートリングオデッセィ"
+        },
+        {
+          "index": 788,
+          "japanese": "エキサイトバイク"
+        },
+        {
+          "index": 789,
+          "japanese": "未来戦史ライオス"
+        },
+        {
+          "index": 790,
+          "japanese": "ディスコナンバーワン"
+        },
+        {
+          "index": 791,
+          "japanese": "Ｆ１レース"
+        },
+        {
+          "index": 792,
+          "japanese": "サムライメック"
+        },
+        {
+          "index": 793,
+          "japanese": "ナンバーマッチ"
+        },
+        {
+          "index": 794,
+          "japanese": "ダークホース"
+        },
+        {
+          "index": 795,
+          "japanese": "デッドヒート"
+        },
+        {
+          "index": 796,
+          "japanese": "東海道五十三次"
+        },
+        {
+          "index": 797,
+          "japanese": "ベトナム1968"
+        },
+        {
+          "index": 798,
+          "japanese": "シルフィア"
+        },
+        {
+          "index": 799,
+          "japanese": "アルビオン"
+        },
+        {
+          "index": 800,
+          "japanese": "ワイルドガンマン"
+        },
+        {
+          "index": 801,
+          "japanese": "ホーガンズアレイ"
+        },
+        {
+          "index": 802,
+          "japanese": "東京ナンパストリート"
+        },
+        {
+          "index": 803,
+          "japanese": "ウィンズオブサンダー"
+        }
+      ],
+      "interpretation": [
+        "794 ダークホース 바로 뒤795 デッドヒート. 1975-02-28 Game Machine 인쇄3쪽은 두 타이토 제품을 같은 신제품 발표 기사 안에서 설명한다.",
+        "원문 표제 デッドヒート와 타이토 원전단 デット・ヒート에는 탁점 차이가 있으나 영문 DEAD HEAT·기체·동시 기사로 타이토 제품 자체의 대응이 확인된다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "newFindings": [
+      "일본벤딩1977-08-01 원광고의 제품별 상세 규칙을 새로 읽었다. 슈퍼카 제조사 마크 맞추기, 세 가지 색 선택, 100종 경품 사진판과 최대120매 지급이 구체적으로 확인된다.",
+      "게임 이름과 자동차 소재만 같은 타이토1975 비디오 경주와는 조작/보상 구조가 다르다. 원문에는 이를 가르는 규칙이 없다.",
+      "새 자료는 1977년 원광고이며 당시 공략집·서비스 매뉴얼의 신규 확보로 과장하지 않는다."
+    ],
+    "sources": [
+      {
+        "id": "v8b-deadheat-gm77",
+        "title": "ゲームマシン 第77号 日本ベンディング 원광고 — デッドヒート",
+        "url": "https://onitama.tv/gamemachine/pdf/19770801p.pdf#page=13",
+        "originalPublicationDate": "1977-08-01",
+        "scanOrWebPublicationDate": "공개 스캔일 불명; 검색엔진의 수집/게시 추정일을 1977 원발행일과 혼합하지 않음.",
+        "language": "ja",
+        "sourceType": "primary",
+        "pagesActuallyRead": {
+          "printed": [
+            25
+          ],
+          "pdfOneBased": [
+            13
+          ],
+          "pdfZeroBased": [
+            12
+          ],
+          "position": "왼쪽 페이지 첫 번째 제품 및 하단 발매원"
+        },
+        "directVerificationScope": "이 호의 해당 원광고 전체와 첫 제품 아래 규칙 문단을 확대해 직접 판독. 새 원지면이지만 매뉴얼/공략집은 아니며, v7의 1977-09-15 소개 기사 및 1977-10-15 광고와 구별한다.",
+        "findings": [
+          "슈퍼카 제조사 마크를 맞춰 페이아웃하는 기기. 중앙 슈퍼카 점등 시 세 가지 자동차 색 중 선택하는 컬러찬스가 있고 맞으면 자동차 컬러 플레이트가 제공된다고 설명한다.",
+          "광고는 컬러 플레이트 종류 100개와 최대 120매 페이아웃을 명시한다. 1975 타이토의 6인용 비디오 자동차 경주와 다른 규칙 구조를 확인한다.",
+          "하단 발매원은 株式会社日本ベンディング. 이 회사와 다른 호의 ニチブツ 사이 OEM/유통관계는 이 광고만으로 증명되지 않는다.",
+          "상단 9월1일 제7탄 신발매 예고를 이미 목록에 실린 데드히트의 발매일로 오독하지 않는다."
+        ],
+        "novelty": "v8 새 직접 열람",
+        "isFullGameScript": false,
+        "localEvidence": [
+          "work/research-v8/b-sources/gm19770801.pdf",
+          "work/research-v8/b-sources/gm19770801-12.png",
+          "work/research-v8/b-sources/gm19770801-deadheat-rules.png"
+        ]
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "sourceId": "v8b-deadheat-gm77",
+        "observed": "광고의 기기 사진과 제품 규칙 문단에서 자동차 마크/색 선택·컬러 플레이트 지급 확인.",
+        "limit": "설명에 따른 규칙 확인. 실제 동작/기계 내부/전체 운영 매뉴얼 미열람."
+      }
+    ],
+    "alternatives": [
+      {
+        "identity": "Taito DEAD HEAT / デット・ヒート 1975 메달 경주",
+        "assessment": "원문에서 Number Match·Dark Horse와 연속된 점 때문에 우선."
+      },
+      {
+        "identity": "1977 デッド・ヒート — 日本ベンディング 소개 / 日本物産 광고 계열",
+        "assessment": "비디오 경주와 다른 피처 기계라는 사실을 강화. 양 회사 사이의 제조·판매 관계는 미확인."
+      },
+      {
+        "identity": "スーパー・デッドヒート 1985",
+        "assessment": "원문에 スーパー가 없으며 별개 접두어를 임의 삭제했다는 근거가 없어 동등 후보로 추가하지 않음."
+      }
+    ],
+    "remainingLimits": [
+      "1975 타이토 원 운영 설명서, 1977 일본벤딩/니치부츠 내지 및 당대 플레이 공략을 찾지 못했다.",
+      "일본벤딩과 니치부츠 광고의 같은 기계 여부/OEM 관계는 아직 미확인. 서로 세 번째·네 번째 별도 작품으로 단정해 중복 집계하지 않는다.",
+      "데드히트 바로 앞 다크호스와 같은 타이토 초기 제품이라는 문맥은 강하지만 회사·연도·형식 명시가 원문에는 없다."
+    ],
+    "searchQueries": [
+      "デットヒート 取扱説明書",
+      "デット・ヒート タイトー",
+      "デッドヒート 日本ベンディング",
+      "Dead Heat Taito 1975 manual",
+      "デッドヒート ニチブツ 遊び方",
+      "デッドヒート 日本ベンディング ゲームマシン"
+    ],
+    "searchAndAccessLimits": [
+      "검색으로 나온 1985 スーパー・デッド・ヒート 원광고/설명서, 1995 湾岸デッドヒート 설명서는 서로 다른 전체 표제이므로 채택하지 않음.",
+      "1977-10-01 총목록 OCR 히트는 새 공략 본문 판독으로 계산하지 않음.",
+      "현재 타이토를 자칭하는 판매/SEO 글은 1975 원 매뉴얼의 대체 근거로 채택하지 않음."
+    ],
+    "fullScriptStatus": "전체 대본 미확보. 이번에 실제 판독한 매뉴얼/게임 화면 문구의 범위를 개별 출처에 한정함.",
+    "method": "v7 및 누적 game-research 기록과 대조. 문서 이미지·실게임 정지화면 직접 열람, 현대 플레이 보고와 당대 제조사 자료 구별. 조사자가 게임을 직접 실행/조작한 작업은 아님.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "アクロバット",
+    "previousCategory": "candidate",
+    "category": "candidate",
+    "verdict": "작품 정보·규칙·화면 원문 보강, 마유라 원저자의 지칭 대상을 유일하게 확정할 단서 없음",
+    "preferredIdentity": "タイトー アクロバットTV/TTアクロバット(Circus 계열)을 우선; 三共의 기계식 동명기와 富士音響RAM Basic Master JR 소프트웨어는 구별",
+    "recommendedKorean": "아크로뱃",
+    "originalContext": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.etc:938"
+      ],
+      "localContext": [
+        {
+          "index": 930,
+          "japanese": "ハイドライド３"
+        },
+        {
+          "index": 931,
+          "japanese": "夢幻の心臓"
+        },
+        {
+          "index": 932,
+          "japanese": "ファンタジアン"
+        },
+        {
+          "index": 933,
+          "japanese": "ブラックオニキス"
+        },
+        {
+          "index": 934,
+          "japanese": "ファイヤークリスタル"
+        },
+        {
+          "index": 935,
+          "japanese": "アニマルランド殺人事件"
+        },
+        {
+          "index": 936,
+          "japanese": "ポートマン"
+        },
+        {
+          "index": 937,
+          "japanese": "ウルティマ"
+        },
+        {
+          "index": 938,
+          "japanese": "アクロバット"
+        },
+        {
+          "index": 939,
+          "japanese": "ベリコーサ"
+        },
+        {
+          "index": 940,
+          "japanese": "蒼き狼と白き牝鹿"
+        },
+        {
+          "index": 941,
+          "japanese": "信長の野望"
+        },
+        {
+          "index": 942,
+          "japanese": "現代大戦略"
+        },
+        {
+          "index": 943,
+          "japanese": "南海の標的"
+        },
+        {
+          "index": 944,
+          "japanese": "サンダーストーム"
+        },
+        {
+          "index": 945,
+          "japanese": "水道管パニック"
+        },
+        {
+          "index": 946,
+          "japanese": "ＭＩＮＥ ＳＴＯＲＭ"
+        }
+      ],
+      "interpretation": [
+        "938 앞뒤는 ウルティマ／ベリコーサ／蒼き狼と白き牝鹿. PC 작품 맥락은 있으나 바로936 ポートマン과944 サンダーストーム,946 MINE STORM 등도 섞인다. RAM JR로의 단정도 타이토로의 단정도 배열만으로는 부족하다.",
+        "o.game.ac:200에는 アクロバットミッション이 별도로 있다. 같은 기본 단어가 있다는 이유로 이 슈팅을 アクロバット의 유력 후보로 추가하지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "newFindings": [
+      "같은 시소·풍선 규칙을 가진 EXIDY Circus의1977 서비스 매뉴얼을 확보해 규칙뿐 아니라 화면에 표시되는 영어 안내문 전재까지 새로 읽었다.",
+      "기존1978 당대 기사의 타이토 Acrobat TV/TT 규칙과 미국 Circus 설명서를 비교했다. 이 비교는 라이선스 관계의 직접 증명이 아니며 미국판 점수/잔기 설정/영어 안내를 일본판 그대로라고 단정하지 않는다.",
+      "별개 Taito Trampoline 원 매뉴얼은 공중그네·별·트램펄린 규칙임을 확인했다. 같은 회사와 곡예 소재만 보고 Acrobat 설명서로 혼용하지 않았다."
+    ],
+    "sources": [
+      {
+        "id": "v8b-acrobat-circus-manual",
+        "title": "EXIDY CIRCUS SERVICE MANUAL",
+        "url": "https://arcarc.xmission.com/PDF_Arcade_Manuals_and_Schematics/Circus.pdf",
+        "originalPublicationDate": "표지 ©1977 EXIDY INC.",
+        "scanOrWebPublicationDate": "정확 스캔일 불명. HTTP Last-Modified 2005-10-29는 파일 메타데이터.",
+        "language": "en",
+        "sourceType": "primary",
+        "pagesActuallyRead": {
+          "printed": [
+            1,
+            2,
+            3
+          ],
+          "pdfOneBased": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "pdfZeroBased": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ]
+        },
+        "directVerificationScope": "표지·목차와 일반 설명/정상동작/설정 1–3쪽 직접 판독. 전체 파일 25쪽 중 이 범위만 정독. 일본의 タイトー アクロバット TV/TT 원 설명서가 아니라 비교 대상 Circus의 영문 설명서다.",
+        "findings": [
+          "두 광대를 시소로 튀겨 세 줄 풍선을 터뜨리는 규칙, 노랑/초록/파랑의 20/50/100점 및 줄 완성 보너스를 설명한다.",
+          "인쇄2쪽 Introduction Mode는 동전 투입 후 게임 화면에 표시되는 짧은 영어 안내를 전재한다. 빈 시소 쪽을 떨어지는 광대 아래 맞추라는 의미의 문자열을 직접 확인했다.",
+          "GAME OVER와 TODAY’S HIGH SCORE 등 화면 용어, 잔여 점프 수 및 두 명 플레이 교대, 위 파란 줄 제거로 추가 점프를 얻는 규칙이 나온다.",
+          "공장별 설정으로 줄별 보너스와 모든 풍선 완성 보너스가 달라진다. 이 미국판 숫자·문구를 일본 Taito판에 그대로 적용하지 않는다."
+        ],
+        "novelty": "v8 새 직접 열람",
+        "isFullGameScript": false,
+        "localEvidence": [
+          "work/research-v8/b-sources/Circus-exidy.pdf",
+          "work/research-v8/b-sources/Circus-exidy.pdf-0.png",
+          "work/research-v8/b-sources/Circus-exidy.pdf-1.png",
+          "work/research-v8/b-sources/Circus-exidy.pdf-3.png",
+          "work/research-v8/b-sources/Circus-exidy.pdf-4.png",
+          "work/research-v8/b-sources/Circus-exidy.pdf-5.png"
+        ],
+        "transcribedStringSample": "MOVE EMPTY SIDE OF SPRINGBOARD UNDER MAN FOR CONTINUED PLAY"
+      },
+      {
+        "id": "v8b-trampoline-exclusion",
+        "title": "TAITO TRAMPOLINE SERVICE INSTRUCTIONS AND PARTS CATALOG (혼동 방지 대조)",
+        "url": "https://arcarc.xmission.com/PDF_Arcade_Manuals_and_Schematics/Trampoline_(Taito).pdf",
+        "originalPublicationDate": "원문 확인 범위에 발행연대 없음",
+        "scanOrWebPublicationDate": "정확 스캔일 불명. HTTP Last-Modified 2007-09-03는 파일 메타데이터.",
+        "language": "en",
+        "sourceType": "primary, 관련 자료 혼동 배제용",
+        "pagesActuallyRead": {
+          "printed": [
+            4,
+            5,
+            6
+          ],
+          "pdfOneBased": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "pdfZeroBased": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "directVerificationScope": "표지, 외형·설치 쪽과 인쇄6쪽 Playing Instructions 직접 판독. 품질 저하로 일부 설치 문자는 소실. 제목을 Acrobat으로 바꾸어 인용하지 않는다.",
+        "findings": [
+          "6쪽은 공중그네에서 점프 버튼으로 내려와 이동식 트램펄린으로 별을 터뜨리고 반대 그네를 잡는 규칙이다. 세 줄 풍선+두 광대 시소인 Circus와 다른 기구를 명시한다.",
+          "타이토 회사명과 곡예 소재가 같다는 이유만으로 이를 アクロバット TV/TT의 일본 원 설명서로 취급하지 않는다."
+        ],
+        "novelty": "v8 새 직접 열람",
+        "isFullGameScript": false,
+        "localEvidence": [
+          "work/research-v8/b-sources/Trampoline-taito.pdf",
+          "work/research-v8/b-sources/Trampoline-taito.pdf-0.png",
+          "work/research-v8/b-sources/Trampoline-taito.pdf-1.png",
+          "work/research-v8/b-sources/Trampoline-taito.pdf-6.png"
+        ]
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "sourceId": "v8b-acrobat-circus-manual",
+        "observed": "광대 시소+세 줄 풍선, 점수와 추가 점프, 동전 투입 시 화면 안내문을 서비스 매뉴얼에서 판독.",
+        "limit": "미국 Circus판의 문서. 일본판 전체 대본/실제 조작 아님."
+      },
+      {
+        "sourceId": "v8b-trampoline-exclusion",
+        "observed": "트램펄린/공중그네/별 규칙으로 다른 게임 자료임을 구별.",
+        "limit": "발행연대 불명, 후보 Acrobat과 동일시하지 않음."
+      }
+    ],
+    "alternatives": [
+      {
+        "identity": "Taito アクロバットTV / TTアクロバット",
+        "assessment": "당대 통칭 표제와 실제 놀이방식은 확인. TV/TT를 서로 다른 동명작으로 세지 않음."
+      },
+      {
+        "identity": "三共 アクロバット 물리 기계",
+        "assessment": "원제조사 광고로 독립 기체 존재 확인. 타이토 화면의 판형 차이로 합치지 않음."
+      },
+      {
+        "identity": "RAM 富士音響 ベーシックマスターJR アクロバット",
+        "assessment": "판매명·기종은 실재. 실행 화면/설명서가 없어 타이토 게임의 이식인지 독립 규칙인지 미확인."
+      }
+    ],
+    "remainingLimits": [
+      "Taito アクロバットTV/TT 원 일본어 매뉴얼, Sankyo 기계식 Acrobat, RAM/富士音響 Basic Master Jr판의 실제 규칙을 각각 담은 설명서를 모두 확보하지 못했다.",
+      "동명 작품들 사이 고유 규칙 차이는 보강됐어도 마유라 목록에는 곡예/풍선/기종 단서가 없다.",
+      "서비스 매뉴얼에 화면 안내문 일부가 전재되어 있다는 사실은 완전 게임 대본 확보와 다르다."
+    ],
+    "searchQueries": [
+      "Acrobat Taito manual Circus",
+      "Circus service manual Exidy",
+      "Trampoline Taito manual",
+      "アクロバット I/O 1982 ゲーム",
+      "アクロバット 富士音響 説明書"
+    ],
+    "searchAndAccessLimits": [
+      "RAM I/O1982-03 p87 광고, Sankyo1977광고, Taito1978기사 및1979판매목록은 기존 자료라 새 발굴로 세지 않음.",
+      "아카이브의 영문 Trampoline 파일명을 일본 Acrobat으로 번역해 동일 작품이라고 처리하지 않음."
+    ],
+    "fullScriptStatus": "전체 대본 미확보. 이번에 실제 판독한 매뉴얼/게임 화면 문구의 범위를 개별 출처에 한정함.",
+    "method": "v7 및 누적 game-research 기록과 대조. 문서 이미지·실게임 정지화면 직접 열람, 현대 플레이 보고와 당대 제조사 자료 구별. 조사자가 게임을 직접 실행/조작한 작업은 아님.",
+    "checkedDate": "2026-10-17"
+  },
+  {
+    "japanese": "ワールド・カップ",
+    "previousCategory": "candidate",
+    "category": "candidate",
+    "verdict": "작품 정보·규칙·화면 원문 보강, 마유라 원저자의 지칭 대상을 유일하게 확정할 단서 없음",
+    "preferredIdentity": "テーカン／テクモ World Cup(1985–1986)을 우선; SEGA World Cup(1978)도 실제 아케이드 동명작으로 남음",
+    "recommendedKorean": "월드컵",
+    "originalContext": {
+      "source": "mayura_final.nar의 dict-oldgame.dat 일본어 원문",
+      "originalLocations": [
+        "o.game.ac:225"
+      ],
+      "localContext": [
+        {
+          "index": 217,
+          "japanese": "べんべろべえ"
+        },
+        {
+          "index": 218,
+          "japanese": "スクランブル"
+        },
+        {
+          "index": 219,
+          "japanese": "エイリアンシンドローム"
+        },
+        {
+          "index": 220,
+          "japanese": "ヴォルフィード"
+        },
+        {
+          "index": 221,
+          "japanese": "キャメルトライ"
+        },
+        {
+          "index": 222,
+          "japanese": "ジャイロダイン"
+        },
+        {
+          "index": 223,
+          "japanese": "ミズバク大冒険"
+        },
+        {
+          "index": 224,
+          "japanese": "リターンオブインベーダー"
+        },
+        {
+          "index": 225,
+          "japanese": "ワールド・カップ"
+        },
+        {
+          "index": 226,
+          "japanese": "スラップファイト"
+        },
+        {
+          "index": 227,
+          "japanese": "Ｐ－４７"
+        },
+        {
+          "index": 228,
+          "japanese": "ダブルドラゴン"
+        },
+        {
+          "index": 229,
+          "japanese": "ジェミニウイング"
+        },
+        {
+          "index": 230,
+          "japanese": "アクトフェンサー"
+        },
+        {
+          "index": 231,
+          "japanese": "ファイターズヒストリー"
+        },
+        {
+          "index": 232,
+          "japanese": "シルクワーム"
+        },
+        {
+          "index": 233,
+          "japanese": "ワンダーモモ"
+        }
+      ],
+      "interpretation": [
+        "o.game.ac:225는 아케이드 범주가 직접 주어진다. FC의 테크모 월드컵 사커나 현대 FIFA 콘솔작을 동등 후보로 추가하지 않는다.",
+        "224 リターンオブインベーダー→225 ワールド・カップ→226 スラップファイト처럼 타이토 타이틀이 인접하지만 227 P-47·228 ダブルドラゴン·229 ジェミニウイング 등도 있어 회사별 목록이 아니다.",
+        "テーカン과 Tecmo는 회사명 변경 및 같은 작품의 제품 형태 차이로 묶고 별개의 동명작으로 세지 않는다."
+      ],
+      "additionalDialogue": "work/decoded의 다른 .dat 파일들에 해당 제목을 설명하는 대사 없음. 현재 조사한 정확 표기/주요 부분 문자열 검색 범위.",
+      "duplicateCaution": "o.game.etc에는 サラダの国のトマト姫·アンデッドライン 등 같은 문자열이 두 번 있는 사례가 다수 있다. 다른 슬롯에 별칭이 있다는 이유만으로 서로 다른 작품이라고 단정하지 않는다."
+    },
+    "newFindings": [
+      "테칸 원 일본어 인스트 카드 전체를 새로 직접 읽어 세밀한 조작 규칙과 ©1986·T-0A0380을 확인했다.",
+      "킥 버튼을 누르며 컨트롤볼을 돌리는 강도로 비거리가 달라지고, 키퍼가 화면에 들어오면 조작이 옮겨간다. 세가1978의 방향 노브/누르기 조작과 구별할 구체적 증거다.",
+      "원문에 이 조작을 가리키는 말은 없어 테칸/테크모 우선 해석을 유지하되 세가1978을 완전히 제거하지 않는다."
+    ],
+    "sources": [
+      {
+        "id": "v8b-worldcup-jp-instruction",
+        "title": "TEHKAN WORLD CUP 일본어 인스트럭션 카드 T-0A0380",
+        "url": "https://cdn.suruga-ya.jp/database/pics_webp/game/180804568.jpg.webp",
+        "originalPublicationDate": "카드 하단 ©TEHKAN LTD.1986; 정확 인쇄일 미상",
+        "scanOrWebPublicationDate": "사진 게시일 불명. 카드의 ©1986이 원자료 연대 근거이며 현재 판매 페이지 수집일은 아님.",
+        "language": "ja",
+        "sourceType": "원 일본어 인스트 사진; 중고 유통사를 통해 접근",
+        "pagesActuallyRead": {
+          "object": "물 손상된 단면 카드 사진 한 장; 책 쪽 번호 없음"
+        },
+        "directVerificationScope": "카드 이미지 전체를 직접 판독. 우측 일부 유실이 있으나 아래 채택한 조작·규칙 문장은 읽힌다. 기존 판매 목록이라는 단서에서 실제 일본어 원 인스트까지 확인 범위를 확장.",
+        "findings": [
+          "정식 카드 표제는 テーカン ワールド・カップの遊び方. 1인은 제한시간 안에 컴퓨터팀에 승리하면 다음 경기로, 2인은 대인전이며 코인으로 시간을 연장한다.",
+          "표식이 붙은 선수를 컨트롤볼로 움직인다. 킥 버튼을 누르면서 볼을 돌리며, 돌리는 세기에 따라 비거리가 달라진다.",
+          "키퍼가 화면 안에 들어오면 조작 표식이 키퍼에게 옮겨지므로 키퍼를 움직여 슈팅을 막는다. 같은 트랙볼이라는 이유만으로 Sega1978과 혼동하지 않게 하는 구체적 조작 단서다.",
+          "하단 ©1986과 T-0A0380이 확인된다. 판매 페이지의 1985-11-01 출시일과 카드의 1986년 인쇄 저작권을 구별한다."
+        ],
+        "novelty": "v8 새 직접 열람",
+        "isFullGameScript": false,
+        "localEvidence": [
+          "work/research-v8/b-sources/worldcup-card.webp"
+        ],
+        "catalogueURL": "https://www.suruga-ya.jp/product/detail/180804568"
+      }
+    ],
+    "gameplayEvidence": [
+      {
+        "sourceId": "v8b-worldcup-jp-instruction",
+        "observed": "1P 승리 진출/2P시간추가, 표식선수, 킥의 볼 회전 강도, 키퍼 조작 전환을 일본어 인스트에서 판독.",
+        "limit": "정지된 실물 안내 카드. 직접 게임 조작/7경기 완주/전체 프로그램 문자열 추출 아님."
+      }
+    ],
+    "alternatives": [
+      {
+        "identity": "Tehkan / Tecmo World Cup 1985–1986 아케이드",
+        "assessment": "당대 일본어 표제·회사·원화면 연결이 가장 구체적이어서 우선."
+      },
+      {
+        "identity": "SEGA World Cup 1978 아케이드",
+        "assessment": "실재하는 독립 동명작. 원문에 기체 조작이나 연도가 없어 완전히 배제하지 못함."
+      }
+    ],
+    "remainingLimits": [
+      "두 실제 아케이드 동명 게임을 구별할 조작 단서는 외부 자료에 있지만 마유라 원문에는 없다.",
+      "원 카드 일부는 물 손상으로 유실되어 읽을 수 없는 부분은 복원하거나 추정 인용하지 않았다.",
+      "1986 카드 저작권을 게임 최초 발매일이라고 바꾸지 않는다. 테칸/테크모는 같은 작품의 회사명 변경 맥락이다."
+    ],
+    "searchQueries": [
+      "Tehkan World Cup manual pdf Laschek",
+      "テーカン ワールドカップ インスト",
+      "ワールドカップ テクモ 説明書",
+      "ワールド・カップ セガ1978 インスト"
+    ],
+    "searchAndAccessLimits": [
+      "Scribd의26쪽 TEHKAN영문 서비스매뉴얼은 공개 OCR의 목차·인쇄5쪽 HOW TO PLAY만 확인. 원지면 이미지 미확인이라 직접 이미지 판독 출처로 채택하지 않음.",
+      "arcadertfm/ArcadeItalia의 Manual PDF 연결이 게임별 원 매뉴얼이 아닌 에뮬레이터 안내인 경우가 있어 제외.",
+      "files.arcadeinfo.de 접속시간초과, antelopearcade.com DNS실패. 접근하지 못한 파일을 열람했다고 하지 않음.",
+      "기존 Technopolis1986-04 p71 직접 이미지와 Sega1978미국플라이어는 신규 자료에서 제외."
+    ],
+    "fullScriptStatus": "전체 대본 미확보. 이번에 실제 판독한 매뉴얼/게임 화면 문구의 범위를 개별 출처에 한정함.",
+    "method": "v7 및 누적 game-research 기록과 대조. 문서 이미지·실게임 정지화면 직접 열람, 현대 플레이 보고와 당대 제조사 자료 구별. 조사자가 게임을 직접 실행/조작한 작업은 아님.",
+    "checkedDate": "2026-10-17"
+  }
+]

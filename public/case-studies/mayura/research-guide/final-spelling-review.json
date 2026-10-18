@@ -1,0 +1,90 @@
+[
+  {
+    "japanese": "Ｍｒ．Ｐａｃｋ！",
+    "canonical": "MR.PAC! / ミスターパック！",
+    "current": "Mr．Pack！",
+    "recommendedKorean": "미스터 팩!",
+    "apply": true,
+    "reason": "원광고와 당시 리뷰는 PAC!이며 PACK!가 아니다. 한국어 대사에서는 미스터 팩!으로 자연스럽게 옮기고 보고서 정규화 제목은 MR.PAC!으로 쓴다.",
+    "evidence": [
+      "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-07.pdf#page=184",
+      "https://archive.org/download/oh-mz-1984-12/Oh%21MZ_1984-10.pdf#page=125"
+    ],
+    "accessScope": "v4에서 직접 판독한 제조사 광고·리뷰 기록을 이번에 재검토. 이 회차 신규 스캔으로 집계하지 않음."
+  },
+  {
+    "japanese": "スコップ",
+    "canonical": "SCOP / スコップ",
+    "current": "스코프",
+    "recommendedKorean": "스콥",
+    "apply": true,
+    "reason": "원문의 スコップ와 당대 표제 SCOP를 보존한다. 현행 스코프는 SCOPE/スコープ로 오해하기 쉬운 장음형이다. 편집상 한국어 음역 권고이며 공식 현지화명 확인은 아니다. 설명문에는 스콥(SCOP)으로 병기 가능.",
+    "evidence": [
+      "https://archive.org/details/login-december-2nd-1994/page/n10/mode/1up",
+      "https://www.macintoshrepository.org/27044-scop"
+    ],
+    "accessScope": "v4의 당시 예정표와 원제품 CD 사진 판독 기록 재검토. Windows/Macintosh를 하나의 작품군으로 다루고 원문에 없는 플랫폼을 대사에 삽입하지 않음."
+  },
+  {
+    "japanese": "Ｋａｘ・グリーンアスパラの見る夢",
+    "canonical": "KAX",
+    "current": "Kax·그린 아스파라거스가 꾸는 꿈",
+    "recommendedKorean": "KAX·그린 아스파라거스가 꾸는 꿈",
+    "apply": true,
+    "reason": "당시 잡지의 KAX 대문자를 맞추는 표기 통일만 권고. 긴 부제의 見る/観る 차이는 한국어 의미를 바꾸지 않는다.",
+    "evidence": [
+      "https://archive.org/details/basic-1989-10/page/n254/mode/1up"
+    ],
+    "accessScope": "v4의 당대 투고 판독 기록 재검토. 긴 부제 전체를 같은 지면이 확인한다는 뜻은 아님."
+  },
+  {
+    "japanese": "隕石からの脱出ＵＳＡ",
+    "canonical": "隕石からの脱出; 제작사 줄 ハドソン(USA)",
+    "current": "운석에서 탈출 USA",
+    "recommendedKorean": "운석에서 탈출 USA",
+    "apply": false,
+    "reason": "일본어 원문의 USA를 보존한다. 원지면의 USA는 제목 뒤 부제가 아니라 제작사 표기 줄이므로 ‘미국판 정식 부제’라는 해설은 피한다.",
+    "evidence": [
+      "https://archive.org/details/technopolis-volume-3-october-1982/page/n96/mode/1up"
+    ],
+    "accessScope": "v4의 인쇄93쪽 판독 기록 재검토."
+  },
+  {
+    "japanese": "インセクトウォーズ",
+    "canonical": "インセクト・ウォーズ",
+    "current": "인섹트 워즈",
+    "recommendedKorean": "인섹트 워즈",
+    "apply": false,
+    "reason": "게임 자체 상자의 표제와 X1·dB-SOFT 브랜드가 확인됐다. 브랜드 표시를 곧바로 개별 개발자의 확인으로 바꾸지 않는다.",
+    "evidence": [
+      "https://paypayfleamarket.yahoo.co.jp/item/z563134210"
+    ],
+    "accessScope": "v4의 사진12 개별 상자 판독 기록 재검토."
+  },
+  {
+    "japanese": "冒険者たち",
+    "canonical": "冒険者達（賢者の遺言）",
+    "current": "모험자들",
+    "recommendedKorean": "모험자들",
+    "apply": false,
+    "reason": "당시 기사에서 짧은 이름 冒険者達가 실제 사용된다. 원문에 없는 현자의 유언 부제를 대사에 붙이지 않는다.",
+    "evidence": [
+      "https://archive.org/details/logi-n-june-1986/page/n158/mode/1up",
+      "https://archive.org/details/login-august-1986/page/n23/mode/1up"
+    ],
+    "accessScope": "v4의 인쇄149쪽 및22쪽 판독 기록 재검토."
+  },
+  {
+    "japanese": "クレージーボール",
+    "canonical": "Crazy Ball / クレージーボール",
+    "current": "크레이지 볼",
+    "recommendedKorean": "크레이지 볼",
+    "apply": false,
+    "reason": "제조사 원전단과 사사 발췌의 일본어 표제가 대응한다. ‘크레이지 벌룬’과 별개이며 현재 음역은 맞다.",
+    "evidence": [
+      "https://archive.org/details/1968-crazy-ball-by-taito-crown",
+      "https://earlyarcadesjapan.blogspot.com/2024/12/1968-crazy-ball-by-taito-crown.html"
+    ],
+    "accessScope": "v4 원전단·사사 크롭 직접 판독 기록 재검토. 사사 전체를 새로 읽은 것은 아님."
+  }
+]

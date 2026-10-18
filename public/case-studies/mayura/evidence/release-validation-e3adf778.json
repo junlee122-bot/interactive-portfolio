@@ -1,0 +1,64 @@
+{
+  "file": "Mayura-Korean-1.3-Final.nar",
+  "version": "1.3 Final",
+  "date": "2026-10-18",
+  "sha256": "bc8c963b3259c5b82834232b56f88343b47b0b7a49fedd302702f89072e9c2be",
+  "bytes": 4639105,
+  "zipCRC": "pass",
+  "noUserSaveInArchive": true,
+  "runtimeDictionariesChanged": [
+    "ghost/master/dict-oldgame.dat",
+    "ghost/master/ghost-mayura.dat",
+    "ghost/master/maze.dat",
+    "ghost/master/sentence-mayura.dat"
+  ],
+  "dllsAndDefaultSaveUnchanged": true,
+  "changeCount": 131,
+  "catalogue": {
+    "passed": true,
+    "records": 1397,
+    "slots": 1562,
+    "differentSlots": 0,
+    "titleRecordsRevised": [
+      "トップルジップ"
+    ]
+  },
+  "nativeResponses": 3236,
+  "targetedResponses": 265,
+  "mazeResponses": 278,
+  "sidepathResponses": 37,
+  "gui": {
+    "date": "2026-10-18",
+    "version": "1.3 Final",
+    "attempted": true,
+    "performed": false,
+    "status": "incomplete",
+    "observations": [
+      "Isolated SSP launched with a test menu calling unchanged distribution response keys.",
+      "The beginning of the corrected Game Arts response, 테그저 하고 싶어서, was observed.",
+      "A complete representative response and its layout were not captured or verified."
+    ],
+    "reason": "Another active foreground application occluded the SSP capture regions. Further foreground interaction was stopped to avoid interrupting the user.",
+    "newValidCaptures": 0,
+    "portfolioImages": [],
+    "historicalImagesRetained": 7,
+    "fixtureRecord": "gui-fixture.json",
+    "shutdown": {
+      "method": "SSP Control+Q through the targeted window",
+      "confirmed": true,
+      "evidence": "A fresh sky.list_windows result contained no window from the isolated release-1.3 SSP path."
+    },
+    "limits": [
+      "This attempt is not a completed 1.3 GUI regression.",
+      "Native SHIORI response tests are separately recorded and are not GUI captures.",
+      "Existing portfolio screenshots are historical evidence and are not relabeled as version 1.3 screenshots."
+    ]
+  },
+  "researchCountsUnchanged": {
+    "official": 557,
+    "documented": 806,
+    "series": 20,
+    "candidate": 12,
+    "unresolved": 2
+  }
+}

@@ -1,0 +1,1166 @@
+{
+  "date": "2026-10-18",
+  "version": "1.3 Final",
+  "reviewer": "independent sentence/maze review agent",
+  "passed": true,
+  "scope": "Four edited UTF-8 dictionaries, the unchanged Korean guide dictionary, all 131 recorded correction applications, 115 changed source lines, all 265 existing targeted native-engine responses, and existing regression summaries. No source, NAR, save, or application was modified/restarted in this audit.",
+  "findings": [],
+  "checks": [
+    {
+      "check": "all_approved_edits_replayed_in_order",
+      "passed": true,
+      "detail": {
+        "changes": 131,
+        "failures": []
+      }
+    },
+    {
+      "check": "source_exactly_equals_approved_replay",
+      "passed": true,
+      "detail": [
+        {
+          "file": "dict-oldgame.dat",
+          "matchesReplay": true,
+          "sameLineCount": true,
+          "changedLines": 3,
+          "matchesRecordedChangedLines": true,
+          "sourceSha256": "8d1765906206356aadf2c6e0769472a9aa0fad5f8f954c9803126c13f61a3473",
+          "matchesRecordedSourceHash": true
+        },
+        {
+          "file": "ghost-mayura.dat",
+          "matchesReplay": true,
+          "sameLineCount": true,
+          "changedLines": 13,
+          "matchesRecordedChangedLines": true,
+          "sourceSha256": "51888ac4471a154120f89645659953842883de28229e641a92bdcb9e2fe081bd",
+          "matchesRecordedSourceHash": true
+        },
+        {
+          "file": "ko-guide.dat",
+          "matchesReplay": true,
+          "sameLineCount": true,
+          "changedLines": 0,
+          "matchesRecordedChangedLines": true,
+          "sourceSha256": "4a6d51fb3f2d41b2fb0840b1c71ba53f465a6544109889c034c843828fc2c222",
+          "matchesRecordedSourceHash": true
+        },
+        {
+          "file": "maze.dat",
+          "matchesReplay": true,
+          "sameLineCount": true,
+          "changedLines": 30,
+          "matchesRecordedChangedLines": true,
+          "sourceSha256": "5916d281c274d266b593b1c7147c731cf7cc9238ec996448a383ccc966069773",
+          "matchesRecordedSourceHash": true
+        },
+        {
+          "file": "sentence-mayura.dat",
+          "matchesReplay": true,
+          "sameLineCount": true,
+          "changedLines": 69,
+          "matchesRecordedChangedLines": true,
+          "sourceSha256": "adca8ecaabe667e0cf203450fc14e21ea0bce90c0521c0ba15698380b43e57e4",
+          "matchesRecordedSourceHash": true
+        }
+      ]
+    },
+    {
+      "check": "variables_commands_choices_controls_and_ordered_delimiters_preserved",
+      "passed": true,
+      "detail": {
+        "changedLinesChecked": 115,
+        "failures": [],
+        "note": "Unicode display escapes are removed only for structural control-token comparison. The deliberate stray backslash deletion is checked separately."
+      }
+    },
+    {
+      "check": "all_dictionary_keys_and_line_positions_preserved",
+      "passed": true,
+      "detail": {
+        "failures": []
+      }
+    },
+    {
+      "check": "five_sources_compile_to_package_bytes",
+      "passed": true,
+      "detail": [
+        {
+          "file": "dict-oldgame.dat",
+          "exactCompiledByteMatch": true,
+          "sha256": "e321562d8b2924d4f65570cbf6f9e96537d9866f8bf796fc0565fe13d36e9a8c",
+          "matchesRecordedHash": true
+        },
+        {
+          "file": "ghost-mayura.dat",
+          "exactCompiledByteMatch": true,
+          "sha256": "da53b6b88276123f6139fb08f1e6affd9af23eaf1ab80b6c01e1129f8f6fc22d",
+          "matchesRecordedHash": true
+        },
+        {
+          "file": "ko-guide.dat",
+          "exactCompiledByteMatch": true,
+          "sha256": "c4c214b103feb516a52bd2efb664a40b2fd495630f92c86730a8ff653d23b472",
+          "matchesRecordedHash": true
+        },
+        {
+          "file": "maze.dat",
+          "exactCompiledByteMatch": true,
+          "sha256": "1250f245b8cdfe051e7ad4ecd5f1d49fc6b87a7f5ee61401b18620d4b9d127d7",
+          "matchesRecordedHash": true
+        },
+        {
+          "file": "sentence-mayura.dat",
+          "exactCompiledByteMatch": true,
+          "sha256": "168cb0daabd613322ed40e79be5d03fe7ab5fb2408f336e30fdc778e64379470",
+          "matchesRecordedHash": true
+        }
+      ]
+    },
+    {
+      "check": "sentence_maze_review_exactly_applied",
+      "passed": true,
+      "detail": {
+        "reviewedRecords": 99,
+        "fragmentEdits": 113,
+        "failures": []
+      }
+    },
+    {
+      "check": "100_sentence_boundaries_only_add_space_and_are_observed",
+      "passed": true,
+      "detail": {
+        "total": 100,
+        "observed": 100,
+        "details": [
+          {
+            "file": "maze.dat",
+            "line": 11,
+            "targetKey": "qa.revised.16",
+            "rawBefore": "야\\_u[46]\\w8나",
+            "rawAfter": "야\\_u[46]\\w8\\_u[32]나",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 57,
+            "targetKey": "qa.revised.17",
+            "rawBefore": "다\\_u[46]\\w8한",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]한",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 73,
+            "targetKey": "qa.revised.18",
+            "rawBefore": "다\\_u[46]\\w8조",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]조",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 87,
+            "targetKey": "qa.revised.19",
+            "rawBefore": "다\\_u[46]\\w8후",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]후",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 91,
+            "targetKey": "qa.revised.20",
+            "rawBefore": "다\\_u[46]\\w8돌",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]돌",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 109,
+            "targetKey": "qa.revised.21",
+            "rawBefore": "다\\_u[46]\\w8그",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]그",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 149,
+            "targetKey": "qa.revised.22",
+            "rawBefore": "군\\_u[46]\\w8그",
+            "rawAfter": "군\\_u[46]\\w8\\_u[32]그",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 161,
+            "targetKey": "qa.revised.23",
+            "rawBefore": "다\\_u[46]\\w8서",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]서",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 165,
+            "targetKey": "qa.revised.24",
+            "rawBefore": "다\\_u[46]\\w8표",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]표",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 183,
+            "targetKey": "qa.revised.25",
+            "rawBefore": "다\\_u[46]\\w8문",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]문",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 189,
+            "targetKey": "qa.revised.26",
+            "rawBefore": "다\\_u[46]\\w8이",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]이",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 191,
+            "targetKey": "qa.revised.27",
+            "rawBefore": "다\\_u[46]\\w8이",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]이",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 203,
+            "targetKey": "qa.revised.28",
+            "rawBefore": "요\\_u[46]\\w8요",
+            "rawAfter": "요\\_u[46]\\w8\\_u[32]요",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 205,
+            "targetKey": "qa.revised.29",
+            "rawBefore": "다\\_u[46]\\w8그",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]그",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 205,
+            "targetKey": "qa.revised.29",
+            "rawBefore": "다\\_u[46]\\w8아",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]아",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 215,
+            "targetKey": "qa.revised.30",
+            "rawBefore": "다\\_u[46]\\w8한",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]한",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 227,
+            "targetKey": "qa.revised.31",
+            "rawBefore": "다\\_u[46]\\w8어",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]어",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 227,
+            "targetKey": "qa.revised.31",
+            "rawBefore": "냐\\_u[46]\\w8이",
+            "rawAfter": "냐\\_u[46]\\w8\\_u[32]이",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 233,
+            "targetKey": "qa.revised.32",
+            "rawBefore": "다\\_u[46]\\w8너",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]너",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 239,
+            "targetKey": "qa.revised.33",
+            "rawBefore": "다\\_u[33]\\w8돌",
+            "rawAfter": "다\\_u[33]\\w8\\_u[32]돌",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 245,
+            "targetKey": "qa.revised.34",
+            "rawBefore": "군\\_u[46]\\w8하",
+            "rawAfter": "군\\_u[46]\\w8\\_u[32]하",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 249,
+            "targetKey": "qa.revised.35",
+            "rawBefore": "다\\_u[46]\\w8돌",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]돌",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 251,
+            "targetKey": "qa.revised.36",
+            "rawBefore": "냐\\_u[63]\\w8시",
+            "rawAfter": "냐\\_u[63]\\w8\\_u[32]시",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 257,
+            "targetKey": "qa.revised.37",
+            "rawBefore": "라\\_u[46]\\w8문",
+            "rawAfter": "라\\_u[46]\\w8\\_u[32]문",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 261,
+            "targetKey": "qa.revised.38",
+            "rawBefore": "라\\_u[46]\\w8자",
+            "rawAfter": "라\\_u[46]\\w8\\_u[32]자",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 263,
+            "targetKey": "qa.revised.39",
+            "rawBefore": "냐\\_u[46]\\w8세",
+            "rawAfter": "냐\\_u[46]\\w8\\_u[32]세",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 267,
+            "targetKey": "qa.revised.40",
+            "rawBefore": "군\\_u[46]\\w8하",
+            "rawAfter": "군\\_u[46]\\w8\\_u[32]하",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 267,
+            "targetKey": "qa.revised.40",
+            "rawBefore": "탄\\_u[46]\\w8클",
+            "rawAfter": "탄\\_u[46]\\w8\\_u[32]클",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 267,
+            "targetKey": "qa.revised.40",
+            "rawBefore": "네\\_u[46]\\w8\\s[0]어",
+            "rawAfter": "네\\_u[46]\\w8\\s[0]\\_u[32]어",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 267,
+            "targetKey": "qa.revised.40",
+            "rawBefore": "다\\_u[46]\\w8주",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]주",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 275,
+            "targetKey": "qa.revised.41",
+            "rawBefore": "다\\_u[46]\\w8그",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]그",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 275,
+            "targetKey": "qa.revised.41",
+            "rawBefore": "자\\_u[46]\\w8나",
+            "rawAfter": "자\\_u[46]\\w8\\_u[32]나",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 275,
+            "targetKey": "qa.revised.41",
+            "rawBefore": "네\\_u[33]\\w8그",
+            "rawAfter": "네\\_u[33]\\w8\\_u[32]그",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 275,
+            "targetKey": "qa.revised.41",
+            "rawBefore": "어\\_u[46]\\w8그",
+            "rawAfter": "어\\_u[46]\\w8\\_u[32]그",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 281,
+            "targetKey": "qa.revised.42",
+            "rawBefore": "낌\\_u[46]\\w8누",
+            "rawAfter": "낌\\_u[46]\\w8\\_u[32]누",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 281,
+            "targetKey": "qa.revised.42",
+            "rawBefore": "품\\_u[46]\\w8우",
+            "rawAfter": "품\\_u[46]\\w8\\_u[32]우",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 281,
+            "targetKey": "qa.revised.42",
+            "rawBefore": "다\\_u[46]\\w8그",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]그",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 299,
+            "targetKey": "qa.revised.43",
+            "rawBefore": "야\\_u[46]\\w8그",
+            "rawAfter": "야\\_u[46]\\w8\\_u[32]그",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 301,
+            "targetKey": "qa.revised.44",
+            "rawBefore": "지\\_u[46]\\w8아",
+            "rawAfter": "지\\_u[46]\\w8\\_u[32]아",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 303,
+            "targetKey": "qa.revised.45",
+            "rawBefore": "다\\_u[46]\\w8밝",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]밝",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "maze.dat",
+            "line": 303,
+            "targetKey": "qa.revised.45",
+            "rawBefore": "다\\_u[46]\\w8주",
+            "rawAfter": "다\\_u[46]\\w8\\_u[32]주",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 50,
+            "targetKey": "qa.revised.46",
+            "rawBefore": "다.\\w9그",
+            "rawAfter": "다.\\w9\\_u[32]그",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 188,
+            "targetKey": "qa.revised.51",
+            "rawBefore": "어?\\w8어",
+            "rawAfter": "어?\\w8\\_u[32]어",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 230,
+            "targetKey": "qa.revised.52",
+            "rawBefore": "걸.\\w8상",
+            "rawAfter": "걸.\\w8\\_u[32]상",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 292,
+            "targetKey": "qa.revised.53",
+            "rawBefore": "앗!\\w8크",
+            "rawAfter": "앗!\\w8\\_u[32]크",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 294,
+            "targetKey": "qa.revised.54",
+            "rawBefore": "녀.\\w8비",
+            "rawAfter": "녀.\\w8\\_u[32]비",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 316,
+            "targetKey": "qa.revised.55",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 318,
+            "targetKey": "qa.revised.56",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 320,
+            "targetKey": "qa.revised.57",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 322,
+            "targetKey": "qa.revised.58",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 324,
+            "targetKey": "qa.revised.59",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 326,
+            "targetKey": "qa.revised.60",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 328,
+            "targetKey": "qa.revised.61",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 330,
+            "targetKey": "qa.revised.62",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 332,
+            "targetKey": "qa.revised.63",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 334,
+            "targetKey": "qa.revised.64",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 336,
+            "targetKey": "qa.revised.65",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 338,
+            "targetKey": "qa.revised.66",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 340,
+            "targetKey": "qa.revised.67",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 342,
+            "targetKey": "qa.revised.68",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 344,
+            "targetKey": "qa.revised.69",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 346,
+            "targetKey": "qa.revised.70",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 348,
+            "targetKey": "qa.revised.71",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 350,
+            "targetKey": "qa.revised.72",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 352,
+            "targetKey": "qa.revised.73",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 354,
+            "targetKey": "qa.revised.74",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 356,
+            "targetKey": "qa.revised.75",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 358,
+            "targetKey": "qa.revised.76",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 360,
+            "targetKey": "qa.revised.77",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 362,
+            "targetKey": "qa.revised.78",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 364,
+            "targetKey": "qa.revised.79",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 366,
+            "targetKey": "qa.revised.80",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 368,
+            "targetKey": "qa.revised.81",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 370,
+            "targetKey": "qa.revised.82",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 372,
+            "targetKey": "qa.revised.83",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 374,
+            "targetKey": "qa.revised.84",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 376,
+            "targetKey": "qa.revised.85",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 378,
+            "targetKey": "qa.revised.86",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 380,
+            "targetKey": "qa.revised.87",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 382,
+            "targetKey": "qa.revised.88",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 384,
+            "targetKey": "qa.revised.89",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 386,
+            "targetKey": "qa.revised.90",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 388,
+            "targetKey": "qa.revised.91",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 390,
+            "targetKey": "qa.revised.92",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 392,
+            "targetKey": "qa.revised.93",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 394,
+            "targetKey": "qa.revised.94",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 396,
+            "targetKey": "qa.revised.95",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 396,
+            "targetKey": "qa.revised.95",
+            "rawBefore": "가.\\w8애",
+            "rawAfter": "가.\\w8\\_u[32]애",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 398,
+            "targetKey": "qa.revised.96",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 400,
+            "targetKey": "qa.revised.97",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 402,
+            "targetKey": "qa.revised.98",
+            "rawBefore": "다.\\w8오",
+            "rawAfter": "다.\\w8\\_u[32]오",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 412,
+            "targetKey": "qa.revised.99",
+            "rawBefore": "지.\\w9많",
+            "rawAfter": "지.\\w9\\_u[32]많",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 421,
+            "targetKey": "qa.revised.100",
+            "rawBefore": "지.\\w8그",
+            "rawAfter": "지.\\w8\\_u[32]그",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 474,
+            "targetKey": "qa.revised.102",
+            "rawBefore": "까.\\w8하",
+            "rawAfter": "까.\\w8\\_u[32]하",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 651,
+            "targetKey": "qa.revised.106",
+            "rawBefore": "라.\\w8유",
+            "rawAfter": "라.\\w8\\_u[32]유",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 665,
+            "targetKey": "qa.revised.107",
+            "rawBefore": "아.\\w8나",
+            "rawAfter": "아.\\w8\\_u[32]나",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 681,
+            "targetKey": "qa.revised.108",
+            "rawBefore": "지.\\w8아",
+            "rawAfter": "지.\\w8\\_u[32]아",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 683,
+            "targetKey": "qa.revised.109",
+            "rawBefore": "다.\\w8남",
+            "rawAfter": "다.\\w8\\_u[32]남",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 685,
+            "targetKey": "qa.revised.110",
+            "rawBefore": "군.\\w8폴",
+            "rawAfter": "군.\\w8\\_u[32]폴",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          },
+          {
+            "file": "sentence-mayura.dat",
+            "line": 744,
+            "targetKey": "qa.revised.111",
+            "rawBefore": "거.\\w8냉",
+            "rawAfter": "거.\\w8\\_u[32]냉",
+            "onlyAddedOneSpaceEscape": true,
+            "observedInTargetResponse": true
+          }
+        ]
+      }
+    },
+    {
+      "check": "106_168_comma_escape_and_complete_utterance",
+      "passed": true,
+      "detail": [
+        {
+          "line": 106,
+          "targetKey": "qa.revised.48",
+          "sourceUsesEscapedComma": true,
+          "rawCommaCountUnchanged": true,
+          "wholeReplyObserved": true,
+          "responses": [
+            "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\0\\s[3]있지 우뉴. 코모도어 CD32 위에 둔 『올 어바웃 닥터 미크로』 못 봤어?\\w5\\n\\n\\1\\s[10]아, 그거라면 루안 칸 녀석이 빌려 갔다.\\e\r\n\r\n"
+          ]
+        },
+        {
+          "line": 168,
+          "targetKey": "qa.revised.50",
+          "sourceUsesEscapedComma": true,
+          "rawCommaCountUnchanged": true,
+          "wholeReplyObserved": true,
+          "responses": [
+            "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\0\\s[0]「격론! 비디오 게임」에서 미스터 장 특집 실었던 게 몇 월호더라?\\w9\\n\\n\\1\\s[10]아, 그거라면 한참 전에 손손 녀석이 그 부분만 뜯어 갔다.\\e\r\n\r\n"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "457_stray_backslash_removed",
+      "passed": true,
+      "detail": {
+        "line": 457,
+        "targetKey": "qa.revised.101",
+        "responses": [
+          "SHIORI/2.6 200 OK\r\nCharset: UTF-8\r\nSentence: \\0\\s[4]위아래로 빔을 못 쏘는 투탕캄은 시테오쿠네~.\\n\\n\\w8\\1\\s[10]무르군. 그게 절묘한 게임성을 만들어 내는 거다.\\w8\\0그런 거야?\\e\r\n\r\n"
+        ],
+        "limit": "This verifies source and native engine response, not a new SSP GUI observation."
+      }
+    },
+    {
+      "check": "target_log_count_and_repetition_coverage",
+      "passed": true,
+      "detail": {
+        "responses": 265,
+        "testedChangedLines": 115,
+        "allChangedLinesCovered": true,
+        "allExpectedRepetitionsObserved": true
+      }
+    },
+    {
+      "check": "target_responses_success_and_no_unexpanded_text",
+      "passed": true,
+      "detail": {
+        "responsesChecked": 265,
+        "notAnExhaustiveRandomCombinationProof": true
+      }
+    },
+    {
+      "check": "five_quote_attributions_remain_unknown_and_quote_list_unchanged",
+      "passed": true,
+      "detail": {
+        "branches": [
+          6,
+          12,
+          16,
+          18,
+          22
+        ],
+        "statuses": [
+          "미확인",
+          "미확인",
+          "미확인",
+          "미확인",
+          "미확인"
+        ],
+        "oWordRecordsUnchanged": true,
+        "researchJsonSha256": "12e5ada3141f45956b7c5c7f8a44e140278124daba8bacf142b56acad5880083"
+      }
+    },
+    {
+      "check": "existing_regression_reports_read_and_consistent",
+      "passed": true,
+      "detail": {
+        "validation-final.json": {
+          "passed": true,
+          "responses": 3236,
+          "sha256": "dcfeb3ccc02f5d6529cf830d9e7f6fd94a9a6687deb806df0a29b93853b2d03d"
+        },
+        "playthrough-result.json": {
+          "passed": true,
+          "responses": 278,
+          "sha256": "7d6c6e748f12f5c321fda997f5db2baf430076f4395ef73bb036687b7ca1ccc6"
+        },
+        "sidepaths-result.json": {
+          "passed": true,
+          "responses": 37,
+          "sha256": "c17f749e3dbd6a1dd241a85587dd600b30533795e1f6e40d263be8fd808f1c72"
+        }
+      }
+    }
+  ],
+  "compileReviewedAssessment": {
+    "path": "work\\release-1.3\\compile-reviewed.py",
+    "verdict": "PASS within its stated structural scope",
+    "independentConfirmation": "All edits were replayed from the final-release baseline without importing or executing the builder. Complete source output, ordered raw punctuation, variable and control tokens, and compiled package bytes agree.",
+    "limit": "Structural equality does not alone prove translation quality. Semantic review covers the approved correction set and the prior full sentence/maze comparison, not a fresh complete retranslation of all four dictionaries."
+  },
+  "semanticAssessment": {
+    "106": "The third party remains the borrower; the complete answer is returned with a visible comma.",
+    "168": "The third party tears the passage out and takes it away; the final answer is complete.",
+    "457": "The accidental backslash before the Korean syllable is gone, preserving the speaker switch and question.",
+    "100Boundaries": "All 100 approved inserts add exactly one Unicode space. Existing pauses, faces, variables, command order and choice destinations are unchanged; every resulting fragment occurs in its associated native-engine log.",
+    "otherReviewedEdits": "The remaining sentence/maze corrections match the prior proposal byte-for-byte as UTF-8 text. The ghost/title changes were read at their final source locations; no new contradiction found."
+  },
+  "limits": [
+    "Existing native-engine logs were audited; this pass did not rerun the engine or SSP GUI.",
+    "The targeted fixtures sample random expressions eight times where applicable; ordinary variable alternatives are not exhaustively enumerated. No claim covers every possible randomly assembled utterance.",
+    "The 3236/278/37 regression counts are verified from their saved result files. Full baseline and playthrough logs were not reread response-by-response in this pass.",
+    "Five uncertain quote attributions remain uncertain; no new primary source or attribution was introduced.",
+    "The archangel feather natural unlock remains unavailable in the original final edition; the existing sidepath report explicitly limits that check to a test flag fixture."
+  ],
+  "inputs": {
+    "corrections-applied.json": "e7fa745efe14ffe6a124f5de01dccd8931534df54a682a4134ed3129c05d9191",
+    "target-log.json": "3dd8189fb02ac0a086dd9a73eba9c0228f12f1b3ded2afe978df3d0ee2a69bdb",
+    "target-validation.json": "fd337349c619c7599636fdb33c526d567f17eef23ca500cf5432b4a0e884890d",
+    "compile-reviewed.py": "468b0820fcc3f314c4a8cc591e0810308ea598876e3cd2f50131ec7d3e0a315d",
+    "audit-sentences-maze.json": "69ee625ebb700f02f7e6a73b6ab69085f51b21481e36542e235dbdbd4372811e"
+  }
+}

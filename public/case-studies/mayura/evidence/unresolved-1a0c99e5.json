@@ -1,0 +1,201 @@
+[
+  {
+    "japanese": "プレス・クラブ",
+    "patchKorean": "프레스 클럽",
+    "originalLocations": [
+      "o.game.etc:34"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 34,
+      "before": [
+        "ボンバーマン",
+        "ラビリンスランナー",
+        "コンストラクターズ･グランプリ"
+      ],
+      "after": [
+        "オーサム",
+        "セブンカラーズ",
+        "レミングス"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      },
+      "reviewProvenance": "v7에서 수행한 일본어 원문 대조 기록을 승계함. 이 항목을 v8 신규 원문 재검색으로 집계하지 않음."
+    },
+    "identity": "プレス・クラブ — 작품 식별 불가",
+    "category": "unresolved",
+    "previousCategory": "unresolved",
+    "checkedDate": "2026-10-17",
+    "researchRound": 9,
+    "status": "전체 대본을 연결할 정확한 작품 식별 근거 미확보",
+    "reason": "원문은 독립 게임명 선택지다. 이번 정확 표제·표기 변형 검색과 공개 색인 확인에서도 원게임·기종·제작사를 연결하는 기록을 찾지 못했다.",
+    "newEvidence": [
+      {
+        "title": "게임보존협회 공개 데이터베이스 색인",
+        "url": "https://www.gamepres.org/catalog-index/",
+        "sourceType": "소장·서지 색인 재확인",
+        "accessScope": "9608 records라고 표시된 공개 HTML을 내려받아 태그 제거·NFKC 및 공백/가운뎃점 정규화 후 두 제목 검색",
+        "supports": "정확한 두 표제는 검출되지 않음. 서지 색인이며 원게임 전체 대본이나 공략집 본문이 아니다.",
+        "newThisRound": false
+      },
+      {
+        "title": "Oh!FM-7 フ·ク·ヤ 색인",
+        "urls": [
+          "https://fm-7.com/museum/softwares/indexes-28",
+          "https://fm-7.com/museum/softwares/indexes-08",
+          "https://fm-7.com/museum/softwares/indexes-36"
+        ],
+        "sourceType": "후대 기종별 색인",
+        "accessScope": "세 색인 HTML의 전체 텍스트 검색, 野球拳 두 상품 상세 페이지와 갤러리 본문 확인",
+        "supports": "프레스 클럽과 그래픽 야구권의 정확한 표제 없음. ク의 グラフィック野球ゲーム과 ヤ의 野球拳을 서로 합치지 않음.",
+        "newThisRound": true
+      }
+    ],
+    "newFindings": [
+      "게임 제목을 확인하는 1차 자료를 새로 찾지 못했다. 검색에 나오는 기자클럽·음반사·향수·식당은 작품 식별 근거로 채택하지 않았다."
+    ],
+    "gameplayEvidence": [],
+    "fullScriptStatus": "미확보. 대본 전체를 읽었다는 주장을 하지 않는다.",
+    "changes": [
+      "미확인 두 게임에 대해서는 새 공략집 본문이나 전체 대본 확보 성과가 없다는 점을 명시했다."
+    ],
+    "remainingLimits": [
+      "정확한 표제로 된 원매뉴얼·원게임 전체 문자열을 확보하지 못했다.",
+      "검색 미검출은 부존재나 원문의 오기를 입증하지 않는다.",
+      "이전 판독 지면과 이번 공개 색인 재확인은 새 공략집 열람 수에 포함하지 않는다."
+    ],
+    "searchQueries": [
+      "\"プレスクラブ\" ゲーム レトロ",
+      "\"プレス・クラブ\" パソコン",
+      "\"プレスクラブ\" マイコン",
+      "\"PRESS CLUB\" \"MSX\"",
+      "\"PRESS CLUB\" \"PC-88\"",
+      "\"プレスクラブ\" site:gamepres.org",
+      "\"プレス\" \"クラブ\" site:retropc.net"
+    ]
+  },
+  {
+    "japanese": "グラフィック野球拳",
+    "patchKorean": "그래픽 야구권",
+    "originalLocations": [
+      "o.game.etc:133"
+    ],
+    "contextualEvidence": {
+      "file": "work/decoded/dict-oldgame.dat",
+      "line": 76,
+      "dictionaryKey": "o.game.etc",
+      "zeroBasedIndex": 133,
+      "before": [
+        "ファンタジー",
+        "スカイデストロイヤー",
+        "ＤＯＭＥ"
+      ],
+      "after": [
+        "維新の嵐",
+        "パルテナの鏡",
+        "アンジェラス"
+      ],
+      "exactOccurrencesInEtc": 1,
+      "otherDialogueMentions": [],
+      "method": "제공된 일본어 원본의 76행 쉼표 선택지를 그대로 분해하고, work/decoded/*.dat 전체에서 표제·영문·핵심 별칭을 재검색했다.",
+      "limits": "주변은 독립 무작위 게임명 선택지다. 목록 순서와 o.game.etc라는 이름만으로 기종·회사·연대를 지정하지 않는다.",
+      "duplicateAudit": {
+        "slots": 1076,
+        "exactDuplicateNames": 56,
+        "extraDuplicateSlots": 57,
+        "examples": {
+          "ボンバーマン": 2,
+          "ザ・スキーム": 2,
+          "マデリーン": 2,
+          "オルゴール": 2
+        }
+      },
+      "reviewProvenance": "v7에서 수행한 일본어 원문 대조 기록을 승계함. 이 항목을 v8 신규 원문 재검색으로 집계하지 않음."
+    },
+    "identity": "グラフィック野球拳 — 정확한 상품 표제 미확인",
+    "category": "unresolved",
+    "previousCategory": "unresolved",
+    "checkedDate": "2026-10-17",
+    "researchRound": 9,
+    "status": "전체 대본을 연결할 정확한 작품 식별 근거 미확보",
+    "reason": "원문은 독립 게임명 선택지다. 이번 정확 표제·표기 변형 검색과 공개 색인 확인에서도 원게임·기종·제작사를 연결하는 기록을 찾지 못했다.",
+    "newEvidence": [
+      {
+        "title": "게임보존협회 공개 데이터베이스 색인",
+        "url": "https://www.gamepres.org/catalog-index/",
+        "sourceType": "소장·서지 색인 재확인",
+        "accessScope": "9608 records라고 표시된 공개 HTML을 내려받아 태그 제거·NFKC 및 공백/가운뎃점 정규화 후 두 제목 검색",
+        "supports": "정확한 두 표제는 검출되지 않음. 서지 색인이며 원게임 전체 대본이나 공략집 본문이 아니다.",
+        "newThisRound": false
+      },
+      {
+        "title": "Oh!FM-7 フ·ク·ヤ 색인",
+        "urls": [
+          "https://fm-7.com/museum/softwares/indexes-28",
+          "https://fm-7.com/museum/softwares/indexes-08",
+          "https://fm-7.com/museum/softwares/indexes-36"
+        ],
+        "sourceType": "후대 기종별 색인",
+        "accessScope": "세 색인 HTML의 전체 텍스트 검색, 野球拳 두 상품 상세 페이지와 갤러리 본문 확인",
+        "supports": "프레스 클럽과 그래픽 야구권의 정확한 표제 없음. ク의 グラフィック野球ゲーム과 ヤ의 野球拳을 서로 합치지 않음.",
+        "newThisRound": true
+      },
+      {
+        "title": "허드슨 FM판 野球拳 실제 타이틀 화면",
+        "url": "https://fm-7.com/museum/products/r7t6f4t4/gallery",
+        "imageURL": "https://fm-7.com/museum/products/r7t6f4t4/r7t6f4t4-01-01-1-0001.png",
+        "sourceType": "후대 보존소에 수록된 원게임 타이틀 캡처",
+        "accessScope": "640×400 타이틀 화면 1장 직접 판독. 조작 중 화면·승패 분기·엔딩은 읽지 않음.",
+        "supports": "타이틀은 「ヤキュウケン」이고 Hudson Soft Corporation 저작권 표시가 보인다. グラフィック 접두어나 마유라 표제와의 별칭 관계는 이 화면에 없다.",
+        "newThisRound": true,
+        "localEvidence": "work/research-v9/root-sources/hudson-fm-title.png",
+        "sha256": "66ad7a08f5ff7e04e8ee405abc607d343e08eab915fef10c049f39fdc0e82385"
+      }
+    ],
+    "newFindings": [
+      "허드슨 FM판의 실제 타이틀 화면을 추가로 읽었다. 표시되는 제목은 ヤキュウケン이며 마유라의 전체 표제와 일치하지 않는다. 별칭 가능성 자체를 배제한 것은 아니다.",
+      "九十九電機 FM판 상세 페이지는 패키지 野球拳·화면 ヤキュウ-ケン·테이프 野球けん을 구별한다. 이는 후대 자료의 설명이며 이번에 해당 실물 세 점을 직접 읽은 것은 아니다."
+    ],
+    "gameplayEvidence": [
+      {
+        "url": "https://fm-7.com/museum/products/r7t6f4t4/gallery",
+        "finding": "타이틀과 회사 표기를 확인한 범위만 증거로 사용한다.",
+        "isFullGameScript": false
+      }
+    ],
+    "fullScriptStatus": "미확보. 대본 전체를 읽었다는 주장을 하지 않는다.",
+    "changes": [
+      "미확인 두 게임에 대해서는 새 공략집 본문이나 전체 대본 확보 성과가 없다는 점을 명시했다."
+    ],
+    "remainingLimits": [
+      "정확한 표제로 된 원매뉴얼·원게임 전체 문자열을 확보하지 못했다.",
+      "검색 미검출은 부존재나 원문의 오기를 입증하지 않는다.",
+      "이전 판독 지면과 이번 공개 색인 재확인은 새 공략집 열람 수에 포함하지 않는다."
+    ],
+    "searchQueries": [
+      "\"グラフィック野球拳\" ゲーム",
+      "\"グラフィックやきゅうけん\"",
+      "\"Graphic Yakyuken\"",
+      "\"Graphic Yakyuuken\"",
+      "\"野球拳\" \"BASICゲームブック\"",
+      "\"野球拳\" \"マイコンゲームの本\"",
+      "\"グラフィック\" \"野球拳\" \"MZ-80B\"",
+      "\"グラフィック\" \"野球拳\" \"FM-8\""
+    ]
+  }
+]

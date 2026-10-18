@@ -1,0 +1,503 @@
+{
+  "scope": {
+    "date": "2026-10-18",
+    "task": "게임명·제작사·주요 고유명 목록과 일상대사의 원문 및 현행 카탈로그 비교 감사",
+    "sourceModified": false,
+    "uniqueGameRecords": 1397,
+    "nonemptyGameSlots": 1562,
+    "gameCatalogueMismatchesBeforeThisAudit": [],
+    "method": [
+      "CP932 일본어 원문과 UTF-8 1.2 Final 편집 소스를 키/0-based 쉼표 슬롯으로 대조",
+      "1,397 게임 레코드의 originalLocations 1,562개를 현행 한국어 목록과 전수 대조",
+      "일본어 게임명·인명·회사명·기체명·잡지명은 Unicode NFKC 및 공백/중점 정규화로 일상대사의 표기 차이를 탐지하고 문맥 수동 확인",
+      "o.name 252개, o.pc 144개, o.corp 209개, o.veh 95개, o.mag 57개를 일본어/한국어 쌍으로 읽어 명백한 오음·누락을 선별",
+      "새 웹 확인은 제작사·권리자 공식 자료를 우선 사용하고 공식 한국어 표기 근거와 원표제 식별 근거를 구분"
+    ],
+    "recommendationCounts": {
+      "translation-error": 2,
+      "original-typo": 1,
+      "editorial-consistency": 8
+    }
+  },
+  "findings": [
+    {
+      "file": "ghost-mayura.dat",
+      "key": "rs.ゲームアーツ",
+      "line": 1055,
+      "original": "テグザー",
+      "originalContext": "\\0\\s[5]テグザーやりたくて８８買ったよね。\\w8\\1\\s[10]ここには足向けて寝られん。\\e",
+      "before": "덱스터",
+      "after": "테그저",
+      "proposedContext": "\\0\\s[5]테그저 하고 싶어서 88을 샀지.\\w8\\1\\s[10]이 회사엔 신세를 많이 졌지.\\e",
+      "reason": "원문은 ゲームアーツ의 テグザー이며 제작사 공식 자료는 THEXDER로 병기한다. 덱스터는 이 표제와 대응하지 않는다. 사전 o.game.etc:871 및 기체 o.veh:10에서 이미 사용하는 테그저로 복구한다. o.corp:94 日本デクスタ의 니혼 덱스터는 별개 제작사이므로 치환하지 않는다.",
+      "confidence": "high",
+      "category": "translation-error",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "rs.ゲームアーツ"
+        },
+        {
+          "title": "9차 조사 카탈로그의 현행 한국어 표기",
+          "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+          "locator": [
+            "o.game.etc:871"
+          ],
+          "japanese": "テグザー",
+          "patchKorean": "테그저",
+          "category": "official"
+        },
+        {
+          "title": "Game Arts 제품 정보: テグザー (THEXDER)",
+          "url": "https://www.gamearts.co.jp/ja/products/pc-thexder.html",
+          "supports": "제작사가 일본어 テグザー·영문 THEXDER와 PC-8801 계열 발매를 함께 명시한다. 대사의 ゲームアーツ·88 문맥과 일치한다.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        },
+        {
+          "title": "EGG 콘솔 テグザー PC-8801mkIISR",
+          "url": "https://www.amusement-center.com/project/egg/console/detail.php?id=0002",
+          "supports": "현재 공식 복각 상품의 일본어 표제 및 기종을 확인한다. 한국어 테그저라는 표기의 공식성은 입증하지 않는다.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        }
+      ]
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "key": "rs.チュンソフト",
+      "line": 1083,
+      "original": "ポートピア",
+      "originalContext": "\\0\\s[0]ドアドアとポートピアね。\\w8\\1\\s[10]ドラクエを忘れるな。\\e",
+      "before": "포토피아",
+      "after": "포트피아",
+      "proposedContext": "\\0\\s[0]도어도어랑 포트피아네.\\w8\\1\\s[10]드래곤 퀘스트를 잊지 마.\\e",
+      "reason": "원문 ポートピア와 권리자 영문 PORTOPIA에 대응하는 기존 목록 표기는 포트피아다. 대사만 포토피아로 잘못 옮겨진 부분을 고친다. 원문의 약칭은 유지하며 연속 살인사건이라는 긴 부제를 새로 추가하지 않는다.",
+      "confidence": "high",
+      "category": "translation-error",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "rs.チュンソフト"
+        },
+        {
+          "title": "9차 조사 카탈로그의 현행 한국어 표기",
+          "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+          "locator": [
+            "o.game.etc:983"
+          ],
+          "japanese": "ポートピア連続殺人事件",
+          "patchKorean": "포트피아 연속 살인사건",
+          "category": "documented"
+        },
+        {
+          "title": "Square Enix: THE PORTOPIA SERIAL MURDER CASE",
+          "url": "https://www.jp.square-enix.com/ai-tech-preview/portopia/jp/",
+          "supports": "PC판 ポートピア連続殺人事件와 PORTOPIA를 연결한다. 1983년 작품과 후대 기술 데모의 명칭 관계를 설명한다.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        }
+      ]
+    },
+    {
+      "file": "dict-oldgame.dat",
+      "key": "o.pc:61",
+      "line": 15,
+      "slotIndexBase": 0,
+      "original": "ＩＮＴＥＬＬＶＩＳＩＯＮ",
+      "before": "INTELLVISION",
+      "after": "Intellivision",
+      "reason": "일본어 원문 자체가 ＩＮＴＥＬＬＶＩＳＩＯＮ으로 첫 LL 뒤 I를 빠뜨렸다. 기기 목록이라는 문맥과 정확한 나머지 철자로 Mattel의 Intellivision임을 식별할 수 있다. 권리자 Atari 공식 표기로 보정한다. 번역 과정의 누락이 아니라 원문 오기 정정으로 기록하며 원문 철자는 이 감사 기록에 보존한다.",
+      "confidence": "high",
+      "category": "original-typo",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/dict-oldgame.dat",
+          "locator": "o.pc:61"
+        },
+        {
+          "title": "Atari 공식 Intellivision 역사",
+          "url": "https://atari.com/pages/intellivision",
+          "supports": "the history of INTELLIVISION 절에서 Mattel Electronics의 원래 가정용 기기 및 정확한 Intellivision 철자를 명시한다. 열람 텍스트 349~351행.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        }
+      ]
+    },
+    {
+      "file": "dict-oldgame.dat",
+      "key": "o.game.etc:229",
+      "line": 76,
+      "slotIndexBase": 0,
+      "original": "トップルジップ",
+      "before": "토플 짚",
+      "after": "토플 집",
+      "reason": "공식 일본어·영문 표제는 トップルジップ / Topple Zip이며 집과 짚의 차이는 별개 게임을 뜻하지 않는다. 공식 한국어명이라는 주장은 하지 않는다. 최종 편집 결정에 따라 이미 대사 rs.ボーステック에서 쓰는 토플 집을 기준으로 목록 및 기체명도 통일한다. 원래 대사의 토플 집은 변경하지 않는다.",
+      "confidence": "high",
+      "category": "editorial-consistency",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/dict-oldgame.dat",
+          "locator": "o.game.etc:229"
+        },
+        {
+          "title": "9차 조사 카탈로그의 현행 한국어 표기",
+          "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+          "locator": [
+            "o.game.etc:229"
+          ],
+          "japanese": "トップルジップ",
+          "patchKorean": "토플 짚",
+          "category": "official"
+        },
+        {
+          "title": "D4 공식: トップルジップ MSX2판 복각",
+          "url": "https://d4e.co.jp/20251028/4890",
+          "supports": "일본어 상품명 トップルジップ를 확인한다.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        },
+        {
+          "title": "D4 공식 보도자료: Topple Zip 타이틀 화면",
+          "url": "https://www.d4e.co.jp/info/media/20251028_d4e_newsrelease.pdf",
+          "supports": "1쪽의 실제 타이틀 화면에 영문 Topple Zip가 보인다. 집/짚 중 공식 한국어 표기를 입증하는 자료는 아니다.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        }
+      ]
+    },
+    {
+      "file": "dict-oldgame.dat",
+      "key": "o.veh:12",
+      "line": 57,
+      "slotIndexBase": 0,
+      "original": "トップルジップ",
+      "before": "토플 짚",
+      "after": "토플 집",
+      "reason": "공식 일본어·영문 표제는 トップルジップ / Topple Zip이며 집과 짚의 차이는 별개 게임을 뜻하지 않는다. 공식 한국어명이라는 주장은 하지 않는다. 최종 편집 결정에 따라 이미 대사 rs.ボーステック에서 쓰는 토플 집을 기준으로 목록 및 기체명도 통일한다. 원래 대사의 토플 집은 변경하지 않는다.",
+      "confidence": "high",
+      "category": "editorial-consistency",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/dict-oldgame.dat",
+          "locator": "o.veh:12"
+        },
+        {
+          "title": "9차 조사 카탈로그의 현행 한국어 표기",
+          "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+          "locator": [
+            "o.game.etc:229"
+          ],
+          "japanese": "トップルジップ",
+          "patchKorean": "토플 짚",
+          "category": "official"
+        },
+        {
+          "title": "D4 공식: トップルジップ MSX2판 복각",
+          "url": "https://d4e.co.jp/20251028/4890",
+          "supports": "일본어 상품명 トップルジップ를 확인한다.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        },
+        {
+          "title": "D4 공식 보도자료: Topple Zip 타이틀 화면",
+          "url": "https://www.d4e.co.jp/info/media/20251028_d4e_newsrelease.pdf",
+          "supports": "1쪽의 실제 타이틀 화면에 영문 Topple Zip가 보인다. 집/짚 중 공식 한국어 표기를 입증하는 자료는 아니다.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        }
+      ]
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "key": "rs.マイクロキャビン",
+      "line": 1071,
+      "original": "はーりぃふぉっくす",
+      "originalContext": "\\1\\s[10]ここも説明不要。\\w8\\0\\s[1]セイレーンとかはーりぃふぉっくすとかリメイクしてよ～。\\e",
+      "before": "해리 폭스",
+      "after": "하리 폭스",
+      "proposedContext": "\\1\\s[10]여기도 설명 필요 없음.\\w8\\0\\s[1]세이렌이나 하리 폭스 같은 거 리메이크해 줘~.\\e",
+      "reason": "제작사·동반 작품 문맥과 공식 복각 표제 は～りぃふぉっくす로 같은 작품임을 확인했다. 영어 Harry/Hurry 표기의 우열을 단정하는 교정이 아니라 일본어 기준 및 기존 목록 o.game.etc:553의 하리 폭스로 편집 표기를 통일한다.",
+      "confidence": "high",
+      "category": "editorial-consistency",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "rs.マイクロキャビン"
+        },
+        {
+          "title": "9차 조사 카탈로그의 현행 한국어 표기",
+          "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+          "locator": [
+            "o.game.etc:553"
+          ],
+          "japanese": "はーりーふぉっくす",
+          "patchKorean": "하리 폭스",
+          "category": "documented"
+        },
+        {
+          "title": "D4 공식 PC-8801판 복각 공지",
+          "url": "https://d4e.co.jp/20151222/2062",
+          "supports": "は～りぃふぉっくす·マイクロキャビン 및 원작 설명을 함께 제시한다.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        },
+        {
+          "title": "현행 EGG 콘솔 は～りぃふぉっくす",
+          "url": "https://www.amusement-center.com/project/egg/console/detail.php?id=ecsw0140&lang=",
+          "supports": "일본어 상품명과 마이크로캐빈의 1984년 작품이라는 정보를 확인한다.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        }
+      ]
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "key": "rs.マイクロネット",
+      "line": 1085,
+      "original": "ハーベスト",
+      "originalContext": "\\0\\s[0]ミルキーウェイとかハーベストとか。\\w8\\1\\s[10]最近出してるゲームの方が有名だな。\\e",
+      "before": "하베스트",
+      "after": "하비스트",
+      "proposedContext": "\\0\\s[0]밀키웨이나 하비스트 같은 거.\\w8\\1\\s[10]최근에 내는 게임이 더 유명하지.\\e",
+      "reason": "원문·대사의 제작사 マイクロネット와 카탈로그의 같은 ハーベスト가 대응한다. 하베스트를 틀린 게임명으로 단정하지 않고 기존 목록 o.game.etc:900과 같은 하비스트로 편집상 통일한다. 공식 한국어명은 확인하지 않았다.",
+      "confidence": "high",
+      "category": "editorial-consistency",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "rs.マイクロネット"
+        },
+        {
+          "title": "9차 조사 카탈로그의 현행 한국어 표기",
+          "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+          "locator": [
+            "o.game.etc:900"
+          ],
+          "japanese": "ハーベスト",
+          "patchKorean": "하비스트",
+          "category": "documented"
+        },
+        {
+          "title": "게임보존협회 소장품 ハーベスト",
+          "url": "https://www.gamepres.org/catalog/?id=8811003832008",
+          "supports": "マイクロネット의 PC-8801 제품 및 표제 ハーベスト를 확인한다. 한국어 음역 우열의 근거는 아니다.",
+          "type": "실물 소장기관 서지",
+          "checkedDate": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "key": "rs.テクノソフト",
+      "line": 1090,
+      "original": "サンダーフォース",
+      "originalContext": "\\0\\s[0]サンダーフォースだね。\\w8\\1\\s[10]当時は新鮮だったな。\\e",
+      "before": "썬더 포스",
+      "after": "선더 포스",
+      "proposedContext": "\\0\\s[0]선더 포스네.\\w8\\1\\s[10]그때는 신선했지.\\e",
+      "reason": "일상 대사의 썬더와 게임 목록의 선더가 동일 시리즈에서 혼용된다. 해당 제작사와 공식 시리즈명의 대응을 확인했으며 기존 목록의 선더 포스로 편집상 통일한다. 원문에 없는 AC나 III/IV를 추가하거나 판본을 바꾸지 않는다.",
+      "confidence": "high",
+      "category": "editorial-consistency",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "rs.テクノソフト"
+        },
+        {
+          "title": "9차 조사 카탈로그의 현행 한국어 표기",
+          "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+          "locator": [
+            "o.game.etc:497",
+            "o.game.etc:873"
+          ],
+          "japanese": "サンダーフォース",
+          "patchKorean": "선더 포스",
+          "category": "documented"
+        },
+        {
+          "title": "SEGA 공식: サンダーフォース IV",
+          "url": "https://archives.sega.jp/segaages/tf4/",
+          "supports": "サンダーフォース / THUNDER FORCE가 테크노소프트의 시리즈임을 확인한다. 이 후대 IV 소개를 대사의 특정 판본 확정으로 사용하지 않는다.",
+          "checkedDate": "2026-10-18",
+          "type": "공식·권리자 1차 자료"
+        }
+      ]
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "key": "rs.バンゲリング帝国復興計画",
+      "line": 1121,
+      "original": "バンゲリングベイ",
+      "originalContext": "\\1\\s[10]バンゲリングベイの素晴らしさを伝えるサイトだ。\\w8クソゲーだと思ってる奴は、一度ここを見てみるといい。\\e",
+      "before": "번겔링 베이",
+      "after": "밴게링 베이",
+      "proposedContext": "\\1\\s[10]밴게링 베이의 훌륭함을 알리는 사이트다.\\w8망겜이라고 생각하는 녀석은 한번 봐 둬.\\e",
+      "reason": "원문 게임명과 사이트 문맥이 동일하며 카탈로그 o.game의 기존 표기는 밴게링 베이다. 번겔링과 밴게링 사이의 공식 한국어 우열을 주장하지 않고 동일명에 대한 패치 내부 표기만 통일한다.",
+      "confidence": "high",
+      "category": "editorial-consistency",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "rs.バンゲリング帝国復興計画"
+        },
+        {
+          "title": "9차 조사 카탈로그의 현행 한국어 표기",
+          "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+          "locator": [
+            "o.game.etc:693"
+          ],
+          "japanese": "バンゲリングベイ",
+          "patchKorean": "밴게링 베이",
+          "category": "documented"
+        }
+      ]
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "key": "rs.チュンソフト",
+      "line": 1083,
+      "original": "ドアドア",
+      "originalContext": "\\0\\s[0]ドアドアとポートピアね。\\w8\\1\\s[10]ドラクエを忘れるな。\\e",
+      "before": "도어도어",
+      "after": "도어 도어",
+      "proposedContext": "\\0\\s[0]도어 도어랑 포토피아네.\\w8\\1\\s[10]드래곤 퀘스트를 잊지 마.\\e",
+      "reason": "원문 ドアドア는 동일하다. 기존 목록 o.game의 도어 도어와 띄어쓰기를 일치시키는 편집 교정이며 작품 식별 또는 발음 오류 정정으로 세지 않는다.",
+      "confidence": "high",
+      "category": "editorial-consistency",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "rs.チュンソフト"
+        },
+        {
+          "title": "9차 조사 카탈로그의 현행 한국어 표기",
+          "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+          "locator": [
+            "o.game.etc:877"
+          ],
+          "japanese": "ドアドア",
+          "patchKorean": "도어 도어",
+          "category": "documented"
+        }
+      ]
+    },
+    {
+      "file": "ghost-mayura.dat",
+      "key": "rs.ジャレコ",
+      "line": 1057,
+      "original": "忍者くん",
+      "originalContext": "\\0\\s[0]忍者くんはここの作品じゃないんだよね。\\w8\\1\\s[10]ＵＰＬだな。\\e",
+      "before": "닌자 군",
+      "after": "닌자군",
+      "proposedContext": "\\0\\s[0]닌자군은 이 회사 작품이 아니지.\\w8\\1\\s[10]UPL이지.\\e",
+      "reason": "원문 忍者くん과 한국어 이름의 동일성을 유지하면서 기존 목록 표기 닌자군에 띄어쓰기를 맞춘다. 대사가 직접 명시한 UPL 문맥을 보존하며 동명의 Microcabin 게임으로 귀속을 바꾸지 않는다.",
+      "confidence": "high",
+      "category": "editorial-consistency",
+      "recommendation": "apply",
+      "sources": [
+        {
+          "title": "일본어 원본 사전",
+          "path": "work/original/ghost/master/ghost-mayura.dat",
+          "locator": "rs.ジャレコ"
+        },
+        {
+          "title": "9차 조사 카탈로그의 현행 한국어 표기",
+          "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+          "locator": [
+            "o.game.ac:328"
+          ],
+          "japanese": "忍者くん",
+          "patchKorean": "닌자군",
+          "category": "documented"
+        }
+      ]
+    }
+  ],
+  "checkedFiles": [
+    {
+      "path": "work/final-release/source/dict-oldgame.dat",
+      "sha256": "a6d947025a1e92a90cf507130ee24ad76e6f1c6aa24649b7a0245269af21c7d3"
+    },
+    {
+      "path": "work/final-release/source/ghost-mayura.dat",
+      "sha256": "7d57ed94b796dda15ec952c8ff9a5c8579a17df481fe0c6dd01b8971323857c7"
+    },
+    {
+      "path": "work/original/ghost/master/dict-oldgame.dat",
+      "sha256": "7536b8160f0924fa21625b1c10c24e65b05d17035338e709217d5db391ae2f0b"
+    },
+    {
+      "path": "work/original/ghost/master/ghost-mayura.dat",
+      "sha256": "e3d86fbaad9e399380cda242e1767857c69bc9d7dffcf0a81b2baeda4ee59bc4"
+    },
+    {
+      "path": "outputs/Mayura-Korean-Research9-Guide/game-research.json",
+      "sha256": "3ee772e00391ab8973b9eaa496d54608c29f2e400d0f259ec8fe6174bd724a24"
+    }
+  ],
+  "limits": [
+    "이 감사는 원작 게임 전편의 새 플레이 또는 1,397개 제목의 신규 외부 출처 전수 재검증이 아니다. 기존 카탈로그와 원문을 전수 비교한 뒤 차이가 있는 항목을 추가 확인했다.",
+    "게임 목록 원문에는 o.game.etc:1034의 빈 슬롯이 존재한다. 비어 있는 원문 슬롯을 그대로 보존하며 1,562개의 비어 있지 않은 슬롯과 1,397개 고유 레코드를 혼동하지 않는다.",
+    "공식 자료의 일본어·영문 표제를 확인했어도 제안한 한국어명 전체가 공식 한국어명인 것은 아니다. 편집 통일은 translation-error와 별도 분류했다.",
+    "미확인·후보 게임의 귀속 상태는 전혀 변경하지 않았다.",
+    "o.corp:94 日本デクスタ / 니혼 덱스터는 THEXDER와 다른 제작사이다. 전역 문자열 치환을 금지하고 제시한 키 및 슬롯으로만 변경해야 한다.",
+    "o.name의 아킨도 나이트/상인 나이트, o.mag의 베이마가/대사의 베마가, 채소/야채 메카 다이콘 등 추가 차이는 의미를 잃은 누락으로 판정하지 않았다. 최종 편집 선택 없이 자동으로 바꾸지 않는다.",
+    "원문 o.pc:61의 INTELLVISION은 원문 오기 보정으로 분류했다. 표제 원형을 이 기록에 보존하며 역사 원본 파일 자체는 수정하지 않는다."
+  ],
+  "additionalObservations": [
+    {
+      "file": "dict-oldgame.dat ↔ ghost-mayura.dat",
+      "key": "o.name:38 ↔ spell17",
+      "original": "アキンドナイト",
+      "forms": [
+        "상인 나이트",
+        "아킨도 나이트"
+      ],
+      "status": "보류",
+      "reason": "일본어 商人(あきんど)을 뜻으로 옮긴 이름과 음역의 차이. 기존 spell17의 게임 문맥 판독 및 번역 방침을 우선해야 하므로 새로운 오역 판정은 하지 않음."
+    },
+    {
+      "file": "dict-oldgame.dat ↔ ghost-mayura.dat",
+      "key": "o.mag:12 / o.mag:16 ↔ rs.ALL ABOUT ベーマガ",
+      "original": "ベーマガ",
+      "forms": [
+        "베이마가",
+        "베마가"
+      ],
+      "status": "보류",
+      "reason": "동일 잡지 약칭의 장음 처리 차이. 어느 한쪽을 원문 누락이나 다른 잡지로 판단하지 않음."
+    },
+    {
+      "file": "dict-oldgame.dat ↔ ghost-mayura.dat",
+      "key": "o.veh:89 ↔ menu.use2",
+      "original": "野菜メカ・ダイコーン",
+      "forms": [
+        "채소 메카 다이콘",
+        "야채 메카 다이콘"
+      ],
+      "status": "보류",
+      "reason": "野菜의 동의어 선택 차이이며 고유명 다이콘은 유지되어 있음."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "date": "2026-10-17",
+  "timezone": "Asia/Seoul",
+  "purpose": "사용자가 강조한 실제 작업 화면을 종합 포트폴리오에 추가하기 위한 현재 실행 재현",
+  "label": "포트폴리오 작성 시점 재현",
+  "applicationPath": "work\\final-release\\ssp\\ssp.exe",
+  "targetWindowTitle": "마유라 & 검은 우뉴 - 한국어",
+  "targetWindowId": 330936,
+  "tool": "computer-use skill / @oai/sky through node_repl",
+  "captureMethod": "get_window_state의 각 컴포넌트 PNG 원본 저장. 합성·텍스트 교체·이미지 생성·수동 재현 편집 없음.",
+  "actions": [
+    "기존 실행 중 SSP가 없는 것을 list_apps에서 확인",
+    "명시된 격리 SSP 경로를 sky.launch_app으로 실행",
+    "반환된 정확한 프로세스 경로와 단일 창을 선택",
+    "첫 화면의 일상 대사(드래곤 퀘스트 부활의 주문 소개) 저장",
+    "모자 더블클릭 → 보기: 마유라와 우뉴 응답 저장",
+    "모자 더블클릭 → 다음 페이지 → 읽기: 읽기 메뉴 저장",
+    "읽기 → TIPS: 첫 화면의 한국어 안내 저장",
+    "모자 더블클릭 → 다음 페이지 → 다음 페이지 → 미니게임 → 미궁 들어가기 → 처음부터: 마유라의 집 제목 저장",
+    "말풍선의 다음 표시 클릭 → 미궁 도입부 마유라·우뉴 대화 저장",
+    "Alt+F4는 종료되지 않아 새 상태 확인. 마유라 오른쪽 클릭 메뉴의 Quit (Ctrl+Q)를 관찰한 후 Ctrl+Q 입력",
+    "list_windows 재조회에서 해당 검수 SSP 창 목록이 빈 배열인 것을 확인"
+  ],
+  "notPerformed": [
+    "사용자 본 SSP 실행 또는 설정/저장 파일 편집",
+    "미궁 전체 GUI 마우스 완주",
+    "모든 대사와 모든 TIPS 화면 시각 검사",
+    "다른 사용자 앱 종료",
+    "브라우저 탐색·클릭"
+  ],
+  "limits": [
+    "이번 실행은 과거 작업 당시의 추가 캡처가 아니라 현재 패키지 실행 재현이다.",
+    "SSP 특성상 도구가 여러 창을 별도 이미지로 반환했다. 원본을 따로 저장했다.",
+    "TIPS 캡처는 보이는 첫 화면만이며 이후 스크롤 전체를 읽은 것으로 주장하지 않는다.",
+    "처음부터 진입으로 격리 검수본의 런타임 상태는 달라질 수 있다. 사용자 본설치 저장 파일은 건드리지 않았다.",
+    "초기 드래곤 퀘스트 대사의 일본어 가나는 부활의 주문 문자열이며 한국어 문자 깨짐이라고 판정하지 않았다."
+  ],
+  "policyBlock": null,
+  "shutdownVerified": true,
+  "files": [
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-daily.png",
+      "filename": "ssp-reproduction-daily.png",
+      "dimensions": [
+        328,
+        171
+      ],
+      "sha256": "4a38a90ff3828b8e113714c6bd623050875cd7389d426901b5e417d6aa284884",
+      "fileSavedAt": "2026-10-17T21:52:47.368256+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    },
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-look-mayura.png",
+      "filename": "ssp-reproduction-look-mayura.png",
+      "dimensions": [
+        328,
+        171
+      ],
+      "sha256": "f29c24fd31f917656d1c2be45b9c7cb7ac1c175b2554b6aafd57ca9857fff0d4",
+      "fileSavedAt": "2026-10-17T21:53:46.441833+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    },
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-look-unyu.png",
+      "filename": "ssp-reproduction-look-unyu.png",
+      "dimensions": [
+        326,
+        96
+      ],
+      "sha256": "d14c2acb483f900e35d6c8c266fade44a4767d0aa59d1a4957dcfdc8475556b9",
+      "fileSavedAt": "2026-10-17T21:53:46.441833+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    },
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-mayura.png",
+      "filename": "ssp-reproduction-mayura.png",
+      "dimensions": [
+        471,
+        460
+      ],
+      "sha256": "8b43a9e519e5ccec966c98a7fd2e747210c782398c1949eca00fc71da45d52ac",
+      "fileSavedAt": "2026-10-17T21:52:47.368256+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    },
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-maze-mayura.png",
+      "filename": "ssp-reproduction-maze-mayura.png",
+      "dimensions": [
+        328,
+        171
+      ],
+      "sha256": "05bc60665b1cefe220061b5cc5f3630443e89c1d03dbed7da0c64d598f170c3b",
+      "fileSavedAt": "2026-10-17T21:56:56.340472+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    },
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-maze-title.png",
+      "filename": "ssp-reproduction-maze-title.png",
+      "dimensions": [
+        328,
+        171
+      ],
+      "sha256": "eb94ec4645a74b33f74f091c213a45fa274ef9d34b125abf5a8e5d58a65e53e4",
+      "fileSavedAt": "2026-10-17T21:56:29.473228+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    },
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-maze-unyu.png",
+      "filename": "ssp-reproduction-maze-unyu.png",
+      "dimensions": [
+        326,
+        96
+      ],
+      "sha256": "c1778d5344ba88933808fc333f2245ec137882610f7cd3bfaedec1969316c10b",
+      "fileSavedAt": "2026-10-17T21:56:56.339467+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    },
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-reading-menu.png",
+      "filename": "ssp-reproduction-reading-menu.png",
+      "dimensions": [
+        328,
+        171
+      ],
+      "sha256": "00fea25deb9d097df27b23e693fc1fad1d20f6c575f8337fc17bbe6aa021542e",
+      "fileSavedAt": "2026-10-17T21:54:19.771051+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    },
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-tips.png",
+      "filename": "ssp-reproduction-tips.png",
+      "dimensions": [
+        327,
+        384
+      ],
+      "sha256": "4b1f2f17132343979411dfdf817755c7d2adbcd0bea3e9bfba846c761bd18684",
+      "fileSavedAt": "2026-10-17T21:54:53.909486+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    },
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-unyu-daily.png",
+      "filename": "ssp-reproduction-unyu-daily.png",
+      "dimensions": [
+        326,
+        96
+      ],
+      "sha256": "8be9c9ee2e013b57d45b6fb452a34b673620488b7811f8c5434b1f766a909938",
+      "fileSavedAt": "2026-10-17T21:52:47.367255+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    },
+    {
+      "path": "work\\portfolio\\captures\\ssp-reproduction-unyu.png",
+      "filename": "ssp-reproduction-unyu.png",
+      "dimensions": [
+        148,
+        128
+      ],
+      "sha256": "098a6adf76e14de3e5719c34328edb87addaa8d9a8828cfad74a0764560549c4",
+      "fileSavedAt": "2026-10-17T21:52:47.366254+09:00",
+      "origin": "@oai/sky get_window_state returned native component screenshot, data URL decoded without image editing",
+      "privacy": "Selected balloon images show game dialogue only; no personal account, messages, filenames or URL. Character captures contain incidental background from a browser game and are not selected for the main PDF. Browser titlebar screenshot was not saved."
+    }
+  ]
+}

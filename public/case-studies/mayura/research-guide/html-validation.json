@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "date": "2026-10-17",
+  "method": "독립 Node.js VM의 최소 DOM 대역으로 games.html 스크립트 실행, HTML·조사 JSON 정합성 정적 검사. 실제 브라우저 렌더링 검사와 별도.",
+  "research": {
+    "records": 1397,
+    "uniqueJapanese": 1397,
+    "slots": 1562,
+    "round6": 21,
+    "counts": {
+      "official": 557,
+      "documented": 805,
+      "series": 20,
+      "candidate": 13,
+      "unresolved": 2
+    }
+  },
+  "searchChecks": [
+    "JavaScript 구문 및 최초 실행",
+    "기본 범위 21개",
+    "전체 범위 1397개",
+    "목록 50개 및 더 보기 150개",
+    "5개 분류 필터 수",
+    "NFKC 전각·반각 및 대소문자 정규화",
+    "결과 없음 및 검색 초기화"
+  ],
+  "quotationSection": {
+    "entries": 25,
+    "statusSummary": {
+      "출전 확인": 16,
+      "일반 대화로 분류": 3,
+      "미확인": 5,
+      "시리즈 용어 확인": 1
+    },
+    "distinguishedFromGameTitleCounts": true,
+    "finalReview": {
+      "reviewed": 5,
+      "newlyAttributed": 0,
+      "stillUnattributed": 5,
+      "searchQueries": 34,
+      "embeddedDataMatchesCompanionJSON": true,
+      "allFiveContextsVerdictsAlternativesAndQueriesDisplayed": true
+    }
+  },
+  "staticChecks": {
+    "htmlFiles": 4,
+    "localFileLinks": 34,
+    "localAnchors": 8,
+    "localImages": 0,
+    "missingLocalLinks": 0,
+    "missingAnchors": 0,
+    "missingLocalImages": 0,
+    "duplicateHtmlIds": 0,
+    "replacementCharacters": 0,
+    "detailsTagsBalanced": true,
+    "corpusAuditFileExists": true,
+    "appliedTitleCorrections": 3,
+    "guiLimitationsDisplayed": true,
+    "playthroughLogLinked": true,
+    "screenshotLinks": 1,
+    "screenshotFilesExist": true
+  },
+  "limitations": [
+    "외부 URL의 현재 응답 상태를 이 검사에서 일괄 재요청하지 않음.",
+    "최소 DOM 대역은 레이아웃·글꼴·접근성의 실제 브라우저 검증을 대신하지 않음.",
+    "기록에 연결된 게임 전부를 직접 플레이한 검사가 아님."
+  ]
+}

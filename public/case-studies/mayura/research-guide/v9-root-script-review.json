@@ -1,0 +1,30 @@
+{
+  "title": "DQII 공개 일본어 전사본의 전체성 검토",
+  "researchRound": 9,
+  "branch": 22,
+  "source": {
+    "title": "Dragon Warrior II Japanese Game Script v3.02 — Jason Kuntz (x_loto)",
+    "url": "https://www.neoseeker.com/dragon-warriorii/faqs/162699-dragon-warrior-ii-script-jp.html",
+    "alternateUrl": "https://gamefaqs.gamespot.com/nes/587248-dragon-warrior-ii/faqs/48108",
+    "date": "2008-08-05",
+    "sourceType": "플레이를 토대로 작성한 후대 팬 전사·번역 자료",
+    "accessScope": "검색엔진이 반환한 긴 본문 중 서문, 전사 방식, Moonpeta 복권소 근처 NPC, 3.c Battle Command Windows, 8 Version History 및 향후계획을 읽음. Neoseeker 정상 open은 HTTP403, GameFAQs는 robots/403. 전체 원HTML 내려받기·통독은 하지 못함.",
+    "isFullGameScript": false,
+    "findings": [
+      "작성자가 게임 텍스트 100%를 보지 못했다고 명시한다.",
+      "구성은 게임의 가나 원문, 작성자가 보충한 한자 표기, 영어 번역이다. 한자 행을 원게임 화면 그대로의 문구로 오인하면 안 된다.",
+      "3.c에서 전투 대사 전체 목록을 제공하지 않는다고 명시한다.",
+      "향후계획에 각종 상점의 문구를 요청받으면 추가할 수 있다고 적어 상점 대사 누락이 있음을 보여 준다.",
+      "확인된 복권 관련 문장은 Moonpeta 복권소 근처 NPC의 안내이다. 당첨 처리 NPC의 결과 대사를 확인한 것이 아니다.",
+      "FC판을 바탕으로 하며 MSX/MSX2와 같을 것이라는 작성자의 추정은 모든 판본의 실측 대조가 아니다."
+    ],
+    "conclusion": "이 문서를 '실제 게임 전체 대본'으로 집계하거나, 여기서 미검출된 문장을 DQII에 존재하지 않는다고 배제할 수 없다.",
+    "newThisRound": "전사 서지 자체는 이전부터 알았으나 이번에 검색 공개 본문에서 누락 범위를 명시한 단락을 새로 읽었다. 전체 전사 확보 0건으로 집계한다."
+  },
+  "discardedLead": {
+    "title": "Dragon Warrior Japanese Game Script v5.11, 51-page PDF",
+    "url": "https://manuals.plus/m/91a394ccfd119d523f0a1b7c6a2474e745039ac5d1a7a9be8a863e255fccb61a.pdf",
+    "accessScope": "제목·서문·목차를 웹 PDF 텍스트로 확인",
+    "reason": "DQII를 검색하다 나왔으나 실제로는 DQI 자료다. DQII의 전체 대본 확보로 세지 않는다."
+  }
+}

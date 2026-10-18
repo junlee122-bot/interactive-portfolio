@@ -1,0 +1,1901 @@
+{
+  "date": "2026-10-17",
+  "selection": "ASCII・MSX Magazine 및 RAM 관련 메타데이터에서 2002년까지 자료를 추려, v4 중앙 검색의 아카이브 항목과 중복되지 않는 91개 항목을 조회했다. 잡지 외 자료·중복 스캔도 포함한다.",
+  "summary": {
+    "archiveItems": 91,
+    "attemptRecords": 130,
+    "successfulOCRFiles": 120,
+    "failedAttempts": 10,
+    "itemsWithReadableOCR": 82,
+    "distinctContentHashes": 116
+  },
+  "method": "파일별로 NFKC·소문자화·공백 및 일부 구두점 제거 후 23개 원문과 변형을 검색했다. 검색어마다 최초 12개 문맥을 저장했다. 유효 단서를 원지면으로 재확인한 경우만 해당 항목에 직접 판독이라고 적었다.",
+  "aliases": {
+    "プレス・クラブ": [
+      "プレスクラブ",
+      "ブレスクラブ",
+      "プレズクラブ",
+      "pressclub"
+    ],
+    "グラフィック野球拳": [
+      "グラフィック野球拳",
+      "グラフィックス野球拳",
+      "野球拳"
+    ],
+    "Ｍｒ．Ｐａｃｋ！": [
+      "mrpack",
+      "mrpac",
+      "ミスターパック"
+    ],
+    "スコップ": [
+      "スコップ",
+      "schop",
+      "scoop"
+    ],
+    "オイルフィールド": [
+      "オイルフィールド",
+      "oilfield"
+    ],
+    "ラブリーエンジェル": [
+      "ラブリーエンジェル",
+      "ラヴリーエンジェル",
+      "ラブリーエンゼル",
+      "lovelyangel"
+    ],
+    "Ｋａｘ・グリーンアスパラの見る夢": [
+      "kax",
+      "グリーンアスパラ"
+    ],
+    "ＴＮＴバンバン": [
+      "TNT",
+      "バンバン",
+      "ボムボム"
+    ],
+    "ＬＥＦＴＹ": [
+      "LEFTY",
+      "レフティ"
+    ],
+    "隕石からの脱出ＵＳＡ": [
+      "隕石からの脱出"
+    ],
+    "ＫＩＮＤ ＧＡＬ’Ｓ": [
+      "kindgals",
+      "カインドギャル",
+      "カインドゥギャル"
+    ],
+    "クルセイダー": [
+      "クルセイダー",
+      "クルセーダー"
+    ],
+    "インセクトウォーズ": [
+      "インセクトウォーズ",
+      "インセクトウォー"
+    ],
+    "冒険者たち": [
+      "冒険者たち",
+      "冒険者達"
+    ],
+    "クレージーボール": [
+      "クレージーボール",
+      "クレイジーボール"
+    ],
+    "クレイジーランド": [
+      "クレイジーランド",
+      "クレージーランド"
+    ]
+  },
+  "defaultAliasRule": "별칭 배열이 없으면 일본어 원문 자체를 검색한다.",
+  "limitations": [
+    "91개는 아카이브 자료 항목 수이고 120개는 검색 성공 OCR 파일 수다. 각각 서로 다른 잡지 권수나 육안 통독 권수가 아니다.",
+    "82개 항목에서 적어도 하나의 OCR 파일을 읽었다. 실패 10건에는 메타데이터·OCR 파일 접근 실패 및 OCR 부재가 포함된다. 한 항목에서 일부 파일만 실패할 수 있다.",
+    "OCR 오류와 최초 12개 문맥 제한으로 누락될 수 있다. TNT 같은 짧은 검색어는 영어 기사·광고 약자에서도 많이 일치했다.",
+    "이 수치는 이번 중앙 추가 검색에만 해당한다. 담당자별 별도 검색·직접 PDF 조회는 항목의 근거와 검색 기록에 있으며 수치를 합산하지 않았다.",
+    "이전 v4 검색과 별도로 보존한다. 원잡지 PDF·사진·전체 OCR·개인 연락처는 보고서에 재배포하지 않는다."
+  ],
+  "rows": [
+    {
+      "date": "1983-11-08T00:00:00Z",
+      "identifier": "msx-magazine-1983-12-ascii-jp",
+      "title": "MSX Magazine (1983-11-08) (1983-12) (ASCII) ( JP)",
+      "file": "MSX Magazine (1983-12) (ASCII) (JP)_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1983-12-ascii-jp/MSX%20Magazine%20(1983-12)%20(ASCII)%20(JP)_djvu.txt",
+      "status": 200,
+      "bytes": 266336,
+      "archiveURL": "https://archive.org/details/msx-magazine-1983-12-ascii-jp",
+      "sha256": "66b6d50ed42d4d9de434eaa4e651f2cc44ac74973ac2c2d2e230898aa49e12d3",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1984-11-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-11-ascii-jp",
+      "title": "MSX Magazine (1984-11) (ASCII) (JP)",
+      "file": "MSX Magazine (1984-11) (ASCII) (JP)_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-11-ascii-jp/MSX%20Magazine%20(1984-11)%20(ASCII)%20(JP)_djvu.txt",
+      "status": 200,
+      "bytes": 830224,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-11-ascii-jp",
+      "sha256": "5a841614d3aff83bf3facbf698090f9124d4cd4948b52bf21757aa8aecb8f6ca",
+      "recordedHitCount": 13,
+      "matchedOriginalNames": [
+        "オイルフィールド",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1984-08-08T00:00:00Z",
+      "identifier": "ascii-august-1984",
+      "title": "ASCII Magazine August 1984",
+      "file": "ASCII_August_1984_djvu.txt",
+      "url": "https://archive.org/download/ascii-august-1984/ASCII_August_1984_djvu.txt",
+      "status": 200,
+      "bytes": 1870396,
+      "archiveURL": "https://archive.org/details/ascii-august-1984",
+      "sha256": "4cef4902cf3954e8bf8c2a411a6263e24d44688585b3c331a26df1f62b2c16dd",
+      "recordedHitCount": 3,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1988-01-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-01-ascii-jp_2",
+      "title": "MSX Magazine (1988-01) (ASCII) (JP) with disk stickers & MSX Soft Catalog",
+      "file": "MSX Magazine (1988-01) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-01-ascii-jp_2/MSX%20Magazine%20(1988-01)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 1102099,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-01-ascii-jp_2",
+      "sha256": "1bbd300a325a060ba5c8545b9eddf393f77f2a13106426f73b5a5aa8662ccbf7",
+      "recordedHitCount": 13,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1986-02-01T00:00:00Z",
+      "identifier": "monthly-ascii-magazine-1986-02",
+      "title": "Monthly ASCII magazine 1986-02",
+      "status": "failed",
+      "error": "OCR 500",
+      "archiveURL": "https://archive.org/details/monthly-ascii-magazine-1986-02",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1988-01-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-01-ascii-jp_2",
+      "title": "MSX Magazine (1988-01) (ASCII) (JP) with disk stickers & MSX Soft Catalog",
+      "file": "MSX Magazine (1988-01) (ASCII) (JP)_DiskStickers_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-01-ascii-jp_2/MSX%20Magazine%20(1988-01)%20(ASCII)%20(JP)_DiskStickers_djvu.txt",
+      "status": 200,
+      "bytes": 325,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-01-ascii-jp_2",
+      "sha256": "d419f12c5ff71eb42578bf2e5a72250754507e7d16377c8e682cbbd8adb260b5",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1995-07-01T00:00:00Z",
+      "identifier": "ascii-july-1995",
+      "title": "ASCII JULY 1995",
+      "file": "ASCII_JULY_1995_djvu.txt",
+      "url": "https://archive.org/download/ascii-july-1995/ASCII_JULY_1995_djvu.txt",
+      "status": 200,
+      "bytes": 3409478,
+      "archiveURL": "https://archive.org/details/ascii-july-1995",
+      "sha256": "776a429015e64f7a44c4298811155a9a92130bf06d5d823a55508b634692a2ae",
+      "recordedHitCount": 7,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1986-03-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-03-ascii-jp_2",
+      "title": "MSX Magazine (1986-03) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1986-03) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-03-ascii-jp_2/MSX%20Magazine%20(1986-03)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 822309,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-03-ascii-jp_2",
+      "sha256": "6393379c7462a0c28bd8597de7da070581813d99e5b4949b506dc2f40cc59d23",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1988-01-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-01-ascii-jp_2",
+      "title": "MSX Magazine (1988-01) (ASCII) (JP) with disk stickers & MSX Soft Catalog",
+      "file": "MSX Magazine (1988-01) (ASCII) (JP)_MsxSoftCatalog_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-01-ascii-jp_2/MSX%20Magazine%20(1988-01)%20(ASCII)%20(JP)_MsxSoftCatalog_djvu.txt",
+      "status": 200,
+      "bytes": 281857,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-01-ascii-jp_2",
+      "sha256": "2e8173f48a55c6187f079955135c3e466565af5878eef6697bd376a002c7b610",
+      "recordedHitCount": 4,
+      "matchedOriginalNames": [
+        "クルセイダー",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1985-03-25T00:00:00Z",
+      "identifier": "Thefirsttimeyoureadassembler",
+      "title": "はじめて読むアセンブラ ソフトウェアツールの原点を探る 村瀬康治 ASCII 1985年",
+      "file": "はじめて読むアセンブラ ソフトウェアツールの原点を探る 村瀬康治 ASCII 1985年_djvu.txt",
+      "url": "https://archive.org/download/Thefirsttimeyoureadassembler/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E8%AA%AD%E3%82%80%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%20%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E5%8E%9F%E7%82%B9%E3%82%92%E6%8E%A2%E3%82%8B%20%E6%9D%91%E7%80%AC%E5%BA%B7%E6%B2%BB%20ASCII%201985%E5%B9%B4_djvu.txt",
+      "status": 200,
+      "bytes": 552280,
+      "archiveURL": "https://archive.org/details/Thefirsttimeyoureadassembler",
+      "sha256": "6f4d317296fa2c016c3f7c8914b8ee14b00f4b62784ea09fb1d9eb0e9a4ba5e8",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1986-03-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-03-ascii-jp_2",
+      "title": "MSX Magazine (1986-03) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1986-03) (ASCII) (JP)_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-03-ascii-jp_2/MSX%20Magazine%20(1986-03)%20(ASCII)%20(JP)_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 654,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-03-ascii-jp_2",
+      "sha256": "d96cd63b4a2e242fdd1f988c1dbe599ba497a2c9458bf91099914fb2322d332a",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-09-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-09-ascii-jp-supplement",
+      "title": "MSX Magazine (1984-09) (ASCII) (JP) supplement Miyuki Graphics Doors",
+      "file": "MSX Magazine (1984-09) (ASCII) (JP)_MiyukiGraphicsDoors_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-09-ascii-jp-supplement/MSX%20Magazine%20(1984-09)%20(ASCII)%20(JP)_MiyukiGraphicsDoors_djvu.txt",
+      "status": 200,
+      "bytes": 46028,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-09-ascii-jp-supplement",
+      "sha256": "28c54854f6c2b9417f359b004c18c25be00f7e57a4504e0587d066d1e27822f9",
+      "recordedHitCount": 8,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1988-03-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-03-ascii-jp_2",
+      "title": "MSX Magazine (1988-03) (ASCII) (JP) with disk stickers",
+      "file": "MSX Magazine (1988-03) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-03-ascii-jp_2/MSX%20Magazine%20(1988-03)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 990738,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-03-ascii-jp_2",
+      "sha256": "e8d2055c07cc2b315bf0852299c1ee21cd188df0e118a62986999dc1a8ebc043",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1986-11-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-11-ascii-jp_2",
+      "title": "MSX Magazine (1986-11) (ASCII) (JP) with cassette labels",
+      "status": "failed",
+      "error": "OCR 500",
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-11-ascii-jp_2",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1988-03-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-03-ascii-jp_2",
+      "title": "MSX Magazine (1988-03) (ASCII) (JP) with disk stickers",
+      "file": "MSX Magazine (1988-03) (ASCII) (JP)_DiskStickers_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-03-ascii-jp_2/MSX%20Magazine%20(1988-03)%20(ASCII)%20(JP)_DiskStickers_djvu.txt",
+      "status": 200,
+      "bytes": 130,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-03-ascii-jp_2",
+      "sha256": "771d30dad94d05716e795366d27fd3a2a1776fcec9a959af029a2beb9d318667",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-07-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-07-ascii-jp-supplement",
+      "title": "MSX Magazine (1984-07) (ASCII) (JP) supplement ASCII Software Contest Form & Great Fishing",
+      "file": "MSX Magazine (1984-07) (ASCII) (JP)_AsciiSoftwareContestForm_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-07-ascii-jp-supplement/MSX%20Magazine%20(1984-07)%20(ASCII)%20(JP)_AsciiSoftwareContestForm_djvu.txt",
+      "status": 200,
+      "bytes": 8025,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-07-ascii-jp-supplement",
+      "sha256": "5588e1b072667524866a828559c40aedacd80a17afd70504da1a94eb820b4aea",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-06-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-06-ascii-proper-page-order",
+      "title": "MSX Magazine (1984-06) (ASCII) in proper page order",
+      "file": "MSX Magazine (1984-06) (ASCII)_proper page order_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-06-ascii-proper-page-order/MSX%20Magazine%20(1984-06)%20(ASCII)_proper%20page%20order_djvu.txt",
+      "status": 200,
+      "bytes": 507772,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-06-ascii-proper-page-order",
+      "sha256": "d07a9710bb1957018bf385f6bf4e73739dab18192e30b99fbd67320529a93296",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-04-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-04-ascii-jp-supplement",
+      "title": "MSX Magazine (1984-04) (ASCII) (JP) supplement Tiny Trial Ski",
+      "status": "failed",
+      "error": "OCR 500",
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-04-ascii-jp-supplement",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-07-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-07-ascii-jp-supplement",
+      "title": "MSX Magazine (1984-07) (ASCII) (JP) supplement ASCII Software Contest Form & Great Fishing",
+      "file": "MSX Magazine (1984-07) (ASCII) (JP)_GreatFishing_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-07-ascii-jp-supplement/MSX%20Magazine%20(1984-07)%20(ASCII)%20(JP)_GreatFishing_djvu.txt",
+      "status": 200,
+      "bytes": 34964,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-07-ascii-jp-supplement",
+      "sha256": "a29864b6cc806cd76b7fee1080f678c33ed9095b3bce927b513980b9d5ada092",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1983-10-06T00:00:00Z",
+      "identifier": "msx-magazine-0-1983-11-ascii-proper-page-order",
+      "title": "MSX Magazine #0 (1983-10-06) (ASCII) in proper page order",
+      "file": "MSX Magazine #0 (1983-11) (ASCII)_proper page order_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-0-1983-11-ascii-proper-page-order/MSX%20Magazine%20%230%20(1983-11)%20(ASCII)_proper%20page%20order_djvu.txt",
+      "status": 200,
+      "bytes": 294253,
+      "archiveURL": "https://archive.org/details/msx-magazine-0-1983-11-ascii-proper-page-order",
+      "sha256": "37360db78d95530533c310a29bab35b3cf1a2eb4ff5577a9f8c4ce9348d15b91",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-07-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-07-ascii-proper-page-order",
+      "title": "MSX Magazine (1984-07) (ASCII) in proper page order",
+      "file": "MSX Magazine (1984-07) (ASCII)_proper page order_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-07-ascii-proper-page-order/MSX%20Magazine%20(1984-07)%20(ASCII)_proper%20page%20order_djvu.txt",
+      "status": 200,
+      "bytes": 577654,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-07-ascii-proper-page-order",
+      "sha256": "aa32d5fb2fdeeda2acc9d23bba896eb52166df291d2cbc94cbe338a1fd83a670",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1986-05-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-05-ascii-jp_2",
+      "title": "MSX Magazine (1986-05) (ASCII) (JP) with cassette labels",
+      "status": "failed",
+      "error": "OCR 500",
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-05-ascii-jp_2",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1988-02-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-02-ascii-jp",
+      "title": "MSX Magazine (1988-02) (ASCII) (JP) with paper plane",
+      "file": "MSX Magazine (1988-02) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-02-ascii-jp/MSX%20Magazine%20(1988-02)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 806709,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-02-ascii-jp",
+      "sha256": "9e518d16216587c4f85d157ac353fb4c8f008cc465d60285c0ea35514d739cb7",
+      "recordedHitCount": 13,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1988-02-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-02-ascii-jp",
+      "title": "MSX Magazine (1988-02) (ASCII) (JP) with paper plane",
+      "file": "MSX Magazine (1988-02) (ASCII) (JP)_PaperPlane_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-02-ascii-jp/MSX%20Magazine%20(1988-02)%20(ASCII)%20(JP)_PaperPlane_djvu.txt",
+      "status": 200,
+      "bytes": 1426,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-02-ascii-jp",
+      "sha256": "5b2e53f0f0c49afa85964c55cd0cdad48131c131a7295798b2942b98bbfc2f4a",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "identifier": "ascii-msx-magazine-supplement-198910-nobunaga-no-yabou-sengoku-gunyuuden-super-manual",
+      "title": "ASCII MSX Magazine supplement 198910 Nobunaga No Yabou Sengoku Gunyuuden Super Manual",
+      "file": "ASCII MSX Magazine supplement 198910-NobunagaNoYabouSengokuGunyuudenSuperManual_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198910-nobunaga-no-yabou-sengoku-gunyuuden-super-manual/ASCII%20MSX%20Magazine%20supplement%20198910-NobunagaNoYabouSengokuGunyuudenSuperManual_djvu.txt",
+      "status": 200,
+      "bytes": 27006,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198910-nobunaga-no-yabou-sengoku-gunyuuden-super-manual",
+      "sha256": "f103e73d318d21d403fe0c422daf49d0a01c3955cd12c9780829d53e923c3411",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "信玄"
+      ]
+    },
+    {
+      "date": "1995-09-01T00:00:00Z",
+      "identifier": "ascii-sept-1995",
+      "title": "ASCII September 1995",
+      "file": "ASCII_SEPT_1995_djvu.txt",
+      "url": "https://archive.org/download/ascii-sept-1995/ASCII_SEPT_1995_djvu.txt",
+      "status": 200,
+      "bytes": 3182965,
+      "archiveURL": "https://archive.org/details/ascii-sept-1995",
+      "sha256": "1a9e42c7b47bc3fad35e0d673563c8eacaf56dba378ba1f6cfb6a8c11eb81dbf",
+      "recordedHitCount": 11,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-08-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198708-editors-complete-guide-for-readers-postcards",
+      "title": "ASCII MSX Magazine Supplement 198708 Editors' Complete Guide For Readers & postcards",
+      "file": "ASCII MSX Magazine supplement 198708-EditorsCompleteGuideForReaders_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198708-editors-complete-guide-for-readers-postcards/ASCII%20MSX%20Magazine%20supplement%20198708-EditorsCompleteGuideForReaders_djvu.txt",
+      "status": 200,
+      "bytes": 88556,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198708-editors-complete-guide-for-readers-postcards",
+      "sha256": "4d0bf68b59b615a3d6f91338d0565cbeccb19b73d0d94580c9d1b50c8ce0dca1",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "スターファイター"
+      ]
+    },
+    {
+      "date": "1987-08-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198708-editors-complete-guide-for-readers-postcards",
+      "title": "ASCII MSX Magazine Supplement 198708 Editors' Complete Guide For Readers & postcards",
+      "file": "ASCII MSX Magazine supplement 198708-Postcards_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198708-editors-complete-guide-for-readers-postcards/ASCII%20MSX%20Magazine%20supplement%20198708-Postcards_djvu.txt",
+      "status": 200,
+      "bytes": 662,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198708-editors-complete-guide-for-readers-postcards",
+      "sha256": "f671ef426a57f739becd87933830d251c456f98adbebf6beed1632206f5604d6",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1983-11-01T00:00:00Z",
+      "identifier": "ascii-1983-11",
+      "title": "ASCII 1983年 11月号 スーパーピンボール",
+      "file": "ASCII 1983年11月号 スーパーピンボール_djvu.txt",
+      "url": "https://archive.org/download/ascii-1983-11/ASCII%201983%E5%B9%B411%E6%9C%88%E5%8F%B7%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%94%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB_djvu.txt",
+      "status": 200,
+      "bytes": 1737187,
+      "archiveURL": "https://archive.org/details/ascii-1983-11",
+      "sha256": "d7169296d39c2fb6a2019323720c39c790c652017acacbc822f8b6fabdfdac86",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1985-10-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198510",
+      "title": "ASCII MSX Magazine supplement 198510",
+      "file": "ASCII MSX Magazine supplement 198510-CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198510/ASCII%20MSX%20Magazine%20supplement%20198510-CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 340,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198510",
+      "sha256": "57550cc81836f2f42b887a39de2f0ef4cc23f61a080ce73eb832df974dd2d901",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1995-02-01T00:00:00Z",
+      "identifier": "ascii-feb-95",
+      "title": "ASCII February 1995",
+      "file": "ASCII_FEB_95_djvu.txt",
+      "url": "https://archive.org/download/ascii-feb-95/ASCII_FEB_95_djvu.txt",
+      "status": 200,
+      "bytes": 3743754,
+      "archiveURL": "https://archive.org/details/ascii-feb-95",
+      "sha256": "f40772f3bfa4854b0b33f3fba9d71b34fec17eab72f0548a5bb9315d17ddacc1",
+      "recordedHitCount": 14,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン",
+        "アクロバット",
+        "ワールド・カップ"
+      ]
+    },
+    {
+      "date": "1985-10-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198510",
+      "title": "ASCII MSX Magazine supplement 198510",
+      "file": "ASCII MSX Magazine supplement 198510-MsxBeanDictionary_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198510/ASCII%20MSX%20Magazine%20supplement%20198510-MsxBeanDictionary_djvu.txt",
+      "status": 200,
+      "bytes": 83958,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198510",
+      "sha256": "0ad0f136c933f30ca5cd028ae87f5962abd97a9288303dc8a1c1d17a706cc4cd",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1988-10-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198810-the-return-of-ishtar-technical-book",
+      "title": "ASCII MSX Magazine supplement 198810 The Return of Ishtar Technical Book",
+      "status": "failed",
+      "error": "OCR 500",
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198810-the-return-of-ishtar-technical-book",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1986-01-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198601-msx-soft-catalog-joes-paper-puzzle-land",
+      "title": "ASCII MSX Magazine supplement 198601 MSX Soft Catalog & Joe's Paper Puzzle Land",
+      "file": "ASCII MSX Magazine supplement 198601-1_MsxSoftCatalog_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198601-msx-soft-catalog-joes-paper-puzzle-land/ASCII%20MSX%20Magazine%20supplement%20198601-1_MsxSoftCatalog_djvu.txt",
+      "status": 200,
+      "bytes": 472921,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198601-msx-soft-catalog-joes-paper-puzzle-land",
+      "sha256": "54892108911844c5ef940279083e294645296b53d481ac5ca93c5c2add755193",
+      "recordedHitCount": 2,
+      "matchedOriginalNames": [
+        "スターファイター",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1986-01-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198601-msx-soft-catalog-joes-paper-puzzle-land",
+      "title": "ASCII MSX Magazine supplement 198601 MSX Soft Catalog & Joe's Paper Puzzle Land",
+      "file": "ASCII MSX Magazine supplement 198601-2_JoesPaperPuzzleland_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198601-msx-soft-catalog-joes-paper-puzzle-land/ASCII%20MSX%20Magazine%20supplement%20198601-2_JoesPaperPuzzleland_djvu.txt",
+      "status": 200,
+      "bytes": 360,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198601-msx-soft-catalog-joes-paper-puzzle-land",
+      "sha256": "b2da50415e7ad2f726ca7bb942706460148102489d8b06c0794eae48c5404ee3",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-02-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-02-ascii-jp-supplement",
+      "title": "MSX Magazine (1984-02) (ASCII) (JP) supplement Bouzu Mekuri",
+      "file": "MSX Magazine (1984-02) (ASCII) (JP)_BouzuMekuri_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-02-ascii-jp-supplement/MSX%20Magazine%20(1984-02)%20(ASCII)%20(JP)_BouzuMekuri_djvu.txt",
+      "status": 200,
+      "bytes": 8020,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-02-ascii-jp-supplement",
+      "sha256": "bcda2a3e276e82a8e5df073fffe31fd7fe5c524f70b2c42738841533e2d5b2e6",
+      "recordedHitCount": 4,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1982-09-01T00:00:00Z",
+      "identifier": "ascii-1982-09-5",
+      "title": "ASCII 1982年 09月号 第 5回マイクロオセロリーグ",
+      "file": "ASCII 1982年09月号 第5回マイクロオセロリーグ_djvu.txt",
+      "url": "https://archive.org/download/ascii-1982-09-5/ASCII%201982%E5%B9%B409%E6%9C%88%E5%8F%B7%20%E7%AC%AC5%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_djvu.txt",
+      "status": 200,
+      "bytes": 1232586,
+      "archiveURL": "https://archive.org/details/ascii-1982-09-5",
+      "sha256": "a0e59a82663fe29ceeceacb3a461e55144f33e6e83b4ed09f7af25f9ee1a2256",
+      "recordedHitCount": 10,
+      "matchedOriginalNames": [
+        "グラフィック野球拳",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1983-09-01T00:00:00Z",
+      "identifier": "ascii-1983-09-7",
+      "title": "ASCII 1983年 09月号 第 7回マイクロオセロリーグ",
+      "file": "ASCII 1983年09月号 第7回マイクロオセロリーグ_djvu.txt",
+      "url": "https://archive.org/download/ascii-1983-09-7/ASCII%201983%E5%B9%B409%E6%9C%88%E5%8F%B7%20%E7%AC%AC7%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_djvu.txt",
+      "status": 200,
+      "bytes": 1780893,
+      "archiveURL": "https://archive.org/details/ascii-1983-09-7",
+      "sha256": "c8c5418f86411890314110514866303640ee22c9ebf63a65e264705e40307053",
+      "recordedHitCount": 14,
+      "matchedOriginalNames": [
+        "マーキュリー",
+        "信玄",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-11-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198711-disk-stickers-short-program-library",
+      "title": "ASCII MSX Magazine supplement 198711 disk stickers & Short Program Library",
+      "file": "ASCII MSX Magazine supplement 198711-DiskStickers_1_unused_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198711-disk-stickers-short-program-library/ASCII%20MSX%20Magazine%20supplement%20198711-DiskStickers_1_unused_djvu.txt",
+      "status": 200,
+      "bytes": 932,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198711-disk-stickers-short-program-library",
+      "sha256": "d163f1d8d11c51c151d2cb1b5f17660dd81828a6b5ff46a32beb478a193e0ef5",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1988-05-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-05-ascii-jp_2",
+      "title": "MSX Magazine (1988-05) (ASCII) (JP) with disk stickers",
+      "file": "MSX Magazine (1988-05) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-05-ascii-jp_2/MSX%20Magazine%20(1988-05)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 1285095,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-05-ascii-jp_2",
+      "sha256": "0b7d0e8f7908222284f6276d8dd50355f0f776358602eb1168b7e5d48bde406a",
+      "recordedHitCount": 16,
+      "matchedOriginalNames": [
+        "グラフィック野球拳",
+        "ＫＩＮＤ ＧＡＬ’Ｓ",
+        "信玄",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-11-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198711-disk-stickers-short-program-library",
+      "title": "ASCII MSX Magazine supplement 198711 disk stickers & Short Program Library",
+      "file": "ASCII MSX Magazine supplement 198711-DiskStickers_2_used_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198711-disk-stickers-short-program-library/ASCII%20MSX%20Magazine%20supplement%20198711-DiskStickers_2_used_djvu.txt",
+      "status": 200,
+      "bytes": 55,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198711-disk-stickers-short-program-library",
+      "sha256": "0fce91e65bad84b310875a72f1a1e6839371ef57169bc100bd1549ac2bdf8d70",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1988-04-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-04-ascii-jp_2",
+      "title": "MSX Magazine (1988-04) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1988-04) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-04-ascii-jp_2/MSX%20Magazine%20(1988-04)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 1022713,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-04-ascii-jp_2",
+      "sha256": "9ba4ac680e19c560d2a82e17951556976e061e024b393172c37596f21a741afe",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1988-05-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-05-ascii-jp_2",
+      "title": "MSX Magazine (1988-05) (ASCII) (JP) with disk stickers",
+      "file": "MSX Magazine (1988-05) (ASCII) (JP)_DiskStickers_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-05-ascii-jp_2/MSX%20Magazine%20(1988-05)%20(ASCII)%20(JP)_DiskStickers_djvu.txt",
+      "status": 200,
+      "bytes": 448,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-05-ascii-jp_2",
+      "sha256": "b13eed71f2c2a4aabe690311035591655059df0dcbe4a61243938994d556933e",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1987-11-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198711-disk-stickers-short-program-library",
+      "title": "ASCII MSX Magazine supplement 198711 disk stickers & Short Program Library",
+      "file": "ASCII MSX Magazine supplement 198711-ShortProgramLibrary_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198711-disk-stickers-short-program-library/ASCII%20MSX%20Magazine%20supplement%20198711-ShortProgramLibrary_djvu.txt",
+      "status": 200,
+      "bytes": 102810,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198711-disk-stickers-short-program-library",
+      "sha256": "e8d7c60498c3805cdf63e458b362af79d24accd67622eda401491e3363ceb325",
+      "recordedHitCount": 8,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1984-01-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-01-ascii-jp",
+      "title": "MSX Magazine (1984-01) (ASCII) (JP)",
+      "file": "MSX Magazine (1984-01) (ASCII) (JP)_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-01-ascii-jp/MSX%20Magazine%20(1984-01)%20(ASCII)%20(JP)_djvu.txt",
+      "status": 200,
+      "bytes": 355770,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-01-ascii-jp",
+      "sha256": "af3631bb2fbe84e09b597dd6bc43ce497e0f994ed4eb22ea73dd4c3cfafa36b4",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1988-04-01T00:00:00Z",
+      "identifier": "msx-magazine-1988-04-ascii-jp_2",
+      "title": "MSX Magazine (1988-04) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1988-04) (ASCII) (JP)_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1988-04-ascii-jp_2/MSX%20Magazine%20(1988-04)%20(ASCII)%20(JP)_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 367,
+      "archiveURL": "https://archive.org/details/msx-magazine-1988-04-ascii-jp_2",
+      "sha256": "2f678cc4a84ce5f75c1869b1d69580680f784c765adf99cc221fd3491754ab0c",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-11-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-10-ascii-jp",
+      "title": "MSX Magazine (1984-10) (ASCII) (JP)",
+      "file": "MSX Magazine (1984-10) (ASCII) (JP)_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-10-ascii-jp/MSX%20Magazine%20(1984-10)%20(ASCII)%20(JP)_djvu.txt",
+      "status": 200,
+      "bytes": 868012,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-10-ascii-jp",
+      "sha256": "d1093e2d6f8481484297ffcdbe00e0ff4d071d3350047749b8c9d1f05347756e",
+      "recordedHitCount": 13,
+      "matchedOriginalNames": [
+        "スターファイター",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1986-10-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-10-ascii-jp_2",
+      "title": "MSX Magazine (1986-10) (ASCII) (JP) with cassette labels & Z80A Command Chart",
+      "file": "MSX Magazine (1986-10) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-10-ascii-jp_2/MSX%20Magazine%20(1986-10)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 774871,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-10-ascii-jp_2",
+      "sha256": "471d6e72eb9159b6d6d2807bc1816039dfd461222352ae1ec1ecc2cf261c3610",
+      "recordedHitCount": 13,
+      "matchedOriginalNames": [
+        "マーキュリー",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1989-02-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198902-super-daisenryaku-deluxe-mat",
+      "title": "ASCII MSX Magazine supplement 198902 Super Daisenryaku Deluxe Mat",
+      "file": "ASCII MSX Magazine supplement 198902-SuperDaisenryakuDeluxeMat_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198902-super-daisenryaku-deluxe-mat/ASCII%20MSX%20Magazine%20supplement%20198902-SuperDaisenryakuDeluxeMat_djvu.txt",
+      "status": 200,
+      "bytes": 2419,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198902-super-daisenryaku-deluxe-mat",
+      "sha256": "92ecc04ca35b7c34b26d0a14f619cb89314373150e3b4136c5efc05d59ac1611",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "スターファイター"
+      ]
+    },
+    {
+      "date": "1985-01-01T00:00:00Z",
+      "identifier": "msx-magazine-1985-01-ascii-jp_2",
+      "title": "MSX Magazine (1985-01) (ASCII) (JP) with MSX Soft Catalog",
+      "file": "MSX Magazine (1985-01) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1985-01-ascii-jp_2/MSX%20Magazine%20(1985-01)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 840842,
+      "archiveURL": "https://archive.org/details/msx-magazine-1985-01-ascii-jp_2",
+      "sha256": "d4abeac7d6c14c6e9bfbb2cb0e497057a4d59d462f41a68ffd4a2f682e625ea6",
+      "recordedHitCount": 17,
+      "matchedOriginalNames": [
+        "スターファイター",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1999-12-01T00:00:00Z",
+      "identifier": "ascii-1999-12-supplement-1",
+      "title": "月刊ASCII 1999年12月号特別付録① [Monthly ASCII December 1999 Special Supplement ①] (600DPI)",
+      "file": "月刊ASCII 1999年12月号特別付録①_djvu.txt",
+      "url": "https://archive.org/download/ascii-1999-12-supplement-1/%E6%9C%88%E5%88%8AASCII%201999%E5%B9%B412%E6%9C%88%E5%8F%B7%E7%89%B9%E5%88%A5%E4%BB%98%E9%8C%B2%E2%91%A0_djvu.txt",
+      "status": 200,
+      "bytes": 771621,
+      "archiveURL": "https://archive.org/details/ascii-1999-12-supplement-1",
+      "sha256": "c5bce8101eb902cd12f2e5e2d1c4a0f2a32c0e8d2decc546c76e97fe863ad49b",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1986-10-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-10-ascii-jp_2",
+      "title": "MSX Magazine (1986-10) (ASCII) (JP) with cassette labels & Z80A Command Chart",
+      "file": "MSX Magazine (1986-10) (ASCII) (JP)_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-10-ascii-jp_2/MSX%20Magazine%20(1986-10)%20(ASCII)%20(JP)_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 417,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-10-ascii-jp_2",
+      "sha256": "a58e3ae2df538e028206348026ce77f076058586aa41c55f255b51bd27f89cce",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1988-11-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198811-gambler-miracle-scoring-mat",
+      "title": "ASCII MSX Magazine supplement 198811 Gambler Miracle Scoring Mat",
+      "file": "ASCII MSX Magazine supplement 198811-GamblerMiracleScoringMat_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198811-gambler-miracle-scoring-mat/ASCII%20MSX%20Magazine%20supplement%20198811-GamblerMiracleScoringMat_djvu.txt",
+      "status": 200,
+      "bytes": 4146,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198811-gambler-miracle-scoring-mat",
+      "sha256": "ae3b6ec55a40e1d4314e4a807d7255368bb7910043ef76c214fefd093beb1d37",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1986-10-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-10-ascii-jp_2",
+      "title": "MSX Magazine (1986-10) (ASCII) (JP) with cassette labels & Z80A Command Chart",
+      "file": "MSX Magazine (1986-10) (ASCII) (JP)_Z80aCommandChart_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-10-ascii-jp_2/MSX%20Magazine%20(1986-10)%20(ASCII)%20(JP)_Z80aCommandChart_djvu.txt",
+      "status": 200,
+      "bytes": 24525,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-10-ascii-jp_2",
+      "sha256": "161c92df7bbbd0df7692050f96b75044bb0a2aba343640791b7e50e0723c15f3",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1985-01-01T00:00:00Z",
+      "identifier": "msx-magazine-1985-01-ascii-jp_2",
+      "title": "MSX Magazine (1985-01) (ASCII) (JP) with MSX Soft Catalog",
+      "file": "MSX Magazine (1985-01) (ASCII) (JP)_MsxSoftCatalog_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1985-01-ascii-jp_2/MSX%20Magazine%20(1985-01)%20(ASCII)%20(JP)_MsxSoftCatalog_djvu.txt",
+      "status": 200,
+      "bytes": 264916,
+      "archiveURL": "https://archive.org/details/msx-magazine-1985-01-ascii-jp_2",
+      "sha256": "52e0f2a585dbf6ae5014a2a78214991e0fe43adbf19278fa44fd516e7f20f185",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1987-05-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198705-cassette-labels-msx-hard-news-special",
+      "title": "ASCII MSX Magazine supplement 198705 cassette labels & MSX Hard News Special",
+      "file": "ASCII MSX Magazine supplement 198705-CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198705-cassette-labels-msx-hard-news-special/ASCII%20MSX%20Magazine%20supplement%20198705-CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 263,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198705-cassette-labels-msx-hard-news-special",
+      "sha256": "6fd674786932d290e342683bc8da7d6151a2ac339911d75c920c52023b5b1751",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-03-01T00:00:00Z",
+      "identifier": "ascii-1984-03-8",
+      "title": "ASCII 1984年 03月号 第 8回マイクロオセロリーグ",
+      "file": "ASCII 1984年03月号 第8回マイクロオセロリーグ_djvu.txt",
+      "url": "https://archive.org/download/ascii-1984-03-8/ASCII%201984%E5%B9%B403%E6%9C%88%E5%8F%B7%20%E7%AC%AC8%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_djvu.txt",
+      "status": 200,
+      "bytes": 1954299,
+      "archiveURL": "https://archive.org/details/ascii-1984-03-8",
+      "sha256": "5a56fb8c45553c350b0e07b359353eabf3ed9a1b7fc275426e644647c1113489",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-05-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198705-cassette-labels-msx-hard-news-special",
+      "title": "ASCII MSX Magazine supplement 198705 cassette labels & MSX Hard News Special",
+      "file": "ASCII MSX Magazine supplement 198705-MsxHardNewsSpecial_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198705-cassette-labels-msx-hard-news-special/ASCII%20MSX%20Magazine%20supplement%20198705-MsxHardNewsSpecial_djvu.txt",
+      "status": 200,
+      "bytes": 50391,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198705-cassette-labels-msx-hard-news-special",
+      "sha256": "54acaef4719ffc75ccbb85f0227fa00238beda423d6ea558c2fc73e1dcd427a1",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1983-10-10T00:00:00Z",
+      "identifier": "Thefirsttimeyoureadmachinelanguage",
+      "title": "はじめて読むマシン語 ほんとうのコンピュータに出逢うために 村瀬康治 ASCII 1983年",
+      "file": "はじめて読むマシン語 ほんとうのコンピュータに出逢うために 村瀬康治 ASCII 1983年_djvu.txt",
+      "url": "https://archive.org/download/Thefirsttimeyoureadmachinelanguage/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E8%AA%AD%E3%82%80%E3%83%9E%E3%82%B7%E3%83%B3%E8%AA%9E%20%E3%81%BB%E3%82%93%E3%81%A8%E3%81%86%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%81%AB%E5%87%BA%E9%80%A2%E3%81%86%E3%81%9F%E3%82%81%E3%81%AB%20%E6%9D%91%E7%80%AC%E5%BA%B7%E6%B2%BB%20ASCII%201983%E5%B9%B4_djvu.txt",
+      "status": 200,
+      "bytes": 418090,
+      "archiveURL": "https://archive.org/details/Thefirsttimeyoureadmachinelanguage",
+      "sha256": "1509cbd0d1cf2afabe0c2a6ee4b219fff3ba18e033bd5c571a60fc4e3b155616",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1989-12-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198912-original-christmas-disk-labels",
+      "title": "ASCII MSX Magazine supplement 198912 Original Christmas Disk Labels",
+      "file": "ASCII MSX Magazine supplement 198912-OriginalChristmasDiskLabels_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198912-original-christmas-disk-labels/ASCII%20MSX%20Magazine%20supplement%20198912-OriginalChristmasDiskLabels_djvu.txt",
+      "status": 200,
+      "bytes": 344,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198912-original-christmas-disk-labels",
+      "sha256": "9769aed7b64a4d55a2da4cabb3b09e3c74c28e93f1b4028b972bc278b1c5cc01",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1987-04-01T00:00:00Z",
+      "identifier": "Readthefirsttime8086",
+      "title": "はじめて読む 8086 16ビット・コンピュータをやさしく語る 村瀬康治 監修 蒲地輝尚 著 ASCII 1987年",
+      "file": "808616Ascii1987_djvu.txt",
+      "url": "https://archive.org/download/Readthefirsttime8086/808616Ascii1987_djvu.txt",
+      "status": 200,
+      "bytes": 589855,
+      "archiveURL": "https://archive.org/details/Readthefirsttime8086",
+      "sha256": "85e7508bec7b931782260824a58765642967176d362ab2c2a9c634b6ff3182d0",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1983-11-08T00:00:00Z",
+      "identifier": "msx-magazine-1983-12-ascii-jp-supplement",
+      "title": "MSX Magazine (1983-11-08) (1983-12) (ASCII) (JP) supplement Snake Game",
+      "file": "MSX Magazine (1983-12) (ASCII) (JP)_SnakeGame_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1983-12-ascii-jp-supplement/MSX%20Magazine%20(1983-12)%20(ASCII)%20(JP)_SnakeGame_djvu.txt",
+      "status": 200,
+      "bytes": 8112,
+      "archiveURL": "https://archive.org/details/msx-magazine-1983-12-ascii-jp-supplement",
+      "sha256": "0801877c0e47fd582d31f89f2fbf1311c70cf47bf6dcc085aeaeaa90eebbc10c",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-05-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-05-ascii-jp",
+      "title": "MSX Magazine (1984-05) (ASCII) (JP)",
+      "file": "MSX Magazine (1984-05) (ASCII) (JP)_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-05-ascii-jp/MSX%20Magazine%20(1984-05)%20(ASCII)%20(JP)_djvu.txt",
+      "status": 200,
+      "bytes": 471996,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-05-ascii-jp",
+      "sha256": "86b5275c34d1c871d475275fdcb3958a14c4cc6398f806e040c05e10e3370f33",
+      "recordedHitCount": 3,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1984-02-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-02-ascii-jp",
+      "title": "MSX Magazine (1984-02) (ASCII) (JP)",
+      "status": "failed",
+      "error": "OCR 500",
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-02-ascii-jp",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1986-08-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-08-ascii-jp_2",
+      "title": "MSX Magazine (1986-08) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1986-08) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-08-ascii-jp_2/MSX%20Magazine%20(1986-08)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 870648,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-08-ascii-jp_2",
+      "sha256": "3ae2add13550bf276332ed65c04364219abd7253bb1d151d56998dc3afaf1b53",
+      "recordedHitCount": 14,
+      "matchedOriginalNames": [
+        "信玄",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "identifier": "msx-magazine-1984-08-ascii-jp",
+      "title": "MSX Magazine (1984-08) (ASCII) (JP)",
+      "file": "MSX Magazine (1984-08) (ASCII) (JP)_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-08-ascii-jp/MSX%20Magazine%20(1984-08)%20(ASCII)%20(JP)_djvu.txt",
+      "status": 200,
+      "bytes": 649470,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-08-ascii-jp",
+      "sha256": "8f3f03efe0628147b3ed72d3d1d266801bba6ab9823a881d10b3d1b73c115c1f",
+      "recordedHitCount": 2,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1986-08-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-08-ascii-jp_2",
+      "title": "MSX Magazine (1986-08) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1986-08) (ASCII) (JP)_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-08-ascii-jp_2/MSX%20Magazine%20(1986-08)%20(ASCII)%20(JP)_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 351,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-08-ascii-jp_2",
+      "sha256": "c7835c31b2fa9d284a77bb7e5d9b594cbd471fd16ccefda672c6149d46a229af",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1982-01-01T00:00:00Z",
+      "identifier": "ascii-january-1982",
+      "title": "ASCII JANUARY 1982 (with conference foldout)",
+      "file": "ASCII_JANUARY_1982_djvu.txt",
+      "url": "https://archive.org/download/ascii-january-1982/ASCII_JANUARY_1982_djvu.txt",
+      "status": 200,
+      "bytes": 1325700,
+      "archiveURL": "https://archive.org/details/ascii-january-1982",
+      "sha256": "26fcbb627d36b2126ff7e77334e4ad856e831424eff55d9aa66b7333477c5740",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1984-04-01T00:00:00Z",
+      "identifier": "ascii-1984-04-fm-tl-1",
+      "title": "ASCII 1984年 04月号 FM用 TL 1",
+      "file": "ASCII 1984年04月号 FM用TL-1_djvu.txt",
+      "url": "https://archive.org/download/ascii-1984-04-fm-tl-1/ASCII%201984%E5%B9%B404%E6%9C%88%E5%8F%B7%20FM%E7%94%A8TL-1_djvu.txt",
+      "status": 200,
+      "bytes": 1746889,
+      "archiveURL": "https://archive.org/details/ascii-1984-04-fm-tl-1",
+      "sha256": "ead0ef9e8456d3443813f69d31ba310f0863802360abf5a42e1418b0c975eb14",
+      "recordedHitCount": 5,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-06-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198706-slime-haradas-game-challenge-special-cassette-labels",
+      "title": "ASCII MSX Magazine supplement 198706 Slime Harada's Game Challenge Special & cassette labels",
+      "file": "ASCII MSX Magazine supplement 198706-1_SlimeHaradasGameChallengeSpecial_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198706-slime-haradas-game-challenge-special-cassette-labels/ASCII%20MSX%20Magazine%20supplement%20198706-1_SlimeHaradasGameChallengeSpecial_djvu.txt",
+      "status": 200,
+      "bytes": 19074,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198706-slime-haradas-game-challenge-special-cassette-labels",
+      "sha256": "238e30ba89721ef8d8a6b9891b0790267cf865f5056122f71b29efa758b25061",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1985-09-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198509",
+      "title": "ASCII MSX Magazine supplement 198509",
+      "file": "ASCII MSX Magazine supplement 198509-CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198509/ASCII%20MSX%20Magazine%20supplement%20198509-CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 590,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198509",
+      "sha256": "01155222df4a04736d9c4bdf96dd637704b06ce9c62d405909a39a528556540d",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1987-06-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198706-slime-haradas-game-challenge-special-cassette-labels",
+      "title": "ASCII MSX Magazine supplement 198706 Slime Harada's Game Challenge Special & cassette labels",
+      "file": "ASCII MSX Magazine supplement 198706-2_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198706-slime-haradas-game-challenge-special-cassette-labels/ASCII%20MSX%20Magazine%20supplement%20198706-2_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 564,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198706-slime-haradas-game-challenge-special-cassette-labels",
+      "sha256": "f5edb35d173075c24907b11df54a481a74c9957666e1c1e6d24bacaafc063e49",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1985-09-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198509",
+      "title": "ASCII MSX Magazine supplement 198509",
+      "file": "ASCII MSX Magazine supplement 198509-MsxBeanDictionary_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198509/ASCII%20MSX%20Magazine%20supplement%20198509-MsxBeanDictionary_djvu.txt",
+      "status": 200,
+      "bytes": 81484,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198509",
+      "sha256": "4afa0bf5b1804f3decf375e25678892b409ba216cb440fc3c0c9af5d39c255ed",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1989-04-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198904-original-brilliant-disk-labels",
+      "title": "ASCII MSX Magazine supplement 198904 Original Brilliant Disk Labels",
+      "file": "ASCII MSX Magazine supplement 198904-OriginalBrilliantDiskLabels_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198904-original-brilliant-disk-labels/ASCII%20MSX%20Magazine%20supplement%20198904-OriginalBrilliantDiskLabels_djvu.txt",
+      "status": 200,
+      "bytes": 325,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198904-original-brilliant-disk-labels",
+      "sha256": "08bf766004523e7c32ff02bfb090caa575a901b73ee87caeb5b18cc7c9a881b8",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-01-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-01-ascii-jp-supplement",
+      "title": "MSX Magazine (1984-01) (ASCII) (JP) supplement Star Command",
+      "file": "MSX Magazine (1984-01) (ASCII) (JP)_StarCommand_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-01-ascii-jp-supplement/MSX%20Magazine%20(1984-01)%20(ASCII)%20(JP)_StarCommand_djvu.txt",
+      "status": 200,
+      "bytes": 76037,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-01-ascii-jp-supplement",
+      "sha256": "53909e60ccc5a63c2b2901cff0b54b4a190b204f50d5c702705a55783c020ffc",
+      "recordedHitCount": 8,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1980-10-01T00:00:00Z",
+      "identifier": "ascii-1980-10-1-game",
+      "title": "ASCII 1980年 10月号 第 1回マイクロオセロリーグ GAMEコンパイラ",
+      "file": "ASCII 1980年10月号  第1回マイクロオセロリーグ GAMEコンパイラ_djvu.txt",
+      "url": "https://archive.org/download/ascii-1980-10-1-game/ASCII%201980%E5%B9%B410%E6%9C%88%E5%8F%B7%20%20%E7%AC%AC1%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0%20GAME%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9_djvu.txt",
+      "status": 200,
+      "bytes": 956770,
+      "archiveURL": "https://archive.org/details/ascii-1980-10-1-game",
+      "sha256": "5ae4d1fbe2bd16c7402fa3cb593b58318a1b76c93efe7ecfb67f55430c356b42",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1984-05-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-05-ascii-jp-supplement",
+      "title": "MSX Magazine (1984-05) (ASCII) (JP) supplement Slot Game",
+      "file": "MSX Magazine (1984-05) (ASCII) (JP)_SlotGame_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-05-ascii-jp-supplement/MSX%20Magazine%20(1984-05)%20(ASCII)%20(JP)_SlotGame_djvu.txt",
+      "status": 200,
+      "bytes": 14159,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-05-ascii-jp-supplement",
+      "sha256": "f5e09cbaeedac60d0f9c9aa355e0faefd484ac664fc2041970996c90a171efbd",
+      "recordedHitCount": 2,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1984-08-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-08-ascii-jp-supplement",
+      "title": "MSX Magazine (1984-08) (ASCII) (JP) supplement Submarine Attack",
+      "file": "MSX Magazine (1984-08) (ASCII) (JP)_SubmarineAttack_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-08-ascii-jp-supplement/MSX%20Magazine%20(1984-08)%20(ASCII)%20(JP)_SubmarineAttack_djvu.txt",
+      "status": 200,
+      "bytes": 15887,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-08-ascii-jp-supplement",
+      "sha256": "47b3363cf252123e0dfa0bd7b3e2c3581756a61003071a0492ef4930c4ee6107",
+      "recordedHitCount": 7,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1981-09-01T00:00:00Z",
+      "identifier": "ascii-1981-09-3",
+      "title": "ASCII 1981年 09月号 第 3回マイクロオセロリーグ",
+      "file": "ASCII 1981年09月号 第3回マイクロオセロリーグ_djvu.txt",
+      "url": "https://archive.org/download/ascii-1981-09-3/ASCII%201981%E5%B9%B409%E6%9C%88%E5%8F%B7%20%E7%AC%AC3%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_djvu.txt",
+      "status": 200,
+      "bytes": 1146568,
+      "archiveURL": "https://archive.org/details/ascii-1981-09-3",
+      "sha256": "47eb80bafa6656133aa21ddfea5b591e7fd4dd24a9215919a2dd8631286bec24",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1986-07-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-07-ascii-jp_3",
+      "title": "MSX Magazine (1986-07) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1986-07) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-07-ascii-jp_3/MSX%20Magazine%20(1986-07)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 836986,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-07-ascii-jp_3",
+      "sha256": "f10775ba1ed089348f57cb3afe804508d24fc9db81089f20c1c44a54eb431b86",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1995-05-01T00:00:00Z",
+      "identifier": "ascii-may-1995",
+      "title": "ASCII MAY 1995",
+      "file": "ASCII_MAY_1995_djvu.txt",
+      "url": "https://archive.org/download/ascii-may-1995/ASCII_MAY_1995_djvu.txt",
+      "status": 200,
+      "bytes": 3723514,
+      "archiveURL": "https://archive.org/details/ascii-may-1995",
+      "sha256": "160e7d2208ff3c2e7c576dff267428e76ced384cedc472bd8540afb64f8c9a76",
+      "recordedHitCount": 5,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1986-07-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-07-ascii-jp_3",
+      "title": "MSX Magazine (1986-07) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1986-07) (ASCII) (JP)_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-07-ascii-jp_3/MSX%20Magazine%20(1986-07)%20(ASCII)%20(JP)_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 630,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-07-ascii-jp_3",
+      "sha256": "06c2b65aca2d0b806cf8154dc47ac4d1788850df01418784011d1e1b95c42937",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1988-07-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198807-what-is-pana-amusement-cartridge-2",
+      "title": "ASCII MSX Magazine supplement 198807 What is Pana Amusement Cartridge 2",
+      "file": "ASCII MSX Magazine supplement 198807-WhatIsPanaAmusementCartridge2_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198807-what-is-pana-amusement-cartridge-2/ASCII%20MSX%20Magazine%20supplement%20198807-WhatIsPanaAmusementCartridge2_djvu.txt",
+      "status": 200,
+      "bytes": 50885,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198807-what-is-pana-amusement-cartridge-2",
+      "sha256": "127c0bac024a391ebafb2157617abe82d9dcbd48332fbb98cccb9c43a7c5d6ef",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1989-09-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198909-family-stadium-team-data-mat-pennant-race-2-miracle-guide",
+      "title": "ASCII MSX Magazine supplement 198909 Family Stadium Team Data Mat & Pennant Race 2 Miracle Guide",
+      "file": "ASCII MSX Magazine supplement 198909-FamilyStadiumTeamDataMat_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198909-family-stadium-team-data-mat-pennant-race-2-miracle-guide/ASCII%20MSX%20Magazine%20supplement%20198909-FamilyStadiumTeamDataMat_djvu.txt",
+      "status": 200,
+      "bytes": 4516,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198909-family-stadium-team-data-mat-pennant-race-2-miracle-guide",
+      "sha256": "482bba801e68054971dc8dd5fb901bc165c02dfd65541821c6410373e9623f99",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1986-06-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-06-ascii-jp_2",
+      "title": "MSX Magazine (1986-06) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1986-06) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-06-ascii-jp_2/MSX%20Magazine%20(1986-06)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 848826,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-06-ascii-jp_2",
+      "sha256": "782f8b3ff78f70d145d776e776d0842b52415ebdf1eb5d287e3c66fcdd0ce957",
+      "recordedHitCount": 14,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1986-06-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-06-ascii-jp_2",
+      "title": "MSX Magazine (1986-06) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1986-06) (ASCII) (JP)_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-06-ascii-jp_2/MSX%20Magazine%20(1986-06)%20(ASCII)%20(JP)_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 427,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-06-ascii-jp_2",
+      "sha256": "20558852a1a4645508b6651cd8a9363af256e5b28606eec320028fc2bffd03b5",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1992-07-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-1992-summer-taiken-disk-1",
+      "title": "ASCII MSX Magazine supplement 199207 Summer Taiken Disk 1 envelope",
+      "file": "ASCII MSX Magazine supplement 1992Summer-TaikenDisk1_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-1992-summer-taiken-disk-1/ASCII%20MSX%20Magazine%20supplement%201992Summer-TaikenDisk1_djvu.txt",
+      "status": 200,
+      "bytes": 1540,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-1992-summer-taiken-disk-1",
+      "sha256": "d51ca0bf9223ade8aa38006a517f2e04d6c117ed90a42a7e3a6479dafecba2ad",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1989-09-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198909-family-stadium-team-data-mat-pennant-race-2-miracle-guide",
+      "title": "ASCII MSX Magazine supplement 198909 Family Stadium Team Data Mat & Pennant Race 2 Miracle Guide",
+      "file": "ASCII MSX Magazine supplement 198909-PennantRace2MiracleGuide_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198909-family-stadium-team-data-mat-pennant-race-2-miracle-guide/ASCII%20MSX%20Magazine%20supplement%20198909-PennantRace2MiracleGuide_djvu.txt",
+      "status": 200,
+      "bytes": 44795,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198909-family-stadium-team-data-mat-pennant-race-2-miracle-guide",
+      "sha256": "dc540b46f5b4d9eb478f7119ec2d4cae78fbb7bce3551afa575244d48d1ba50a",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1981-03-01T00:00:00Z",
+      "identifier": "ascii-1981-03-2",
+      "title": "ASCII 1981年 03月号 第 2回マイクロオセロリーグ",
+      "file": "ASCII 1981年03月号 第2回マイクロオセロリーグ_djvu.txt",
+      "url": "https://archive.org/download/ascii-1981-03-2/ASCII%201981%E5%B9%B403%E6%9C%88%E5%8F%B7%20%E7%AC%AC2%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_djvu.txt",
+      "status": 200,
+      "bytes": 1055201,
+      "archiveURL": "https://archive.org/details/ascii-1981-03-2",
+      "sha256": "f2efbc8d7b669ca547f735ba561f34e85898958ef25b18a7230ba16d451eafe8",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1988-09-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198809-r-type-exciting-book",
+      "title": "ASCII MSX Magazine supplement 198809 R-Type Exciting Book",
+      "file": "ASCII MSX Magazine supplement 198809-R-typeExcitingBook_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198809-r-type-exciting-book/ASCII%20MSX%20Magazine%20supplement%20198809-R-typeExcitingBook_djvu.txt",
+      "status": 200,
+      "bytes": 42532,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198809-r-type-exciting-book",
+      "sha256": "bec6f893508756305cd1beb2c3a97f6368d98b2c02af91c66fbcf4fae1fd154e",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1983-03-01T00:00:00Z",
+      "identifier": "ascii-1983-03-6",
+      "title": "ASCII 1983年 03月号 第 6回マイクロオセロリーグ",
+      "file": "ASCII 1983年03月号 第6回マイクロオセロリーグ_djvu.txt",
+      "url": "https://archive.org/download/ascii-1983-03-6/ASCII%201983%E5%B9%B403%E6%9C%88%E5%8F%B7%20%E7%AC%AC6%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_djvu.txt",
+      "status": 200,
+      "bytes": 1439679,
+      "archiveURL": "https://archive.org/details/ascii-1983-03-6",
+      "sha256": "90c607701015bd5ed36047da849c24406fc5eaf93440d5c7e1983834046ce4e6",
+      "recordedHitCount": 13,
+      "matchedOriginalNames": [
+        "信玄",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1988-08-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198808-ys-ys-ii-book",
+      "title": "ASCII MSX Magazine supplement 198808 Ys & Ys II Book",
+      "status": "failed",
+      "error": "OCR 500",
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198808-ys-ys-ii-book",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1989-08-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198908-original-tropical-disk-labels",
+      "title": "ASCII MSX Magazine supplement 198908 Original Tropical Disk Labels",
+      "file": "ASCII MSX Magazine supplement 198908-OriginalTropicalDiskLabels_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198908-original-tropical-disk-labels/ASCII%20MSX%20Magazine%20supplement%20198908-OriginalTropicalDiskLabels_djvu.txt",
+      "status": 200,
+      "bytes": 601,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198908-original-tropical-disk-labels",
+      "sha256": "abe400860d87b82b724dd28685979f3cd029d4cf26de489fe601164ed15e545a",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1987-01-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198701-cassette-labels-msx-soft-catalog-1987",
+      "title": "ASCII MSX Magazine supplement 198701 cassette labels & MSX Soft Catalog 1987",
+      "file": "ASCII MSX Magazine supplement 198701-CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198701-cassette-labels-msx-soft-catalog-1987/ASCII%20MSX%20Magazine%20supplement%20198701-CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 414,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198701-cassette-labels-msx-soft-catalog-1987",
+      "sha256": "04b0c8972da63e4f4487aea35c61b18d7d32b21527dcb118dc7d43a55750a131",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1987-10-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198710-personal-computer-communications-qa-cassette-labels",
+      "title": "ASCII MSX Magazine supplement 198710 Personal Computer Communications Q&A & cassette labels",
+      "file": "ASCII MSX Magazine supplement 198710-1_PersonalComputerCommunicationsQa_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198710-personal-computer-communications-qa-cassette-labels/ASCII%20MSX%20Magazine%20supplement%20198710-1_PersonalComputerCommunicationsQa_djvu.txt",
+      "status": 200,
+      "bytes": 103839,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198710-personal-computer-communications-qa-cassette-labels",
+      "sha256": "9660a4de01dcc31b5e6e44cd65cea9b85a9952e285d517207405ea885da8675b",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-10-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198710-personal-computer-communications-qa-cassette-labels",
+      "title": "ASCII MSX Magazine supplement 198710 Personal Computer Communications Q&A & cassette labels",
+      "file": "ASCII MSX Magazine supplement 198710-2_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198710-personal-computer-communications-qa-cassette-labels/ASCII%20MSX%20Magazine%20supplement%20198710-2_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 373,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198710-personal-computer-communications-qa-cassette-labels",
+      "sha256": "4e402be678cc13dd5ae5507f71af543644d042f2656d39180d52b2ab8f7f6668",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1985-04-01T00:00:00Z",
+      "identifier": "ascii-1985-04-10",
+      "title": "ASCII 1985年 04月号 第 10回マイクロオセロリーグ",
+      "file": "ASCII 1985年04月号 第10回マイクロオセロリーグ_djvu.txt",
+      "url": "https://archive.org/download/ascii-1985-04-10/ASCII%201985%E5%B9%B404%E6%9C%88%E5%8F%B7%20%E7%AC%AC10%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_djvu.txt",
+      "status": 200,
+      "bytes": 1964833,
+      "archiveURL": "https://archive.org/details/ascii-1985-04-10",
+      "sha256": "9a51bb8f28a791b625a35e4707b6db97848a95e0984192ee6ee55c0d37aea94e",
+      "recordedHitCount": 5,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-01-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198701-cassette-labels-msx-soft-catalog-1987",
+      "title": "ASCII MSX Magazine supplement 198701 cassette labels & MSX Soft Catalog 1987",
+      "file": "ASCII MSX Magazine supplement 198701-MsxSoftCatalog_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198701-cassette-labels-msx-soft-catalog-1987/ASCII%20MSX%20Magazine%20supplement%20198701-MsxSoftCatalog_djvu.txt",
+      "status": 200,
+      "bytes": 427691,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198701-cassette-labels-msx-soft-catalog-1987",
+      "sha256": "c5ae360d093798c368ae39ee636ba4d6b667e4c2bd910366e375d929d767467b",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "identifier": "ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "title": "ASCII MSX Magazine supplement: MSX Soft Catalog 1985-01 1986-01 1987-01 1988-01 1989-01 1990-01 1991-01",
+      "file": "ASCII MSX Magazine supplement 198501-MsxSoftCatalog_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1/ASCII%20MSX%20Magazine%20supplement%20198501-MsxSoftCatalog_djvu.txt",
+      "status": 200,
+      "bytes": 264916,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "sha256": "52e0f2a585dbf6ae5014a2a78214991e0fe43adbf19278fa44fd516e7f20f185",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1985-12-01T00:00:00Z",
+      "identifier": "msx-magazine-1985-12-ascii-jp_2",
+      "title": "MSX Magazine (1985-12) (ASCII) (JP) with calendar & cassette labels",
+      "file": "MSX Magazine (1985-12) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1985-12-ascii-jp_2/MSX%20Magazine%20(1985-12)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 963397,
+      "archiveURL": "https://archive.org/details/msx-magazine-1985-12-ascii-jp_2",
+      "sha256": "4a148c1c993879786c399cdc7e5459448a29dbc9b963619a8b13e2e75a61142e",
+      "recordedHitCount": 13,
+      "matchedOriginalNames": [
+        "スターファイター",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1985-02-01T00:00:00Z",
+      "identifier": "msx-magazine-1985-02-ascii-jp",
+      "title": "MSX Magazine (1985-02) (ASCII) (JP)",
+      "file": "MSX Magazine (1985-02) (ASCII) (JP)_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1985-02-ascii-jp/MSX%20Magazine%20(1985-02)%20(ASCII)%20(JP)_djvu.txt",
+      "status": 200,
+      "bytes": 849967,
+      "archiveURL": "https://archive.org/details/msx-magazine-1985-02-ascii-jp",
+      "sha256": "f01abb79f48cccf15adf1d91f3b9154ad47c37d796fd2a3dd0d98c53e77423b9",
+      "recordedHitCount": 5,
+      "matchedOriginalNames": [
+        "スターファイター",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1985-12-01T00:00:00Z",
+      "identifier": "msx-magazine-1985-12-ascii-jp_2",
+      "title": "MSX Magazine (1985-12) (ASCII) (JP) with calendar & cassette labels",
+      "file": "MSX Magazine (1985-12) (ASCII) (JP)_Calendar_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1985-12-ascii-jp_2/MSX%20Magazine%20(1985-12)%20(ASCII)%20(JP)_Calendar_djvu.txt",
+      "status": 200,
+      "bytes": 4604,
+      "archiveURL": "https://archive.org/details/msx-magazine-1985-12-ascii-jp_2",
+      "sha256": "742ad3152454f997d7e86d0b969c2998c1ae723f7cb9c383e7d983f08d8861d4",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "identifier": "ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "title": "ASCII MSX Magazine supplement: MSX Soft Catalog 1985-01 1986-01 1987-01 1988-01 1989-01 1990-01 1991-01",
+      "file": "ASCII MSX Magazine supplement 198601-MsxSoftCatalog_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1/ASCII%20MSX%20Magazine%20supplement%20198601-MsxSoftCatalog_djvu.txt",
+      "status": 200,
+      "bytes": 472921,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "sha256": "54892108911844c5ef940279083e294645296b53d481ac5ca93c5c2add755193",
+      "recordedHitCount": 2,
+      "matchedOriginalNames": [
+        "スターファイター",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1985-12-01T00:00:00Z",
+      "identifier": "msx-magazine-1985-12-ascii-jp_2",
+      "title": "MSX Magazine (1985-12) (ASCII) (JP) with calendar & cassette labels",
+      "file": "MSX Magazine (1985-12) (ASCII) (JP)_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1985-12-ascii-jp_2/MSX%20Magazine%20(1985-12)%20(ASCII)%20(JP)_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 420,
+      "archiveURL": "https://archive.org/details/msx-magazine-1985-12-ascii-jp_2",
+      "sha256": "c1665bbe40edfd9aaeffc856c7a93e94f3a6f0ae26ece4ff2d28cc6aa85dc106",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "identifier": "ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "title": "ASCII MSX Magazine supplement: MSX Soft Catalog 1985-01 1986-01 1987-01 1988-01 1989-01 1990-01 1991-01",
+      "file": "ASCII MSX Magazine supplement 198701-MsxSoftCatalog_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1/ASCII%20MSX%20Magazine%20supplement%20198701-MsxSoftCatalog_djvu.txt",
+      "status": 200,
+      "bytes": 427691,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "sha256": "c5ae360d093798c368ae39ee636ba4d6b667e4c2bd910366e375d929d767467b",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "identifier": "ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "title": "ASCII MSX Magazine supplement: MSX Soft Catalog 1985-01 1986-01 1987-01 1988-01 1989-01 1990-01 1991-01",
+      "file": "ASCII MSX Magazine supplement 198801-MsxSoftCatalog_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1/ASCII%20MSX%20Magazine%20supplement%20198801-MsxSoftCatalog_djvu.txt",
+      "status": 200,
+      "bytes": 281857,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "sha256": "2e8173f48a55c6187f079955135c3e466565af5878eef6697bd376a002c7b610",
+      "recordedHitCount": 4,
+      "matchedOriginalNames": [
+        "クルセイダー",
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-09-01T00:00:00Z",
+      "identifier": "msx-magazine-1987-09-ascii-jp_2",
+      "title": "MSX Magazine (1987-09) (ASCII) (JP) with cassette labels & Query Trouble Handbook",
+      "file": "MSX Magazine (1987-09) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1987-09-ascii-jp_2/MSX%20Magazine%20(1987-09)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 834594,
+      "archiveURL": "https://archive.org/details/msx-magazine-1987-09-ascii-jp_2",
+      "sha256": "7628930d97fd7beb06973ad090600d6e43e09dc0fcac858ee9446ad1a6b0ab68",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1982-03-01T00:00:00Z",
+      "identifier": "ascii-1982-03-4",
+      "title": "ASCII 1982年 03月号 第 4回マイクロオセロリーグ",
+      "file": "ASCII 1982年03月号 第4回マイクロオセロリーグ_djvu.txt",
+      "url": "https://archive.org/download/ascii-1982-03-4/ASCII%201982%E5%B9%B403%E6%9C%88%E5%8F%B7%20%E7%AC%AC4%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%AA%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0_djvu.txt",
+      "status": 200,
+      "bytes": 1273827,
+      "archiveURL": "https://archive.org/details/ascii-1982-03-4",
+      "sha256": "cb313a6920be9b2b5ad320fecab555250904d4dbb52a54dda78faeee785bb54e",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "identifier": "ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "title": "ASCII MSX Magazine supplement: MSX Soft Catalog 1985-01 1986-01 1987-01 1988-01 1989-01 1990-01 1991-01",
+      "file": "ASCII MSX Magazine supplement 198901-MsxSoftwareCatalog89_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1/ASCII%20MSX%20Magazine%20supplement%20198901-MsxSoftwareCatalog89_djvu.txt",
+      "status": 200,
+      "bytes": 454958,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "sha256": "091c8911c10ccfb254ca9b814037c009016de4c00530d68e4a44b522ff63f28d",
+      "recordedHitCount": 4,
+      "matchedOriginalNames": [
+        "ゴーファーの野望",
+        "ＫＩＮＤ ＧＡＬ’Ｓ",
+        "デッドヒート",
+        "アクロバット"
+      ]
+    },
+    {
+      "date": "1986-09-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-09-ascii-jp_2",
+      "title": "MSX Magazine (1986-09) (ASCII) (JP) with cassette labels",
+      "file": "MSX Magazine (1986-09) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1986-09-ascii-jp_2/MSX%20Magazine%20(1986-09)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 813159,
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-09-ascii-jp_2",
+      "sha256": "90c37e6632b44190e2a97047208a1ef7b00dcd9550fcce2fcbeb971be17031d1",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-09-01T00:00:00Z",
+      "identifier": "msx-magazine-1987-09-ascii-jp_2",
+      "title": "MSX Magazine (1987-09) (ASCII) (JP) with cassette labels & Query Trouble Handbook",
+      "file": "MSX Magazine (1987-09) (ASCII) (JP)_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1987-09-ascii-jp_2/MSX%20Magazine%20(1987-09)%20(ASCII)%20(JP)_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 684,
+      "archiveURL": "https://archive.org/details/msx-magazine-1987-09-ascii-jp_2",
+      "sha256": "68b72fef2770da6a6f7e5729a154a92aa2aa62962b5846cac23c6667c284d34d",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "identifier": "ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "title": "ASCII MSX Magazine supplement: MSX Soft Catalog 1985-01 1986-01 1987-01 1988-01 1989-01 1990-01 1991-01",
+      "file": "ASCII MSX Magazine supplement 199001-MsxSoftwareCatalog90_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1/ASCII%20MSX%20Magazine%20supplement%20199001-MsxSoftwareCatalog90_djvu.txt",
+      "status": 200,
+      "bytes": 231547,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "sha256": "23cb0839be4f6a76d3a76337d3f776003b16615b4741f9a443d6000854ba775d",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ゴーファーの野望"
+      ]
+    },
+    {
+      "date": "1986-09-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-09-ascii-jp_2",
+      "title": "MSX Magazine (1986-09) (ASCII) (JP) with cassette labels",
+      "status": "failed",
+      "error": "OCR 500",
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-09-ascii-jp_2",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1987-09-01T00:00:00Z",
+      "identifier": "msx-magazine-1987-09-ascii-jp_2",
+      "title": "MSX Magazine (1987-09) (ASCII) (JP) with cassette labels & Query Trouble Handbook",
+      "file": "MSX Magazine (1987-09) (ASCII) (JP)_QueryTroubleHandbook_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1987-09-ascii-jp_2/MSX%20Magazine%20(1987-09)%20(ASCII)%20(JP)_QueryTroubleHandbook_djvu.txt",
+      "status": 200,
+      "bytes": 74902,
+      "archiveURL": "https://archive.org/details/msx-magazine-1987-09-ascii-jp_2",
+      "sha256": "012e8cfbe13082c66a5c8d17f65630c4dad9157b67b70ea4fdb0e4d4f19ec8a1",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1989-05-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198905-family-stadium-homerun-contest-player-data-mat",
+      "title": "ASCII MSX Magazine supplement 198905 Family Stadium Homerun Contest player data mat",
+      "file": "ASCII MSX Magazine supplement 198905-FamilyStadiumHomerunContestPlayerDataMat_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198905-family-stadium-homerun-contest-player-data-mat/ASCII%20MSX%20Magazine%20supplement%20198905-FamilyStadiumHomerunContestPlayerDataMat_djvu.txt",
+      "status": 200,
+      "bytes": 2357,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198905-family-stadium-homerun-contest-player-data-mat",
+      "sha256": "6a7b938e457852730ee8d1da59a81c6670ec11d8c18c77a6b9ff09b0d12d1479",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "identifier": "ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "title": "ASCII MSX Magazine supplement: MSX Soft Catalog 1985-01 1986-01 1987-01 1988-01 1989-01 1990-01 1991-01",
+      "file": "ASCII MSX Magazine supplement 199101-MsxSoftwareCatalog91_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1/ASCII%20MSX%20Magazine%20supplement%20199101-MsxSoftwareCatalog91_djvu.txt",
+      "status": 200,
+      "bytes": 135859,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-msx-soft-catalog-1985-01-1986-01-1987-01-1988-01-1",
+      "sha256": "6a8c995955fd9ec812aaf63fd64fe24ca9ba9210d18f5114c6806e1f1adf0f86",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-06-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-06-ascii-jp-msx-supplement",
+      "title": "MSX Magazine (1984-06) (ASCII) (JP) supplement MSX Block Breaking",
+      "file": "MSX Magazine (1984-06) (ASCII) (JP)_MsxBlockBreaking_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-06-ascii-jp-msx-supplement/MSX%20Magazine%20(1984-06)%20(ASCII)%20(JP)_MsxBlockBreaking_djvu.txt",
+      "status": 200,
+      "bytes": 11437,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-06-ascii-jp-msx-supplement",
+      "sha256": "72b1e017875a8b5ef7a15e929a4e049aee71849dd33b943c8eda8a5e7b771820",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-09-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-09-ascii-jp",
+      "title": "MSX Magazine (1984-09) (ASCII) (JP)",
+      "status": "failed",
+      "error": "OCR 500",
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-09-ascii-jp",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1986-04-01T00:00:00Z",
+      "identifier": "msx-magazine-1986-04-ascii-jp_2",
+      "title": "MSX Magazine (1986-04) (ASCII) (JP) with cassette labels",
+      "status": "failed",
+      "error": "OCR 500",
+      "archiveURL": "https://archive.org/details/msx-magazine-1986-04-ascii-jp_2",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1984-03-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-03-ascii-jp",
+      "title": "MSX Magazine (1984-03) (ASCII) (JP)",
+      "file": "MSX Magazine (1984-03) (ASCII) (JP)_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-03-ascii-jp/MSX%20Magazine%20(1984-03)%20(ASCII)%20(JP)_djvu.txt",
+      "status": 200,
+      "bytes": 466383,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-03-ascii-jp",
+      "sha256": "e3500fe56fe641ea94dda313bb4cfdeac57805ea3fd29f2233e6cf0e20750f34",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ＬＥＦＴＹ"
+      ]
+    },
+    {
+      "date": "1984-03-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-03-ascii-jp-supplement",
+      "title": "MSX Magazine (1984-03) (ASCII) (JP) supplement MSX Machine Language Monitor",
+      "file": "MSX Magazine (1984-03) (ASCII) (JP)_MsxMachineLanguageMonitor_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-03-ascii-jp-supplement/MSX%20Magazine%20(1984-03)%20(ASCII)%20(JP)_MsxMachineLanguageMonitor_djvu.txt",
+      "status": 200,
+      "bytes": 12288,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-03-ascii-jp-supplement",
+      "sha256": "75c358a18c9b32b32a5a4aec28f721e886e640eef926fc673de1f420896fcdc3",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1989-07-01T00:00:00Z",
+      "identifier": "ascii-msx-magazine-supplement-198907-family-stadium-handbook-for-you-and-me",
+      "title": "ASCII MSX Magazine supplement 198907 Family Stadium Handbook for You and Me",
+      "file": "ASCII MSX Magazine supplement 198907-FamilyStadiumHandbookForYouAndMe_djvu.txt",
+      "url": "https://archive.org/download/ascii-msx-magazine-supplement-198907-family-stadium-handbook-for-you-and-me/ASCII%20MSX%20Magazine%20supplement%20198907-FamilyStadiumHandbookForYouAndMe_djvu.txt",
+      "status": 200,
+      "bytes": 67597,
+      "archiveURL": "https://archive.org/details/ascii-msx-magazine-supplement-198907-family-stadium-handbook-for-you-and-me",
+      "sha256": "7b7b74701ce6d7faa0621bc62c2c481238304bcc402d54671131b2c82972de70",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ダークホース"
+      ]
+    },
+    {
+      "date": "1984-04-01T00:00:00Z",
+      "identifier": "msx-magazine-1984-04-ascii-jp",
+      "title": "MSX Magazine (1984-04) (ASCII) (JP)",
+      "file": "MSX Magazine (1984-04) (ASCII) (JP)_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1984-04-ascii-jp/MSX%20Magazine%20(1984-04)%20(ASCII)%20(JP)_djvu.txt",
+      "status": 200,
+      "bytes": 447533,
+      "archiveURL": "https://archive.org/details/msx-magazine-1984-04-ascii-jp",
+      "sha256": "f0ddf0d103c1d4db52a56c61cf3675eff0e51448a4e67c9c5446b86a061f3829",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-12-01T00:00:00Z",
+      "identifier": "msx-magazine-1987-12-ascii-jp_2",
+      "title": "MSX Magazine (1987-12) (ASCII) (JP) with cassette labels & MSX Shop Watching",
+      "file": "MSX Magazine (1987-12) (ASCII) (JP) _djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1987-12-ascii-jp_2/MSX%20Magazine%20(1987-12)%20(ASCII)%20(JP)%20_djvu.txt",
+      "status": 200,
+      "bytes": 885158,
+      "archiveURL": "https://archive.org/details/msx-magazine-1987-12-ascii-jp_2",
+      "sha256": "601cddf511173d783b6aafe960168c9650388bcaa9e9f47fb18fecc049a7fb1f",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-12-01T00:00:00Z",
+      "identifier": "msx-magazine-1987-12-ascii-jp_2",
+      "title": "MSX Magazine (1987-12) (ASCII) (JP) with cassette labels & MSX Shop Watching",
+      "file": "MSX Magazine (1987-12) (ASCII) (JP)_CassetteLabels_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1987-12-ascii-jp_2/MSX%20Magazine%20(1987-12)%20(ASCII)%20(JP)_CassetteLabels_djvu.txt",
+      "status": 200,
+      "bytes": 868,
+      "archiveURL": "https://archive.org/details/msx-magazine-1987-12-ascii-jp_2",
+      "sha256": "2c72378c5b7c484906048159d555cce0b6bc6f4f36977a83bb67ae526de75b0f",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    },
+    {
+      "date": "1982-04-01T00:00:00Z",
+      "identifier": "ascii-april-1982",
+      "title": "ASCII APRIL 1982( With AhSki! supplement)",
+      "file": "ASCII_APRIL_1982_djvu.txt",
+      "url": "https://archive.org/download/ascii-april-1982/ASCII_APRIL_1982_djvu.txt",
+      "status": 200,
+      "bytes": 1378729,
+      "archiveURL": "https://archive.org/details/ascii-april-1982",
+      "sha256": "ed89504e791a182d75cc40d87527fc0ef25af8d8b4fd6e956fe071be312aca62",
+      "recordedHitCount": 12,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1980-09-01T00:00:00Z",
+      "identifier": "ram-september-1980-09-600dpi-ozidual",
+      "title": "RAM September 1980 09 (600dpi)",
+      "file": "RAM 1980 09 (J OCR)_djvu.txt",
+      "url": "https://archive.org/download/ram-september-1980-09-600dpi-ozidual/RAM%201980%2009%20(J%20OCR)_djvu.txt",
+      "status": 200,
+      "bytes": 630706,
+      "archiveURL": "https://archive.org/details/ram-september-1980-09-600dpi-ozidual",
+      "sha256": "3ed050a05279d37e1ab162bf207184815f6775210a27131344df2bb9201c7fa7",
+      "recordedHitCount": 9,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1991-09-21T00:00:00Z",
+      "identifier": "x-68000-ascii-books-1988",
+      "title": "X68000パワーアッププログラミング ( Ascii Books)(1988)",
+      "file": "X68000パワーアッププログラミング (Ascii books)(1988)_djvu.txt",
+      "url": "https://archive.org/download/x-68000-ascii-books-1988/X68000%E3%83%91%E3%83%AF%E3%83%BC%E3%82%A2%E3%83%83%E3%83%97%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%20(Ascii%20books)(1988)_djvu.txt",
+      "status": 200,
+      "bytes": 849582,
+      "archiveURL": "https://archive.org/details/x-68000-ascii-books-1988",
+      "sha256": "002f7a0d19a5d53933dca195e0949aab58a88d811fbf7e3fb1908c301f5ec7a4",
+      "recordedHitCount": 1,
+      "matchedOriginalNames": [
+        "ＬＥＦＴＹ"
+      ]
+    },
+    {
+      "date": "1980-09-01T00:00:00Z",
+      "identifier": "ram-september-1980-09-600dpi-ozidual",
+      "title": "RAM September 1980 09 (600dpi)",
+      "file": "RAM 1980 09_djvu.txt",
+      "url": "https://archive.org/download/ram-september-1980-09-600dpi-ozidual/RAM%201980%2009_djvu.txt",
+      "status": 200,
+      "bytes": 631871,
+      "archiveURL": "https://archive.org/details/ram-september-1980-09-600dpi-ozidual",
+      "sha256": "31c37e90c1e6c474baac24dcd364d05986c901e6b9bdab736cd1034e8c8c41f8",
+      "recordedHitCount": 11,
+      "matchedOriginalNames": [
+        "ＴＮＴバンバン"
+      ]
+    },
+    {
+      "date": "1987-12-01T00:00:00Z",
+      "identifier": "msx-magazine-1987-12-ascii-jp_2",
+      "title": "MSX Magazine (1987-12) (ASCII) (JP) with cassette labels & MSX Shop Watching",
+      "file": "MSX Magazine (1987-12) (ASCII) (JP)_MsxShopWatching_djvu.txt",
+      "url": "https://archive.org/download/msx-magazine-1987-12-ascii-jp_2/MSX%20Magazine%20(1987-12)%20(ASCII)%20(JP)_MsxShopWatching_djvu.txt",
+      "status": 200,
+      "bytes": 74526,
+      "archiveURL": "https://archive.org/details/msx-magazine-1987-12-ascii-jp_2",
+      "sha256": "5bf4327cbd6a2daadc74bb16d69988b44722eb849e3234fc87a363f059c29dd6",
+      "recordedHitCount": 0,
+      "matchedOriginalNames": []
+    }
+  ]
+}

@@ -45,6 +45,60 @@ const gh = (repo: string) => `https://github.com/junlee122-bot/${repo}`
 
 export const projects: Project[] = [
   {
+    slug: 'mayura',
+    name: '마유라 한국어 현지화',
+    tagline: '일본어 말투부터 고전 게임명까지, 번역의 판단 근거를 남긴 한국어 패치.',
+    period: '2026.10.16–18',
+    category: 'archive',
+    role: '기획 · 원문 및 품질 기준 설정 · 조사·검수 범위 지시',
+    badges: ['한국어 패치 1.3', '번역 · 개발 · 문헌 조사'],
+    featured: true,
+    image: '/work/mayura.png',
+    imageAlt: '마유라 한국어 현지화의 번역·개발·조사 과정을 정리한 포트폴리오',
+    stack: ['SSP', 'NAR', 'Python', 'JSON', 'HTML · PDF'],
+    numbers: [
+      { value: '106', label: '포트폴리오 페이지' },
+      { value: '1,397', label: '게임명 조사 항목' },
+      { value: '3,236', label: '기본 네이티브 엔진 응답 검증' },
+    ],
+    problem:
+      '원작의 일본어 말투와 고전 게임 농담은 직역만으로 살아나지 않습니다. 원문을 기준으로 자연스러운 대사를 만들고, 표기 교정과 추정의 근거, 실제로 검수한 범위까지 추적할 수 있는 패치를 목표로 했습니다.',
+    built: [
+      '번역 전후와 한글 깨짐 해결 과정을 기록한 SSP용 한국어 NAR 패치 1.3',
+      '당대 일본 잡지·광고·공략 자료의 표제와 화면을 연결한 게임명 조사 기록',
+      '미궁 응답·선택지 연결 검사와 변경 대사의 네이티브 엔진 검증',
+      '실제 캡처·조사 이미지·판단 근거를 묶은 106쪽 PDF와 상세 HTML',
+    ],
+    engineering: [
+      {
+        title: '오역 교정과 편집 결정을 구분',
+        body: '일본어 원문, 당대 상품 표제, 현재 한국어 표기를 대조했습니다. 명백한 오기 교정과 같은 이름의 표기 통일을 별도로 기록하고, 근거가 부족한 후보는 확정으로 올리지 않았습니다.',
+      },
+      {
+        title: '교정량을 변경 기록으로 확인',
+        body: '1.3에서는 115행에 걸친 131개 부분 교정을 적용했습니다. 이 수치에는 문장 경계 공백 101개가 포함되며, 131개를 모두 새 번역이나 게임명 교정으로 세지 않았습니다.',
+      },
+      {
+        title: '응답과 연결을 따로 검증',
+        body: '기본 네이티브 엔진 응답 3,236개와 변경 대상 265개를 검사했습니다. 미궁은 278개 응답·262개 선택지 연결, 지선 37개를 확인했으며 서로 다른 검증 단위를 합산하지 않았습니다.',
+      },
+    ],
+    limits: [
+      '게임명 후보 12개와 미확인 2개, 미확인 대사 5개는 남아 있습니다. 조사 자료가 늘었다는 이유로 판정을 확정하지 않았습니다.',
+      '1.3의 SSP GUI 전체 검수와 신규 화면 캡처는 완료하지 못했습니다. 포함된 SSP 캡처 7장은 기존 검수 기록입니다.',
+      '엔진·미궁 검증 수치는 모든 무작위 조합이나 관련 고전 게임의 전체 플레이를 검증했다는 뜻이 아닙니다.',
+    ],
+    credit:
+      '사용자는 일본어 원문 기준, 말투와 품질 기준, 조사·검수 범위를 정하고 반복 보완을 요청했습니다. Codex가 번역·자료 조사·패치 구현·자동 검증·포트폴리오 제작을 지원했습니다. 마유라 원작과 인용한 게임·잡지·이미지의 권리는 각 권리자에게 있으며, 자료별 출처와 확인 한계를 상세 문서에 남겼습니다.',
+    links: [
+      { label: '상세 사례', href: '/case-studies/mayura/index.html' },
+      { label: 'PDF', href: `${gh('interactive-portfolio')}/releases/download/mayura-v1.3/Mayura-Portfolio.pdf` },
+      { label: '한국어 패치', href: `${gh('interactive-portfolio')}/releases/download/mayura-v1.3/Mayura-Korean-1.3-Final.nar` },
+      { label: '전체 자료', href: `${gh('interactive-portfolio')}/releases/download/mayura-v1.3/Mayura-Portfolio.zip` },
+      { label: '자료 기록', href: `${gh('interactive-portfolio')}/tree/main/docs/mayura` },
+    ],
+  },
+  {
     slug: 'clockwise',
     name: 'Clockwise',
     tagline: '남은 시간만 말하면, 검증된 장소로 동선이 완성됩니다.',

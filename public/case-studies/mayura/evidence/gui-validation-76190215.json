@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-17",
+  "application": "공식 배포 SSP 2.9.17, Windows 11, 격리된 검수 설치본",
+  "finalNarInstallation": "NAR의 고스트·동봉 말풍선 덮어쓰기 설치 완료. 설치된 1.2 Final 런타임 12개 파일을 배포 스테이징과 바이트 비교하여 일치 확인.",
+  "finalVisualChecks": [
+    "마유라·검은 우뉴의 일상 대사 한글 표시",
+    "모자 더블클릭 메뉴와 다음 페이지",
+    "읽기 메뉴의 한국어판 안내·출처",
+    "한국어판 안내의 설치·조사 / 미궁 / 검수 선택지",
+    "한글 자모 분리·대체문자·네모 문자 없이 출력"
+  ],
+  "earlierVisualChecksInThisSession": [
+    "같은 한국어 글꼴·말풍선의 첫인사",
+    "TIPS 문서의 한글·줄바꿈"
+  ],
+  "guideLaunch": "안내 선택 시 Windows의 .html 열기 앱 선택 창까지 나타남. Edge 한 번 열기 선택 후 브라우저 내용 확인은 보안 검사 차단으로 완료하지 못함.",
+  "computerUseLimit": "현재 브라우저 URL을 정책 검사에 필요한 정확도로 판별하지 못해 Computer Use가 중단됨. 이후 화면 자동 조작을 수행하지 않음.",
+  "mazeVerification": "실제 32비트 SHIORI DLL에서 직전 응답의 선택지를 따라 결말까지 진행. SSP 마우스 클릭 완주나 모든 장면의 시각 검수로 주장하지 않음.",
+  "screenshot": "qa/ssp-guide-menu.jpg",
+  "browserIndependentChecks": "4개 HTML의 내부 링크·앵커, 1,397개 검색 데이터, 필터·더 보기·전각 정규화는 별도 정적 검사와 JavaScript 실행 검사 통과."
+}

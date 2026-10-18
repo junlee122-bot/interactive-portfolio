@@ -1,0 +1,178 @@
+{
+  "reviewVersion": "v9",
+  "scope": "후보 A6: SENGOKU/ゴーファー/ネクロマンサー/イリーガス5/オイルフィールド/スターファイター",
+  "counts": {
+    "entriesReviewed": 6,
+    "categoriesChanged": 0,
+    "verifiedCompleteGameScripts": 0,
+    "newGuidebookBodiesFirstInspected": 2,
+    "existingGuidebooksWithAdditionalPages": 1,
+    "existingManualsWithAdditionalPages": 1
+  },
+  "countDefinitions": "새 공략집 본문 최초 판독 2종은 Game Crusaders Vol.2의 p29·80과 Necromancer 공략집의 cropped モズマ 1항목. 책 전체를 읽었다는 뜻이 아니다. MSX GAME BOOK은 v8 책의 미열람 리스팅 7면/부분 추가.",
+  "entries": [
+    {
+      "japanese": "ＳＥＮＧＯＫＵ",
+      "category": "candidate",
+      "fullScriptStatus": "미확보: 검증된 전체 게임 대본을 확보했다고 주장하지 않음.",
+      "newPrimaryScope": [],
+      "limits": [
+        "현재 원문에는 SENGOKU라는 이름만 있어 게임 자체를 더 자세히 아는 것과 마유라의 지칭 판별이 별개다."
+      ],
+      "wouldChangeVerdict": "山科·竹書房/카드 전략 또는 SNK·ワシントン/변신 전투를 해당 목록 항목과 연결하는 제작자 글·동반 대사·원사전 수정 이력이 나오면 특정 작품으로 좁힐 수 있다.",
+      "searchQueries": [
+        "\"SENGOKU\" \"PC-98\" walkthrough",
+        "\"SENGOKU\" \"ファミリーソフト\" \"エンディング\"",
+        "\"SENGOKU\" \"山科\" \"セリフ\"",
+        "\"SENGOKU\" \"山科けいすけ\" \"マニュアル\" PDF"
+      ]
+    },
+    {
+      "japanese": "ゴーファーの野望",
+      "category": "candidate",
+      "fullScriptStatus": "미확보: 검증된 전체 게임 대본을 확보했다고 주장하지 않음.",
+      "newPrimaryScope": [
+        {
+          "sourceId": "CRUSADERS2",
+          "scope": "인쇄 p29(0기준 leaf28) 소개 및 실제 화면, p80(leaf79) 공략 본문, p146(leaf145) 판권을 픽셀로 직접 읽음. 표지 leaf0도 확인. 149면 OCR는 전체 검색하되 모든 면을 시각 판독한 것은 아님.",
+          "url": "https://archive.org/details/game-crusaders-vol-2",
+          "novelty": "v9 신규 공략집 본문 판독; v8의 MSX GAME BOOK/원매뉴얼 재열람과 별개"
+        }
+      ],
+      "limits": [
+        "같은 부제의 AC/PCE 게임도 존재한다. MSX에서 생략명이 실제 쓰였다는 사실은 마유라가 그 판본을 택했다는 독립적 증거가 아니다.",
+        "공략의 마지막 보스/모든 엔딩 대사가 수록되어 있다는 증거 없음."
+      ],
+      "wouldChangeVerdict": "마유라 항목에 ヴィクセン·ガウディ·시간여행·MSX 고유 아이템이나 특정 기종을 연결하는 원저자 증거가 있으면 MSX판으로 확정할 수 있다. 단순 공략집 추가 확보만으로는 부족하다.",
+      "searchQueries": [
+        "\"ゴーファーの野望\" \"メッセージ一覧\"",
+        "\"ゴーファーの野望\" \"ガウディ\" エンディング",
+        "\"ゴーファーの野望\" \"ガウディ\" \"セリフ\"",
+        "\"ゴーファーの野望\" \"せりふ\"",
+        "\"ゴーファーの野望\" \"台詞\"",
+        "\"ゴーファーの野望\" \"MSX・FAN\" \"攻略\"",
+        "\"ゲーム十字軍\" \"Vol.2\" archive",
+        "archive.org title:(\"game crusaders\")"
+      ]
+    },
+    {
+      "japanese": "ネクロマンサー",
+      "category": "candidate",
+      "fullScriptStatus": "미확보: 검증된 전체 게임 대본을 확보했다고 주장하지 않음.",
+      "newPrimaryScope": [
+        {
+          "sourceId": "NECRO-MOZUMA",
+          "scope": "1988년 공략집을 출처로 명시한 게시물의 실제 책 본문 사진 1장을 읽음. モズマ 항목 전체와 아래 ヨネイマス 제목 일부. 페이지 번호는 잘려 있어 미확인.",
+          "url": "https://tuji-kiryuu.hatenablog.com/entry/2020/12/16/214924",
+          "novelty": "v9 최초 공략집 본문 일부 직접 판독. v8 표지/판권 판독과 분리."
+        }
+      ],
+      "limits": [
+        "모즈마 항목 하나는 공략집 전권 독해나 게임 전체 메시지 확보가 아니다.",
+        "마유라의 ネクロマンサー와 邪聖剣ネクロマンサー 중복 표기는 어느 별도 작품인지 확정하는 단서가 되지 않는다."
+      ],
+      "wouldChangeVerdict": "마유라의 짧은 표제를 Hudson PCE판 또는 Synapse판의 고유 설정/기종과 직접 잇는 저자 발언·대사·사전 이력이 확보되면 판정이 달라진다. 공략 내용의 풍부함만으로는 바뀌지 않는다.",
+      "searchQueries": [
+        "\"邪聖剣ネクロマンサー必勝攻略法\" 本文",
+        "\"邪聖剣ネクロマンサー\" \"全会話\"",
+        "\"邪聖剣ネクロマンサー\" \"メッセージ\" \"データ\"",
+        "\"ネクロマンサー\" \"必勝攻略法\" \"目次\"",
+        "\"邪聖剣ネクロマンサー必勝攻略法\" 本文 写真"
+      ]
+    },
+    {
+      "japanese": "イリーガス エピソード５",
+      "category": "candidate",
+      "fullScriptStatus": "미확보: 검증된 전체 게임 대본을 확보했다고 주장하지 않음.",
+      "newPrimaryScope": [
+        {
+          "sourceId": "MICRO-LISTING",
+          "scope": "인쇄 p167–172(leaf170–175)와 p173 상단(leaf176)을 이번에 직접 읽음. p166(leaf169)은 v8 판독의 재열람. p170(leaf173)은 원해상도로 확대하여 문자열 구간을 확인. p173 아래부터 다른 게임 テセウス의 리스팅이 시작한다.",
+          "url": "https://archive.org/details/bessatsu-login-1-msx-game-book",
+          "novelty": "기존 책의 미열람 프로그램 후반부 7면/부분 추가 판독; 새 책 발견으로 세지 않음."
+        }
+      ],
+      "limits": [
+        "누적 리스팅 지면 확보는 검증된 전체 메시지 추출과 다르다.",
+        "Micro 판에 없는/보이지 않은 이름만으로 상업판 Episode V의 부존재 또는 원문의 숫자 오기를 확정하지 않는다.",
+        "v8 공략 본문에서 상업판 IV와 テセウス Episode I를 읽은 사실은 유지하되 이번 새 발견으로 세지 않는다."
+      ],
+      "wouldChangeVerdict": "Episode V/5라는 타이틀·광고·패키지·저자 설명이나, 마유라 제작자가 해당 ５를 오기라고 직접 정정한 기록이 필요하다.",
+      "searchQueries": [
+        "기존 MSX GAME BOOK XML에서 리스팅 연속 지면·주소 경계 추적",
+        "https://meganekun.blogspot.com/2019/08/msx2.html 본문과 메모리 창 확인"
+      ]
+    },
+    {
+      "japanese": "オイルフィールド",
+      "category": "candidate",
+      "fullScriptStatus": "미확보: 검증된 전체 게임 대본을 확보했다고 주장하지 않음.",
+      "newPrimaryScope": [],
+      "limits": [
+        "책의 OIL FIELD 프로그램과 Sharp MZ-80T30P 상품을 같은 것으로 묶을 직접 증거가 아직 없다.",
+        "기종·업체가 다른 동명작들의 실제 대본을 대등하게 비교하지 못했다."
+      ],
+      "wouldChangeVerdict": "p201 본문/프로그램 또는 원매뉴얼로 각 후보의 고유 동작을 먼저 검증하고, 마유라 원문에 그 기종·업체·유전 개발/로봇 등 맥락을 연결하는 증거가 있어야 단일 작품으로 바뀐다.",
+      "searchQueries": [
+        "\"OIL FIELD\" \"201\" \"田中\"",
+        "\"マイコンゲームの本\" \"201\"",
+        "\"マイコンゲームの本 1\" scan",
+        "\"オイルフィールド\" \"201\" ゲーム",
+        "\"マイコンゲームの本1\" PDF",
+        "\"マイコンゲームの本\" \"オイルフィールド\" \"201\""
+      ]
+    },
+    {
+      "japanese": "スターファイター",
+      "category": "candidate",
+      "fullScriptStatus": "미확보: 검증된 전체 게임 대본을 확보했다고 주장하지 않음.",
+      "newPrimaryScope": [
+        {
+          "sourceId": "STAR-MANUAL-REST",
+          "scope": "기존 보존 PDF의 인쇄/PDF p5–7을 이번에 새로 직접 판독. p5 기체도, p6 무장/조준, p7 내부미로 내비게이션과 조종석 설정. 총 10면 PDF의 p1–4,8–10은 이전 회차 판독 기록/이미지가 있음.",
+          "url": "https://archive.org/details/Starfighters_1984_ASCII_JP",
+          "novelty": "새 매뉴얼 발견이 아니라 기존 파일의 p5–7 추가 판독"
+        }
+      ],
+      "limits": [
+        "LD판의 자료가 잘 보존되어 있다는 점은 저자의 지칭 확률을 자동으로 높이지 않는다.",
+        "별도 동명작의 원매뉴얼/대본이 없으므로 전체 후보 비교는 불완전하다."
+      ],
+      "wouldChangeVerdict": "마유라 원문/저자 자료에서 F/A-9·Orphe·LD, 또는 Cypress Falcon·급유, HC-20/MZ 상품 등 어느 후보의 고유 맥락을 해당 표제와 연결해야 한다.",
+      "searchQueries": [
+        "\"スターファイターズ\" \"台本\"",
+        "기존 원매뉴얼 보존 PDF의 미열람 p5–7 지면 추적"
+      ]
+    }
+  ],
+  "additionalAccessAudit": [
+    {
+      "url": "https://download.file-hunter.com/Magazines/JP/MSX%20Fan/MSXFAN198910.pdf",
+      "outcome": "공개 PDF 정상 다운로드. 124 PDF면 OCR 정규화 검색. 정확 ゴーファー 표제는 PDF78/인쇄76 독자 설문 목록에서 검출. PDF27(무기 비행 그림)은 다른 게임의 엔딩 기사로 제외. 새 고퍼 공략 본문/대본으로 세지 않음.",
+      "local": "agent-a/msxfan198910.pdf"
+    },
+    {
+      "url": "https://jp.mercari.com/item/m46790392446",
+      "outcome": "웹 도구로 공개 상품 HTML의 16사진 링크 확인. 셸 HTML과 웹 도구 사진5–16 요청은 HTTP403. 본문 사진을 읽지 못했으므로 쪽45–46/79–80은 상품 설명에 있다는 사실만 기록; 직접 열람으로 계산하지 않음."
+    },
+    {
+      "url": "https://auctions.yahoo.co.jp/jp/auction/s1086201461",
+      "outcome": "검색 캐시에 사진 링크가 표시되나 HTML404, 웹 클릭 해석 오류. 원지면 열람 실패."
+    },
+    {
+      "url": "https://www.letao.com.tw/yahoojp/auctions/item.php?aID=j1242733097&p=",
+      "outcome": "공개 검색 목록만 확인. 웹 본문403. 본문 사진 열람 없음."
+    },
+    {
+      "url": "https://www.heiankyo-alien.com/port",
+      "outcome": "같은 책의 다른 게임 프로그램 수록 설명만 확인. Oil Field p201의 대체 근거로 사용하지 않음."
+    },
+    {
+      "url": "https://bhdaa.sakura.ne.jp/gradius/msx-gofer-ep2.html",
+      "outcome": "현대 단계별 공략 HTML 구조를 확인. 모든 일본어 대사를 수록한 대본이 아님. 이차 요약을 새 원문 게임 대본으로 취급하지 않음."
+    }
+  ],
+  "structuralLimit": "제목만 남은 동명작 항목은 모든 게임 공략집을 확보해도 저자가 어느 작품을 지칭했는지 자동으로 확정되지 않는다. 원저자/원사전 문맥과 후보를 잇는 독립 단서가 필요하다.",
+  "newGuideFullOcrAudit": "agent-a/crusaders2-target-audit.json. 전체 OCR 검색과 실제 지면 판독을 분리. OCR 오독 가능성이 있어 미검출은 부존재 판정이 아니다.",
+  "noExecutionClaim": "이번 조사에서는 게임 에뮬레이터 실행, ROM 입수, 유료 구매, 로그인, 접근 제한 우회를 하지 않았다."
+}
