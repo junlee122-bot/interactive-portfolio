@@ -1,0 +1,83 @@
+/* Process stories use the site's deck navigation, plus a readable portrait layout. */
+.stage {
+  --paper: #f9f9f6;
+  --ink: #1b2229;
+  --muted: #55616d;
+  --accent: var(--tone, #294377);
+  --accent-2: var(--tone);
+  --pad: 5cqw;
+}
+.story { font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+.story .slide { padding: 5.8cqh var(--pad); gap: 3.2cqh; background: var(--paper); letter-spacing: -.023em; }
+.story h1, .story h2 { letter-spacing: -.045em; text-wrap: balance; line-height: 1.24; }
+.story h1 { font-size: 6.8cqh; }
+.story h2 { font-size: 4.9cqh; }
+.story .kicker { font-size: 2cqh; font-weight: 750; letter-spacing: .04em; }
+.story .slide p { font-size: 2.55cqh; line-height: 1.62; text-wrap: pretty; }
+.story .overline {
+  display: flex; justify-content: space-between; gap: 1em; align-items: center; font-weight: 650;
+  font-size: 2cqh; border-bottom: 1px solid #1a293528; padding-bottom: 2cqh; color: var(--muted);
+}
+.story .overline span:last-child { flex-shrink: 0; }
+.story .slide.opening { padding: 0; gap: 0; }
+.story .opening img { width: 100%; height: 61%; display: block; object-fit: cover; object-position: 50% 45%; background: var(--tint); }
+.story .opening .uncut { object-fit: contain; }
+.story.webtoon-seasons .opening img { object-position: 50% 29%; }
+.story .intro { padding: 0 var(--pad); display: flex; flex-direction: column; justify-content: center; gap: 1.35cqh; flex: 1; border-top: .7cqh solid var(--tone); }
+.story .opening h1 { font-size: clamp(4cqh, 3.36cqw, 6.25cqh); }
+.story .slide .intro p { font-size: 2.4cqh; color: var(--muted); }
+.story .spread { display: grid; grid-template-columns: 33fr 61fr; gap: 4cqw; align-items: center; flex: 1; min-height: 0; }
+.story .copy { display: grid; gap: 3cqh; }
+.story .spread figure { gap: 1.45cqh; }
+.story figure a { cursor: zoom-in; display: block; border-radius: .9cqh; }
+.story figure img { max-height: 65cqh; border: 0; background: var(--tint); }
+.story figure .strip { aspect-ratio: 2.4; object-fit: cover; }
+.story figcaption { font-size: 1.95cqh; color: var(--muted); }
+.story .summary { justify-content: center; gap: 4.4cqh; }
+.story .summary h2 { font-size: 5.3cqh; max-width: 77cqw; }
+.story .summary .question { font-size: 3.3cqh; max-width: 83cqw; line-height: 1.55; }
+.story dl { display: grid; grid-template-columns: repeat(3,1fr); gap: 2cqw; margin: 0; }
+.story dl div { padding: 2cqh 0; border-top: .36cqh solid var(--tone); }
+.story dt { color: var(--tone); font-size: 4.6cqh; font-weight: 750; letter-spacing: -.04em; }
+.story dd { font-size: 2.2cqh; margin: .8cqh 0 0; color: var(--muted); }
+.story .slide .role { color: var(--muted); font-size: 2.1cqh; }
+.story .closing { justify-content: center; gap: 3cqh; }
+.story .closing article { display: grid; grid-template-columns: 16% 1fr; gap: 2cqw; border-top: 1px solid #1a293529; padding-top: 2.6cqh; }
+.story .closing article b { color: var(--tone); font-size: 2.4cqh; }
+.story .closing article p { font-size: 2.35cqh; }
+.story .closing p+p { margin-top: 1.2cqh; }
+.story .jump { display: flex; gap: 1em; flex-wrap: wrap; }
+.story .jump a { color: var(--tone); font-size: 2.15cqh; font-weight: 700; text-underline-offset: .3em; }
+.story .stage { touch-action: pan-y pinch-zoom; }
+@media screen and (max-aspect-ratio: 6/5), screen and (max-width: 760px) {
+  .story .deck { padding: 54px 8px 58px; }
+  .story .stage { width: 100%; height: 100%; aspect-ratio: auto; }
+  .story .slide { overflow-y: auto; overscroll-behavior: contain; padding: 24px clamp(18px,5vw,46px); gap: 18px; }
+  .story .overline, .story .kicker, .story figcaption { font-size: 13px; }
+  .story .slide h1 { font-size: clamp(26px, 6.4vw, 40px); }
+  .story .slide h2 { font-size: clamp(22px, 5vw, 32px); max-width: none; }
+  .story .slide p, .story .slide .question, .story .slide .intro p, .story .closing article p { font-size: 16px; max-width: none; }
+  .story .slide .role { font-size: 14px; }
+  .story .opening img { height: 50%; min-height: 140px; object-fit: contain; }
+  .story .intro { padding: 22px var(--pad); gap: 12px; }
+  .story .summary, .story .closing { justify-content: safe center; }
+  .story .spread { display: flex; flex-direction: column; justify-content: safe center; gap: 20px; min-height: min-content; }
+  .story .copy { gap: 12px; }
+  .story .spread figure { width: 100%; flex: none; }
+  .story figure img { max-height: 48vh; }
+  .story .closing article { display: block; padding-top: 15px; }
+  .story .closing article b { display: block; font-size: 15px; margin-bottom: 7px; }
+  .story dt { font-size: clamp(17px, 4.2vw, 32px); }
+  .story dd { font-size: 13px; }
+  .story .jump a { font-size: 15px; }
+}
+@media screen and (min-aspect-ratio: 6/5) and (min-width: 761px) and (max-height: 540px) {
+  .story .deck { padding: 40px 8px 44px; }
+  .story .stage { width: min(100%,calc((100vh - 84px)*16/9)); }
+  .story .deck-top, .story .deck-bar { height: 40px; }
+  .story .deck-top button, .story .deck-top a, .story .deck-bar button { min-height: 30px; }
+}
+@media print {
+  .story { print-color-adjust: exact; }
+  .story .slide:last-child { break-after: auto; }
+}

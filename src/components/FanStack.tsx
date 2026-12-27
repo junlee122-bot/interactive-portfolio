@@ -6,7 +6,7 @@ import { ActionButton } from 'seed-design/ui/action-button'
 import { projects } from '../data/projects'
 import { useInView, useReducedMotion } from '../motion/useReducedMotion'
 
-const fanSlugs = ['beomdew', 'nest', 'joseon-cqb', 'writerclock', 'seokmun', 'raonjena']
+const fanSlugs = ['waterline', 'webtoon-seasons', 'joseon-cqb', 'netplay', 'beomdew', 'nest']
 const cards = fanSlugs.map((slug) => projects.find((project) => project.slug === slug)).filter((project) => project?.image) as typeof projects
 
 /** Signed seat around the front card: 0, +1, -1, +2, -2 … */

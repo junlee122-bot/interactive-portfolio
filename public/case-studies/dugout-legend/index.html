@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>더그아웃에서 전설까지 · 제작 과정</title>
+<meta name="description" content="중학교 야구부에 들어간 열세 살 유망주가 은퇴할 때까지, 한 선수의 선택과 기록을 따라갑니다.">
+<meta name="deck-title" content="더그아웃에서 전설까지 · 제작 과정">
+<meta name="deck-back" content="/#index">
+<link rel="stylesheet" href="../_deck/deck.css">
+<link rel="stylesheet" href="../_deck/story.css">
+</head>
+<body class="story dugout-legend" style="--tone:#73442c;--tint:#73442c12">
+<main class="deck"><div class="stage">
+<section class="slide opening is-current">
+  <img src="img/cover.webp" alt="한 손에 배트, 다른 손에 글러브를 든 투타겸업 유망주 캐릭터" class="uncut">
+  <div class="intro">
+    <div class="kicker">게임·인터랙티브 · 야구 시뮬레이션 · 2026.10 – 2026.11</div>
+    <h1>더그아웃에서 전설까지</h1>
+    <p>중학교 야구부에 들어간 열세 살 유망주가 은퇴할 때까지, 한 선수의 선택과 기록을 따라갑니다.</p>
+  </div>
+</section>
+<section class="slide summary">
+  <div class="kicker">기획 의도</div>
+  <h2>더그아웃에서 전설까지</h2>
+  <p class="question">시즌이 쌓일수록 숫자만으로는 어떤 선택이 선수의 진로를 바꿨는지 알아보기 어렵습니다. 드래프트에서 지명받지 못한 뒤의 진학, 보직 전환과 이적이 은퇴 후에도 하나의 야구 인생으로 읽히게 했습니다.</p>
+  <dl><div><dt>80회</dt><dd>은퇴까지 자동 진행</dd></div><div><dt>2,320시즌</dt><dd>네 역할의 반복 검사</dd></div><div><dt>1,703개</dt><dd>v0.40.1에서 시작한 전체 검사 통과</dd></div></dl>
+  <p class="role">맡은 일　커리어 시스템 기획 · 모바일 UI · 시뮬레이션 개발</p>
+</section>
+<section class="slide">
+  <div class="overline"><span>더그아웃에서 전설까지</span><span>제작 과정 · 01 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 01</div>
+      <h2>지금의 실력과 성장 가능성을 한눈에</h2>
+      <p>열세 살 유망주 세 명을 비교할 때 현재 능력과 잠재 범위를 한 카드에 담았습니다. 선택한 후보의 세부 기술만 펼쳐서, 시작 능력이 낮아도 성장 여지가 큰 선수를 작은 화면에서 비교할 수 있게 했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-01.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 폭 390px에서 확인한 유망주 선택 화면 초기안"><img src="img/step-01.webp" alt="폭 390px에서 확인한 유망주 선택 화면 초기안"></a>
+      <figcaption>폭 390px에서 확인한 유망주 선택 화면 초기안</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>더그아웃에서 전설까지</span><span>제작 과정 · 02 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 02</div>
+      <h2>스윙 여섯 장의 발 위치 맞추기</h2>
+      <p>AI로 만든 타격 동작을 이어 보니 장면마다 발이 닿는 높이가 달랐습니다. 각 칸에서 신발 밑선을 찾아 CSS로 위치를 맞춘 뒤, 폭 320px 화면에서도 헬멧과 신발, 배트가 모두 보이는지 확인했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-02.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 포즈별 위치를 조정하기 전의 타격 동작 원화 6장"><img src="img/step-02.webp" alt="포즈별 위치를 조정하기 전의 타격 동작 원화 6장"></a>
+      <figcaption>포즈별 위치를 조정하기 전의 타격 동작 원화 6장</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>더그아웃에서 전설까지</span><span>제작 과정 · 03 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 03</div>
+      <h2>승패를 바꾸지 않는 결승 중계</h2>
+      <p>이미 정해진 우승 결과를 다시 볼 수 있도록 중계 재생을 시즌 계산에서 분리했습니다. 선수와 공을 작은 원으로 표시하고, 홈에 들어온 뒤에 득점이 오르는지와 장면을 넘겨도 다음 선택의 결과가 같은지 검사했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-03.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 결승 홈런 장면을 다이아몬드 위에 재구성한 초기 중계 화면"><img src="img/step-03.webp" alt="결승 홈런 장면을 다이아몬드 위에 재구성한 초기 중계 화면"></a>
+      <figcaption>결승 홈런 장면을 다이아몬드 위에 재구성한 초기 중계 화면</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>더그아웃에서 전설까지</span><span>제작 과정 · 04 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 04</div>
+      <h2>비교할 수 있는 시즌만 나란히</h2>
+      <p>승격 첫해의 성적을 하위 리그 기록과 바로 비교하면 기량 변화를 오해하기 쉽습니다. 같은 무대에서 연속으로 뛴 해에만 증감을 붙이고, 리그가 바뀌거나 한 해가 비면 비교를 멈추는지 검사했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-04.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 평균자책점과 탈삼진, 이닝, 승리를 함께 보여 주는 시즌 결산"><img src="img/step-04.webp" alt="평균자책점과 탈삼진, 이닝, 승리를 함께 보여 주는 시즌 결산"></a>
+      <figcaption>평균자책점과 탈삼진, 이닝, 승리를 함께 보여 주는 시즌 결산</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>더그아웃에서 전설까지</span><span>제작 과정 · 05 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 05</div>
+      <h2>29시즌 뒤에도 열리는 은퇴 기록</h2>
+      <p>세 선수를 은퇴까지 직접 진행하며, 은퇴 상태가 과거 수비 기록 계산에 섞여 백업을 열지 못하는 오류를 찾았습니다. 당시의 선수 상태로 기록을 검증하도록 고친 뒤 백업을 복원하고 32명, 928시즌을 자동 검사했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-05.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 2026년부터 2054년까지 29시즌을 마친 테스트 타자의 은퇴 회고"><img src="img/step-05.webp" alt="2026년부터 2054년까지 29시즌을 마친 테스트 타자의 은퇴 회고"></a>
+      <figcaption>2026년부터 2054년까지 29시즌을 마친 테스트 타자의 은퇴 회고</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>더그아웃에서 전설까지</span><span>제작 과정 · 06 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 06</div>
+      <h2>우승컵이 한 경기 일찍 뜨던 오류</h2>
+      <p>v0.40.1에서 시작한 전체 검사 1,703개에는 은퇴까지 80회, 총 2,320시즌을 돌린 테스트가 포함됩니다. 별도 플레이에서 우승컵이 한 경기 일찍 떠서, v0.40.2에서는 6차전 승리 후 결산을 열어야 7차전 우승이 한 번만 나오도록 고쳤습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-06.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 11월 27일 점검한 가상의 한국시리즈 7차전 우승 화면. 수정 뒤 우승과 경기 기록에 관한 검사 68개를 통과했습니다."><img src="img/step-06.webp" alt="11월 27일 점검한 가상의 한국시리즈 7차전 우승 화면. 수정 뒤 우승과 경기 기록에 관한 검사 68개를 통과했습니다."></a>
+      <figcaption>11월 27일 점검한 가상의 한국시리즈 7차전 우승 화면. 수정 뒤 우승과 경기 기록에 관한 검사 68개를 통과했습니다.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide closing">
+  <div class="kicker">더그아웃에서 전설까지</div>
+  <h2>작업 범위와 기록</h2>
+  <article><b>제작</b><p>Kickru의 축구 게임 ‘벤치에서 발롱까지’에서 커리어 진행 방식을 참고한 비공식 개인 프로젝트입니다. 야구 경기 규칙과 화면을 구성하고 픽셀풍 선수 원화와 우승 장면의 구장 배경은 생성형 AI로 제작했습니다.</p></article>
+  <article><b>도구와 방법</b><p>JavaScript · HTML · CSS · Canvas · Node.js</p></article>
+  <article><b>확인 범위</b><div><p>선수 성장과 계약, 구단의 관심도는 게임용 시뮬레이션 값입니다.</p><p>초기 결승 중계의 상대와 이닝별 플레이는 우승 결과를 바탕으로 재구성한 가상 장면입니다.</p></div></article>
+
+</section>
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

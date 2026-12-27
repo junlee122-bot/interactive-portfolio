@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diamond Korea 3D · 제작 과정</title>
+<meta name="description" content="배트를 휘두른 순간부터 1루 송구까지, 한 타구를 끝까지 따라가는 3D 야구 게임입니다.">
+<meta name="deck-title" content="Diamond Korea 3D · 제작 과정">
+<meta name="deck-back" content="/#index">
+<link rel="stylesheet" href="../_deck/deck.css">
+<link rel="stylesheet" href="../_deck/story.css">
+</head>
+<body class="story diamond-korea" style="--tone:#19457a;--tint:#19457a12">
+<main class="deck"><div class="stage">
+<section class="slide opening is-current">
+  <img src="img/cover.webp" alt="투수 뒤에서 마운드와 타석, 포수, 심판까지 한눈에 보는 11월의 3D 경기 화면">
+  <div class="intro">
+    <div class="kicker">게임·인터랙티브 · 3D 야구 · 2026.10 – 2026.11</div>
+    <h1>Diamond Korea 3D</h1>
+    <p>배트를 휘두른 순간부터 1루 송구까지, 한 타구를 끝까지 따라가는 3D 야구 게임입니다.</p>
+  </div>
+</section>
+<section class="slide summary">
+  <div class="kicker">기획 의도</div>
+  <h2>Diamond Korea 3D</h2>
+  <p class="question">공을 잘 맞혀도 야수가 먼저 잡으면 아웃입니다. 타석에서 본 공의 움직임이 수비와 주루, 최종 판정까지 어떻게 이어지는지 화면에서 읽을 수 있도록 설계했습니다.</p>
+  <dl><div><dt>73종</dt><dd>선수에게 적용한 동작</dd></div><div><dt>744개</dt><dd>선수와 동작 조합</dd></div><div><dt>6,000구</dt><dd>경기 엔진 반복 검사</dd></div></dl>
+  <p class="role">맡은 일　게임 기획 · 3D 동작 설계 · 웹 개발</p>
+</section>
+<section class="slide">
+  <div class="overline"><span>Diamond Korea 3D</span><span>제작 과정 · 01 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 01</div>
+      <h2>타이밍 막대로 읽는 첫 타석</h2>
+      <p>3이닝 타격 챌린지에서 공이 홈에 닿는 시점과 스윙 입력을 한 막대에 표시했습니다. 브라우저에서 일찍 누른 키는 헛스윙으로, 막대에 맞춘 입력은 137m 홈런으로 기록되는지 확인했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-01.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 키보드 입력으로 홈런을 친 초기 타격 챌린지 화면"><img src="img/step-01.webp" alt="키보드 입력으로 홈런을 친 초기 타격 챌린지 화면"></a>
+      <figcaption>키보드 입력으로 홈런을 친 초기 타격 챌린지 화면</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>Diamond Korea 3D</span><span>제작 과정 · 02 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 02</div>
+      <h2>세 체형에 동작을 입히는 공용 골격</h2>
+      <p>체형을 바꿔도 손과 장비가 함께 움직이도록 뼈 52개로 구성한 골격을 세 체형에 적용했습니다. Blender에서 만든 동작 26개를 펼쳐 보고, Three.js에서 모델을 불러와 관절과 장비 연결점을 검사했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-02.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 타격·투구·포구·주루 자세를 비교한 공용 선수 모델 렌더"><img src="img/step-02.webp" alt="타격·투구·포구·주루 자세를 비교한 공용 선수 모델 렌더"></a>
+      <figcaption>타격·투구·포구·주루 자세를 비교한 공용 선수 모델 렌더</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>Diamond Korea 3D</span><span>제작 과정 · 03 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 03</div>
+      <h2>판정과 심판의 손동작을 나누기</h2>
+      <p>리플레이를 볼 때 같은 스트라이크가 다시 선언되지 않도록 심판은 경기 엔진이 확정한 결과만 읽게 했습니다. 준비부터 복귀까지 여덟 동작을 만들고, 실제 투구 뒤 오른손 신호가 뜨는지 확인했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-03.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 준비와 추적, 스트라이크·볼·아웃·세이프·파울, 복귀 동작"><img src="img/step-03.webp" alt="준비와 추적, 스트라이크·볼·아웃·세이프·파울, 복귀 동작"></a>
+      <figcaption>준비와 추적, 스트라이크·볼·아웃·세이프·파울, 복귀 동작</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>Diamond Korea 3D</span><span>제작 과정 · 04 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 04</div>
+      <h2>1루 송구가 병살이 되기까지</h2>
+      <p>땅볼을 잡은 시각부터 송구와 주자가 각 베이스에 닿는 시간을 비교해 병살을 판정합니다. 직접 플레이하는 18개 상황과 규칙을 확인하는 18개 사례를 나누고, 같은 조건의 투구를 총 6,000번 실행해 결과를 대조했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-04.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 무사 1루에서 시작해 두 명이 아웃된 뒤의 수비 화면"><img src="img/step-04.webp" alt="무사 1루에서 시작해 두 명이 아웃된 뒤의 수비 화면"></a>
+      <figcaption>무사 1루에서 시작해 두 명이 아웃된 뒤의 수비 화면</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>Diamond Korea 3D</span><span>제작 과정 · 05 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 05</div>
+      <h2>직접 만든 선수를 경기장으로</h2>
+      <p>가상 선수의 등번호와 외형, 능력, 동작을 차례로 고르면서 타격 자세를 미리 보게 했습니다. 헬멧이 머리에 맞는지와 배트를 잡은 손의 위치를 살피고, 생성한 투수로 경기까지 이어지는지 확인했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-05.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 가상 선수 ‘트윈스 루키’의 배트 접촉 자세를 점검하는 제작 화면"><img src="img/step-05.webp" alt="가상 선수 ‘트윈스 루키’의 배트 접촉 자세를 점검하는 제작 화면"></a>
+      <figcaption>가상 선수 ‘트윈스 루키’의 배트 접촉 자세를 점검하는 제작 화면</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>Diamond Korea 3D</span><span>제작 과정 · 06 / 06</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 06</div>
+      <h2>선수마다 다른 릴리스와 착지 확인하기</h2>
+      <p>선수 20명에게 타격과 투구, 주루, 수비 등 73종의 동작을 나눠 적용했습니다. 선수와 동작을 짝지은 744개 조합에서 공을 놓거나 발이 닿는 순간을 포함해 34,608개 시점의 팔다리 길이와 관절 회전을 검사했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-06.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 11월 21일 검수 화면. 주자를 확인하고 공을 던진 뒤 몸이 멈출 때까지 두 투수의 자세를 비교했습니다."><img src="img/step-06.webp" alt="11월 21일 검수 화면. 주자를 확인하고 공을 던진 뒤 몸이 멈출 때까지 두 투수의 자세를 비교했습니다."></a>
+      <figcaption>11월 21일 검수 화면. 주자를 확인하고 공을 던진 뒤 몸이 멈출 때까지 두 투수의 자세를 비교했습니다.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide closing">
+  <div class="kicker">Diamond Korea 3D</div>
+  <h2>작업 범위와 기록</h2>
+  <article><b>제작</b><p>KBO와 구단의 공식 제휴 없이 만든 개인 팬 프로젝트입니다. 구장과 공용 선수 동작을 직접 구성했고, 배트와 공에는 Poly Haven과 OpenGameArt의 CC0 모델을 활용했습니다.</p></article>
+  <article><b>도구와 방법</b><p>Three.js · WebGL 2 · Blender · JavaScript · Node.js</p></article>
+  <article><b>확인 범위</b><div><p>수비 이동과 포구는 자동으로 처리하고 송구할 베이스를 직접 선택합니다.</p><p>포구와 태그는 공과 선수의 도착 시간을 기준으로 판정합니다.</p></div></article>
+
+</section>
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

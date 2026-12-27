@@ -98,7 +98,7 @@ export function ProjectDialog({ project, onClose, onOpenDeck }: ProjectDialogPro
                       <li key={item}>{item}</li>
                     ))}
                   </ul>
-                  {shown.credit && <Callout tone="informative" title="함께 만든 사람" description={shown.credit} />}
+                  {shown.credit && <Callout tone="informative" title="제작과 참여" description={shown.credit} />}
                 </div>
               </TabsContent>
 

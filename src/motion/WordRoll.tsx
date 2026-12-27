@@ -20,7 +20,13 @@ export function WordRoll({ words, interval = 2400, className }: { words: string[
   const word = words[index]
 
   useLayoutEffect(() => {
-    if (measureRef.current) setWidth(measureRef.current.getBoundingClientRect().width)
+    const measure = measureRef.current
+    if (!measure) return
+    const update = () => setWidth(measure.getBoundingClientRect().width)
+    update()
+    const observer = new ResizeObserver(update)
+    observer.observe(measure)
+    return () => observer.disconnect()
   }, [word])
 
   return (

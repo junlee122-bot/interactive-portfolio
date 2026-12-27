@@ -41,6 +41,7 @@
     slides.forEach((s, i) => {
       s.classList.toggle('is-current', i === cur);
       s.setAttribute('aria-hidden', String(i !== cur));
+      if (i === cur) s.scrollTop = 0;
     });
     bar.querySelector('.count').textContent = `${cur + 1} / ${total}`;
     progress.style.width = `${((cur + 1) / total) * 100}%`;
@@ -64,7 +65,14 @@
   });
   document.addEventListener('keydown', (e) => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
-    if (ov.classList.contains('open')) { if (e.key === 'Escape' || e.key === 'g') openOv(false); return; }
+    if (ov.classList.contains('open')) {
+      if (e.key === 'Escape' || e.key === 'g') {
+        e.preventDefault();
+        openOv(false);
+        top.querySelector('[data-act=overview]').focus();
+      }
+      return;
+    }
     if (['ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); go(cur + 1); }
     else if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); go(cur - 1); }
     else if (e.key === 'Home') go(0);
@@ -72,18 +80,20 @@
     else if (e.key === 'g') openOv(true);
   });
   let sx = null;
-  stage.addEventListener('pointerdown', (e) => { sx = e.clientX; });
+  let sy = 0;
+  stage.addEventListener('pointerdown', (e) => { sx = e.clientX; sy = e.clientY; });
+  stage.addEventListener('pointercancel', () => { sx = null; });
   stage.addEventListener('pointerup', (e) => {
     if (sx === null) return;
     const dx = e.clientX - sx; sx = null;
-    if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1));
+    if (Math.abs(dx) > Math.max(50, Math.abs(e.clientY - sy))) go(cur + (dx < 0 ? 1 : -1));
   });
   // 포트폴리오 안의 뷰어(iframe)에서 열리면 '포트폴리오로'와 Esc가 뷰어를 닫는다.
   if (window.self !== window.top) {
     document.documentElement.classList.add('embedded');
     const close = () => window.parent.postMessage('deck:close', window.location.origin);
     top.querySelector('a')?.addEventListener('click', (e) => { e.preventDefault(); close(); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !ov.classList.contains('open')) close(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !e.defaultPrevented && !ov.classList.contains('open')) close(); });
   }
   window.addEventListener('hashchange', () => go((parseInt(location.hash.slice(1), 10) || 1) - 1, false));
   go((parseInt(location.hash.slice(1), 10) || 1) - 1, false);

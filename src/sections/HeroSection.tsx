@@ -32,7 +32,7 @@ export function HeroSection({ onOpenDeck }: { onOpenDeck: (slug: string) => void
           </h1>
 
           <p className="hero__lead">
-            {profile.since}부터 AI 코딩 에이전트를 팀처럼 운용해 앱, 게임, 데이터 도구, 아카이브를 만들어 왔습니다. 문제를 정하고,
+            {profile.since}부터 AI 코딩 에이전트와 함께 앱과 게임, 데이터 도구, 디자인과 영상을 만들어 왔습니다. 문제를 정하고,
             작업을 명세로 나눠 맡기고, 검증 장치로 결과를 확인하고, 한계까지 적어 공개하는 일을 제가 맡습니다.
           </p>
 

@@ -1,4 +1,6 @@
-export type ProjectCategory = 'ai' | 'data' | 'game' | 'archive'
+import { recentProjects } from './recent'
+
+export type ProjectCategory = 'ai' | 'data' | 'game' | 'archive' | 'design'
 
 export interface ProjectLink {
   label: string
@@ -41,11 +43,13 @@ export const categoryLabels: Record<ProjectCategory, string> = {
   data: '데이터·의사결정',
   game: '게임·인터랙티브',
   archive: '아카이브·콘텐츠',
+  design: '디자인',
 }
 
 const gh = (repo: string) => `https://github.com/junlee122-bot/${repo}`
 
 export const projects: Project[] = [
+  ...recentProjects,
   {
     slug: 'mayura',
     name: '마유라 한국어 현지화',
@@ -786,8 +790,16 @@ const deckPaths: Record<string, string> = {
   beomdew: '/case-studies/beomdew-valley/index.html',
 }
 
+const followUps: Record<string, string> = {
+  'iron-dominion': 'iron-return',
+  helixforge: 'helixforge-evidence',
+  raonjena: 'raonjena-story',
+}
+
 for (const project of projects) {
   project.deck = deckPaths[project.slug] ?? `/case-studies/${project.slug}/index.html`
+  const next = recentProjects.find(({ slug }) => slug === followUps[project.slug])
+  if (next) project.links.push({ label: '후속 작업 보기', href: `/case-studies/${next.slug}/index.html` })
 }
 
 export const featuredProjects = projects.filter((project) => project.featured)

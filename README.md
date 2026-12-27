@@ -21,7 +21,7 @@ pnpm build
 ## What's inside
 
 - **Hero**: 실제 제품 스크린샷을 넘겨 보는 카드 스택과 공개 저장소 기준 요약 숫자
-- **대표 작업**: 마유라 한국어 현지화, Clockwise, 둥지 Nest, JOSEON-CQB, 범타듀 밸리 1, HelixForge AI, 석문 Studio, 라온제나의 8개 프로젝트 카드
+- **대표 작업**: 물비늘선, 범’s studio 2, moshi mosh! 2 등 11개 프로젝트 카드
 - **전체 작업**: 분야별로 거를 수 있는 프로젝트 목록
 - **프로젝트 다이얼로그**: 개요 / 만든 것 / 설계 / 한계 탭, 라이브·코드 링크
 - **방식**: 문제 → 명세 → 검증 → 공개 단계와, 각 방식이 남아 있는 프로젝트로 바로 이동하는 근거 칩
@@ -63,7 +63,10 @@ main 커밋 689개(Claude 611 · Codex 37 · Jun 계정 41), 게임 코드 222,8
 
 ## Content
 
-- `src/data/projects.ts`: 프로젝트 내용. 공개 저장소와 공개 배포 화면에서 확인할 수 있는 내용만 적습니다.
+- [최근 추가한 작업](https://interactive-portfolio-gules.vercel.app/?work=recent#index)은 2026년 11월과 12월에 진행한 22개 사례입니다. 화면이나 작업의 방향이 크게 바뀐 경우 별도 발표 자료를 두고 이전 작업과 연결했습니다.
+- `src/data/projects.ts`에서 기존 프로젝트와 `src/data/recent.ts`의 새 프로젝트를 합칩니다. 공개한 작업 단위와 공개 저장소 수는 서로 다릅니다.
+- 각 발표 자료는 `public/case-studies/<slug>/index.html`과 해당 폴더의 WebP 이미지로 구성됩니다. 공통 조작은 `_deck/deck.js`, 새 발표 자료의 모바일·인쇄 레이아웃은 `_deck/story.css`에서 관리합니다.
+- 작업 중인 시안과 검증 범위, 다른 제작자의 기여는 각 자료 끝에서 확인할 수 있습니다. 개인 계정이나 대화가 필요한 사례는 가상 데이터나 도식으로 설명합니다.
 - `src/data/profile.ts`: 프로필, 요약 숫자, 작업 방식
 - `src/data/activity.ts`: 공개 저장소 `git log`에서 생성한 주간 커밋 수(AI 에이전트·협업자 커밋 포함)
 - `public/work/`: 공개 배포 화면과 공개 저장소에 포함된 스크린샷

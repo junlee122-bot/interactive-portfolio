@@ -3,11 +3,18 @@ import { Badge, Icon, Text } from '@seed-design/react'
 import { useState } from 'react'
 import { SectionHeading } from '../components/SectionHeading'
 import { categoryLabels, projects, type ProjectCategory } from '../data/projects'
+import { recentProjects } from '../data/recent'
 import { TabPill } from '../motion/TabPill'
 
-type Filter = 'all' | ProjectCategory
+type Filter = 'all' | 'recent' | ProjectCategory
 
-const filters: Filter[] = ['all', 'ai', 'data', 'game', 'archive']
+const filters: Filter[] = ['all', 'recent', 'design', 'ai', 'data', 'game', 'archive']
+
+function filteredProjects(filter: Filter) {
+  if (filter === 'recent') return recentProjects
+  if (filter === 'all') return projects
+  return projects.filter((project) => project.category === filter)
+}
 
 export function IndexSection({
   onOpenDeck,
@@ -16,11 +23,10 @@ export function IndexSection({
   onOpenDeck: (slug: string) => void
   onOpenProject: (slug: string) => void
 }) {
-  const [filter, setFilter] = useState<Filter>('all')
-  const visible = filter === 'all' ? projects : projects.filter((project) => project.category === filter)
-
-  const countFor = (value: Filter) =>
-    value === 'all' ? projects.length : projects.filter((project) => project.category === value).length
+  const [filter, setFilter] = useState<Filter>(() =>
+    new URLSearchParams(window.location.search).get('work') === 'recent' ? 'recent' : 'all',
+  )
+  const visible = filteredProjects(filter)
 
   return (
     <section className="section section--tinted" id="index" aria-labelledby="index-title">
@@ -29,18 +35,24 @@ export function IndexSection({
           id="index-title"
           eyebrow="All projects"
           title="전체 작업"
-          description="지금까지 만든 것들입니다. 공개 저장소와 공개 배포를 기준으로 정리했고, 비공개 저장소는 공개된 화면으로 확인되는 내용만 담았습니다. 줄을 누르면 제작 과정 발표 자료가, 요약을 누르면 짧은 소개가 열립니다."
+          description="작업을 누르면 제작 과정과 결과를 볼 수 있습니다. 화면이나 방향이 크게 바뀐 작업은 후속편으로 나눴습니다."
         />
 
         <div className="index-filters">
           <TabPill
             label="분야로 거르기"
             value={filter}
-            onChange={setFilter}
+            onChange={(value) => {
+              setFilter(value)
+              const url = new URL(window.location.href)
+              if (value === 'recent') url.searchParams.set('work', 'recent')
+              else url.searchParams.delete('work')
+              window.history.replaceState(window.history.state, '', url)
+            }}
             options={filters.map((value) => ({
               value,
-              label: value === 'all' ? '전체' : categoryLabels[value],
-              count: countFor(value),
+              label: value === 'all' ? '전체' : value === 'recent' ? '최근 추가' : categoryLabels[value],
+              count: filteredProjects(value).length,
             }))}
           />
         </div>
@@ -51,6 +63,7 @@ export function IndexSection({
               <button
                 type="button"
                 className="project-row"
+                data-recent={recentProjects.includes(project) || undefined}
                 onClick={() => (project.deck ? onOpenDeck(project.slug) : onOpenProject(project.slug))}
                 aria-label={`${project.name}: ${project.tagline}. 발표 자료 열기`}
               >

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>픽렌즈 1 · 팀 전적 비교표 · 제작 과정</title>
+<meta name="description" content="챔피언 선택 화면 한 장으로 다섯 명의 주 포지션과 자주 쓰는 챔피언을 비교합니다.">
+<meta name="deck-title" content="픽렌즈 1 · 팀 전적 비교표 · 제작 과정">
+<meta name="deck-back" content="/#index">
+<link rel="stylesheet" href="../_deck/deck.css">
+<link rel="stylesheet" href="../_deck/story.css">
+</head>
+<body class="story picklens" style="--tone:#484192;--tint:#48419212">
+<main class="deck"><div class="stage">
+<section class="slide opening is-current">
+  <img src="img/cover.webp" alt="가상 팀원 다섯 명의 주 포지션과 최근 경기, 최다 플레이와 최고 승률 챔피언을 비교하는 픽렌즈 전적 표" class="uncut">
+  <div class="intro">
+    <div class="kicker">데이터·의사결정 · Windows 앱 · 2026.12.20</div>
+    <h1>픽렌즈 1 · 팀 전적 비교표</h1>
+    <p>챔피언 선택 화면 한 장으로 다섯 명의 주 포지션과 자주 쓰는 챔피언을 비교합니다.</p>
+  </div>
+</section>
+<section class="slide summary">
+  <div class="kicker">기획 의도</div>
+  <h2>픽렌즈 1 · 팀 전적 비교표</h2>
+  <p class="question">가장 많이 쓴 챔피언과 승률이 가장 높은 챔피언은 다를 수 있습니다. 팀을 구성할 때 각자 익숙한 역할과 최근 경기 흐름을 함께 볼 수 있도록 다섯 명의 기록을 한곳에 모았습니다.</p>
+  <dl><div><dt>5명</dt><dd>한 번에 비교할 수 있는 인원</dd></div><div><dt>20경기</dt><dd>개인별 최근 전적 조회 상한</dd></div><div><dt>3경기</dt><dd>최고 승률 집계의 기본 최소 판수</dd></div></dl>
+  <p class="role">맡은 일　전적 집계 설계 · 인터페이스 디자인 · Windows 앱 개발</p>
+</section>
+<section class="slide">
+  <div class="overline"><span>픽렌즈 1 · 팀 전적 비교표</span><span>제작 과정 · 01 / 03</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 01</div>
+      <h2>캡처 한 장으로 팀원 다섯 명 비교하기</h2>
+      <p>챔피언 선택 화면을 붙여넣으면 이미지에서 이름을 읽고 최대 다섯 명의 전적을 한 표에 정리합니다. 이름이 잘못 인식되면 직접 입력할 수 있게 했고, 첫 화면에는 주 포지션과 최근 다섯 경기를 배치했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/cover.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 초기 비교표에서 가상 팀원 다섯 명의 포지션과 최근 전적을 한 줄씩 보여 줍니다."><img src="img/cover.webp" alt="초기 비교표에서 가상 팀원 다섯 명의 포지션과 최근 전적을 한 줄씩 보여 줍니다."></a>
+      <figcaption>초기 비교표에서 가상 팀원 다섯 명의 포지션과 최근 전적을 한 줄씩 보여 줍니다.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>픽렌즈 1 · 팀 전적 비교표</span><span>제작 과정 · 02 / 03</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 02</div>
+      <h2>가장 자주 한 챔피언과 최고 승률 구분하기</h2>
+      <p>예시에서 탈론은 9경기 4승, 제드는 5경기 4승입니다. 최다 플레이와 최고 승률을 나눠 표시하고, 한두 판의 승리가 순위를 좌우하지 않도록 최고 승률은 기본 세 경기 이상으로 제한했습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-02.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 한 사람의 행을 펼치면 챔피언별 판수와 승패, 경기별 기록을 대조할 수 있습니다."><img src="img/step-02.webp" alt="한 사람의 행을 펼치면 챔피언별 판수와 승패, 경기별 기록을 대조할 수 있습니다."></a>
+      <figcaption>한 사람의 행을 펼치면 챔피언별 판수와 승패, 경기별 기록을 대조할 수 있습니다.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide">
+  <div class="overline"><span>픽렌즈 1 · 팀 전적 비교표</span><span>제작 과정 · 03 / 03</span></div>
+  <div class="spread">
+    <div class="copy">
+      <div class="kicker">STEP 03</div>
+      <h2>조회 시점과 기록 보관을 직접 정하기</h2>
+      <p>캡처한 이름을 먼저 검토할 수 있도록 자동 조회를 끄는 설정을 추가했습니다. 분석 결과는 브라우저에 최근 열 건까지만 남기고 저장 여부를 선택하게 했습니다. 최고 승률을 계산할 최소 경기 수도 1~5경기에서 고를 수 있습니다.</p>
+    </div>
+    <figure>
+      <a href="img/step-03.webp" target="_blank" rel="noopener" aria-label="큰 이미지로 보기 · 예시 팀의 전적 표 위에서 최소 경기 수와 자동 조회, 기록 저장을 설정하는 화면입니다."><img src="img/step-03.webp" alt="예시 팀의 전적 표 위에서 최소 경기 수와 자동 조회, 기록 저장을 설정하는 화면입니다."></a>
+      <figcaption>예시 팀의 전적 표 위에서 최소 경기 수와 자동 조회, 기록 저장을 설정하는 화면입니다.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="slide closing">
+  <div class="kicker">픽렌즈 1 · 팀 전적 비교표</div>
+  <h2>작업 범위와 기록</h2>
+  <article><b>제작</b><p>개인 프로젝트입니다. 전적 출처는 OP.GG이며 챔피언 이미지와 게임 자료는 Riot Games에 귀속됩니다. Riot Games의 공식 서비스가 아닙니다.</p></article>
+  <article><b>도구와 방법</b><p>Go · JavaScript · HTML · CSS · OCR</p></article>
+  <article><b>확인 범위</b><div><p>한국 서버의 공개 전적을 사용합니다. 조회 시점과 원본 기록의 갱신 주기에 따라 차이가 생길 수 있습니다.</p><p>흐리거나 작은 글자는 이름 인식이 어려울 수 있습니다. 화면에 보이는 전적은 앱에 내장된 가상 예시입니다.</p></div></article>
+  <nav class="jump" aria-label="관련 작업"><a href="/case-studies/picklens-most/index.html" target="_blank" rel="noopener noreferrer">후속 작업 · 픽렌즈 2 · 5인 랭크 비교 카드 ↗</a></nav>
+</section>
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>
