@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>범타듀 밸리 2 · 제작 과정</title>
+<meta name="description" content="친구 여덟 명의 마을 게임 범타듀 밸리를 고도 엔진에서 전부 3D로 새로 짓는 2편의 제작 과정. 2026년 12월 25일 엔진 비교부터 12월 28일까지.">
+<meta name="deck-title" content="범타듀 밸리 2 · 제작 과정 (2026.12.25 – 진행 중)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/village.jpg" alt="벚꽃과 호수, 분수 광장이 있는 3D 섬 마을을 위에서 내려다본 화면">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 게임·인터랙티브 · 2026.12.25 – 진행 중</div>
+<h1>범타듀 밸리 2<br>같은 친구들의 마을을, 전부 3D로 새로 짓기</h1>
+<p class="lead">1편을 냉정하게 돌아본 뒤 엔진부터 다시 고르고, 이틀 만에 섬과 친구 모델, 설계 25장을 세운 과정</p>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">한눈에</div>
+<h2>엔진을 정하고 28시간 동안 54커밋</h2>
+<div class="body">
+<div class="stats">
+<div class="card"><b>56</b><span>커밋 · 12/25 시안 2 + 12/27~28 새 게임 54</span></div>
+<div class="card"><b>13,192</b><span>고도 스크립트(GDScript) 줄 수 · 48개 파일</span></div>
+<div class="card"><b>25장</b><span>설계 문서 · 대사 1,285줄, 편지 169통</span></div>
+<div class="card"><b>7 / 8</b><span>3D 모델로 다시 만든 친구</span></div>
+<div class="card"><b>12곳</b><span>들어가 볼 수 있는 가게 안</span></div>
+<div class="card"><b>85개</b><span>준비·본동작·여운까지 설계한 사람 동작</span></div>
+</div>
+<p class="small"><b>내 역할</b> 엔진 결정 · 무엇을 가져가고 버릴지 · 친구와 주민 모습, 화면 방향 판단 · Claude Code에게 맡기고 결과 확인<br><b>기술</b> Godot 4.8 · GDScript · 셰이더 21개 · Node 스크립트로 섬·물건·옷 굽기 · Tripo 이미지→3D · 1편 마을 서버(Cloudflare)를 이어 쓸 계획(연결은 아직)</p>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">01 · 왜 다시 짓나</div>
+<h2>1편의 결론: 시스템은 많은데 "왜"가 약하고, 보고 듣는 재미가 없다</h2>
+<div class="body">
+<div>
+<p class="lead">2편의 한 줄: 여덟 친구와 스물아홉 주민이 섬 하나를 같이 가꾸고, 저녁이면 모여서 노는 게임.</p>
+<ul class="small" style="margin-top:2cqh">
+<li><b>섬이 하나뿐이고 늘 켜져 있다.</b> 내가 심은 꽃을 친구가 보고, 친구가 놓은 의자에 내가 앉는다.</li>
+<li><b>사람이 산다.</b> 접속하지 않은 친구도 섬에 있고, 주민은 정이 들면 눌러앉는다.</li>
+<li><b>계속 자란다.</b> 켜기만 하면 새 주민, 새 가구, 새 놀이가 들어온다.</li>
+</ul>
+</div>
+<div class="card"><h3>넣을지 고르는 기준 네 가지</h3><ul><li>섬에서 몸으로 하는 일인가. 창에서 단추만 누르는 일이 아닌가</li><li>하고 나면 섬이나 집, 박물관에 보이는 것이 남는가</li><li>함께하면 더 좋은가</li><li>며칠 쉬어도 손해가 없는가</li></ul><p class="small" style="margin-top:1.4cqh">출처: 2편 전체 설계 문서(12/27). 1편 12월 1일 자체 분석에서 이어진 질문입니다.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">02 · 타임라인 (한국 시간)</div>
+<h2>사흘, 그중 실제로 지은 건 하루 남짓</h2>
+<div class="body" style="align-content:start">
+<div class="steps">
+<div class="card"><div class="when">12/25 07:32</div><p>웹 three.js로 광장 미니어처 시안</p></div>
+<div class="card"><div class="when">12/25 16:58</div><p>같은 모형을 고도로 다시 그려 비교</p></div>
+<div class="card"><div class="when">12/27 00:48</div><p>"고도로 새로 만들기" 결정</p></div>
+<div class="card"><div class="when">12/27 01~04시</div><p>섬 전체, 친구 모델과 옷장, 설계 16장</p></div>
+<div class="card"><div class="when">12/27 09~20시</div><p>초승달 섬, 주민, 낚시·가방·옷집·미용실</p></div>
+<div class="card"><div class="when">12/27 20~23시</div><p>거리 구역, 동작 다섯 묶음</p></div>
+<div class="card"><div class="when">12/28 01~02시</div><p>가게 안 열두 곳</p></div>
+<div class="card"><div class="when">12/28 02~05시</div><p>새로 지은 주민 셋, 하늘</p></div>
+</div>
+<p class="small">모두 작업 중인 브랜치의 커밋 시각입니다. 1편 웹 게임은 친구들이 계속 하도록 main에 그대로 두고, 2편은 옆에서 짓고 있어 아직 main에 합치지 않았습니다.</p>
+</div>
+</section>
+
+<section class="slide cols-3">
+<div class="kicker">03 · 결정: 엔진</div>
+<h2>같은 광장을 두 번 만들어 보고 고르다</h2>
+<div class="body">
+<div class="card"><h3>웹 (three.js)</h3><p>링크 하나로 열리고, 받는 크기는 약 0.8MB. 1편과 같은 기술이라 이어 쓰기 쉽습니다.</p></div>
+<div class="card"><h3>고도 4.8</h3><p>윈도우 47MB, 맥 68MB를 받아야 하지만, 등불마다 진짜 빛과 그림자, 물과 날씨를 낼 수 있습니다.</p></div>
+<div class="card"><h3>결정</h3><p>12월 27일 0시 48분, 고도로 새로 짓기로 했습니다. 1편은 친구들이 계속 하도록 그대로 둡니다.</p></div>
+<div class="card" style="grid-column:1/-1"><h3>그래도 이어 쓰는 것</h3><p>규칙과 저장 기록은 1편의 마을 서버가 계속 맡고, 고도는 명령을 보내고 결과를 그리는 쪽으로 설계했습니다. 1편에서 만든 서버 판정과 화폐 불변식을 버리지 않으려는 구조이고, 서버 연결은 아직 만들기 전입니다. 12월 25일 두 시안은 같은 모형과 같은 조작으로 만들어, 엔진 차이만 보이게 했습니다.</p><p class="small" style="margin-top:1cqh">출처: 2편 고도 프로젝트 안내(README), 12/25 엔진 비교 세션 보고. 받는 크기는 그날 묶어 본 값입니다.</p></div>
+</div>
+</section>
+
+<section class="slide split wide-img">
+<div class="kicker">04 · 섬</div>
+<h2>문 없이 이어진 섬 하나</h2>
+<div class="body">
+<div>
+<p>1편은 마을 중심과 구역 다섯 곳이 따로 열리는 맵이었습니다. 2편은 초승달 모양 섬 하나를 문 없이 걸어 다닙니다.</p>
+<ul class="small" style="margin-top:1.6cqh">
+<li>섬 땅·강·길·건물 자리를 코드 한 파일(지도)에 적고, 굽기 스크립트로 고도 장면을 만듭니다</li>
+<li>모든 길과 문 앞까지 걸어 보는 검사 스크립트가 따로 있습니다</li>
+<li>12/27 진행표 기준 건물 45채와 빈터 8곳, 바다·폭포, 낮과 밤, 비와 눈</li>
+</ul>
+</div>
+<figure><img src="img/map.jpg" alt="초승달 모양 섬 지도. 마을, 숲, 해변, 작은 섬에 이름이 붙어 있다"><figcaption>코드에서 그린 섬 지도(12/27).</figcaption></figure>
+</div>
+</section>
+
+<section class="slide gallery" style="--cols:3;--rows:2">
+<div class="kicker">04-1 · 섬 둘러보기</div>
+<h2>구역마다 다른 집과 나무</h2>
+<div class="body">
+<figure><img src="img/v-night.jpg" alt="등불이 켜진 저녁 상점가"><figcaption>저녁 상점가</figcaption></figure>
+<figure><img src="img/v-tea.jpg" alt="찻주전자 모양 지붕의 찻집"><figcaption>찻집</figcaption></figure>
+<figure><img src="img/v-mill.jpg" alt="바다가 보이는 언덕 위 풍차"><figcaption>바닷가 풍차</figcaption></figure>
+<figure><img src="img/v-isle.jpg" alt="호수 위 작은 섬의 정자와 붉은 다리"><figcaption>호수의 정자와 다리</figcaption></figure>
+<figure><img src="img/v-camp.jpg" alt="숲속 모닥불과 텐트"><figcaption>숲속 야영지</figcaption></figure>
+<figure><img src="img/v-herb.jpg" alt="풀잎 지붕의 약초 가게"><figcaption>약초 가게</figcaption></figure>
+</div>
+<p class="small" style="margin-top:1.4cqh">12월 27일 고도에서 찍은 섬 화면입니다. 1편의 2D·3D 그림은 하나도 가져오지 않고 새로 지었습니다.</p>
+</section>
+
+<section class="slide split">
+<div class="kicker">04-2 · 거리 다듬기</div>
+<h2>"거리를 구역마다 다르게"</h2>
+<div class="body">
+<div>
+<p>처음 지은 섬은 어디를 가도 같은 나무와 길이었습니다. 12월 27일 저녁, 구역마다 주인공 나무와 길, 집 모양을 정하는 표를 만들고 바로 시안을 찍어 비교했습니다.</p>
+<p class="small" style="margin-top:1.6cqh">물, 풀, 벽 색은 섬 색 규칙대로 두고 나무와 길만 바꿨습니다. 같은 날 앉기와 가만히 있을 때의 버릇, 가게 안 시안 세 곳도 함께 들어갔습니다.</p>
+</div>
+<figure><img src="img/street-trial.jpg" alt="같은 자리 네 곳을 왼쪽은 예전, 오른쪽은 시안으로 나란히 비교한 화면" style="max-height:66cqh"><figcaption>왼쪽이 예전, 오른쪽이 시안. 출처: 돈의 크기와 거리의 모습 설계(12/27).</figcaption></figure>
+</div>
+</section>
+
+<section class="slide chapter">
+<div class="kicker">05 · 친구들</div>
+<h1>그림 한 장에서 옷을 갈아입는 3D 인형까지</h1>
+<p class="lead">1편의 친구는 납작한 판 캐릭터였습니다. 2편은 친구마다 원화 한 장을 그리고, 이미지→3D 변환으로 모델을 뽑은 뒤 부위별로 나눠 같은 뼈대에 맞췄습니다. 새 옷 한 벌을 만들면 여덟 명이 모두 입을 수 있게 하려는 구조입니다.</p>
+</section>
+
+<section class="slide split">
+<div class="kicker">05-1 · 모델 만드는 순서</div>
+<h2>원화 → 3D 변환 → 부위 나누기 → 마네킹 하나에 맞추기</h2>
+<div class="body" style="grid-template-columns:0.55fr 1.45fr">
+<figure><img src="img/friend-ref.jpg" alt="3등신 인형 모습의 친구 원화. 흰 티와 검은 바지, 팔을 벌린 자세" style="max-height:62cqh"><figcaption>화풍을 정한 원화(승준).</figcaption></figure>
+<div>
+<ol class="small">
+<li>원화 한 장: 3등신, 매끈한 얼굴, 팔을 벌린 자세로 모두 같은 비율</li>
+<li>Tripo 이미지→3D(20만 면, 그림자 제거) → 부위 나누기</li>
+<li>머리·얼굴·안경·상의·하의·신발로 나눠 같은 뼈대에 붙임</li>
+<li>얼굴 맑게: 앞머리 그림자 줄과 톱니처럼 뜯긴 눈가를 펴고, 눈은 원화에서 떼어 다시 입힘</li>
+</ol>
+<table style="margin-top:1.6cqh">
+<tr><th>마네킹 하나로 맞춘 것</th><th>값</th></tr>
+<tr><td>귀까지 얼굴 폭</td><td>73cm</td></tr>
+<tr><td>턱 높이</td><td>84.8cm</td></tr>
+<tr><td>가운데에서 손끝까지</td><td>43cm, 높이 50cm</td></tr>
+<tr><td>피부색</td><td>모두 같은 한 가지</td></tr>
+</table>
+<p class="small" style="margin-top:1cqh">원화가 비슷해도 3D로 바꾸면 머리 크기가 30%까지 달라져서 맞추는 단계를 넣었습니다. 글로만 모델을 뽑으면 머리가 잘려 쓰지 않았습니다. 출처: 친구 원화와 모델 안내(README).</p>
+</div>
+</div>
+</section>
+
+<section class="slide gallery" style="--cols:1;--rows:3">
+<div class="kicker">05-2 · 결과</div>
+<h2>일곱 명이 한 식구처럼, 여름옷과 겨울옷까지</h2>
+<div class="body">
+<figure><img src="img/friends.jpg" alt="분수 앞에 나란히 선 친구 일곱 명의 3D 모델"></figure>
+<figure><img src="img/clothes-summer.jpg" alt="친구 여섯 명이 각자 여름옷을 입은 모습"></figure>
+<figure><img src="img/clothes-winter.jpg" alt="같은 친구들이 겨울옷을 입은 모습"><figcaption>위부터 광장에 선 일곱 명, 여름옷, 겨울옷(12/27). 옷은 이번 시즌 명품 무대와 국내 쇼핑몰의 흐름을 살펴보고 3등신 몸에 맞는 것만 골라 새로 지었고, 상표와 로고는 쓰지 않았습니다. 여덟 번째 친구는 원화가 나올 때까지 코드로 지은 임시 모습입니다.</figcaption></figure>
+</div>
+</section>
+
+<section class="slide split wide-img">
+<div class="kicker">05-3 · 미용실과 앉기</div>
+<h2>머리 50가지, 색 18가지를 친구 누구에게나</h2>
+<div class="body">
+<div>
+<p>옷과 같은 원리로 머리도 갈아 끼웁니다. 미용실에서 고른 머리는 어느 친구에게나 맞습니다.</p>
+<figure style="margin-top:2cqh"><img src="img/sits.jpg" alt="친구들이 벤치와 바닥에 여러 자세로 앉은 모습"><figcaption>앉는 자세 네 가지와 친구마다 다른 버릇(12/27 동작 설계).</figcaption></figure>
+</div>
+<figure><img src="img/salon-friends.jpg" alt="친구 여러 명이 서로 다른 머리 모양과 색으로 바꾼 모습"><figcaption>친구들의 머리 모양과 색을 바꿔 본 미용실 화면(12/27).</figcaption></figure>
+</div>
+</section>
+
+<section class="slide gallery" style="--cols:2;--rows:2">
+<div class="kicker">06 · 움직임</div>
+<h2>사람 동작 85개를 다섯 묶음으로</h2>
+<div class="body">
+<figure><img src="img/moves-1.jpg" alt="계단을 오르는 친구의 프레임들"><figcaption>1묶음: 턱 넘기, 뒤돌아보기, 계단 걸음, 머리카락과 옷 따라오기</figcaption></figure>
+<figure><img src="img/moves-2.jpg" alt="물건을 건네고 받는 두 친구의 프레임들"><figcaption>2묶음: 줍기, 담기, 건네기, 받기, 말하기, 듣기</figcaption></figure>
+<figure><img src="img/moves-4.jpg" alt="상자를 들고, 가구를 밀고, 눕는 친구"><figcaption>4묶음: 눕기, 기대기, 상자 들기, 가구 밀기</figcaption></figure>
+<figure><img src="img/moves-5.jpg" alt="곤충채, 악기, 물속 동작을 하는 친구들"><figcaption>5묶음: 곤충, 물속, 흙, 만들기, 놀이와 음악</figcaption></figure>
+</div>
+<p class="small" style="margin-top:1cqh">모든 동작이 지키는 숫자: 준비 0.08~0.2초, 여운은 한 번만 넘쳤다 돌아오기, 머리카락과 옷은 몸보다 0.08초 늦게, 걷기를 누르면 0.22초 안에 서기. 머리가 크고 팔이 짧은 3등신이라 사람 동작을 그대로 옮기지 않았습니다(12/27 20시~23시).</p>
+</section>
+
+<section class="slide gallery" style="--cols:3;--rows:2">
+<div class="kicker">07 · 화면</div>
+<h2>평소엔 거의 안 보이고, 필요할 때만 종이 수첩처럼</h2>
+<div class="body">
+<figure><img src="img/ui-play.jpg" alt="시계와 도구만 보이는 평소 화면"><figcaption>평소: 시계와 손에 든 도구만</figcaption></figure>
+<figure><img src="img/ui-talk.jpg" alt="두 사람을 옆에서 함께 보여 주는 대화 화면"><figcaption>이야기: 카메라가 옆으로 내려옴</figcaption></figure>
+<figure><img src="img/ui-bag.jpg" alt="수첩 모양의 가방 화면"><figcaption>수첩: 가방</figcaption></figure>
+<figure><img src="img/ui-dex.jpg" alt="물고기 도감 화면"><figcaption>수첩: 도감</figcaption></figure>
+<figure><img src="img/ui-deco.jpg" alt="마당에 벤치를 놓는 꾸미기 화면"><figcaption>꾸미기</figcaption></figure>
+<figure><img src="img/ui-yut.jpg" alt="광장에서 윷을 던지는 놀이 화면"><figcaption>저녁 놀이: 윷</figcaption></figure>
+</div>
+<p class="small" style="margin-top:1cqh">화면 설계의 시안 여섯 장(12/27). 배경은 새 섬 이전의 화면이고 물건 그림은 자리만 잡은 것입니다. 친한 정도는 숫자나 막대로 보여 주지 않고, 수첩에 사이 이름과 함께한 일로 적기로 했습니다.</p>
+</section>
+
+<section class="slide gallery" style="--cols:3;--rows:2">
+<div class="kicker">08 · 가게 안</div>
+<h2>12월 28일 새벽, 가게 열두 곳에 들어가기</h2>
+<div class="body">
+<figure><img src="img/room-bakery.jpg" alt="벽돌 화덕과 창가 자리가 있는 빵집 안"><figcaption>빵집: ㄱ자 방, 창가가 한 단 높음</figcaption></figure>
+<figure><img src="img/room-lamps.jpg" alt="작은 서랍이 벽을 채운 청록색 잡화점 안"><figcaption>잡화점: 여덟모 방, 서랍 68개</figcaption></figure>
+<figure><img src="img/room-tea.jpg" alt="하늘색 둥근 방의 찻집 안"><figcaption>찻집</figcaption></figure>
+<figure><img src="img/room-post.jpg" alt="분홍 벽에 우편함이 가득한 우체국 안"><figcaption>우체국</figcaption></figure>
+<figure><img src="img/room-realty.jpg" alt="섬 모형 탁자가 있는 집 안내소"><figcaption>집 안내소</figcaption></figure>
+<figure><img src="img/room-wood.jpg" alt="의자와 작업대가 있는 목공방"><figcaption>목공방</figcaption></figure>
+</div>
+<p class="small" style="margin-top:1cqh">방마다 지킨 규칙: 바닥 가로 11m·세로 7~8m(처음 8×5.6m는 답답해서 넓힘), 벽 3.6m에 천장과 앞벽 없음, 걷는 길 폭 1.2m 이상, 카메라는 뒤로 11m·위로 6m. 방 모양은 가게 주인의 성격에서 새로 지었습니다.</p>
+</section>
+
+<section class="slide split">
+<div class="kicker">09 · 새로 지은 주민</div>
+<h2>패러디가 아닌, 우리 섬의 주민</h2>
+<div class="body">
+<div>
+<p>1편부터 함께한 주민 29명은 패러디 캐릭터라 이 자료에서는 화면을 싣지 않습니다. 12월 28일 새벽에는 이름, 생김새, 말투를 처음부터 새로 지은 주민 세 명을 섬에 세웠습니다.</p>
+<div class="cols-3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.2cqw;margin-top:2cqh">
+<figure><img src="img/new-charong.jpg" alt="초록 옷에 새싹 머리의 찻집 주민"><figcaption>차롱 · 찻집</figcaption></figure>
+<figure><img src="img/new-ttukkang.jpg" alt="머리띠를 한 대장간 주민"><figcaption>뚜깡 · 대장간</figcaption></figure>
+<figure><img src="img/new-mongeul.jpg" alt="밀짚모자를 쓴 목장 주민"><figcaption>몽글 · 목장</figcaption></figure>
+</div>
+<p class="small" style="margin-top:1.4cqh">대사 132줄, 이야기 15장, 편지 18통을 세 사람 것으로 새로 썼습니다. 대화창 그림은 원화가 나올 때까지 모델을 찍은 사진입니다. 앞서 그린 시안 셋은 "나중에 이사 올 주민"으로 남겼습니다.</p>
+</div>
+<figure><img src="img/drafts-three.jpg" alt="세 주민 3D 모델의 앞·옆·뒤와 얼굴 확대" style="max-height:66cqh"><figcaption>세 주민의 모델 앞·옆·뒤.</figcaption></figure>
+</div>
+</section>
+
+<section class="slide cols-3">
+<div class="kicker">10 · 설계 먼저</div>
+<h2>코드보다 먼저 쓴 25장</h2>
+<div class="body">
+<div class="card"><h3>사는 섬</h3><p>주민 수첩 29명, 주민끼리 이야기 스물한 쌍, 이야기 145장, 부탁 174가지, 정에 따라 달라지는 편지 169통, 새로 쓴 대사 1,285줄</p></div>
+<div class="card"><h3>하는 일</h3><p>첫날 30분, 낚시·곤충·물질·화석, 마당 기르기, 요리, 저녁 놀이 17가지, 집 여섯 단계, 가구 223개, 옷 120벌</p></div>
+<div class="card"><h3>만드는 법</h3><p>3D 모형과 동작, 화면, 패치와 혼자 운영하는 서버, 다른 게임에서 배운 것, 가져올 것과 새로 만들 것</p></div>
+<div class="card" style="grid-column:1/-1"><h3>정하지 않은 것은 정하지 않았다고 쓴다</h3><p>"아직 정하지 않은 것" 장에 게임 쪽 고민 여덟 가지와 제안을 두고, 운영자인 제가 정하면 지웁니다. 새 손님 주민 칸도 비워 두었습니다. 다른 게임에서는 생각만 가져오고 이름, 그림, 장소, 글, 숫자는 옮기지 않는다는 규칙을 맨 앞에 적었습니다.</p><p class="small" style="margin-top:1cqh">출처: 2편 전체 설계와 장별 문서(12/27~28). 숫자는 문서에 적힌 설계 분량이고, 아직 다 만든 것은 아닙니다.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">11 · 1편에서 가져가는 것</div>
+<h2>남길 것은 사람과 관계, 버릴 것은 숫자 놀음</h2>
+<div class="body" style="align-content:start">
+<table>
+<tr><th>가져간다</th><th>버린다</th><th>나중에 패치로</th></tr>
+<tr><td>로그인 계정, 친구 여덟 명과 생일, 직접 쓴 말</td><td>주식, 사채, 차용증, 털기</td><td>홀덤, 야추, 체스, 라이어</td></tr>
+<tr><td>원래 주민 29명의 말투와 관계, 고른 대사</td><td>레벨, 직업, 재능, 도구 단계, 무드</td><td>광산, 낚싯배</td></tr>
+<tr><td>화폐 "범", 명절과 날씨 계산, 연애와 결혼</td><td>농장 기계, 품질, 비료, 경매</td><td>관람차 같은 큰 공사</td></tr>
+<tr><td>섯다와 고스톱 점수 계산</td><td>하루 횟수 제한</td><td>눈썰매, 연날리기</td></tr>
+<tr><td>새로 만든 한옥과 소품</td><td>2D 그림 전부</td><td>새 섬</td></tr>
+</table>
+<p class="small">1편 자체 분석에서 "넓지만 서로 얕게 엮여 있다"고 한 시스템을 걷어 내고, 함께하는 순간과 눈에 남는 것에 집중하려는 표입니다. 시계도 1편처럼 두 가지(섬 시계는 실제 1시간에 하루, 날짜·철·행사는 실제 달력)를 씁니다.</p>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">12 · 지금 어디까지</div>
+<h2>혼자서는 돌아가는 섬, 같이 하기는 아직</h2>
+<div class="body">
+<table>
+<tr><th>무엇</th><th>12/27 저녁 상태</th></tr>
+<tr><td>설계</td><td>거의 끝. 만들면서 고칠 것만</td></tr>
+<tr><td>섬</td><td>겉모습 끝. 계절별 모습과 작은 섬 둘이 남음</td></tr>
+<tr><td>친구</td><td>8명 중 7명 모델, 옷 바꿔 입기</td></tr>
+<tr><td>주민</td><td>29명 중 19명이 자리에 서서 말을 걺</td></tr>
+<tr><td>해 볼 수 있는 일</td><td>걷기·앉기·인사·춤·대화·낚시·가방·물고기 팔기·옷 사기·미용실</td></tr>
+<tr><td>함께 하기</td><td>시작 전. 서버·로그인·서로 보이기·자동 패치</td></tr>
+</table>
+<div>
+<div class="card"><h3>만드는 순서 여섯 단계</h3><p>1 같이 걷기 → 2 줍고 놓기 → 3 모으기 → 4 사는 섬 → 5 저녁 놀이(여기서 정식으로 엶) → 6 패치로 이어 가기</p><p style="margin-top:1.2cqh">설계에 적은 것을 한꺼번에 만들지 않고, 여는 날에는 물고기 50종·곤충 24종·가구 120개로 시작해 철마다 패치로 넣습니다. 주민을 놀이보다 앞에 둔 것은 첫날부터 원래 주민이 모두 살아야 하기 때문입니다.</p></div>
+<figure style="margin-top:1.6cqh"><img src="img/play-sell.jpg" alt="물고기 팔기 창. 왼쪽에 가방 칸, 오른쪽에 참돔 그림과 판매가" style="max-height:24cqh"><figcaption>실제로 돌아가는 물고기 팔기 창(12/27).</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">13 · 일하는 방식</div>
+<h2>1편에서 배운 순서를 그대로: 비교 → 결정 → 설계 → 짓기 → 찍어 보기</h2>
+<div class="body">
+<div>
+<ul>
+<li><b>엔진은 둘 다 만들어 보고 고르기</b> 같은 광장, 같은 조작으로 웹과 고도를 비교한 뒤에 결정</li>
+<li><b>설계부터</b> 새 게임을 시작한 첫 세 시간 안에 설계 16장을 먼저 쓰고, 그 표를 보며 섬과 사람을 지음</li>
+<li><b>코드로 굽는 자산</b> 섬·물건·옷·동작을 스크립트에 한 줄씩 적고 굽기, 새 옷 한 벌은 여덟 명 모두에게</li>
+<li><b>찍어서 확인</b> 기능마다 고도 화면을 찍어 문서에 붙이고, 모든 길을 걸어 보는 검사로 막힌 곳 찾기</li>
+</ul>
+</div>
+<div class="card"><h3>사람이 정한 것</h3><p>12월 27일 0시 48분 "고도로 새로 만들기", 대화창 뒤에 1편 원화를 크게 세우기(설계에 "운영자가 정함"으로 기록). 새 손님 주민과 게임 쪽 고민 여덟 가지는 제가 정할 몫으로 비워 두었습니다.</p><p style="margin-top:1.4cqh">56커밋은 모두 Claude Code가 썼습니다. 1편에서 부족했던 "왜"와 "보는 재미"를 처음부터 설계 기준에 넣은 것이 가장 큰 차이입니다.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">14 · 출처와 한계</div>
+<h2>진행 중인 프로젝트라, 이 자료도 12월 28일 새벽까지의 기록입니다</h2>
+<div class="body" style="grid-template-columns:1fr 1fr;align-content:start">
+<div class="card"><h3>근거</h3><ul class="small"><li>게임 저장소의 2편 작업 브랜치 커밋 56개(한국 시간으로 다시 셈)와 바뀐 파일</li><li>2편 전체 설계와 장별 문서 25장, 친구 모델·고도 프로젝트 안내</li><li>12/25 엔진 비교와 12/27 결정은 개발 세션 기록</li><li>화면은 모두 브랜치에 들어 있는 고도 캡처와 모델 그림</li></ul></div>
+<div class="card"><h3>추정과 한계</h3><ul class="small"><li>main에 합치지 않은 작업 중 브랜치라, 모습과 숫자는 바뀔 수 있음</li><li>함께 하기(서버·로그인)는 시작 전이고, 친구 컴퓨터에서 초당 장면 수는 아직 재지 않음</li><li>섬 음악은 주문서만 있고 곡은 아직 없음</li><li>설계 분량(대사·편지·가구 수)은 계획이며 다 구현한 것이 아님</li><li>플레이 주소·코드 저장소·친구 이름, 패러디 주민 화면은 싣지 않음</li></ul></div>
+<p class="small" style="grid-column:1/-1">3D 변환은 Tripo, 글꼴은 Yeon Sung·Gothic A1(OFL), 효과음 후보는 CC0 자료입니다. 패러디 주민의 원작 권리는 각 권리자에게 있습니다. 1편 제작 과정은 <a href="../beomdew-valley/index.html">범타듀 밸리 1 발표 자료</a>에 있습니다.</p>
+</div>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>
