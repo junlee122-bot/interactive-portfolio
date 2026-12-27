@@ -74,7 +74,11 @@ export function DeckViewer({
             key={project.slug}
             src={project.deck}
             title={`${project.name} 제작 과정 발표 자료`}
-            onLoad={() => frameRef.current?.contentWindow?.focus()}
+            onLoad={() => {
+              // Hand the keyboard to the deck so ←/→ work right away.
+              frameRef.current?.focus()
+              frameRef.current?.contentWindow?.focus()
+            }}
           />
         </>
       )}
