@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FLIM · 제작 과정</title>
+<meta name="description" content="FLIM의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.05.29 – 06.01.">
+<meta name="deck-title" content="FLIM · 제작 과정 (2026.05.29 – 06.01)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/pick.jpg" alt="FLIM 첫 화면. 오늘 볼 영화, 평론과 함께 고르다">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 아카이브·리서치 · 2026.05.29 – 06.01</div>
+<h1>FLIM</h1>
+<p class="lead">정보·평점·수상·평론을 한 화면에 모아 오늘 볼 한 편을 고르는 영화 서재입니다.</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>정보 · 평점 · 수상 · 평론을 한 화면에. 오늘 볼 한 편을 고르는 영화 서재.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>3,497</b><span>영화</span></div><div class="card"><b>169</b><span>큐레이션</span></div><div class="card"><b>1,410</b><span>TV 시리즈</span></div><div class="card"><b>144</b><span>수상 기록</span></div><div class="card"><b>23</b><span>페이지 라우트</span></div><div class="card"><b>4일</b><span>커밋 56개의 기간</span></div></div><p class="small"><b>내 역할</b> 기획 · 데이터 수집 · 개발 · 배포<br><b>기술</b> Next.js · TypeScript · Tailwind · TMDb · KOFIC · Vercel<br><b>커밋</b> 56개 (Claude Code 55, 사람 계정 1) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">검색 결과를 나열하는 대신, 오늘 밤 볼 한 편을 고르게 돕는 서재를 목표로 했습니다. 한 작품의 정보·평점·수상·평론을 한 화면에 정리합니다.</p><ul class="small" style="margin-top:2cqh"><li>오늘의 추천, 큐레이션, 취향 기반 &#x27;오늘 뭐 볼까&#x27;</li><li>장르·OTT·영화제·수상·평론가·비교 페이지</li><li>평론은 짧은 인용과 원문 링크만</li></ul></div><figure><img src="img/home.jpg" alt="첫 화면 &quot;오늘 볼 영화, 평론과 함께 고르다&quot;. 포스터는 흐리게 가렸습니다(권리는 각 권리자에게)." loading="lazy"><figcaption>첫 화면 &quot;오늘 볼 영화, 평론과 함께 고르다&quot;. 포스터는 흐리게 가렸습니다(권리는 각 권리자에게).</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.05.29 – 06.01, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="FLIM 날짜별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>FLIM 날짜별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="134.5" y="30.0" width="56.0" height="220.0" rx="3" fill="#2f4a86"><title>2026-05-29 · 24개</title></rect><text x="162.5" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">24</text><text x="162.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">05/29</text><rect x="339.5" y="121.7" width="56.0" height="128.3" rx="3" fill="#2f4a86"><title>2026-05-30 · 14개</title></rect><text x="367.5" y="115.7" text-anchor="middle" font-size="12" fill="#23263a">14</text><text x="367.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">05/30</text><rect x="544.5" y="103.3" width="56.0" height="146.7" rx="3" fill="#2f4a86"><title>2026-05-31 · 16개</title></rect><text x="572.5" y="97.3" text-anchor="middle" font-size="12" fill="#23263a">16</text><text x="572.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">05/31</text><rect x="749.5" y="231.7" width="56.0" height="18.3" rx="3" fill="#2f4a86"><title>2026-06-01 · 2개</title></rect><text x="777.5" y="225.7" text-anchor="middle" font-size="12" fill="#23263a">2</text><text x="777.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/01</text><text x="50" y="292" font-size="12" fill="#5f6273">날짜별 커밋 수 (기본 브랜치, 한국 시간)</text></svg></figure><div class="steps"><div class="card"><div class="when">05.29 오전</div><p>MVP와 첫 배포</p></div><div class="card"><div class="when">05.29 낮</div><p>큐레이션 파이프라인</p></div><div class="card"><div class="when">05.29 저녁</div><p>카탈로그와 평점</p></div><div class="card"><div class="when">05.30–05.31</div><p>허브 페이지 확장</p></div><div class="card"><div class="when">06.01</div><p>데이터베이스를 걷어내다</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">05.29 오전</div><h3>MVP와 첫 배포</h3><p>Next.js와 Supabase로 영화 상세·검색·큐레이션·관리자 화면을 만들고, TMDb·OMDb·KOFIC을 붙여 Vercel에 배포했습니다. 같은 날 잡지 느낌으로 UI를 다시 다듬었습니다.</p><p class="src" style="margin-top:1cqh">근거: 766b1b4, 2551e36, 453a707, 8da722a</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">05.29 낮</div><h3>큐레이션 파이프라인</h3><p>TMDb에서 큐레이션을 채우는 스크립트, 30분마다 하나씩 추가하는 GitHub Actions, 감독전·배우전 확장과 인물 페이지를 만들었습니다.</p><p class="src" style="margin-top:1cqh">근거: a1f8f1c, d7df081, f2cfa2d, 7fac97a</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">05.29 저녁</div><h3>카탈로그와 평점</h3><p>전체 카탈로그와 가중 평점 정렬, 씨네21 전문가 별점 수집, 취향 추천(/pick), 공유 이미지와 별점 매기기를 넣었습니다.</p><p class="src" style="margin-top:1cqh">근거: 186c6bd, d16547a, f4c8f5b, b8aee65, 5f1145c</p></div></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">05.30–05.31</div><h3>허브 페이지 확장</h3><p>장르 허브, TV 시리즈 1,410편, OTT 시청 정보와 거르기, 모바일 하단 탭바, 수상 정보 144건, 영화제·평론가·비교 페이지를 더했습니다.</p><p class="src" style="margin-top:1cqh">근거: 1756866, eec366b, c26abe0, 178de76, 628f7e2, 294bd99, 994f435</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">06.01</div><h3>데이터베이스를 걷어내다</h3><p>Supabase 데이터를 내보내 정적 JSON 스냅샷으로 옮기고, 별점·본 영화는 브라우저 저장소로 바꿨습니다. 이제 Vercel과 TMDb만으로 돌아갑니다.</p><p class="src" style="margin-top:1cqh">근거: 4c39c1e, 3828b78</p></div></div>
+</section>
+<section class="slide gallery" style="--cols:2;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>4일 동안 쌓은 기능 중 두 화면</h2>
+<div class="body"><figure><img src="img/pick.jpg" alt="5월 29일 저녁에 넣은 취향 추천 &quot;오늘, 뭐 볼까?&quot;. 분위기·장르·시대·길이로 거릅니다." loading="lazy"><figcaption>5월 29일 저녁에 넣은 취향 추천 &quot;오늘, 뭐 볼까?&quot;. 분위기·장르·시대·길이로 거릅니다.</figcaption></figure><figure><img src="img/detail.jpg" alt="영화 상세. 정보·평점·수상·평론·OTT를 한 장에 모읍니다. 포스터는 흐리게 가렸습니다." loading="lazy"><figcaption>영화 상세. 정보·평점·수상·평론·OTT를 한 장에 모읍니다. 포스터는 흐리게 가렸습니다.</figcaption></figure></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>표본을 존중하는 평점</h3><p>투표 수가 적은 작품이 위로 튀지 않도록 베이지안 가중 평점(m=3000, C=6.5)으로 정렬했습니다. 그 전에 투표 수 기준을 300에서 1000으로 올려 노이즈를 걸렀습니다.</p><p class="src" style="margin-top:1cqh">근거: d16547a, 9724e94</p></div><div class="card"><h3>평론은 짧게, 원문으로 연결</h3><p>평론 전문은 수집하지 않고 한줄평·별점과 원문 링크만 둡니다. 처음 설계는 자동 검색 결과를 관리자가 승인해야 공개되는 구조였습니다.</p><p class="src" style="margin-top:1cqh">근거: 766b1b4, README.md &#x27;평론 자동 검색 설계&#x27;</p></div><div class="card"><h3>비용 0으로 운영</h3><p>데이터베이스를 정적 스냅샷으로 옮겨 무료 티어 안에서 서비스하도록 바꿨습니다. 기존 호출 함수의 형태는 그대로 두어 화면 코드는 바꾸지 않았습니다.</p><p class="src" style="margin-top:1cqh">근거: 3828b78 (src/lib/store.ts)</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>검색 스니펫으로 평론을 대량 수집하자 엉뚱한 작품에 붙는 오매칭이 나와 품질을 보장할 수 없었습니다.</td><td>대량 수집을 롤백하고 교차 검증한 11편만 남긴 뒤, 영화별 페이지인 씨네21 전문가 별점을 파싱하는 방식으로 바꿔 124건을 오매칭 없이 모았습니다.</td><td class="small">f631cc2, f4c8f5b</td></tr><tr><td>감독전을 늘릴 때 영어 이름 검색이 동명이인과 섞였습니다.</td><td>아시아 감독은 한국어 표기로 찾도록 바꿔 감독전 49개를 각 10편으로 늘렸습니다.</td><td class="small">7b52627</td></tr><tr><td>Supabase 무료 티어로 계속 운영하기 어려웠습니다.</td><td>내보내기·가져오기 스크립트를 만든 뒤 데이터를 빌드에 포함되는 JSON으로 옮겼습니다.</td><td class="small">4c39c1e, 3828b78</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>3,497</b></td><td>영화</td><td class="small">src/data/movies.json 배열 길이</td></tr><tr><td><b>169</b></td><td>큐레이션</td><td class="small">src/data/curations.json 배열 길이</td></tr><tr><td><b>1,410</b></td><td>TV 시리즈</td><td class="small">src/data/series.json 배열 길이</td></tr><tr><td><b>144</b></td><td>수상 기록</td><td class="small">src/data/awards.json 배열 길이</td></tr><tr><td><b>23</b></td><td>페이지 라우트</td><td class="small">git ls-files &#x27;src/app/**/page.tsx&#x27; &#x27;src/app/page.tsx&#x27;</td></tr><tr><td><b>4일</b></td><td>커밋 56개의 기간</td><td class="small">git log 2026-05-29 ~ 2026-06-01</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">이승준이 정한 것: 씨네필 큐레이션·비평 아카이브라는 방향과 지향점(README의 Letterboxd·Criterion·MUBI·영화 잡지 감성), 무료 운영으로의 전환. 에이전트가 한 것: Claude Code 세션 하나에서 만든 55개 커밋의 구현과 데이터 수집 스크립트. 지시 원문은 저장소에 없습니다.</p><p class="small">커밋 세는 법: 작성자·Co-authored-by 기준으로는 56개 모두 junlee122-bot(트레일러 없음). 그러나 55개 커밋 본문 끝에 Claude Code 세션 주소(claude.ai/code/session_…)가 있어 Claude Code 세션에서 만든 커밋으로 셌다. 세션 주소가 없는 것은 GitHub의 Initial commit 1개(47b835e). Codex·OpenAI 흔적 없음.</p></div><p class="src">근거: README.md, 커밋 본문의 Claude Code 세션 주소(55/56), 3828b78</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>평론 한줄평 데이터는 출처 표기와 이용 범위를 정리하는 중입니다.</li><li>테스트와 CI 검증이 없습니다. 있는 워크플로는 큐레이션 자동 추가 하나입니다.</li><li>큐레이션 자동 추가 워크플로와 README는 아직 Supabase 기준이라, 정적 스냅샷으로 바뀐 사이트에는 반영되지 않는 것으로 보입니다(추정).</li><li>로그인과 계정 동기화를 걷어내서 별점·본 영화는 이 브라우저에만 남습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>커밋 본문의 Claude Code 세션 주소로 55개를 Claude 작업으로 셌습니다. 작성자 이름 기준으로는 전부 사람 계정입니다.</li><li>큐레이션 자동 추가 워크플로(.github/workflows/add-curation.yml)는 Supabase에 쓰는데 사이트는 src/data/*.json을 읽으므로, 지금은 사이트에 반영되지 않는다고 추정했습니다. 실행 기록은 확인하지 않았습니다.</li><li>이승준이 무엇을 지시했는지는 세션 검색으로 찾지 못했습니다. 방향은 README의 지향점 문장에서만 가져왔습니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드 수치 3,497 영화·169 큐레이션은 저장소 JSON과 일치합니다.</li><li>카드 기간 &#x27;2026.05 – 06&#x27;의 실제 범위는 05.29–06.01, 4일입니다.</li><li>README는 아직 Supabase·관리자·평론 자동 검색을 설명하지만, 3828b78에서 관리자 화면·자동 검색·Supabase 의존성이 삭제됐습니다.</li></ul></div></div><p class="src">출처: git log main (56 커밋)과 커밋 본문 · README.md · src/data/*.json · src/app/ 라우트 · src/lib/store.ts · scripts/add-next-curation.mjs, .github/workflows/add-curation.yml · 라이브 https://flim-murex.vercel.app (WebFetch, 2026-12-27) · interactive-portfolio/src/data/projects.ts (flim) · 저장소: github.com/junlee122-bot/junlee122-bot/Flim</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

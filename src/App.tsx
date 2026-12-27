@@ -1,5 +1,6 @@
 import { useCallback, useRef, useState } from 'react'
 import { SnackbarProvider } from 'seed-design/ui/snackbar'
+import { DeckViewer } from './components/DeckViewer'
 import { ProjectDialog } from './components/ProjectDialog'
 import { SiteFooter } from './components/SiteFooter'
 import { SiteHeader } from './components/SiteHeader'
@@ -29,7 +30,32 @@ export function App() {
     window.setTimeout(() => triggerRef.current?.focus(), 0)
   }, [])
 
+  const [deckSlug, setDeckSlug] = useState<string | null>(null)
+  const deckTriggerRef = useRef<HTMLElement | null>(null)
+
+  const openSlugRef = useRef<string | null>(null)
+  openSlugRef.current = openSlug
+
+  const openDeck = useCallback((slug: string) => {
+    // Opening a deck from the summary dialog replaces the dialog, and focus later returns to what opened the dialog.
+    deckTriggerRef.current = openSlugRef.current === null ? (document.activeElement as HTMLElement | null) : triggerRef.current
+    setOpenSlug(null)
+    setDeckSlug(slug)
+  }, [])
+
+  const closeDeck = useCallback(() => {
+    setDeckSlug(null)
+    window.setTimeout(() => deckTriggerRef.current?.focus(), 0)
+  }, [])
+
+  const summaryFromDeck = useCallback((slug: string) => {
+    setDeckSlug(null)
+    triggerRef.current = deckTriggerRef.current
+    setOpenSlug(slug)
+  }, [])
+
   const project = projects.find((item) => item.slug === openSlug) ?? null
+  const deckProject = projects.find((item) => item.slug === deckSlug) ?? null
 
   return (
     <SnackbarProvider>
@@ -38,15 +64,16 @@ export function App() {
       </a>
       <SiteHeader />
       <main id="main">
-        <HeroSection onOpenProject={openProject} />
-        <FeaturedSection onOpenProject={openProject} />
-        <IndexSection onOpenProject={openProject} />
+        <HeroSection onOpenDeck={openDeck} />
+        <FeaturedSection onOpenDeck={openDeck} onOpenProject={openProject} />
+        <IndexSection onOpenDeck={openDeck} onOpenProject={openProject} />
         <ProcessSection onOpenProject={openProject} />
         <ActivitySection />
         <ContactSection />
       </main>
       <SiteFooter />
-      <ProjectDialog project={project} onClose={closeProject} />
+      <ProjectDialog project={project} onClose={closeProject} onOpenDeck={openDeck} />
+      <DeckViewer project={deckProject} onClose={closeDeck} onSummary={summaryFromDeck} />
     </SnackbarProvider>
   )
 }

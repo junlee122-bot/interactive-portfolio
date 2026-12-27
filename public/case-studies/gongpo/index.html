@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GONGPO-DONGGUNG PRO · 제작 과정</title>
+<meta name="description" content="GONGPO-DONGGUNG PRO의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.07.05 – 09.25.">
+<meta name="deck-title" content="GONGPO-DONGGUNG PRO · 제작 과정 (2026.07.05 – 09.25)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/home-default-excavated.jpg" alt="동궁과 월지 건물지 유구를 증거 등급과 함께 보여주는 3D 뷰어">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 아카이브·리서치 · 2026.07.05 – 09.25</div>
+<h1>GONGPO-DONGGUNG PRO</h1>
+<p class="lead">경주 동궁과 월지 서편 A건물지를, 사실과 해석과 가설을 끝까지 나눠 보여 주는 3D 뷰어</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>“복원”하지 않는 고고학 뷰어. 사실과 해석과 가설을 끝까지 분리합니다.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>64</b><span>검증 규칙 (62 통과 · 2 경고 · 0 실패)</span></div><div class="card"><b>20/20</b><span>조작 시나리오 전부 거부</span></div><div class="card"><b>56</b><span>코퍼스 유구(feature)</span></div><div class="card"><b>40 → 64</b><span>검증 규칙 증가 (4일)</span></div><div class="card"><b>21</b><span>테스트 파일 (코어 17 + 웹 스모크 4)</span></div><div class="card"><b>16</b><span>뷰어 실렌더 캡처</span></div></div><p class="small"><b>내 역할</b> 데이터 모델 · 검증 규칙 설계<br><b>기술</b> Node.js · JSON Schema · Next.js · React Three Fiber<br><b>커밋</b> 10개 (Claude Code 10) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">유적 3D는 발굴된 사실과 연구자의 해석, 상상이 한 장면에 섞여 보이기 쉽습니다. 이 뷰어의 핵심 산출물은 그럴듯한 재현이 아니라 증거 분리이며, 원형 복원이 아닙니다.</p><ul class="small" style="margin-top:2cqh"><li>발굴 사실(E1)부터 기능 가설(E5), 표시용 자리표시(DEMO)까지 등급별로 저장·검증·표시</li><li>데이터가 바뀔 때마다 검증 규칙 V01–V64를 통과해야 빌드</li><li>보고서 이미지·PDF 쪽은 공개 뷰어에 복사하지 않음</li></ul></div><figure><img src="img/home-live.jpg" alt="GitHub Pages에 올린 공개 뷰어 첫 화면(발굴유구 모드)." loading="lazy"><figcaption>GitHub Pages에 올린 공개 뷰어 첫 화면(발굴유구 모드).</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.07.05 – 09.25, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="GONGPO-DONGGUNG PRO 날짜별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>GONGPO-DONGGUNG PRO 날짜별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="134.5" y="30.0" width="56.0" height="220.0" rx="3" fill="#2f4a86"><title>2026-07-05 · 4개</title></rect><text x="162.5" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">4</text><text x="162.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/05</text><rect x="339.5" y="30.0" width="56.0" height="220.0" rx="3" fill="#2f4a86"><title>2026-07-06 · 4개</title></rect><text x="367.5" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">4</text><text x="367.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/06</text><rect x="544.5" y="195.0" width="56.0" height="55.0" rx="3" fill="#2f4a86"><title>2026-07-09 · 1개</title></rect><text x="572.5" y="189.0" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="572.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/09</text><rect x="749.5" y="195.0" width="56.0" height="55.0" rx="3" fill="#2f4a86"><title>2026-09-25 · 1개</title></rect><text x="777.5" y="189.0" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="777.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/25</text><text x="50" y="292" font-size="12" fill="#5f6273">날짜별 커밋 수 (기본 브랜치, 한국 시간) · 커밋 있는 날만</text></svg></figure><div class="steps"><div class="card"><div class="when">07.05</div><p>기획서 작성과 검토</p></div><div class="card"><div class="when">07.05</div><p>M1 코어와 출처 실사</p></div><div class="card"><div class="when">07.05</div><p>M2 뷰어 · M3 문서</p></div><div class="card"><div class="when">07.05–07.06</div><p>쪽수 근거 코퍼스</p></div><div class="card"><div class="when">07.06</div><p>발표용 뷰어와 캡처</p></div><div class="card"><div class="when">07.08</div><p>M2.6 구조 실루엣</p></div><div class="card"><div class="when">09.25</div><p>GitHub Pages 배포</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.05</div><h3>기획서 작성과 검토</h3><p>이승준이 직접 쓴 기획 프롬프트를 claude.ai에서 검토받았습니다. 대상을 서 있는 건물(부석사 무량수전)에서 멸실된 건물지로 옮긴 판단이 핵심이었고, 검토는 라이선스 오판·근거 과소 표기·가설 신뢰도·검증기 하드코딩을 짚었습니다.</p><p class="src" style="margin-top:1cqh">근거: claude.ai 대화 &#x27;FABLE을 이용한 프로젝트 기획&#x27;(2026-07-05)</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.05</div><h3>M1 코어와 출처 실사</h3><p>사실 층과 표시 층을 나눈 코퍼스, 검증 규칙 V01–V40, 조작 12종을 거부하는 드릴을 만들었습니다. 이어 6개 출처를 공식 페이지와 대조해 라이선스를 하나씩 확인했습니다.</p><p class="src" style="margin-top:1cqh">근거: 6ced36b · 110119b</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.05</div><h3>M2 뷰어 · M3 문서</h3><p>봉인된 구조 명세만 읽는 Next.js + React Three Fiber 정적 뷰어와 정책 문서·에이전트 규칙 문서를 만들었습니다.</p><p class="src" style="margin-top:1cqh">근거: 01abd02 · 29b265c</p></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.05–07.06</div><h3>쪽수 근거 코퍼스</h3><p>보고서·논문의 쪽수 위치를 단 세그먼트를 30개, 다시 42개로 늘리고 V41–V54를 추가했습니다. 전문 대조로 잘못된 쪽수 2곳을 바로잡았습니다.</p><p class="src" style="margin-top:1cqh">근거: 329b86d · c890dc2</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.06</div><h3>발표용 뷰어와 캡처</h3><p>4개 화면(/ · /studio · /verify · /report)과 모드 탭을 갖춘 뷰어를 만들고, 적대적 리뷰 지적 8건을 반영했습니다. 발표·검수용 캡처 11장을 남겼습니다.</p><p class="src" style="margin-top:1cqh">근거: 9e9106a · 7a0e700</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.08</div><h3>M2.6 구조 실루엣</h3><p>건물 규모감을 보여 달라는 요구에, 형식을 정하지 않은 반투명 실루엣 층으로 답했습니다. 지붕 형식·공포 양식·기둥 높이는 비워 두고 V55–V64와 조작 드릴 20종으로 과장을 막았습니다.</p><p class="src" style="margin-top:1cqh">근거: e5bc12f</p></div></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">02-3 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">09.25</div><h3>GitHub Pages 배포</h3><p>정적 뷰어를 저장소 이름 경로에서도 동작하게 고치고 gh-pages로 배포하는 워크플로를 넣었습니다.</p><p class="src" style="margin-top:1cqh">근거: a1d1551, .github/workflows/pages.yml</p></div></div>
+</section>
+<section class="slide gallery" style="--cols:3;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>사실과 가설을 화면에서 나누기</h2>
+<div class="body"><figure><img src="img/home-default-excavated.jpg" alt="발굴유구 기본 화면. 적심 자리와 사실/표시 배지." loading="lazy"><figcaption>발굴유구 기본 화면. 적심 자리와 사실/표시 배지.</figcaption></figure><figure><img src="img/home-hypothesis-axis.jpg" alt="가설 모드. 근거 수준에 따라 표시를 달리합니다." loading="lazy"><figcaption>가설 모드. 근거 수준에 따라 표시를 달리합니다.</figcaption></figure><figure><img src="img/home-uncertainty-proxy.jpg" alt="불확실성 표시. 모르는 곳은 비워 둡니다." loading="lazy"><figcaption>불확실성 표시. 모르는 곳은 비워 둡니다.</figcaption></figure></div>
+</section>
+<section class="slide gallery" style="--cols:3;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>검증이 먼저: 조작을 거부하는 콘솔</h2>
+<div class="body"><figure><img src="img/home-corruption-rejected.jpg" alt="조작된 명세를 넣으면 뷰어가 거부합니다." loading="lazy"><figcaption>조작된 명세를 넣으면 뷰어가 거부합니다.</figcaption></figure><figure><img src="img/verify-console.jpg" alt="검증 콘솔. 규칙 V01–V64 결과." loading="lazy"><figcaption>검증 콘솔. 규칙 V01–V64 결과.</figcaption></figure><figure><img src="img/report-page.jpg" alt="증거·가설·라이선스 리포트." loading="lazy"><figcaption>증거·가설·라이선스 리포트.</figcaption></figure></div><p class="small">7월 6일 발표·검수용으로 남긴 캡처(artifacts/preview)입니다.</p>
+</section>
+<section class="slide split wide-img">
+<div class="kicker">03 · 화면</div>
+<h2>코퍼스 검수 테이블</h2>
+<div class="body"><div><p class="lead">보고서·논문의 쪽수를 단 근거 조각을 feature마다 붙이고, 사람이 한 줄씩 검수할 수 있게 했습니다.</p></div><figure><img src="img/studio-table.jpg" alt="/studio 검수 테이블" loading="lazy"><figcaption>/studio 검수 테이블</figcaption></figure></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>사실 층과 표시 층 분리</h3><p>모든 유구가 fact_layer(E1~E5)와 geometry_layer(DEMO/E5)를 따로 가집니다. &#x27;7×4칸 내진감주&#x27;는 보고서 근거 사실이고, 화면의 칸 간격은 실측 근거가 없어 DEMO입니다.</p><p class="src" style="margin-top:1cqh">근거: README.md &#x27;2층 corpus&#x27;</p></div><div class="card"><h3>라이선스는 출처마다 개별 확인</h3><p>같은 기관 자료라도 공공누리 1유형·4유형·미확인이 섞여 있어 전역 가정을 두지 않았습니다. 미확정 자료가 근거로 인용되면 빌드가 멈추고, 상업 이용은 불가로 둡니다.</p><p class="src" style="margin-top:1cqh">근거: README.md &#x27;License 정정&#x27;, 110119b</p></div><div class="card"><h3>가설은 경쟁 3택이 아닌 축</h3><p>H1(왕의 공식 공간, 가장 강한 해석축), H2(기존 태자궁 해석, 약화), H3(의례·연회 기능축)을 서로 배타적이지 않은 층으로 표시합니다.</p><p class="src" style="margin-top:1cqh">근거: README.md &#x27;가설: 축 모델&#x27;, FINAL_REPORT.md §3</p></div><div class="card"><h3>검증기는 값을 외우지 않는다</h3><p>기대 칸 수는 params와 코퍼스에만 두고, 5×3으로 바꾼 테스트 데이터로 검증기에 하드코딩이 없음을 증명합니다.</p><p class="src" style="margin-top:1cqh">근거: FINAL_REPORT.md §4, tests/verify.test.mjs</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>초안은 핵심 보고서를 공공누리 1유형으로 일괄 가정했습니다.</td><td>출처마다 공식 페이지를 대조해 1유형·4유형·확인 필요를 따로 기록하고, commercial_safe=false로 두었습니다.</td><td class="small">claude.ai 대화(2026-07-05) 검토 → 110119b, README.md</td></tr><tr><td>보고서에 적힌 사실까지 DEMO로 낮춰 진짜 근거를 깎고 있었습니다.</td><td>정성 사실은 E1로 되돌리고 지어낸 수치·좌표만 DEMO로 남겼습니다. 재발은 V31이 막습니다.</td><td class="small">FINAL_REPORT.md §2</td></tr><tr><td>원문 대조 결과 쪽수 위치 2곳이 실제 인쇄 쪽과 달랐습니다.</td><td>전문 대조로 정정하고, mm 단위 값은 실측 근거가 있는 위치에서만 쓰도록 제한했습니다.</td><td class="small">329b86d</td></tr><tr><td>건물 규모감을 보여 주면 복원처럼 보일 위험이 있었습니다.</td><td>형식 미지정 지붕, &#x27;실측 높이 아님&#x27; 프리셋, 감주 영역은 빈 점선 슬롯으로 두고 과장 조작 5종을 드릴에 추가했습니다.</td><td class="small">e5bc12f</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>64</b></td><td>검증 규칙 (62 통과 · 2 경고 · 0 실패)</td><td class="small">artifacts/verification-report.json summary</td></tr><tr><td><b>20/20</b></td><td>조작 시나리오 전부 거부</td><td class="small">artifacts/corruption-report.json (fail_closed: true, scenarios 20개 caught)</td></tr><tr><td><b>56</b></td><td>코퍼스 유구(feature)</td><td class="small">data/canonical-features.json, e5bc12f</td></tr><tr><td><b>40 → 64</b></td><td>검증 규칙 증가 (4일)</td><td class="small">6ced36b(V01–V40) · 329b86d(V50) · c890dc2(V54) · e5bc12f(V64)</td></tr><tr><td><b>21</b></td><td>테스트 파일 (코어 17 + 웹 스모크 4)</td><td class="small">package.json test:core / test:web-smoke, ls tests</td></tr><tr><td><b>16</b></td><td>뷰어 실렌더 캡처</td><td class="small">artifacts/preview/preview-manifest.json</td></tr><tr><td><b>10</b></td><td>커밋</td><td class="small">git log</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">이승준이 기획 프롬프트를 직접 쓰고 대상을 멸실 건물지로 정했으며, claude.ai 대화에서 검토를 받았습니다. 검토가 짚은 라이선스·E1/DEMO·가설 균형·검증기 일반화가 첫 코드 커밋의 &#x27;Feedback Patch Applied&#x27;로 반영됐습니다. 코드·문서·검증 10개 커밋은 Claude Code가 작성했습니다.</p><p class="small">커밋 세는 법: git log 작성자 집계. 10개 모두 작성자 Claude. 트레일러 모델 표기 07월 &#x27;Claude Fable 5&#x27;, 배포 커밋 a1d1551은 &#x27;Claude Opus 5.5&#x27;.</p></div><p class="src">근거: claude.ai 대화 &#x27;FABLE을 이용한 프로젝트 기획&#x27;(2026-07-05 02:49 UTC 갱신), FINAL_REPORT.md &#x27;Feedback Patch Applied&#x27;, git log</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>칸 간격·높이 등 일부 형상은 DEMO 자리표시입니다.</li><li>2022 보고서 라이선스는 확인 필요로 남아 있고, 그래서 엄격 모드는 의도적으로 실패합니다.</li><li>학회지 논문 2건은 저작권이 학회에 있어 공개 자산으로 쓰지 않습니다.</li><li>실루엣은 원형 복원이 아니며 지붕 형식·공포 양식은 지정하지 않습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>공개 URL https://junlee122-bot.github.io/archi/ 는 .github/workflows/pages.yml과 원격 gh-pages 브랜치(8bb5381)로 추정했습니다. 이 환경에서 접속이 막혀 실제로 열리는지 확인하지 못했습니다.</li><li>repo_public은 카드의 코드 링크와 Pages 배포를 근거로 공개로 보았습니다(직접 확인 못 함).</li><li>테스트는 node:assert 스크립트라 케이스 단위로 셀 수 없어 파일 수(21)를 썼습니다. assert 포함 줄은 277개(grep -hc assert)입니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드에는 GitHub Pages 공개 뷰어 링크가 없습니다.</li><li>카드 &#x27;64개 규칙&#x27;과 &#x27;20가지 변조&#x27;는 저장소와 같습니다. 카드는 &#x27;엄격 모드 의도적 실패&#x27;만 적고 있고, 기본 모드 결과(62 통과 · 2 경고)는 없습니다.</li></ul></div></div><p class="src">출처: git log (archi) · README.md · FINAL_REPORT.md · artifacts/verification-report.json · artifacts/corruption-report.json · artifacts/preview/preview-manifest.json · package.json · .github/workflows/pages.yml · 커밋 6ced36b 110119b 01abd02 29b265c 329b86d c890dc2 9e9106a 7a0e700 e5bc12f a1d1551 · claude.ai 대화 &#x27;FABLE을 이용한 프로젝트 기획&#x27; (2026-07-05) · 저장소: github.com/junlee122-bot/junlee122-bot/archi</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

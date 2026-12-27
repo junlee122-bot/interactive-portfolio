@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paran Deck · 제작 과정</title>
+<meta name="description" content="Paran Deck의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.">
+<meta name="deck-title" content="Paran Deck · 제작 과정 (2026)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/home.jpg" alt="Paran Deck 화면">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · AI 제품 · 2026</div>
+<h1>Paran Deck</h1>
+<p class="lead">문서를 넣으면, 검토된 요약과 편집 가능한 보고서 PPT가 나옵니다.</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>문서를 넣으면, 검토된 요약과 편집 가능한 보고서 PPT가 나옵니다.</h2>
+<div class="body" style="align-content:start"><div class="stats"></div><p class="small"><b>내 역할</b> 기획 · 개발 · 배포<br><b>기술</b> PPTX 생성 · 문서 요약</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">보고서를 만들 때 요약과 슬라이드를 따로 만들 필요가 없도록 했습니다. 요약을 먼저 검토하고 확정한 내용으로 8~10장짜리 PPT를 만듭니다.</p><ul class="small" style="margin-top:2cqh"><li>로그인 없이 시작</li><li>요약 먼저 검토</li><li>편집 가능한 PPTX 다운로드</li><li>업로드한 원본과 API 키는 저장하지 않음</li></ul></div><figure><img src="img/home.jpg" alt="첫 화면. 파일을 올리면 요약부터 PPTX까지 한 번에 이어집니다." loading="lazy"><figcaption>첫 화면. 파일을 올리면 요약부터 PPTX까지 한 번에 이어집니다.</figcaption></figure></div>
+</section>
+<section class="slide split wide-img">
+<div class="kicker">02 · 화면</div>
+<h2>목적별 시작점</h2>
+<div class="body"><div><p class="lead">빈 화면 대신 보고서·시장 분석·콘셉트·의사결정 같은 시작 구성을 먼저 고르게 했습니다.</p></div><figure><img src="img/starters.jpg" alt="시작 구성 고르기 화면" loading="lazy"><figcaption>시작 구성 고르기 화면</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">03 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>코드 저장소는 비공개입니다.</li><li>제작 과정과 검증 내역은 이 자료에서 확인하지 못했습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>화면 단계 이름(홈·자료·입력·결과·편집 등)은 라이브 첫 화면 텍스트를 WebFetch로 읽은 것이며, 실제 클릭 흐름은 캡처 세션이 확인해야 합니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>없음</li></ul></div></div><p class="src">출처: interactive-portfolio/src/data/projects.ts (paran-deck) · 라이브 첫 화면 WebFetch(2026-12-27)</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

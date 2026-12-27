@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPAO 팝업 디지털 트윈 · 제작 과정</title>
+<meta name="description" content="SPAO 팝업 디지털 트윈의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.07.07.">
+<meta name="deck-title" content="SPAO 팝업 디지털 트윈 · 제작 과정 (2026.07.07)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="/work/spao.jpg" alt="팝업스토어 혼잡도 히트맵">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 데이터·의사결정 · 2026.07.07</div>
+<h1>SPAO 팝업 디지털 트윈</h1>
+<p class="lead">인기 IP 협업 팝업의 대기열·재고·매대 배치를 시뮬레이션해 기존 운영과 개선 운영을 비교합니다.</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>대기열 · 재고 · 집기 배치를 시뮬레이션해, 팝업스토어 운영을 다시 짭니다.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>21</b><span>pytest 테스트</span></div><div class="card"><b>8</b><span>앱 탭</span></div><div class="card"><b>13</b><span>분석 SKU</span></div><div class="card"><b>62% → 92%</b><span>구매 성공률, 기존 → 개선 (기본 시나리오 앱 출력, 가정 시뮬레이션)</span></div><div class="card"><b>500팀 → 160팀</b><span>첫날 최대 대기, 기존 → 개선 (가정 시뮬레이션)</span></div><div class="card"><b>약 1시간 50분</b><span>첫 커밋부터 발표 자료 커밋까지</span></div></div><p class="small"><b>내 역할</b> 팀 프로젝트 · 시뮬레이션 앱 구현(Claude Code)<br><b>기술</b> Python · Streamlit · pandas · Plotly<br><b>커밋</b> 5개 (Claude Code 5) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">인기 애니메이션 IP 협업 팝업에서 대기열과 품절이 동시에 터졌습니다. 수요는 만들었지만, 그 수요를 살 수 있는 재고와 견딜 만한 대기 경험으로 바꾸는 운영이 부족했다고 진단했습니다.</p><ul class="small" style="margin-top:2cqh"><li>공개 수치: 사전예약 15,000명+, 첫날 대기 피크 885팀, 계획 수용량 750팀</li><li>용량 진단: 885팀 ÷ 시간당 100팀 = 8.85시간 &gt; 유효 7.5시간 → 조기마감 구조</li><li>운영관리 수업의 이론을 코드로 옮겨, 어떤 조정이 효과가 있는지 나란히 비교했습니다.</li></ul></div><figure><img src="img/14_preorder_full.jpg" alt="완성 화면 중 프리오더 전환 탭. 왼쪽에서 가정을 바꾸면 결과가 다시 계산됩니다." loading="lazy"><figcaption>완성 화면 중 프리오더 전환 탭. 왼쪽에서 가정을 바꾸면 결과가 다시 계산됩니다.</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.07.07, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="SPAO 팝업 디지털 트윈 날짜별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>SPAO 팝업 디지털 트윈 날짜별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="442.0" y="30.0" width="56.0" height="220.0" rx="3" fill="#2f4a86"><title>2026-07-07 · 5개</title></rect><text x="470.0" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">5</text><text x="470.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/07</text><text x="50" y="292" font-size="12" fill="#5f6273">날짜별 커밋 수 (기본 브랜치, 한국 시간)</text></svg></figure><div class="steps"><div class="card"><div class="when">07.07 이전</div><p>조사와 발표 덱 (추정) (추정)</p></div><div class="card"><div class="when">07.07 11:08</div><p>시뮬레이터 초기 구현</p></div><div class="card"><div class="when">07.07 11:32</div><p>배포 설정</p></div><div class="card"><div class="when">07.07 11:44</div><p>코드리뷰 버그 수정</p></div><div class="card"><div class="when">07.07 12:10–12:58</div><p>발표 자료 연결</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.07 이전</div><h3>조사와 발표 덱 (추정)</h3><p>공개 보도·공식 채널·리셀 시장 관측치를 모아 분석 보고서와 15장 발표 덱을 만들었습니다.</p><p class="src" style="margin-top:1cqh">근거: claude.ai 대화 &#x27;새로운 것을 시작하기&#x27;(2026-07-07 갱신)의 참고자료 표, PPT_통합_프롬프트.md의 &#x27;기존 15장 덱&#x27; 언급 · 추정</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.07 11:08</div><h3>시뮬레이터 초기 구현</h3><p>SKU 수요 점수, 2D 매장 배치, 대기열·재고 step 시뮬레이션, 매대 배분, 8개 탭 Streamlit 앱과 테스트 19개를 만들었습니다.</p><p class="src" style="margin-top:1cqh">근거: 6346d81 feat: 초기 구현 (14 files, +3,992)</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.07 11:32</div><h3>배포 설정</h3><p>Vercel 같은 서버리스 호스팅에서는 Streamlit을 돌릴 수 없어, Streamlit Community Cloud용 진입점과 설정을 더했습니다.</p><p class="src" style="margin-top:1cqh">근거: 60dcb86 chore: Streamlit Community Cloud 배포 설정</p></div></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.07 11:44</div><h3>코드리뷰 버그 수정</h3><p>적대적 코드리뷰에서 나온 버그 2건을 고치고 회귀 테스트 2건을 더해 21건이 됐습니다.</p><p class="src" style="margin-top:1cqh">근거: a41ad1d fix: 코드리뷰 확정 버그 2건 수정</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.07 12:10–12:58</div><h3>발표 자료 연결</h3><p>앱 화면 29쪽 정리 PDF와 낱장 스크린샷 18장, 기존 덱에 앱을 넣는 프롬프트를 만들었습니다.</p><p class="src" style="margin-top:1cqh">근거: 6684552, c346ec7 (docs/)</p></div></div>
+</section>
+<section class="slide gallery" style="--cols:2;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>줄은 얼마나 길어지나</h2>
+<div class="body"><figure><img src="img/07_queue_timeline.jpg" alt="시간대별 입장 대기·결제 대기·매장 체류 인원." loading="lazy"><figcaption>시간대별 입장 대기·결제 대기·매장 체류 인원.</figcaption></figure><figure><img src="img/08_rho_gauge.jpg" alt="이용률 ρ = λ/μ. 1을 넘으면 줄이 끝없이 늘어납니다." loading="lazy"><figcaption>이용률 ρ = λ/μ. 1을 넘으면 줄이 끝없이 늘어납니다.</figcaption></figure></div>
+</section>
+<section class="slide gallery" style="--cols:2;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>재고는 언제 바닥나나</h2>
+<div class="body"><figure><img src="img/10_stockout_schedule.jpg" alt="예상 품절 시각. 빠를수록 위험합니다." loading="lazy"><figcaption>예상 품절 시각. 빠를수록 위험합니다.</figcaption></figure><figure><img src="img/11_bulk_vs_split.jpg" alt="일괄 판매와 시간대별 분할 판매 비교." loading="lazy"><figcaption>일괄 판매와 시간대별 분할 판매 비교.</figcaption></figure></div>
+</section>
+<section class="slide gallery" style="--cols:2;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>바꾸기 전과 후를 한 장에</h2>
+<div class="body"><figure><img src="img/15_kpi_radar.jpg" alt="개선 전후 운영 성과 레이더." loading="lazy"><figcaption>개선 전후 운영 성과 레이더.</figcaption></figure><figure><img src="img/17_sku_quadrant.jpg" alt="SKU 수요·리셀 사분면." loading="lazy"><figcaption>SKU 수요·리셀 사분면.</figcaption></figure></div><p class="small">모두 공개 대체지표와 가정값으로 돌린 시뮬레이션입니다. 팀 저장소의 docs/app_screenshots에서 협업 브랜드 이름이 없는 화면만 골랐습니다.</p>
+</section>
+<section class="slide cols-2">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>교과서를 코드로</h3><p>리틀의 법칙, 이용률 ρ=λ/μ, 신문팔이 모형, ABC/XYZ 분석을 시뮬레이션과 재고 판단에 그대로 넣었습니다.</p><p class="src" style="margin-top:1cqh">근거: README &#x27;운영관리 개념&#x27; 표, src/simulation.py, src/data.py</p></div><div class="card"><h3>덱의 공식과 같은 Heat Score</h3><p>SKU 수요 점수를 예약관심 0.30, SNS 0.25, 과거 판매속도 0.20, 리셀 신호 0.15, 가격 접근성 0.10으로 계산합니다. 발표 덱 14장의 식과 같게 맞췄습니다.</p><p class="src" style="margin-top:1cqh">근거: README &#x27;핵심 계산식&#x27;, docs/PPT_통합_프롬프트.md §1</p></div><div class="card"><h3>내부 데이터 대신 공개 대체지표</h3><p>SKU별 판매량과 초도 입고량은 공개되지 않아, 리셀 시장 관측 거래수(합계 708건)와 공개 보도 수치에 가정값을 더해 모델을 만들고 이를 화면마다 밝혔습니다.</p><p class="src" style="margin-top:1cqh">근거: README &#x27;데이터 한계 (필독)&#x27;, 01_app_header.png 경고 문구</p></div><div class="card"><h3>Streamlit 전용 호스팅</h3><p>상시 실행 서버와 WebSocket이 필요해 정적·서버리스 호스팅 대신 Streamlit Community Cloud를 택했습니다.</p><p class="src" style="margin-top:1cqh">근거: 60dcb86, README &#x27;배포&#x27;</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>리셀 유출 지수의 분모가 팀 단위와 개수 단위를 섞어, 구매제한을 끈 시나리오에서 약 21% 낮게 나왔습니다.</td><td>팀 단위 성공 수 컬럼을 추가해 분모를 통일했습니다(34.5 → 43.8).</td><td class="small">a41ad1d 커밋 본문 1번</td></tr><tr><td>총 진열 수량이 최소 보장 합보다 작으면 일부 SKU가 0개로 밀려났습니다.</td><td>배분 조정에 하한을 넣어 모든 SKU가 최소 1개는 진열되게 했습니다.</td><td class="small">a41ad1d 커밋 본문 2번, tests/test_core.py 회귀 테스트</td></tr><tr><td>Vercel·Netlify에서는 Streamlit 앱을 배포할 수 없습니다.</td><td>저장소 루트 진입점(streamlit_app.py)과 설정을 더해 Streamlit Community Cloud에서 바로 찾게 했습니다.</td><td class="small">60dcb86</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>21</b></td><td>pytest 테스트</td><td class="small">grep -cE &#x27;^\s*def test_&#x27; tests/test_core.py = 21 (초기 19 + 회귀 2, a41ad1d)</td></tr><tr><td><b>8</b></td><td>앱 탭</td><td class="small">README &#x27;앱 구성 (8개 탭)&#x27;</td></tr><tr><td><b>13</b></td><td>분석 SKU</td><td class="small">data/sku_data.csv, README</td></tr><tr><td><b>62% → 92%</b></td><td>구매 성공률, 기존 → 개선 (기본 시나리오 앱 출력, 가정 시뮬레이션)</td><td class="small">docs/PPT_통합_프롬프트.md [신규 19], 15_kpi_radar.png</td></tr><tr><td><b>500팀 → 160팀</b></td><td>첫날 최대 대기, 기존 → 개선 (가정 시뮬레이션)</td><td class="small">docs/PPT_통합_프롬프트.md [신규 19]</td></tr><tr><td><b>약 1시간 50분</b></td><td>첫 커밋부터 발표 자료 커밋까지</td><td class="small">git log (02:08~03:58 UTC)</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">저장소에서 확인되는 것: 앱 코드 5개 커밋은 모두 이승준의 Claude Code 세션 하나에서 Claude가 작성했습니다. 팀원 커밋은 없습니다. 이승준이 정한 것: 사례 선정과 진단, 덱의 Heat Score 공식, 데이터 한계 고지, 발표 덱에 앱을 넣는 방식(문서 기준). 팀원들이 분석·발표에서 맡은 몫은 저장소에 기록이 없어 적지 않았습니다.</p><p class="small">커밋 세는 법: git log --all 작성자·Co-authored-by. 5건 모두 작성자 Claude &lt;noreply@anthropic.com&gt;, 트레일러 &#x27;Co-Authored-By: Claude Opus 4.8&#x27;와 Claude Code 세션 링크(1개 세션). 세션 링크는 비공개라 싣지 않습니다.</p></div><p class="src">근거: git log 작성자 Claude 5건·트레일러 Claude Opus 4.8, README &#x27;대학교 운영관리 팀 프로젝트 발표용&#x27;, docs/PPT_통합_프롬프트.md(덱 푸터 &#x27;이승준 · MGT 3003&#x27;), 카드 role &#x27;팀 프로젝트 · 시뮬레이션 앱 구현&#x27;</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>내부 판매 데이터가 아니라 공개 대리 지표와 가정으로 만든 모델입니다. 개선 전후 KPI도 가정 시뮬레이션 결과입니다.</li><li>매장 면적, 초도 입고량, 품절 시각은 공개되지 않아 가정값을 썼습니다.</li><li>테스트는 핵심 계산 스모크 테스트이며, CI 설정은 없습니다.</li><li>배포 설정은 있지만 실제 배포 주소는 저장소에서 확인되지 않습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>조사·덱 단계: claude.ai 대화 &#x27;새로운 것을 시작하기&#x27;(2026-07-07)에 이 팝업 분석 보고서의 참고자료 표(공개 보도, 공식 채널, 리셀 관측치)가 있고, PPT 프롬프트 문서가 &#x27;기존 15장 덱&#x27;을 전제로 합니다. 앱보다 조사·덱이 먼저였다고 봤습니다.</li><li>PPT 프롬프트의 &#x27;내가 직접 개발한 앱&#x27;, &#x27;이승준 · MGT 3003&#x27; 표현은 Claude가 이승준의 목소리로 쓴 문서라, 팀 안 역할 분담의 근거로는 쓰지 않았습니다.</li><li>05, 12, 13번 스크린샷의 IP 이름 노출은 코드(src/layout.py, src/optimizer.py)의 구역 라벨로 추정했고, 직접 본 것은 01, 04, 06번입니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드 period &#x27;2026.07&#x27;은 맞지만, 저장소 작업은 하루(07-07) 약 2시간입니다.</li><li>카드 role &#x27;팀 프로젝트 · 시뮬레이션 앱 구현&#x27;: 저장소의 모든 커밋 작성자는 Claude(Claude Code)입니다. &#x27;Claude Code로 구현&#x27;임을 밝히는 편이 정확합니다.</li><li>PPT 프롬프트는 &#x27;6장에서 추정한 ρ≈5.9를 앱이 재현&#x27;이라고 쓰지만, 저장소 스크린샷의 기본 시나리오 ρ는 3.44입니다(08_rho_gauge.png). 5.9는 덱의 손 계산값입니다.</li><li>PPT 프롬프트의 주소 &#x27;spao-popup-twin.streamlit.app&#x27;은 목업 프레임용 문구로만 나오며, 실제 배포 여부는 확인되지 않습니다.</li></ul></div></div><p class="src">출처: spao_popup_optimizer/README.md · spao_popup_optimizer/docs/PPT_통합_프롬프트.md · spao_popup_optimizer/docs/app_screenshots/*.png (01, 04, 06, 08, 15 직접 확인) · spao_popup_optimizer/tests/test_core.py · src/layout.py, src/optimizer.py · 커밋 6346d81, 60dcb86, a41ad1d, 6684552, c346ec7 · claude.ai 대화 &#x27;새로운 것을 시작하기&#x27;(2026-07-07) · interactive-portfolio/src/data/projects.ts (spao-twin) · 저장소: github.com/junlee122-bot/junlee122-bot/spao</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

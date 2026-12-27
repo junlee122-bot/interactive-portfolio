@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zokbo · 제작 과정</title>
+<meta name="description" content="Zokbo의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.05.31 – 10.01.">
+<meta name="deck-title" content="Zokbo · 제작 과정 (2026.05.31 – 10.01)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide chapter">
+<div class="kicker">Case study · 아카이브·리서치 · 2026.05.31 – 10.01</div>
+<h1>Zokbo</h1>
+<p class="lead">Notion을 창고로 쓰는, 비밀번호로 잠긴 개인 학습자료 보관소입니다.</p>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>Notion을 창고로 쓰는, 비밀번호로 잠긴 개인 학습자료 보관소.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>2일</b><span>첫 커밋부터 마지막 화면 수정까지(05.31–06.01)</span></div><div class="card"><b>11</b><span>Notion 데이터베이스 속성</span></div><div class="card"><b>5MB / 20MB</b><span>경고 기준 / 업로드 상한</span></div><div class="card"><b>0</b><span>테스트 파일</span></div></div><p class="small"><b>내 역할</b> 기획 · 개발<br><b>기술</b> Next.js · Notion API · Web Crypto<br><b>커밋</b> 6개 (Claude Code 6) · 기록 기준</p></div>
+</section>
+<section class="slide ">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">시험지와 학습자료를 한곳에 모아 과목·학년·연도·시험 종류로 찾고 싶었습니다. 서버 비용을 더하지 않으려고 이미 쓰던 Notion을 파일 저장소로 썼습니다.</p><ul class="small" style="margin-top:2cqh"><li>업로드·분류·검색·미리보기·다운로드</li><li>비밀번호 하나로 앱 전체 잠금</li><li>나중에 멤버 공유로 넓힐 수 있게 스키마 준비</li></ul></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.05.31 – 10.01, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="Zokbo 주별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>Zokbo 주별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="64.3" y="195.0" width="34.5" height="55.0" rx="3" fill="#2f4a86"><title>2026-05-25 주 · 1개</title></rect><text x="81.6" y="189.0" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="81.6" y="268" text-anchor="middle" font-size="11" fill="#5f6273">05/25</text><rect x="107.5" y="30.0" width="34.5" height="220.0" rx="3" fill="#2f4a86"><title>2026-06-01 주 · 4개</title></rect><text x="124.7" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">4</text><text x="167.9" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="167.9" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/08</text><text x="211.1" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="254.2" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="254.2" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/22</text><text x="297.4" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="340.5" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="340.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/06</text><text x="383.7" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="426.8" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="426.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/20</text><text x="470.0" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="513.2" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="513.2" y="268" text-anchor="middle" font-size="11" fill="#5f6273">08/03</text><text x="556.3" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="599.5" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="599.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">08/17</text><text x="642.6" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="685.8" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="685.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">08/31</text><text x="728.9" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="772.1" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="772.1" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/14</text><text x="815.3" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><rect x="841.2" y="195.0" width="34.5" height="55.0" rx="3" fill="#2f4a86"><title>2026-09-28 주 · 1개</title></rect><text x="858.4" y="189.0" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="858.4" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/28</text><text x="50" y="292" font-size="12" fill="#5f6273">주별 커밋 수 (주 시작일 기준)</text></svg></figure><div class="steps"><div class="card"><div class="when">05.31</div><p>초대제 공유 보관소(Supabase)</p></div><div class="card"><div class="when">06.01</div><p>Notion 백엔드로 전환</p></div><div class="card"><div class="when">06.01</div><p>Notion 새 API에 맞추기</p></div><div class="card"><div class="when">06.01</div><p>화면 다듬기</p></div><div class="card"><div class="when">10.01</div><p>저장소 비우기</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">05.31</div><h3>초대제 공유 보관소(Supabase)</h3><p>초대받은 사람만 가입하는 시험지 공유 앱으로 시작했습니다. 테이블 4개, 행 단위 접근 규칙, 비공개 저장소, 관리자 화면까지 만들었습니다.</p><p class="src" style="margin-top:1cqh">근거: a0ff692 (46개 파일, supabase/migrations 0001~0003)</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">06.01</div><h3>Notion 백엔드로 전환</h3><p>비용을 줄이려고 저장소를 Notion으로 옮기고, 혼자 쓰는 단일 비밀번호 로그인으로 줄였습니다. Supabase 코드와 멀티유저 화면은 지웠습니다.</p><p class="src" style="margin-top:1cqh">근거: fa72de3 (1,047줄 추가, 2,015줄 삭제)</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">06.01</div><h3>Notion 새 API에 맞추기</h3><p>실제로 연결해 보니 Notion API가 데이터베이스 아래 data source 구조로 바뀌어 있어, 조회·생성·삭제를 새 방식으로 고쳤습니다.</p><p class="src" style="margin-top:1cqh">근거: 6d7505d</p></div></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">06.01</div><h3>화면 다듬기</h3><p>밝은 미니멀 테마, 파일 형식 배지, 토스트 알림, 스켈레톤 로딩을 넣고 미리보기를 서버 경유로 바꿨습니다. 상세 화면이 낡아 보인다는 피드백을 받아 한 번 더 정리했습니다.</p><p class="src" style="margin-top:1cqh">근거: 40a5b65, dbc012f</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">10.01</div><h3>저장소 비우기</h3><p>소유자 요청으로 앱 파일을 모두 지웠습니다. 앱 코드는 Git 이력에만 남아 있습니다.</p><p class="src" style="margin-top:1cqh">근거: 8b09334 (38개 파일, 8,715줄 삭제)</p></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">03 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>Supabase에서 Notion으로</h3><p>추가 호스팅·DB 비용을 없애려고 Notion을 저장소로 썼습니다. 대신 무료 플랜의 파일당 5MB 제한을 받아들이고, 업로드 화면에서 경고합니다.</p><p class="src" style="margin-top:1cqh">근거: fa72de3 본문, README@dbc012f &#x27;왜 Notion?&#x27;, src/lib/constants.ts</p></div><div class="card"><h3>SDK 없이 직접 호출, Web Crypto 세션</h3><p>Notion REST API를 fetch로 직접 부르고, 세션 쿠키는 Web Crypto HMAC-SHA256으로 서명해 Edge 미들웨어에서도 검증되게 했습니다.</p><p class="src" style="margin-top:1cqh">근거: fa72de3 본문, src/lib/session.ts</p></div><div class="card"><h3>파일 주소는 브라우저에 보여주지 않기</h3><p>미리보기와 다운로드 모두 서버가 Notion 임시 주소를 받아 스트리밍합니다. Notion 토큰은 서버에서만 씁니다.</p><p class="src" style="margin-top:1cqh">근거: 40a5b65 본문, src/app/api/files/[id]/download/route.ts (?inline=1)</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">04 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>Notion API가 데이터베이스 → data source 구조로 바뀜</td><td>DB ID로 data_source_id를 찾아 캐시하고, 삭제는 archived 대신 in_trash를 쓰도록 바꿨습니다.</td><td class="small">6d7505d</td></tr><tr><td>Notion 파일 주소가 약 1시간 뒤 만료되고 노출됨</td><td>미리보기를 서버 프록시 스트리밍으로 바꾸고 주소 발급 API를 없앴습니다.</td><td class="small">40a5b65, README@dbc012f &#x27;임시 URL&#x27;</td></tr><tr><td>상세 화면이 낡아 보인다는 피드백</td><td>굵은 구분선을 걷고 수정·삭제를 한 줄로, 삭제 버튼은 부드러운 경고색으로 바꿨습니다.</td><td class="small">dbc012f</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>2일</b></td><td>첫 커밋부터 마지막 화면 수정까지(05.31–06.01)</td><td class="small">git log</td></tr><tr><td><b>11</b></td><td>Notion 데이터베이스 속성</td><td class="small">src/lib/constants.ts PROPS @dbc012f</td></tr><tr><td><b>5MB / 20MB</b></td><td>경고 기준 / 업로드 상한</td><td class="small">src/lib/constants.ts</td></tr><tr><td><b>0</b></td><td>테스트 파일</td><td class="small">git ls-tree -r a0ff692, dbc012f (test·spec 없음)</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">이승준은 비용을 이유로 한 백엔드 전환, 상세 화면 피드백, 저장소 비우기를 정한 것으로 보입니다. 코드는 Claude Code 세션에서 작성했고, 커밋마다 로컬에서 업로드부터 삭제까지 전 구간을 확인했다고 적혀 있습니다.</p><p class="small">커밋 세는 법: 작성자/Co-authored-by 기준으로는 Claude 1개(8b09334, 작성자 Claude·Co-Authored-By Claude), 나머지 5개는 작성자 junlee122-bot. 그러나 그 5개 커밋 본문에 모두 Claude Code 세션 링크가 있고 브랜치 이름도 claude/로 시작해, Claude Code 세션에서 만든 커밋으로 셈. 트레일러만 보면 claude 1 / human 5.</p></div><p class="src">근거: fa72de3·dbc012f·8b09334 커밋 본문, 커밋 본문의 Claude Code 세션 링크</p>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>비밀번호를 아는 사람은 모든 자료에 접근합니다.</li><li>무료 Notion은 파일당 5MB 제한이 있습니다.</li><li>멤버 공유는 스키마(소유자·공개범위)만 준비된 계획 단계입니다.</li><li>테스트가 없습니다.</li><li>현재 저장소 최신 상태에는 앱 파일이 없습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>커밋 5개(a0ff692~dbc012f)는 작성자가 이승준 계정이지만 본문에 Claude Code 세션 링크가 있고 브랜치가 claude/exam-resource-webapp-kCPtt라 Claude Code에서 만든 것으로 봤습니다.</li><li>&#x27;비용 부담을 줄이기 위해&#x27;와 &#x27;올드해 보인다는 피드백&#x27;은 커밋 본문에 있는 말이며, 이 결정과 피드백의 주체를 이승준으로 추정했습니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드의 &#x27;코드&#x27; 링크는 Zokbo 저장소를 가리키지만, 8b09334(2026-10-01) 이후 기본 브랜치(claude/exam-resource-webapp-kCPtt) 최신 상태에는 파일이 하나도 없습니다. 방문자는 빈 저장소를 보게 됩니다.</li><li>카드 스택의 Next.js는 14 버전입니다(README@dbc012f). 다른 프로젝트들은 16 버전입니다.</li><li>README@dbc012f는 아직 /api/files/[id]/url을 설명하지만, 이 경로는 40a5b65에서 지워졌습니다(저장소 안 불일치).</li><li>repo_public은 카드에 코드 링크가 있어 true로 적었고 따로 확인하지는 않았습니다.</li></ul></div></div><p class="src">출처: git log --all (a0ff692, fa72de3, 6d7505d, 40a5b65, dbc012f, 8b09334) 본문 포함 · README.md@dbc012f, src/lib/constants.ts, src/lib/session.ts, src/app/api/files/[id]/download/route.ts · interactive-portfolio/src/data/projects.ts (zokbo) · 과거 세션 검색(search_sessions &#x27;Zokbo&#x27;): 결과 없음 · 저장소: github.com/junlee122-bot/junlee122-bot/Zokbo</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

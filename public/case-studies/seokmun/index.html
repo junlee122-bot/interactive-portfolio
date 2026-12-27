@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>석문 Studio · 제작 과정</title>
+<meta name="description" content="석문 Studio의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.07.11 – 09.25.">
+<meta name="deck-title" content="석문 Studio · 제작 과정 (2026.07.11 – 09.25)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/showcase_hero.jpg" alt="석문 Studio에서 고구려·초기 신라 비문을 비교하는 화면">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 아카이브·리서치 · 2026.07.11 – 09.25</div>
+<h1>석문 Studio</h1>
+<p class="lead">비석과 탁본을 나란히 펼치고, 근거가 쌓였을 때만 글자를 복원하는 비문 연구 도구</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>비석과 탁본을 나란히 펼치고, 근거가 있을 때만 글자를 복원합니다.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>25</b><span>커밋 (7월 14 · 9월 11)</span></div><div class="card"><b>123</b><span>엔진 단위 테스트 케이스 (11개 파일)</span></div><div class="card"><b>82</b><span>API 통합 테스트 케이스 (7개 파일)</span></div><div class="card"><b>56</b><span>Playwright E2E (기능 39 + 시각 회귀 17)</span></div><div class="card"><b>76 → 261</b><span>전체 테스트 케이스 변화 (07.11 → 현재)</span></div><div class="card"><b>16</b><span>웹 화면(라우트)</span></div></div><p class="small"><b>내 역할</b> 연구 흐름 설계 · 엔진 설계 · 검증<br><b>기술</b> Next.js · React Three Fiber · Fastify · SQLite · Zod · Playwright<br><b>커밋</b> 25개 (Claude Code 25) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">닳은 비문은 한 글자를 읽는 데에도 여러 판본과 문헌을 오가야 합니다. 비교는 가볍게, 주장은 출처 계보와 인용 검증을 통과한 근거로만 하도록 도구의 흐름을 짰습니다.</p><ul class="small" style="margin-top:2cqh"><li>비석 · 조각 · 탁본 · 판독문을 탭으로 동시에 여는 비교 워크스페이스</li><li>문자별 복원 가설 → 문헌 지지·반증 → 판정 게이트 → 근거 문서</li><li>저장소의 비석 3D · 자형 · 문헌은 모두 직접 만든 가상 데이터</li></ul></div><figure><img src="img/showcase_hero.jpg" alt="쇼케이스 첫 화면. 고구려·초기 신라 비문 세트를 박물관 무대처럼 보여 줍니다." loading="lazy"><figcaption>쇼케이스 첫 화면. 고구려·초기 신라 비문 세트를 박물관 무대처럼 보여 줍니다.</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.07.11 – 09.25, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="석문 Studio 날짜별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>석문 Studio 날짜별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="134.5" y="30.0" width="56.0" height="220.0" rx="3" fill="#2f4a86"><title>2026-07-12 · 13개</title></rect><text x="162.5" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">13</text><text x="162.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/12</text><rect x="339.5" y="233.1" width="56.0" height="16.9" rx="3" fill="#2f4a86"><title>2026-07-13 · 1개</title></rect><text x="367.5" y="227.1" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="367.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/13</text><rect x="544.5" y="233.1" width="56.0" height="16.9" rx="3" fill="#2f4a86"><title>2026-09-25 · 1개</title></rect><text x="572.5" y="227.1" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="572.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/25</text><rect x="749.5" y="80.8" width="56.0" height="169.2" rx="3" fill="#2f4a86"><title>2026-09-26 · 10개</title></rect><text x="777.5" y="74.8" text-anchor="middle" font-size="12" fill="#23263a">10</text><text x="777.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/26</text><text x="50" y="292" font-size="12" fill="#5f6273">날짜별 커밋 수 (기본 브랜치, 한국 시간) · 커밋 있는 날만</text></svg></figure><div class="steps"><div class="card"><div class="when">07.11</div><p>한 번에 이어지는 최소 흐름</p></div><div class="card"><div class="when">07.12</div><p>적대적 리뷰 반영</p></div><div class="card"><div class="when">07.12</div><p>3D 판독 뷰 업그레이드</p></div><div class="card"><div class="when">07.12</div><p>포트폴리오 폴리시</p></div><div class="card"><div class="when">09.25</div><p>연구실에서 함께 쓰는 도구로</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.11</div><h3>한 번에 이어지는 최소 흐름</h3><p>공유 타입, 순수 도메인 엔진, Fastify API, Next.js 워크스페이스, Playwright 시나리오를 하루에 세웠습니다. 테스트는 단위 41 · 통합 21 · E2E 14개로 시작했습니다.</p><p class="src" style="margin-top:1cqh">근거: 1d9bc7e · 0d8005b · 4ce9a0f · cf10e75</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.12</div><h3>적대적 리뷰 반영</h3><p>권리 게이트가 이용 제한 자료를 통과시키던 결함과, 숨겨 둔 정답 획이 응답에 새던 문제를 고쳤습니다.</p><p class="src" style="margin-top:1cqh">근거: 4bf62ee</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.12</div><h3>3D 판독 뷰 업그레이드</h3><p>석재 재질, 조명 프리셋 6종, 사광 방위·고도 조절, 근접 시 글자 패치 스트리밍을 넣었습니다.</p><p class="src" style="margin-top:1cqh">근거: c46a170, docs/3d-upgrade/BEFORE_AFTER.md</p></div></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.12</div><h3>포트폴리오 폴리시</h3><p>어두운 화면을 밝은 박물관 톤으로 바꾸고, 카메라 북마크·확대경·쇼케이스(/showcase/[setId])를 더했습니다. 시각 회귀 기준을 라이트 화면 17장으로 다시 잡았습니다.</p><p class="src" style="margin-top:1cqh">근거: 3cfbce3 ~ ef9a053, docs/portfolio-polish/BEFORE_AFTER.md</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">09.25</div><h3>연구실에서 함께 쓰는 도구로</h3><p>로그인·역할(PI·연구원·열람자)·감사 해시 체인, 판독자별 판독과 PI 검토, 보정 통계를 갖춘 방법론 v2, EpiDoc 스키마 검증 내보내기, Docker 배포를 추가했습니다.</p><p class="src" style="margin-top:1cqh">근거: c33654d ~ 89c588e</p></div></div>
+</section>
+<section class="slide compare">
+<div class="kicker">03 · 화면</div>
+<h2>워크스페이스: 어두운 화면에서 밝은 연구실로</h2>
+<div class="body"><figure><span class="tag before">전</span><img src="img/ws-before.jpg" alt="다듬기 전 기본 워크스페이스." loading="lazy"><figcaption>다듬기 전 기본 워크스페이스.</figcaption></figure><figure><span class="tag">후</span><img src="img/ws-after.jpg" alt="다듬은 뒤. 같은 비석과 패널, 밝은 바탕." loading="lazy"><figcaption>다듬은 뒤. 같은 비석과 패널, 밝은 바탕.</figcaption></figure></div><p class="small">docs/portfolio-polish/BEFORE_AFTER.md의 전·후 캡처입니다.</p>
+</section>
+<section class="slide compare">
+<div class="kicker">03 · 화면</div>
+<h2>3D 표면: 획이 읽히게</h2>
+<div class="body"><figure><span class="tag before">전</span><img src="img/glyph-before.jpg" alt="3D 개선 전 글자 확대." loading="lazy"><figcaption>3D 개선 전 글자 확대.</figcaption></figure><figure><span class="tag">후</span><img src="img/glyph-after.jpg" alt="개선 후. 획의 깊이와 음영이 살아납니다." loading="lazy"><figcaption>개선 후. 획의 깊이와 음영이 살아납니다.</figcaption></figure></div><p class="small">docs/3d-upgrade의 전·후 캡처입니다.</p>
+</section>
+<section class="slide gallery" style="--cols:3;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>연구 도구로서의 화면</h2>
+<div class="body"><figure><img src="img/raking_light.jpg" alt="사광 조명. 획의 음영으로 글자를 읽습니다." loading="lazy"><figcaption>사광 조명. 획의 음영으로 글자를 읽습니다.</figcaption></figure><figure><img src="img/glyph_matrix.jpg" alt="Glyph Matrix. 같은 글자를 여러 비석에서 교차 비교." loading="lazy"><figcaption>Glyph Matrix. 같은 글자를 여러 비석에서 교차 비교.</figcaption></figure><figure><img src="img/evidence_dossier.jpg" alt="근거 문서. 판정 게이트를 통과해야 복원합니다." loading="lazy"><figcaption>근거 문서. 판정 게이트를 통과해야 복원합니다.</figcaption></figure></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>UI와 분리된 순수 엔진</h3><p>이체자를 다루는 BM25 검색, 출처 계보, 인용 검증, 판정 게이트, 3D 파일 검사기를 packages/engine에 따로 두고 단위 테스트로 고정했습니다.</p><p class="src" style="margin-top:1cqh">근거: README.md 구조, packages/engine</p></div><div class="card"><h3>권리 게이트는 허용 목록으로</h3><p>공개 재배포는 허용된 이용 조건일 때만 통과시킵니다. 처음에는 금지 목록 방식이라 열람 전용·공공누리 4유형 자료가 통과됐습니다.</p><p class="src" style="margin-top:1cqh">근거: 4bf62ee</p></div><div class="card"><h3>자동 확정은 보정 근거가 생긴 뒤에</h3><p>판정 규칙을 통과·실패·미평가 세 상태로 나누고, 보정 프로파일이 없으면 실제 셀을 자동 확정하지 않고 판독안으로만 넘깁니다.</p><p class="src" style="margin-top:1cqh">근거: b1b7bf7, README.md 연구 흐름 7</p></div><div class="card"><h3>데모 데이터는 전부 가상</h3><p>실제 국가유산 3D 파일을 싣거나 자동 수집하지 않고, 직접 만든 가상 비석으로 흐름을 시연합니다.</p><p class="src" style="margin-top:1cqh">근거: README.md 데모 데이터 고지, docs/DATA_PROVENANCE.md</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>권리 게이트가 열람 전용 · 연구 전용 · 공공누리 4유형 자료를 공개 내보내기에 통과시켰습니다.</td><td>허용 목록 방식으로 바꿨습니다.</td><td class="small">4bf62ee</td></tr><tr><td>평가용으로 숨긴 셀의 마모 획 좌표가 API 응답과 내보내기에 남아 정답이 샐 수 있었습니다.</td><td>모든 응답·내보내기와 파생 3D 기하에서 해당 획을 제거했습니다.</td><td class="small">4bf62ee, c46a170</td></tr><tr><td>근접 관찰 시 48×128 격자의 계단 현상 때문에 획을 읽기 어려웠습니다.</td><td>FULL LOD(144×384)와 128×128 글자 패치 스트리밍을 넣었습니다.</td><td class="small">docs/3d-upgrade/BEFORE_AFTER.md</td></tr><tr><td>다크 색상이 173곳에 하드코딩돼 있어 화면 톤을 바꾸기 어려웠습니다.</td><td>라이트 토큰으로 옮기고, 검은 배경이 다시 나타나면 실패하는 시각 회귀 17장을 두었습니다.</td><td class="small">3cfbce3, docs/portfolio-polish/BEFORE_AFTER.md</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>25</b></td><td>커밋 (7월 14 · 9월 11)</td><td class="small">git log</td></tr><tr><td><b>123</b></td><td>엔진 단위 테스트 케이스 (11개 파일)</td><td class="small">grep -hcE &#x27;^\s*(it|test)(\.(only|skip))?\(&#x27; packages/engine 테스트 파일</td></tr><tr><td><b>82</b></td><td>API 통합 테스트 케이스 (7개 파일)</td><td class="small">같은 grep, apps/api</td></tr><tr><td><b>56</b></td><td>Playwright E2E (기능 39 + 시각 회귀 17)</td><td class="small">grep e2e/tests 9개 파일 56건, README.md 검증 절</td></tr><tr><td><b>76 → 261</b></td><td>전체 테스트 케이스 변화 (07.11 → 현재)</td><td class="small">1d9bc7e·0d8005b·cf10e75 메시지(41+21+14), 현재 grep 합계 123+82+56</td></tr><tr><td><b>16</b></td><td>웹 화면(라우트)</td><td class="small">apps/web/src/app/**/page.tsx 개수</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">코드·문서·테스트 25개 커밋은 모두 Claude Code가 작성했습니다. 이승준이 무엇을 직접 정했는지는 저장소에 기록이 없어, 카드에 적힌 역할(연구 흐름 설계 · 엔진 설계 · 검증)만 근거로 둡니다. 7월 작업 뒤 두 달 만에 &#x27;연구실이 실제로 쓰는 도구&#x27;로 범위를 넓힌 9월 확장은 이승준의 요청으로 보입니다(추정).</p><p class="small">커밋 세는 법: git log 작성자 집계. 25개 모두 작성자 Claude. 트레일러 모델 표기는 7월 커밋 &#x27;Claude Fable 5&#x27;, 9월 커밋 &#x27;Claude Opus 5.5&#x27;.</p></div><p class="src">근거: git log 작성자 집계, src/data/projects.ts seokmun.role</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>비석 3D · 자형 · 문헌은 모두 가상 데이터이며 실제 유물 판독 결과가 아닙니다.</li><li>성능 수치는 소프트웨어 렌더러(SwiftShader) 기준이며 실기기 측정은 PENDING_REAL_DEVICE로 남아 있습니다.</li><li>Blender 베이크와 Nerfstudio/COLMAP은 어댑터 인터페이스만 있고, WebGPU 경로는 구현하지 않았습니다.</li><li>공개 배포가 없습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>9월 확장이 이승준의 요청이라는 것은 추정입니다. 근거: 7월과 9월 사이 공백 후 같은 Claude 세션 계열에서 범위가 &#x27;연구실 운영&#x27;으로 바뀌었고, 커밋에 사람 작성 기록은 없습니다.</li><li>repo_public은 카드의 코드 링크를 근거로 공개로 보았습니다(직접 확인 못 함).</li><li>엔진 테스트 수는 정적 grep 123건이고 README는 125건이라 적고 있습니다. it.each 같은 반복 선언 차이로 보입니다(추정).</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드 수치 &#x27;65+ 엔진 테스트 · 38 API 테스트&#x27;는 7월 폴리시 시점 값입니다. 현재 저장소는 엔진 123(README 125) · API 82 · E2E 56입니다.</li><li>카드 기간 &#x27;2026.07&#x27;과 달리 9월 25일에 11개 커밋(로그인·역할·판독 흐름·방법론 v2·배포)이 더 있습니다.</li><li>카드 stack에 Docker가 없지만 9월에 Dockerfile·docker-compose가 추가됐습니다.</li></ul></div></div><p class="src">출처: git log (bisuk) · README.md · docs/3d-upgrade/BEFORE_AFTER.md · docs/portfolio-polish/BEFORE_AFTER.md · docs/portfolio-polish/KNOWN_LIMITATIONS.md · docs/DATA_PROVENANCE.md · apps/web/src/app · 커밋 1d9bc7e 0d8005b cf10e75 4bf62ee c46a170 3cfbce3 ef9a053 c33654d dfc8cf1 b1b7bf7 89c588e · 저장소: github.com/junlee122-bot/junlee122-bot/bisuk</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

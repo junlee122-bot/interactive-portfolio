@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JOSEON-CQB · 제작 과정</title>
+<meta name="description" content="JOSEON-CQB의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.07.27 – 12.25.">
+<meta name="deck-title" content="JOSEON-CQB · 제작 과정 (2026.07.27 – 12.25)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/head-daecheong_backlit.jpg" alt="JOSEON-CQB 게임 화면. 조선 목조 건물이 늘어선 마당">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 게임·인터랙티브 · 2026.07.27 – 12.25</div>
+<h1>JOSEON-CQB</h1>
+<p class="lead">창호지는 엄폐물이 아닙니다. 조선 목조 건축 안에서 재질마다 관통이 다른 총격전입니다.</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>창호지는 엄폐물이 아니다. 조선 목조 건축 속 브라우저 FPS.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>24/24</b><span>12개 기준 샷을 두 번 찍어 비트 단위로 같음</span></div><div class="card"><b>30</b><span>고정된 재질×무기 관통 조합</span></div><div class="card"><b>0</b><span>플레이 중 셰이더 컴파일</span></div><div class="card"><b>208→144</b><span>마지막 비평 라운드, 비교 10샷 결함 수 (−30.8%)</span></div><div class="card"><b>19</b><span>게이트 체인 단계</span></div><div class="card"><b>110</b><span>단위 테스트 케이스 (파일 12개)</span></div></div><p class="small"><b>내 역할</b> 기술 디렉션 · 작업 명세 · 검증 게이트 설계<br><b>기술</b> three.js · Vanilla JS · Vite · Playwright · node:test<br><b>커밋</b> 340개 (Claude Code 339, 사람 계정 1) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">재질마다 관통이 다른 전투는 한 번 맞춘 손맛이 다음 수정에서 무너지기 쉽습니다. 그래서 게임보다 먼저 &#x27;아무것도 깨지지 않았다&#x27;를 증명하는 계측 장치를 만들었습니다.</p><ul class="small" style="margin-top:2cqh"><li>핵심 규칙 하나: 창호지·창살·판벽·흙벽·기와는 관통되고 화강암 기단만 막는다</li><li>v0 범위는 맵 1개, 무기 3종, 적 1종으로 고정</li><li>포토리얼은 목표가 아님 — 단청 팔레트 기반 스타일라이즈드</li></ul></div><figure><img src="img/default.jpg" alt="지금 배포 브랜치의 기본 빌드. 관아 마당에서 시작합니다." loading="lazy"><figcaption>지금 배포 브랜치의 기본 빌드. 관아 마당에서 시작합니다.</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.07.27 – 12.25, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="JOSEON-CQB 주별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>JOSEON-CQB 주별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="63.7" y="205.3" width="29.8" height="44.7" rx="3" fill="#2f4a86"><title>2026-07-27 주 · 36개</title></rect><text x="78.6" y="199.3" text-anchor="middle" font-size="12" fill="#23263a">36</text><text x="78.6" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/27</text><rect x="101.0" y="241.3" width="29.8" height="8.7" rx="3" fill="#2f4a86"><title>2026-08-03 주 · 7개</title></rect><text x="115.9" y="235.3" text-anchor="middle" font-size="12" fill="#23263a">7</text><text x="153.2" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="153.2" y="268" text-anchor="middle" font-size="11" fill="#5f6273">08/10</text><text x="190.5" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="227.7" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="227.7" y="268" text-anchor="middle" font-size="11" fill="#5f6273">08/24</text><text x="265.0" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><rect x="287.4" y="247.5" width="29.8" height="2.5" rx="3" fill="#2f4a86"><title>2026-09-07 주 · 2개</title></rect><text x="302.3" y="241.5" text-anchor="middle" font-size="12" fill="#23263a">2</text><text x="302.3" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/07</text><rect x="324.6" y="30.0" width="29.8" height="220.0" rx="3" fill="#2f4a86"><title>2026-09-14 주 · 177개</title></rect><text x="339.5" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">177</text><rect x="361.9" y="164.2" width="29.8" height="85.8" rx="3" fill="#2f4a86"><title>2026-09-21 주 · 69개</title></rect><text x="376.8" y="158.2" text-anchor="middle" font-size="12" fill="#23263a">69</text><text x="376.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/21</text><text x="414.1" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><rect x="436.5" y="201.5" width="29.8" height="48.5" rx="3" fill="#2f4a86"><title>2026-10-05 주 · 39개</title></rect><text x="451.4" y="195.5" text-anchor="middle" font-size="12" fill="#23263a">39</text><text x="451.4" y="268" text-anchor="middle" font-size="11" fill="#5f6273">10/05</text><text x="488.6" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="525.9" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="525.9" y="268" text-anchor="middle" font-size="11" fill="#5f6273">10/19</text><text x="563.2" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="600.5" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="600.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">11/02</text><text x="637.7" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="675.0" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="675.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">11/16</text><text x="712.3" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="749.5" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="749.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">11/30</text><text x="786.8" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="824.1" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="824.1" y="268" text-anchor="middle" font-size="11" fill="#5f6273">12/14</text><rect x="846.5" y="237.6" width="29.8" height="12.4" rx="3" fill="#2f4a86"><title>2026-12-21 주 · 10개</title></rect><text x="861.4" y="231.6" text-anchor="middle" font-size="12" fill="#23263a">10</text><text x="50" y="292" font-size="12" fill="#5f6273">주별 커밋 수 (주 시작일 기준)</text></svg></figure><div class="steps"><div class="card"><div class="when">07.27</div><p>하네스 먼저, 하루에 P0–P2A</p></div><div class="card"><div class="when">07.29–08.04</div><p>FX와 렌더 파이프라인</p></div><div class="card"><div class="when">09.10–09.17</div><p>재질·조명 마감(P3 C2–C4)</p></div><div class="card"><div class="when">09.17–09.25</div><p>블라인드 비평 4라운드</p></div><div class="card"><div class="when">09.22–10.10</div><p>오디오, CI 게이트, 캐릭터 설계</p></div><div class="card"><div class="when">12.25</div><p>룩 시험(포트폴리오 기간 이후)</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.27</div><h3>하네스 먼저, 하루에 P0–P2A</h3><p>계측 도구 6종을 게임보다 먼저 만들고, 물리·그레이박스·한옥 모듈 킷·공포와 팔작지붕·무기와 탄도를 하루에 쌓았습니다. 관통 표가 계약대로는 불가능하다는 것을 증명하고 계약을 고쳤습니다.</p><p class="src" style="margin-top:1cqh">근거: ff14504, adb841c, 9ac078f, 1e26495, bac775a, 1f3219a</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.29–08.04</div><h3>FX와 렌더 파이프라인</h3><p>총구화염·데칼·예광 등 FX 5계와 HDR 파이프라인(그림자·GTAO·TAA·AgX), 하늘과 안개를 넣었습니다. 렌더가 두 번 같은 그림을 내지 않는 문제를 끝까지 추적해 고쳤습니다.</p><p class="src" style="margin-top:1cqh">근거: ef937da, e1c31bf, 6f8f31c, 8202d40</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">09.10–09.17</div><h3>재질·조명 마감(P3 C2–C4)</h3><p>절차 재질 15종, 노출·블룸·색 보정을 넣고 팔레트·알베도 게이트를 통과할 때까지 값을 교정했습니다. 9월 14일 주에만 커밋 177개가 몰렸습니다.</p><p class="src" style="margin-top:1cqh">근거: 73c1ba6, 6a4e8cf, 461b908, 6a900cf</p></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">09.17–09.25</div><h3>블라인드 비평 4라운드</h3><p>12개 기준 샷을 라운드마다 독립 세션이 블라인드로 비평하고, 결함을 소유 서브시스템별로 나눠 고쳤습니다. 마지막 라운드는 비교 10샷 결함 208건이 144건으로 줄어 합격했습니다.</p><p class="src" style="margin-top:1cqh">근거: f05a220 (R1), 47bf353 (R2), f0272ed (R3), 84e8702 (R3′), docs/critique/R4-SUMMARY.md</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">09.22–10.10</div><h3>오디오, CI 게이트, 캐릭터 설계</h3><p>재질별 차폐음과 잔향(P4A)을 넣고, 17시간짜리 게이트 체인을 GitHub Actions로 옮겼습니다. 캐릭터·래그돌(P4B)은 설계와 일부 구현까지 진행했습니다.</p><p class="src" style="margin-top:1cqh">근거: 558336b, 9408b49, 8456f0d, cab951c, docs/HANDOFF-GPU.md</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">12.25</div><h3>룩 시험(포트폴리오 기간 이후)</h3><p>주소에 ?look=trial1을 줄 때만 켜지는 시험 룩입니다. CC0 사진 재질과 1인칭 무기, 설화 인물 8명의 4대4 교전, 골목 지도를 넣었습니다. 기본 게임에는 영향이 없습니다.</p><p class="src" style="margin-top:1cqh">근거: 742d9e2, f1c671b, 0be6f4c, e67eb65, 90a5866, docs/look/SKIRMISH.md</p></div></div>
+</section>
+<section class="slide gallery" style="--cols:4;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>같은 자리, 네 시점: 관아 마당 한낮</h2>
+<div class="body"><figure><img src="img/bac775a-courtyard_noon.jpg" alt="7월 27일 P2A 마감(bac775a)" loading="lazy"><figcaption>7월 27일 P2A 마감(bac775a)</figcaption></figure><figure><img src="img/8202d40-courtyard_noon.jpg" alt="8월 3일 하늘 시스템(8202d40)" loading="lazy"><figcaption>8월 3일 하늘 시스템(8202d40)</figcaption></figure><figure><img src="img/6a900cf-courtyard_noon.jpg" alt="9월 17일 재질·조명 마감(6a900cf)" loading="lazy"><figcaption>9월 17일 재질·조명 마감(6a900cf)</figcaption></figure><figure><img src="img/head-courtyard_noon.jpg" alt="지금 배포 브랜치" loading="lazy"><figcaption>지금 배포 브랜치</figcaption></figure></div><p class="small">각 커밋을 따로 띄우고, 저장소의 고정 샷 장치(mode=fixed)로 같은 카메라·같은 시각을 찍었습니다.</p>
+</section>
+<section class="slide gallery" style="--cols:4;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>대청 역광</h2>
+<div class="body"><figure><img src="img/bac775a-daecheong_backlit.jpg" alt="7월 27일" loading="lazy"><figcaption>7월 27일</figcaption></figure><figure><img src="img/8202d40-daecheong_backlit.jpg" alt="8월 3일" loading="lazy"><figcaption>8월 3일</figcaption></figure><figure><img src="img/6a900cf-daecheong_backlit.jpg" alt="9월 17일" loading="lazy"><figcaption>9월 17일</figcaption></figure><figure><img src="img/head-daecheong_backlit.jpg" alt="지금" loading="lazy"><figcaption>지금</figcaption></figure></div>
+</section>
+<section class="slide gallery" style="--cols:4;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>등롱 밤</h2>
+<div class="body"><figure><img src="img/bac775a-lantern_night.jpg" alt="7월 27일" loading="lazy"><figcaption>7월 27일</figcaption></figure><figure><img src="img/8202d40-lantern_night.jpg" alt="8월 3일" loading="lazy"><figcaption>8월 3일</figcaption></figure><figure><img src="img/6a900cf-lantern_night.jpg" alt="9월 17일" loading="lazy"><figcaption>9월 17일</figcaption></figure><figure><img src="img/head-lantern_night.jpg" alt="지금" loading="lazy"><figcaption>지금</figcaption></figure></div>
+</section>
+<section class="slide split wide-img">
+<div class="kicker">03 · 화면</div>
+<h2>재질마다 다르게 뚫리는 창호지</h2>
+<div class="body"><div><p class="lead">관통 탄도는 재질마다 다르게 계산합니다. 창호지에 남은 탄흔도 고정 샷으로 매번 같은 결과가 나오는지 검사합니다.</p></div><figure><img src="img/head-hanji_pierced.jpg" alt="고정 샷 hanji_pierced(지금 배포 브랜치)" loading="lazy"><figcaption>고정 샷 hanji_pierced(지금 배포 브랜치)</figcaption></figure></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>하네스가 게임보다 먼저</h3><p>P0에서 계측 도구 6종을 전부 만들었습니다. &#x27;일단 만들고 나중에 계측&#x27;은 실패 경로라고 마스터 프롬프트에 못박았습니다.</p><p class="src" style="margin-top:1cqh">근거: docs/contracts/00-prompt.md §4.2, ff14504</p></div><div class="card"><h3>결합된 관심사는 한 명이 순차로</h3><p>재질·하늘·렌더·톤매핑은 서로의 가정을 깨기 쉬워 병렬로 나누지 않았습니다. 선행 사례에서 병렬 3라운드는 결함이 60→66으로 늘고, 단일 순차 1패스는 66→26으로 줄었다는 측정을 근거로 들었습니다.</p><p class="src" style="margin-top:1cqh">근거: docs/contracts/00-prompt.md §4.1</p></div><div class="card"><h3>지시는 계약서와 패치로</h3><p>작업을 패스별 브리프로 맡기고, 바꿀 때는 원문을 고치지 않고 번호 붙은 패치(001–016)를 냈습니다. 에이전트의 해석과 판정은 CONTRACT-NOTES에 남겼습니다.</p><p class="src" style="margin-top:1cqh">근거: docs/contracts/README.md, docs/contracts/patches/CONTRACT-PATCH-001~016.md</p></div><div class="card"><h3>새 게이트에는 음성 테스트</h3><p>게이트가 실패를 실제로 잡는지 일부러 결함을 주입해 확인하는 케이스를 같이 넣었습니다. 게이트 렌더는 소프트웨어 렌더로만 돌려 기계가 달라도 같은 결과를 냅니다.</p><p class="src" style="margin-top:1cqh">근거: docs/HANDOFF-GPU.md §1, tools/harnesstest.mjs, CLAUDE.md</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>계약의 관통 표(재질×무기)가 에너지 값을 어떻게 조정해도 동시에 만족되지 않았습니다.</td><td>불가능함을 증명해 보고하고, 계약을 고쳐 지붕 흙(ROOF_SOIL)을 별도 재질로 분리했습니다. 30칸 표의 여유율을 테스트로 고정했습니다.</td><td class="small">1e26495, e2a2760, bac775a (CONTRACT-PATCH-002·003)</td></tr><tr><td>같은 장면을 두 번 렌더하면 결과가 달라졌습니다.</td><td>이분 탐색 끝에 setViewOffset이 카메라 종횡비를 오염시킨 것을 찾아 render()에서 정규화했습니다.</td><td class="small">6f8f31c, 5162525</td></tr><tr><td>팔작지붕이 뒤집혀 처마(8.2m)가 용마루(5.9m)보다 높았고, 이전 패스는 이를 &#x27;정상&#x27;으로 판정했습니다.</td><td>블라인드 비평에서 발견해 한 줄로 고치고, 기하 불변식을 검사하는 geometryaudit를 새로 만들었습니다.</td><td class="small">9740f2c, 1a76de3</td></tr><tr><td>컨테이너가 재시작되면서 17시간짜리 게이트 체인이 여러 번 끊겼습니다.</td><td>단계·샷 단위 재개 기능을 넣고 체인을 GitHub Actions로 옮겨 통과시켰습니다.</td><td class="small">cd1d814, 9408b49, 8456f0d, docs/P4-LOG.md</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>24/24</b></td><td>12개 기준 샷을 두 번 찍어 비트 단위로 같음</td><td class="small">b62bedb (R4 마감 게이트 체인 3차)</td></tr><tr><td><b>30</b></td><td>고정된 재질×무기 관통 조합</td><td class="small">bac775a, docs/ASSET-LICENSES.md &#x27;30칸 관통 표&#x27;</td></tr><tr><td><b>0</b></td><td>플레이 중 셰이더 컴파일</td><td class="small">04046b5 (R3 profile p3), README.md P2B §4</td></tr><tr><td><b>208→144</b></td><td>마지막 비평 라운드, 비교 10샷 결함 수 (−30.8%)</td><td class="small">docs/critique/R4-SUMMARY.md</td></tr><tr><td><b>19</b></td><td>게이트 체인 단계</td><td class="small">tools/gates.sh &#x27;run&#x27; 줄 수</td></tr><tr><td><b>110</b></td><td>단위 테스트 케이스 (파일 12개)</td><td class="small">grep -cE &quot;^\s*(it|test)\(&quot; test/*.mjs 합계</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">이승준이 정한 것: 마스터 프롬프트와 패스별 브리프, 계약 패치 16개, 발주자 판정(예: 창호지 불투명도 1.0 채택, 정적 배포 요구, 12월 룩 시험 지시). 에이전트가 한 것: 340개 커밋 중 339개의 구현과 계측, 착수 전 모순 스캔, 블라인드 비평 세션, 오류 장부 기록.</p><p class="small">커밋 세는 법: git log HEAD --format=&#x27;%an|%ae|%(trailers:key=Co-authored-by,valueonly,separator=;)&#x27;. 작성자 Claude 252개 + 작성자 junlee122-bot 계정이지만 Co-authored-by: Claude 트레일러가 있는 87개 = 339개. 트레일러 없는 사람 커밋은 병합 1개(8c1518d). Codex·OpenAI 흔적 없음. 모든 브랜치(--all) 기준은 344개. 포트폴리오 기간(~2026-09-30)만 세면 291개(Claude 290, 사람 1).</p></div><p class="src">근거: docs/contracts/, docs/HANDOFF-GPU.md §1 &#x27;발주자 = 계약 작성자&#x27;, 4b121f6, ecd4ed3, docs/look/SKIRMISH.md, git log 트레일러</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>배포 빌드는 플레이 확인용이며 게이트 검증 대상이 아니라고 화면에 표시합니다.</li><li>마지막 비평 라운드도 12샷 모두 &#x27;미완성&#x27; 판정입니다. 점수는 평균 2.62에서 3.08로 올랐습니다.</li><li>캐릭터·래그돌(P4B)은 설계와 일부 구현만 끝났고, 실제 GPU 성능 측정이 남아 있습니다.</li><li>룩 시험의 인물·교전 규칙은 시험값이며 기본 게임과 분리돼 있습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>카드의 &#x27;218 커밋&#x27;은 어느 시점의 숫자인지 저장소로 확정할 수 없습니다. 2026-09-20까지 누계가 222개(병합 제외 217개)여서 그 무렵에 센 값으로 추정합니다.</li><li>계약 문서(브리프·패치)를 이승준이 직접 썼는지, 다른 도구의 도움을 받았는지는 저장소에 없습니다. 저장소는 &#x27;발주자가 전달한 계약 문서&#x27;로만 기록합니다.</li><li>선행 사례 수치(병렬 60→66, 순차 66→26)는 마스터 프롬프트에 적힌 인용이며 이 저장소에서 측정한 값이 아닙니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드 &#x27;218 커밋&#x27; — 현재 배포 브랜치 340개, 모든 브랜치 344개, 포트폴리오 기간(~09-30) 291개.</li><li>카드 기간 &#x27;2026.07 – 09&#x27; — 작업은 10월(P4A 마감·P4B)과 12월 25일(룩 시험)까지 이어졌습니다.</li><li>카드 &#x27;텍스처와 메시 전부를 코드로 생성해 외부 에셋 라이선스가 없는 구조&#x27; — P4A 오디오(9월 작업, 10월 8일 배포 브랜치 반영)부터 CC0 총성 녹음이 기본 빌드에 들어갔고, 12월 룩 시험은 CC0 사진 재질·모델을 씁니다(docs/ASSET-LICENSES.md). 기본 룩의 건축·재질은 여전히 절차 생성입니다.</li><li>카드 한계 &#x27;캐릭터·적 AI·사운드가 들어가기 전인 v0&#x27; — 사운드는 P4A로 들어갔고, 인물·교전은 룩 시험에만 있습니다.</li><li>카드 수치 &#x27;11/11&#x27;은 P2B 시점(11샷) 기준입니다. 이후 샷 12가 추가돼 R4 마감 체인은 24/24(12샷×2회)입니다.</li><li>카드 &#x27;BVH·CCD 기반 강체 물리&#x27;는 ff14504와 일치합니다.</li></ul></div></div><p class="src">출처: git log HEAD (340 커밋), git log --all (344) · README.md (P2B·P2A 보고) · docs/contracts/00-prompt.md, docs/contracts/README.md, patches/ 001–016 · docs/HANDOFF-GPU.md · docs/critique/R4-SUMMARY.md 외 critique/ · docs/ASSET-LICENSES.md · docs/look/SKIRMISH.md · tools/gates.sh, tools/ · test/*.mjs · src/main.js (URL 파라미터) · CLAUDE.md · 라이브 https://joseon-cqb.vercel.app/ (WebFetch, 배너 build b9f4380, 2026-12-27) · interactive-portfolio/src/data/projects.ts (joseon-cqb) · 저장소: github.com/junlee122-bot/junlee122-bot/fps</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

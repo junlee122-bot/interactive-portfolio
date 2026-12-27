@@ -7,6 +7,7 @@ import { ActionButton } from 'seed-design/ui/action-button'
 import { List, ListLinkItem } from 'seed-design/ui/list'
 import { Snackbar, useSnackbarAdapter } from 'seed-design/ui/snackbar'
 import { profile } from '../data/profile'
+import { Magnetic } from '../motion/Magnetic'
 
 export function ContactSection() {
   const snackbar = useSnackbarAdapter()
@@ -38,12 +39,14 @@ export function ContactSection() {
             함께 만들고 싶은 제품, 공모전, 풀고 싶은 문제가 있다면 GitHub로 연락해 주세요. 어떤 사람이 어디에서 막히는지, 그 한 문장이면 시작할 수 있습니다.
           </Text>
           <div className="hero__actions">
-            <ActionButton asChild variant="brandSolid" size="large">
-              <a href={profile.github} target="_blank" rel="noreferrer">
-                GitHub에서 이어 보기
-                <SuffixIcon svg={<IconArrowUpRightLine />} />
-              </a>
-            </ActionButton>
+            <Magnetic>
+              <ActionButton asChild variant="brandSolid" size="large">
+                <a href={profile.github} target="_blank" rel="noreferrer">
+                  GitHub에서 이어 보기
+                  <SuffixIcon svg={<IconArrowUpRightLine />} />
+                </a>
+              </ActionButton>
+            </Magnetic>
             <ActionButton variant="neutralWeak" size="large" onClick={copySource}>
               <PrefixIcon svg={<IconSquare2StackedLine />} />
               소스 링크 복사

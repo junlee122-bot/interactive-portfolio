@@ -29,3 +29,7 @@
 | `gallery` | 화면 여러 장 격자. `style="--cols:3;--rows:2"`로 열·행 수를 정하고, 전·후는 `compare`처럼 `.tag`를 붙임 |
 
 공통 부품: `.kicker`(작은 머리말), `.lead`, `.body`(내용 칸), `.card`, `.stats`, `.steps`(타임라인 띠), `table`, `.src`(아래쪽 출처 줄).
+
+## 포트폴리오 안에서 열기
+
+포트폴리오 첫 화면의 발표 자료 뷰어는 덱을 `iframe`으로 엽니다. 이때 `deck.js`는 `html.embedded`를 붙이고, `포트폴리오로` 버튼과 `Esc`가 부모 창에 `deck:close` 메시지를 보내 뷰어를 닫습니다.
