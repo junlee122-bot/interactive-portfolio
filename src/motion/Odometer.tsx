@@ -9,7 +9,7 @@ const DIGITS = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9']
  */
 export function Odometer({ value, className }: { value: string; className?: string }) {
   const ref = useRef<HTMLSpanElement>(null)
-  const seen = useInView(ref, '0px 0px -15% 0px')
+  const seen = useInView(ref)
   const reduced = useReducedMotion()
   const chars = Array.from(value)
   const digitCount = chars.filter((char) => /\d/.test(char)).length
