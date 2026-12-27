@@ -1,0 +1,84 @@
+/* 사례 발표 자료 공용 틀. 슬라이드는 <section class="slide"> 하나씩, 16:9.
+   쓰는 법은 README.md를 보세요. */
+:root{--deck-bg:#14161f;--paper:#f6f4ef;--ink:#23263a;--muted:#5f6273;--accent:#2f4a86;--accent-2:#c0663a;--line:#dcd6cc;--card:#fff}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--deck-bg);color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.deck{position:fixed;inset:0;display:grid;place-items:center;padding:56px 16px 64px}
+.stage{position:relative;width:min(100%,calc((100vh - 120px)*16/9));aspect-ratio:16/9;container-type:size;background:var(--paper);border-radius:10px;overflow:hidden;box-shadow:0 20px 60px #0008}
+.slide{position:absolute;inset:0;padding:5.2cqh 5.6cqw 6cqh;display:none;flex-direction:column;gap:2.2cqh;font-size:2.1cqh;line-height:1.6}
+.slide.is-current{display:flex}
+.slide .kicker{font-size:1.7cqh;font-weight:700;letter-spacing:.08em;color:var(--accent);text-transform:uppercase}
+.slide h1{font-size:5.6cqh;line-height:1.22;margin:0}
+.slide h2{font-size:4.3cqh;line-height:1.28;margin:0}
+.slide h3{font-size:2.4cqh;line-height:1.4;margin:0 0 .6cqh;color:var(--accent)}
+.slide p{margin:0}
+.slide .lead{font-size:2.6cqh;color:var(--ink);max-width:80cqw}
+.slide .small,.slide figcaption,.slide .src{font-size:1.55cqh;color:var(--muted);line-height:1.5}
+.slide ul{margin:0;padding-left:2.4cqh}
+.slide li{margin:0 0 .7cqh}
+.slide .body{flex:1;min-height:0;display:grid;gap:2.4cqw}
+.split .body{grid-template-columns:1fr 1.35fr;align-items:center}
+.split.wide-img .body{grid-template-columns:1fr 2fr}
+.compare .body{grid-template-columns:1fr 1fr;align-items:start}
+.cols-3 .body{grid-template-columns:repeat(3,1fr);align-content:start}
+.cols-2 .body{grid-template-columns:repeat(2,1fr);align-content:start}
+.cols-4 .body{grid-template-columns:repeat(4,1fr);align-content:start}
+.slide figure{margin:0;min-height:0;display:flex;flex-direction:column;gap:.8cqh}
+.slide figure img,.slide figure svg{width:100%;height:auto;max-height:60cqh;object-fit:contain;border:1px solid var(--line);border-radius:.8cqh;background:#fff;display:block}
+.compare figure img{max-height:50cqh}
+.slide figure .label{position:relative}
+.slide .tag{display:inline-block;font-size:1.5cqh;font-weight:700;color:#fff;background:var(--accent);border-radius:99px;padding:.2cqh 1.2cqh;margin-bottom:.4cqh;width:max-content}
+.slide .tag.before{background:#8a8597}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1.2cqh;padding:2cqh 1.8cqw}
+.card p{font-size:1.9cqh;color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6cqh 1.6cqw}
+.stats .card b{display:block;font-size:4.6cqh;line-height:1.15;color:#1f2a3d}
+.stats .card span{font-size:1.7cqh;color:var(--muted)}
+.slide table{width:100%;border-collapse:collapse;font-size:1.75cqh;background:#fff}
+.slide th{background:var(--accent);color:#fff;text-align:left;font-weight:600}
+.slide th,.slide td{border:1px solid var(--line);padding:.9cqh 1cqw;vertical-align:top}
+.slide tr:nth-child(even) td{background:#f3f1ec}
+.slide .src{margin-top:auto}
+/* 표지 */
+.slide.cover{padding:0;color:#fff;justify-content:flex-end}
+.slide.cover>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide.cover .veil{position:absolute;inset:0;background:linear-gradient(180deg,#0000 30%,#0d1222e6 85%)}
+.slide.cover .inner{position:relative;padding:5cqh 5.6cqw 6cqh;display:flex;flex-direction:column;gap:1.6cqh}
+.slide.cover .kicker{color:#cfd8f2}
+.slide.cover .lead{color:#eef1f8}
+/* 장 표지 */
+.slide.chapter{background:var(--accent);color:#fff;justify-content:center}
+.slide.chapter .kicker{color:#cfd8f2}
+.slide.chapter .lead{color:#e6ebf6}
+/* 타임라인 띠 */
+.steps{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:1cqw;align-items:stretch}
+.steps .card{border-top:.7cqh solid var(--accent)}
+.steps .card.gap{border-top-color:#b9b3c4;background:#eeebe5}
+.steps .when{font-size:1.5cqh;font-weight:700;color:var(--accent)}
+.steps p{font-size:1.65cqh}
+/* 조작 바 */
+.deck-bar{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;justify-content:center;gap:12px;color:#dfe3ee;font-size:14px}
+.deck-bar button,.deck-top a,.deck-top button{font:inherit;color:#fff;background:#ffffff1a;border:1px solid #ffffff33;border-radius:8px;min-width:44px;min-height:40px;padding:0 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.deck-bar button:focus-visible,.deck-top a:focus-visible,.deck-top button:focus-visible{outline:3px solid #e0a02c;outline-offset:2px}
+.deck-progress{position:fixed;left:0;top:0;height:4px;background:var(--accent-2);transition:width .2s}
+.deck-top{position:fixed;left:0;right:0;top:4px;height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;color:#dfe3ee;font-size:14px;gap:8px}
+.deck-top .title{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.deck-top .tools{display:flex;gap:8px}
+/* 전체 보기 */
+.overview{position:fixed;inset:0;background:#14161ff2;overflow:auto;padding:72px 24px 40px;display:none}
+.overview.open{display:block}
+.overview ol{list-style:none;margin:0 auto;padding:0;max-width:1200px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;counter-reset:n}
+.overview button{width:100%;text-align:left;font:inherit;font-size:14px;line-height:1.45;color:#23263a;background:#f6f4ef;border:2px solid transparent;border-radius:8px;padding:12px 14px;min-height:84px;cursor:pointer}
+.overview button[aria-current=true]{border-color:var(--accent-2)}
+.overview button span{display:block;font-size:12px;color:#5f6273}
+@media (max-width:700px){.deck{padding:52px 6px 60px}.deck-top .title{display:none}}
+@media (prefers-reduced-motion:reduce){.deck-progress{transition:none}}
+@media print{
+ @page{size:16in 9in;margin:0}
+ html,body{background:#fff;height:auto}
+ .deck{position:static;display:block;padding:0}
+ .stage{width:16in;height:9in;aspect-ratio:auto;border-radius:0;box-shadow:none;overflow:visible;background:none}
+ .slide{display:flex!important;position:relative;width:16in;height:9in;break-after:page;background:var(--paper);overflow:hidden}
+ .slide.chapter{background:var(--accent)}
+ .deck-bar,.deck-top,.deck-progress,.overview{display:none!important}
+}
