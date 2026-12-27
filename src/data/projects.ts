@@ -240,6 +240,57 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: 'beomdew',
+    name: '범타듀 밸리 1',
+    tagline: '친구 여덟 명이 함께 사는 서버 위의 마을. 카드 게임 회관에서 3D 마을 생활 게임까지.',
+    period: '2026.09 – 12',
+    category: 'game',
+    role: '기획 · 친구 피드백과 우선순위 결정 · AI 에이전트 작업 명세와 검수',
+    badges: ['비상업 · 친구 8명 전용', '689 커밋'],
+    featured: true,
+    image: '/work/beomdew.jpg',
+    imageAlt: '범타듀 밸리 먼바다 낚싯배 갑판 화면. 캐릭터가 배 위에 서 있고 위에는 날씨와 지갑, 아래에는 귀항까지 남은 시간이 보인다',
+    stack: ['React', 'three.js', 'TypeScript', 'Supabase', 'Cloudflare Durable Objects', 'Tauri'],
+    numbers: [
+      { value: '222,805', label: '게임 코드 줄 수' },
+      { value: '214', label: '테스트 파일' },
+      { value: '82→0', label: '30초 걷기 중 친구 캐릭터 멈춤' },
+    ],
+    problem:
+      '“오늘 밤 친구들이 모였을 때, 다른 게임 대신 이걸 켤 이유가 있나.” 판돈이 오가는 친구들만의 마을이라, 규칙은 누구도 조작할 수 없어야 했고 서버비는 무료 요금제 안이어야 했습니다.',
+    built: [
+      '섬 게임과 카드 게임 회관에서 시작해 106일 동안 키운 3D 마을과 별도 구역 다섯 곳, 패러디 주민 29명의 일과·대화·관계',
+      '서버가 판정하는 카드·보드게임 8종, 농사·낚시·목축 등 기술 6개, 증권·은행, 게임 시계와 계절',
+      'Supabase에서 Cloudflare Workers·Durable Objects 상주 서버와 WebSocket으로 옮긴 실시간 마을',
+      '설계·점검 문서 56개, 합성 계정 화면 회귀 검사, 화폐 불변식 테스트',
+    ],
+    engineering: [
+      {
+        title: '화폐 총량이 늘 같은 서버 판정',
+        body: '규칙을 순수 함수 엔진에 두고 서버에서 같은 코드로 판정합니다. “잔액 + 예약 + 하우스 − 지급 = 계정 수 × 100,000”을 테스트가 항상 검사해, 120일 시뮬레이션의 화폐 증가를 12.2배에서 1.07배로 묶었습니다.',
+      },
+      {
+        title: '무료 한도 안의 상주 서버',
+        body: '행동 0.5~0.8초, 8초 폴링이던 구조를 마을 하나를 맡는 Durable Object와 WebSocket으로 바꿨습니다. 요청 사용량 추정은 약 1/13로 줄어 8명 하루 3시간도 무료 한도 안에 듭니다.',
+      },
+      {
+        title: '끊김을 숫자로 없애기',
+        body: '보낸 쪽 시각 기준 보간과 답을 기다리지 않는 위치 전송으로, 지연 조건 세 가지 모두에서 30초 걷기 중 멈춤을 0으로, 속도 변동을 4분의 1 안팎으로 줄였습니다.',
+      },
+    ],
+    limits: [
+      '친구들의 개인정보와 패러디 주민의 권리 때문에 플레이 주소와 코드 저장소는 공개하지 않습니다. 화면은 합성 계정 검사 캡처만 실었습니다.',
+      '친구 움직임 보간 개선은 별도 브랜치에 있고 아직 main에 합치지 않았습니다.',
+      '친구들의 실제 플레이 시간은 재지 않았습니다. 자체 분석에서 이야기 줄기와 장기 목표가 약하다는 점을 가장 큰 약점으로 남겼고, 2편(고도 엔진)에서 다시 풉니다.',
+    ],
+    credit:
+      '이승준이 기획·결정·검토를 맡고, 구현은 Codex(37커밋)와 Claude Code(611커밋)가 맡았습니다. 커밋 수와 측정값의 출처는 자료 기록에 남겼습니다. 외부 에셋의 권리는 각 권리자에게 있습니다.',
+    links: [
+      { label: '상세 사례', href: '/case-studies/beomdew-valley/index.html' },
+      { label: '자료 기록', href: `${gh('interactive-portfolio')}/tree/main/docs/beomdew-valley` },
+    ],
+  },
+  {
     slug: 'helixforge',
     name: 'HelixForge AI',
     tagline: '실제 과학 도구를 부르는 신약개발 멀티 에이전트. 모든 답에 출처 등급이 붙습니다.',
@@ -599,28 +650,6 @@ export const projects: Project[] = [
     engineering: [],
     limits: ['코드 저장소는 비공개이며, 투표는 아직 열리지 않았습니다.'],
     links: [{ label: '라이브', href: 'https://golden-slipper-awards.vercel.app/' }],
-  },
-  {
-    slug: 'beomdew',
-    name: '범타듀 밸리',
-    tagline: '친구 일곱 명만을 위한 작은 마을. 산책하고, 꾸미고, 함께 한 판.',
-    period: '2026.09',
-    category: 'game',
-    role: '기획 · 멀티플레이 설계 · 개발',
-    badges: ['비상업 개인 프로젝트', '초대 전용'],
-    stack: ['React', 'three.js', 'TypeScript', 'Supabase Edge Functions', 'Realtime'],
-    numbers: [{ value: '343', label: '테스트 호출' }],
-    problem: '친구끼리 쓰는 작은 게임이라도, 재화가 오가는 미니게임은 누구도 조작할 수 없어야 합니다. 판정을 전부 서버로 옮겼습니다.',
-    built: ['3D 마을과 2D 캐릭터, 옷장과 방 꾸미기, 서버가 판정하는 카드·보드 미니게임 5종'],
-    engineering: [
-      {
-        title: '클라이언트와 서버가 같은 규칙',
-        body: '순수 함수 규칙을 클라이언트와 Edge Function이 공유하고, 요청 영수증으로 재전송 공격을 막았습니다.',
-      },
-      { title: '용량 예산이 있는 빌드', body: '해시 파일명과 에셋 크기 예산(경고 600KB, 실패 3MB)을 빌드 단계에서 검사합니다.' },
-    ],
-    limits: ['친구들의 개인정보가 담겨 있어 링크와 화면은 공개하지 않습니다.'],
-    links: [],
   },
   {
     slug: 'hanjang',
