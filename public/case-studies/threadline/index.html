@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THREADLINE · 제작 과정</title>
+<meta name="description" content="THREADLINE의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.07.14 – 09.17.">
+<meta name="deck-title" content="THREADLINE · 제작 과정 (2026.07.14 – 09.17)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/now-home.jpg" alt="THREADLINE 화면">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 데이터·의사결정 · 2026.07.14 – 09.17</div>
+<h1>THREADLINE</h1>
+<p class="lead">PR에서 장애까지, 모든 신호를 출처로 이어 붙이는 장애 대응 콘솔 콘셉트입니다.</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>PR에서 장애까지, 모든 신호를 출처로 이어 붙이는 장애 대응 콘솔.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>6 / 18 / 3</b><span>Crisis Lab 결정 단계 / 행동 / 결말</span></div><div class="card"><b>31</b><span>main의 테스트 케이스(4개 파일)</span></div><div class="card"><b>50</b><span>미병합 브랜치의 테스트 케이스(7개 파일)</span></div><div class="card"><b>10</b><span>제품 화면 경로(+ /api/health)</span></div><div class="card"><b>4</b><span>CI 단계: lint·typecheck·test·build</span></div><div class="card"><b>320px</b><span>장애 리뷰 흐름이 동작하는 최소 폭(목표)</span></div></div><p class="small"><b>내 역할</b> 제품 콘셉트 · 시뮬레이션 설계 · 개발<br><b>기술</b> Next.js · TypeScript · Tailwind · Vitest · GitHub Actions<br><b>커밋</b> 14개 (사람 계정 10) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">장애가 나면 사실은 이미 있지만 PR, 배포 대시보드, 플래그 기록, 트레이스, SLO 모니터, 채팅방에 흩어져 있습니다. 이 증거를 한 화면에서 따라갈 수 있게 하고, AI의 제안은 사람이 승인해야 실행되도록 했습니다.</p><ul class="small" style="margin-top:2cqh"><li>&#x27;대시보드 위 챗봇&#x27; 방식을 피했습니다.</li><li>AI의 주장을 관찰·추론·제안으로 구분해 표시합니다.</li><li>복구는 검증 구간을 통과해야 선언합니다.</li></ul></div><figure><img src="img/cockpit.jpg" alt="7월 14일 첫 판 FAULTLINE의 커맨드 덱. 서비스 지도와 대응 단계, 증거 보드가 한 화면에 있습니다." loading="lazy"><figcaption>7월 14일 첫 판 FAULTLINE의 커맨드 덱. 서비스 지도와 대응 단계, 증거 보드가 한 화면에 있습니다.</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.07.14 – 09.17, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="THREADLINE 날짜별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>THREADLINE 날짜별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="168.7" y="30.0" width="56.0" height="220.0" rx="3" fill="#2f4a86"><title>2026-07-14 · 4개</title></rect><text x="196.7" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">4</text><text x="196.7" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/14</text><rect x="442.0" y="140.0" width="56.0" height="110.0" rx="3" fill="#2f4a86"><title>2026-07-15 · 2개</title></rect><text x="470.0" y="134.0" text-anchor="middle" font-size="12" fill="#23263a">2</text><text x="470.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/15</text><rect x="715.3" y="195.0" width="56.0" height="55.0" rx="3" fill="#2f4a86"><title>2026-09-17 · 1개</title></rect><text x="743.3" y="189.0" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="743.3" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/17</text><text x="50" y="292" font-size="12" fill="#5f6273">날짜별 커밋 수 (기본 브랜치, 한국 시간) · 커밋 있는 날만</text></svg></figure><div class="steps"><div class="card"><div class="when">07.14</div><p>FAULTLINE: 플레이형 장애 시뮬레이터</p></div><div class="card"><div class="when">07.14</div><p>THREADLINE 플랫폼으로 재구성</p></div><div class="card"><div class="when">07.15</div><p>Crisis Lab으로 통합</p></div><div class="card"><div class="when">07.20–09.10</div><p>증거 중심 다듬기(미병합)</p></div><div class="card"><div class="when">09.17</div><p>저장소 이름 정리</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.14</div><h3>FAULTLINE: 플레이형 장애 시뮬레이터</h3><p>8분 안에 6번의 결정을 내리는 캐시 스탬피드 장애 게임을 Vite·React로 먼저 만들고 GitHub Pages에 올렸습니다.</p><p class="src" style="margin-top:1cqh">근거: c859a39 Build FAULTLINE incident commander, 97699e4 Deploy FAULTLINE live demo</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.14</div><h3>THREADLINE 플랫폼으로 재구성</h3><p>단독 게임을 Next.js 제품으로 다시 짰습니다. 커맨드 센터, 장애 리플레이, 서비스 지도, 변경 위험, 에이전트, 리포트 화면을 만들었습니다.</p><p class="src" style="margin-top:1cqh">근거: f3d20ef Build Threadline software intelligence platform (106 files), CHANGELOG 0.1.0</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.15</div><h3>Crisis Lab으로 통합</h3><p>FAULTLINE을 /lab 화면으로 옮겨 제품 안의 훈련 시뮬레이션으로 만들고 PR #1로 병합했습니다.</p><p class="src" style="margin-top:1cqh">근거: f67128d Integrate Faultline as Threadline Crisis Lab, 561ce29 Merge PR #1, CHANGELOG 0.2.0</p></div></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.20–09.10</div><h3>증거 중심 다듬기(미병합)</h3><p>증거 탐색기, 리플레이 리듀서, 리포트 내보내기, 한국어·영어 전환을 더하고 수치 표기를 바로잡았습니다. 이 작업은 별도 브랜치에 있고 main에는 들어가지 않았습니다.</p><p class="src" style="margin-top:1cqh">근거: 19acc19, 472890d, 02f96b8 (origin/agent/threadline-professional-polish), docs/VERIFICATION.md(브랜치)</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">09.17</div><h3>저장소 이름 정리</h3><p>README와 보안 정책의 저장소 링크를 something에서 threadline으로 바꿨습니다.</p><p class="src" style="margin-top:1cqh">근거: 81e15ce Update project links for Threadline repository</p></div></div>
+</section>
+<section class="slide compare">
+<div class="kicker">03 · 화면</div>
+<h2>FAULTLINE: 6번의 결정과 사후 리뷰</h2>
+<div class="body"><figure><span class="tag before">결정</span><img src="img/decision.jpg" alt="결정 화면. 결정마다 세 가지 개입 중 하나를 고릅니다." loading="lazy"><figcaption>결정 화면. 결정마다 세 가지 개입 중 하나를 고릅니다.</figcaption></figure><figure><span class="tag">결과</span><img src="img/postmortem.jpg" alt="사후 리뷰. 결말 &quot;Sovereign Recovery&quot;, 등급 S, 점수 97." loading="lazy"><figcaption>사후 리뷰. 결말 &quot;Sovereign Recovery&quot;, 등급 S, 점수 97.</figcaption></figure></div><p class="small">7월 14일 커밋 c859a39에 들어 있던 확인용 캡처입니다. 이후 Next.js 제품(THREADLINE) 안의 /lab으로 옮겼습니다.</p>
+</section>
+<section class="slide compare">
+<div class="kicker">03 · 화면</div>
+<h2>단독 게임에서 제품 안의 훈련장으로</h2>
+<div class="body"><figure><span class="tag before">7/14 게임</span><img src="img/cockpit.jpg" alt="7월 14일 FAULTLINE 단독 게임." loading="lazy"><figcaption>7월 14일 FAULTLINE 단독 게임.</figcaption></figure><figure><span class="tag">7/15 제품 안</span><img src="img/now-lab.jpg" alt="7월 15일 THREADLINE 안의 Crisis Lab으로 옮긴 뒤(지금 main)." loading="lazy"><figcaption>7월 15일 THREADLINE 안의 Crisis Lab으로 옮긴 뒤(지금 main).</figcaption></figure></div>
+</section>
+<section class="slide gallery" style="--cols:2;--rows:2">
+<div class="kicker">03 · 화면</div>
+<h2>지금 main의 THREADLINE</h2>
+<div class="body"><figure><img src="img/now-home.jpg" alt="소개 화면 &quot;Every signal, traced to source.&quot;" loading="lazy"><figcaption>소개 화면 &quot;Every signal, traced to source.&quot;</figcaption></figure><figure><img src="img/now-command.jpg" alt="커맨드 센터. 증거로 묶은 브리핑과 지표." loading="lazy"><figcaption>커맨드 센터. 증거로 묶은 브리핑과 지표.</figcaption></figure><figure><img src="img/now-incident.jpg" alt="장애 룸(INC-2471). 시간을 되감아 지표와 증거를 같이 봅니다." loading="lazy"><figcaption>장애 룸(INC-2471). 시간을 되감아 지표와 증거를 같이 봅니다.</figcaption></figure><figure><img src="img/now-map.jpg" alt="서비스 지도." loading="lazy"><figcaption>서비스 지도.</figcaption></figure></div><p class="small">2026년 12월 27일 저장소를 로컬에서 실행해 찍었습니다. 병합하지 않은 다듬기 브랜치가 아니라 main 기준입니다.</p>
+</section>
+<section class="slide cols-2">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>AI의 말에 등급을</h3><p>AI의 주장을 observed(관찰), inferred(추론), proposed(제안)로 나눠 붙이고, 결론마다 증거와 최신성, 반대 신호로 연결합니다.</p><p class="src" style="margin-top:1cqh">근거: README &#x27;Why this project exists&#x27;, src/lib/demo-data.ts, src/components/incident/incident-room.tsx</p></div><div class="card"><h3>사람의 승인 경계</h3><p>에이전트 행동은 대상, 영향 범위, 롤백 계획, 승인자, 성공 기준을 보여 준 뒤 사람이 승인해야 진행합니다. 실제 시스템은 바꾸지 않습니다.</p><p class="src" style="margin-top:1cqh">근거: README &#x27;Why this project exists&#x27;, src/components/incident/incident-room.tsx, src/lib/demo-data.ts</p></div><div class="card"><h3>결정론적 시뮬레이션</h3><p>Crisis Lab은 순수 함수 엔진이라 같은 결정이면 항상 같은 결과가 나옵니다. 그래서 점수와 결말을 테스트로 고정할 수 있습니다.</p><p class="src" style="margin-top:1cqh">근거: README &#x27;The Crisis Lab story&#x27;, src/lib/crisis-lab.ts, tests/crisis-lab.test.ts</p></div><div class="card"><h3>그래프에는 표 대안을</h3><p>인과 그래프 정보를 타임라인과 증거 표로도 제공하고, 색에 기대지 않는 상태 표시로 WCAG 2.2 AA를 목표로 했습니다.</p><p class="src" style="margin-top:1cqh">근거: README &#x27;Accessibility&#x27;(main)</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>FAULTLINE은 완성된 게임이었지만 제품 맥락 없이 따로 떨어져 있었습니다.</td><td>운영 콘솔(Threadline)을 새로 만들고 FAULTLINE을 그 안의 훈련 공간 /lab으로 옮겼습니다.</td><td class="small">f3d20ef, f67128d, CHANGELOG 0.2.0 &#x27;giving the former standalone simulator a product-level home&#x27;</td></tr><tr><td>전환율 하락을 퍼센트와 퍼센트포인트로 섞어 &#x27;−7.3%&#x27;로 적었습니다.</td><td>68.4%→63.5%를 &#x27;4.9%p 하락, 상대 약 7.2%&#x27;로 고쳤습니다. 단, 이 수정은 미병합 브랜치에만 있습니다.</td><td class="small">main README &#x27;conversion −7.3%&#x27; vs polish 브랜치 README &#x27;The sample incident&#x27;</td></tr><tr><td>새 브라우저에서 리포트 차트 제목 때문에 하이드레이션 불일치가 났습니다.</td><td>SVG 제목을 고치고, 실제 Reports 컴포넌트를 서버 렌더링해 확인하는 회귀 테스트를 더했습니다(미병합 브랜치).</td><td class="small">polish 브랜치 docs/VERIFICATION.md, tests/report-rendering.test.ts</td></tr><tr><td>검증 PC(Windows)에서 파일 저장 완료를 확인할 수 없었습니다.</td><td>저장이 됐다고 주장하지 않고, &#x27;다운로드를 준비했으니 브라우저에서 확인하라&#x27;는 문구로 바꿨습니다(미병합 브랜치).</td><td class="small">polish 브랜치 docs/VERIFICATION.md &#x27;Download verification boundary&#x27;</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>6 / 18 / 3</b></td><td>Crisis Lab 결정 단계 / 행동 / 결말</td><td class="small">CHANGELOG 0.2.0, README</td></tr><tr><td><b>31</b></td><td>main의 테스트 케이스(4개 파일)</td><td class="small">grep -cE &#x27;^\s*(it|test)\(&#x27; tests/*.ts = 6+7+16+2</td></tr><tr><td><b>50</b></td><td>미병합 브랜치의 테스트 케이스(7개 파일)</td><td class="small">같은 grep을 origin/agent/threadline-professional-polish에서 실행. 브랜치 문서는 &#x27;54 tests across six suites&#x27;라고 적음</td></tr><tr><td><b>10</b></td><td>제품 화면 경로(+ /api/health)</td><td class="small">README &#x27;Product surfaces&#x27;</td></tr><tr><td><b>4</b></td><td>CI 단계: lint·typecheck·test·build</td><td class="small">.github/workflows/ci.yml</td></tr><tr><td><b>320px</b></td><td>장애 리뷰 흐름이 동작하는 최소 폭(목표)</td><td class="small">README &#x27;Accessibility&#x27;</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">이승준이 정한 것: 장애 대응을 &#x27;증거 실&#x27;로 잇는 제품 콘셉트, 단독 게임을 제품 안으로 합치는 방향, 저장소 이름과 공개. 에이전트가 한 것(추정): agent/ 브랜치에서 구현·문서·검증을 했습니다. 커밋은 이승준 계정으로만 남아 커밋으로는 나눌 수 없습니다.</p><p class="small">커밋 세는 법: git log --all 작성자·트레일러. junlee122-bot 10건(트레일러 없음, 브리프 규칙상 human), dependabot[bot] 4건(별도 집계). main에서 닿는 커밋은 7건이고, 07-20·09-10의 3건은 병합되지 않은 브랜치 agent/threadline-professional-polish에만 있습니다.</p></div><p class="src">근거: 브랜치 agent/threadline, agent/threadline-professional-polish. polish 브랜치 VERIFICATION.md의 &#x27;managed browser&#x27;, &#x27;Windows verification host&#x27; 표현. 카드 role &#x27;제품 콘셉트 · 시뮬레이션 설계 · 개발&#x27;</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>실제 시스템 데이터를 수집하지 않고, 고정된 데모 데이터로만 동작합니다. AI 모델 호출도 없습니다.</li><li>07–09월의 다듬기(증거 탐색기, 한국어 전환, 수치 수정)는 아직 main에 병합되지 않았습니다.</li><li>현재 Next.js 버전의 라이브 배포 주소가 저장소에 없습니다.</li><li>dependabot 업데이트 PR 4건이 열린 채로 남아 있습니다(브랜치 기준).</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>Codex 사용 추정: agent/ 접두사 브랜치, 사람 커밋에 트레일러가 없음, 검증 문서의 &#x27;managed browser&#x27;·&#x27;Windows verification host&#x27; 표현, 이승준의 Windows Codex 데스크톱 사용 흔적(다른 세션의 C:/Users/User/Documents/Codex/ 경로)을 근거로 봤습니다. 커밋 메타데이터로는 확인되지 않습니다.</li><li>저장소 이름 변경: 초기 README·CI 배지가 junlee122-bot/something을 가리키고 09-17 커밋이 이를 threadline으로 바꿨으므로, 저장소가 something에서 threadline으로 이름이 바뀐 것으로 봤습니다. 현재 NOTYET 사이트 저장소(something2)와는 다른 저장소입니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드 period &#x27;2026.07 – 09&#x27;: main에 들어간 9월 커밋은 링크 수정 1건(09-17)뿐이고, 9월의 실질 작업(09-10)은 미병합 브랜치에 있습니다.</li><li>카드의 &#x27;WCAG 2.2 AA 목표&#x27;는 main README와 일치하지만, 미병합 polish 브랜치는 그 배지와 문구를 지웠습니다. 브랜치를 병합하면 카드 문구를 다시 확인해야 합니다.</li><li>main README의 &#x27;checkout conversion −7.3%&#x27;는 polish 브랜치에서 &#x27;4.9%p 하락, 상대 약 7.2%&#x27;로 정정됐습니다. 사례 페이지에 이 수치를 쓴다면 정정된 값을 쓰는 편이 정확합니다.</li><li>polish 브랜치 VERIFICATION.md는 &#x27;54 tests across six suites&#x27;라고 적지만, grep으로 세면 7개 파일 50건입니다.</li></ul></div></div><p class="src">출처: README.md (main, polish 브랜치) · CHANGELOG.md · docs/ARCHITECTURE.md · polish 브랜치 docs/VERIFICATION.md · tests/*.ts · .github/workflows/ci.yml · c859a39:README.md, c859a39:docs/screenshots/*.png · 커밋 c859a39, 97699e4, f3d20ef, 8775fb4, f67128d, 561ce29, 19acc19, 472890d, 02f96b8, 81e15ce · interactive-portfolio/src/data/projects.ts (threadline) · 저장소: github.com/junlee122-bot/junlee122-bot/threadline</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

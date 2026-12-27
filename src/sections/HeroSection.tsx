@@ -2,10 +2,13 @@ import IconArrowDownLine from '@karrotmarket/react-monochrome-icon/IconArrowDown
 import IconArrowUpRightLine from '@karrotmarket/react-monochrome-icon/IconArrowUpRightLine'
 import { Badge, SuffixIcon } from '@seed-design/react'
 import { ActionButton } from 'seed-design/ui/action-button'
-import { HeroStack } from '../components/HeroStack'
+import { FanStack } from '../components/FanStack'
 import { profile, stats } from '../data/profile'
+import { Magnetic } from '../motion/Magnetic'
+import { Odometer } from '../motion/Odometer'
+import { WordRoll } from '../motion/WordRoll'
 
-export function HeroSection({ onOpenProject }: { onOpenProject: (slug: string) => void }) {
+export function HeroSection({ onOpenDeck }: { onOpenDeck: (slug: string) => void }) {
   return (
     <section className="hero" id="top" aria-labelledby="hero-title">
       <div className="container hero__grid">
@@ -25,7 +28,7 @@ export function HeroSection({ onOpenProject }: { onOpenProject: (slug: string) =
           <h1 id="hero-title" className="hero__title">
             아이디어를
             <br />
-            <span className="hero__title-accent">배포까지</span> 끌고 갑니다.
+            <WordRoll className="hero__title-accent" words={['배포까지', '검증까지', '기록까지', '화면까지']} /> 끌고 갑니다.
           </h1>
 
           <p className="hero__lead">
@@ -34,12 +37,14 @@ export function HeroSection({ onOpenProject }: { onOpenProject: (slug: string) =
           </p>
 
           <div className="hero__actions">
-            <ActionButton asChild variant="brandSolid" size="large">
-              <a href="#work">
-                작업 보기
-                <SuffixIcon svg={<IconArrowDownLine />} />
-              </a>
-            </ActionButton>
+            <Magnetic>
+              <ActionButton asChild variant="brandSolid" size="large">
+                <a href="#work">
+                  작업 보기
+                  <SuffixIcon svg={<IconArrowDownLine />} />
+                </a>
+              </ActionButton>
+            </Magnetic>
             <ActionButton asChild variant="neutralWeak" size="large">
               <a href={profile.github} target="_blank" rel="noreferrer">
                 GitHub
@@ -52,13 +57,15 @@ export function HeroSection({ onOpenProject }: { onOpenProject: (slug: string) =
             {stats.map((stat) => (
               <div key={stat.label}>
                 <dt>{stat.label}</dt>
-                <dd>{stat.value}</dd>
+                <dd>
+                  <Odometer value={stat.value} />
+                </dd>
               </div>
             ))}
           </dl>
         </div>
 
-        <HeroStack onOpenProject={onOpenProject} />
+        <FanStack onOpenDeck={onOpenDeck} />
       </div>
     </section>
   )

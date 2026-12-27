@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRON DOMINION · 제작 과정</title>
+<meta name="description" content="IRON DOMINION의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.07.15.">
+<meta name="deck-title" content="IRON DOMINION · 제작 과정 (2026.07.15)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/map.jpg" alt="IRON DOMINION 화면">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 게임·인터랙티브 · 2026.07.15</div>
+<h1>IRON DOMINION — 1942</h1>
+<p class="lead">연합군 지휘석에서 국가 자원·장군·연구·외교를 한 턴에 조율하는 대전략 게임의 수직 슬라이스</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>1942년, 연합군의 지휘석에서. 대전략 게임의 수직 슬라이스.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>1</b><span>커밋 (한 번에 올린 프로토타입)</span></div><div class="card"><b>27</b><span>전략 지도 지역</span></div><div class="card"><b>6</b><span>연구 프로젝트</span></div><div class="card"><b>1,320</b><span>TypeScript 코드 줄 (스타일 제외)</span></div></div><p class="small"><b>내 역할</b> 게임 디자인 · 프로토타이핑<br><b>기술</b> React · TypeScript · Vite<br><b>커밋</b> 1개 (사람 계정 1) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">대전략 게임의 핵심 루프가 한 화면에서 성립하는지 빠르게 확인하려고 만든 첫 버전입니다. 지도 데이터, 적 AI, 해전·공중전은 나중에 독립 모듈로 붙일 수 있게 데이터 중심으로 짰습니다.</p><ul class="small" style="margin-top:2cqh"><li>유럽 · 지중해 · 북아프리카 27개 지역 전략 지도</li><li>주간 턴, 인접 지역 공세와 전투 해결</li><li>생산 · 연구 6종 · 외교 · 정보 작전 · 자동 저장</li></ul></div><figure><img src="img/home.jpg" alt="시작 화면. 교리(작전 방식)를 고르고 최고사령부에 들어갑니다." loading="lazy"><figcaption>시작 화면. 교리(작전 방식)를 고르고 최고사령부에 들어갑니다.</figcaption></figure></div>
+</section>
+<section class="slide split wide-img">
+<div class="kicker">02 · 화면</div>
+<h2>전구 지도</h2>
+<div class="body"><div><p class="lead">지역 27곳으로 나눈 유럽·지중해 전구 지도 위에 사단과 전선, 목표를 올렸습니다.</p></div><figure><img src="img/map.jpg" alt="최고사령부 화면." loading="lazy"><figcaption>최고사령부 화면.</figcaption></figure></div>
+</section>
+<section class="slide gallery" style="--cols:3;--rows:1">
+<div class="kicker">02 · 화면</div>
+<h2>탭마다 다른 결정</h2>
+<div class="body"><figure><img src="img/industry.jpg" alt="군수 생산" loading="lazy"><figcaption>군수 생산</figcaption></figure><figure><img src="img/research.jpg" alt="연구" loading="lazy"><figcaption>연구</figcaption></figure><figure><img src="img/diplomacy.jpg" alt="외교" loading="lazy"><figcaption>외교</figcaption></figure></div><p class="small">2026년 12월 27일 저장소를 로컬에서 실행해 찍었습니다. 커밋 1개(7월 15일)의 프로토타입입니다.</p>
+</section>
+<section class="slide ">
+<div class="kicker">03 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>1</b></td><td>커밋 (한 번에 올린 프로토타입)</td><td class="small">git log</td></tr><tr><td><b>27</b></td><td>전략 지도 지역</td><td class="small">src/data.ts territories, README.md</td></tr><tr><td><b>6</b></td><td>연구 프로젝트</td><td class="small">src/data.ts initialResearch, README.md</td></tr><tr><td><b>1,320</b></td><td>TypeScript 코드 줄 (스타일 제외)</td><td class="small">wc -l src/*.ts src/*.tsx</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">04 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">이승준 계정의 단일 커밋으로 올라갔고 AI 작성 표시가 없습니다. 어떤 도구로 만들었는지는 저장소에 기록이 없습니다.</p><p class="small">커밋 세는 법: git log 작성자 집계. 이승준 계정(junlee122-bot) 1개, AI 트레일러 없음.</p></div><p class="src">근거: git log 212d887</p>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>전투는 공격력과 방어력에 난수를 더해 비교하는 단순 공식입니다.</li><li>적 국가 AI와 해전 · 공중전은 아직 없습니다.</li><li>테스트와 배포가 없습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>repo_public은 카드의 코드 링크를 근거로 공개로 보았습니다(직접 확인 못 함).</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>없음</li></ul></div></div><p class="src">출처: git log (fas) · README.md · src/data.ts · src/App.tsx · 저장소: github.com/junlee122-bot/junlee122-bot/fas</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

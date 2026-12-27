@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>요기믿음별 AI · 제작 과정</title>
+<meta name="description" content="요기믿음별 AI의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.07.11 – 07.12.">
+<meta name="deck-title" content="요기믿음별 AI · 제작 과정 (2026.07.11 – 07.12)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/home.jpg" alt="요기믿음별 AI 화면">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 데이터·의사결정 · 2026.07.11 – 07.12</div>
+<h1>요기믿음별 AI</h1>
+<p class="lead">평균 별점 옆에 보정 점수와 그 이유를 함께 보여 주는 해커톤 MVP입니다.</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>별점을 없애지 않고, 믿을 수 있게. 평균 뒤에 숨은 변수를 설명합니다.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>12 / 1,242</b><span>합성 매장 수 / 합성 리뷰 수</span></div><div class="card"><b>1,600 / 360</b><span>합성 주문 / 리뷰어 프로필</span></div><div class="card"><b>15</b><span>unit·integration 테스트 케이스(5개 파일)</span></div><div class="card"><b>14 / 10</b><span>E2E / axe 접근성 테스트 통과(데스크톱+모바일 합계, 문서 기재)</span></div><div class="card"><b>8</b><span>API 엔드포인트</span></div><div class="card"><b>7</b><span>설계 결정 기록(ADR)</span></div></div><p class="small"><b>내 역할</b> 문제 정의 · 점수 모델 설계 · MVP 개발<br><b>기술</b> Next.js · TypeScript · Zod · Oracle AI Vector Search · Playwright · Docker<br><b>커밋</b> 2개 (사람 계정 2) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">같은 4.8점이라도 표본 수, 리뷰 이벤트, 최근 품질 변화, 배달 경험에 따라 뜻이 다릅니다. 사용자는 이 차이를 알려고 리뷰를 수십 개 읽어야 하고, 점주는 음식 문제와 배달 문제를 나누기 어렵습니다.</p><ul class="small" style="margin-top:2cqh"><li>별점을 없애지 않고, 원본과 보정 점수를 나란히 둡니다.</li><li>이벤트 리뷰를 지우거나 거짓으로 단정하지 않습니다.</li><li>표본이 적은 신규 매장은 낮은 품질이 아니라 &#x27;데이터 부족&#x27;으로 표시합니다.</li></ul></div><figure><img src="img/home.jpg" alt="첫 화면 &quot;별점 4.8, 정말 같은 4.8일까요?&quot; 원래 별점과 믿음별점을 나란히 둡니다." loading="lazy"><figcaption>첫 화면 &quot;별점 4.8, 정말 같은 4.8일까요?&quot; 원래 별점과 믿음별점을 나란히 둡니다.</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.07.11 – 07.12, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto;align-content:start"><div class="steps"><div class="card"><div class="when">06.20</div><h3 style="font-size:2cqh">아이디어 탐색 (추정) (추정)</h3><p>요기요 해커톤 공고를 두고 Claude와 아이디어를 탐색했습니다. 이때는 게이미피케이션 방향을 검토했고, 최종 저장소는 별점 신뢰도 설명으로 방향이 바뀌었습니다.</p><p class="src" style="margin-top:1cqh">근거: claude.ai 대화 &#x27;요기요 AI 해커톤 아이디어 기획&#x27;(2026-06-20). 같은 대회인지는 추정</p></div><div class="card"><div class="when">07.11</div><h3 style="font-size:2cqh">계획과 뼈대</h3><p>작업 지침, 마일스톤 계획, 제품 요구사항, 아키텍처 문서를 먼저 쓰고 Next.js·Vitest·Playwright 환경을 세웠습니다.</p><p class="src" style="margin-top:1cqh">근거: f8dcc2a chore: scaffold (AGENTS.md, PLAN.md, docs/PRD.md, docs/ARCHITECTURE.md)</p></div><div class="card"><div class="when">07.12</div><h3 style="font-size:2cqh">데이터와 점수 엔진</h3><p>고정 시드로 매장 12곳, 리뷰 1,242건의 합성 데이터를 만들고, 점수 산식을 순수 함수로 구현했습니다.</p><p class="src" style="margin-top:1cqh">근거: fd04d5d, data/seed-manifest.json, src/lib/domain/scoring.ts, PLAN.md Milestone 2–3</p></div><div class="card"><div class="when">07.12</div><h3 style="font-size:2cqh">API·화면·AI</h3><p>API 8개와 목록·상세·비교·방법론·점주 화면을 만들고, mock/OpenAI/OCI 세 가지 AI 제공자와 근거 검증을 붙였습니다.</p><p class="src" style="margin-top:1cqh">근거: fd04d5d, README &#x27;API&#x27;, PLAN.md Milestone 4–6</p></div><div class="card"><div class="when">07.12</div><h3 style="font-size:2cqh">Oracle·검증·문서</h3><p>Oracle 스키마와 벡터 검색 SQL, E2E·접근성 테스트, Docker와 CI, 산식·안전·데모 문서를 마무리했습니다.</p><p class="src" style="margin-top:1cqh">근거: fd04d5d, infra/oracle/*.sql, tests/e2e, .github/workflows/ci.yml, PLAN.md Milestone 7–10</p></div></div></div>
+</section>
+<section class="slide gallery" style="--cols:2;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>매장 목록에서 매장 하나까지</h2>
+<div class="body"><figure><img src="img/stores.jpg" alt="매장 목록. 신뢰도·추세·이벤트 영향으로 거릅니다." loading="lazy"><figcaption>매장 목록. 신뢰도·추세·이벤트 영향으로 거릅니다.</figcaption></figure><figure><img src="img/store.jpg" alt="매장 상세(별빛후라이드 성수점). 원래 별점 4.9와 믿음별점 4.4, 그 이유." loading="lazy"><figcaption>매장 상세(별빛후라이드 성수점). 원래 별점 4.9와 믿음별점 4.4, 그 이유.</figcaption></figure></div><p class="small">2026년 12월 27일 저장소를 로컬에서 실행해 찍었습니다. 매장 12곳과 리뷰 1,242건은 모두 합성 데이터이고, AI는 모의(mock) 모드로 돌렸습니다.</p>
+</section>
+<section class="slide gallery" style="--cols:2;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>비교와 방법 공개</h2>
+<div class="body"><figure><img src="img/compare.jpg" alt="비교. 두 매장을 같은 기준으로 놓고 봅니다." loading="lazy"><figcaption>비교. 두 매장을 같은 기준으로 놓고 봅니다.</figcaption></figure><figure><img src="img/methodology.jpg" alt="방법론. 점수를 계산하는 식과 AI의 한계를 공개합니다." loading="lazy"><figcaption>방법론. 점수를 계산하는 식과 AI의 한계를 공개합니다.</figcaption></figure></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>점수는 LLM이 아니라 수식이 계산</h3><p>재현성과 설명 가능성을 위해 모든 점수는 TypeScript 순수 함수가 계산합니다. AI는 리뷰 분류, 근거 요약, 답변에만 씁니다.</p><p class="src" style="margin-top:1cqh">근거: docs/DECISIONS.md ADR-001, AGENTS.md 구현 규칙</p></div><div class="card"><h3>베이지안 보정과 60일 반감기</h3><p>가중 평균을 카테고리 평균과 m=50 사전값으로 보정하고, 최근 리뷰에 60일 반감기 가중을 줍니다. 이벤트 가중치는 0.70~1.00으로 상한을 둡니다.</p><p class="src" style="margin-top:1cqh">근거: README &#x27;알고리즘 개요&#x27;, src/lib/domain/constants.ts (bayesianMinimumSample: 50), docs/SCORING.md</p></div><div class="card"><h3>키 없이 도는 mock 기본값</h3><p>해커톤 현장과 CI가 외부 키나 Oracle 상태에 흔들리지 않도록 mock 저장소와 결정론적 AI를 기본으로 했습니다. 실제 제공자는 환경변수가 있을 때만 켜집니다.</p><p class="src" style="margin-top:1cqh">근거: docs/DECISIONS.md ADR-002, ADR-007</p></div><div class="card"><h3>음식과 배달 책임 분리</h3><p>소비자에게 더 유용하고 점주에게 공정하도록 음식 품질과 배달 수행을 따로 측정합니다. 애매하면 mixed나 unknown으로 둡니다.</p><p class="src" style="margin-top:1cqh">근거: docs/DECISIONS.md ADR-005</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>AI가 존재하지 않는 리뷰를 근거로 댈 수 있습니다.</td><td>서버가 인용된 리뷰 ID를 대조해 없는 ID를 지우고, 맞는 근거가 없으면 mock 결과로 되돌립니다.</td><td class="small">docs/PRD.md &#x27;리스크와 완화&#x27;, README &#x27;OpenAI GPT-5.5 — 선택&#x27;, src/lib/ai/answer-grounding.ts</td></tr><tr><td>이벤트 리뷰가 가중치와 신뢰도에서 두 번 감점될 수 있습니다.</td><td>같은 신호를 리뷰 가중치와 confidence에 중복 과잉 적용하지 않도록 규칙을 두었습니다.</td><td class="small">docs/PRD.md &#x27;리스크와 완화&#x27;, AGENTS.md 리뷰 체크리스트</td></tr><tr><td>실제 업체로 오해되면 명예훼손 소지가 있습니다.</td><td>모든 매장·리뷰를 합성 데이터로 만들고 화면과 문서에 고지했습니다. 공식 로고와 실제 사진은 쓰지 않았습니다.</td><td class="small">docs/PRD.md, README &#x27;라이선스/브랜딩 고지&#x27;</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>12 / 1,242</b></td><td>합성 매장 수 / 합성 리뷰 수</td><td class="small">data/seed-manifest.json (seed 20260711)</td></tr><tr><td><b>1,600 / 360</b></td><td>합성 주문 / 리뷰어 프로필</td><td class="small">data/seed-manifest.json</td></tr><tr><td><b>15</b></td><td>unit·integration 테스트 케이스(5개 파일)</td><td class="small">grep -cE &#x27;^\s*(it|test)\(&#x27; tests/unit/*.ts tests/integration/*.ts = 6+2+3+2+2</td></tr><tr><td><b>14 / 10</b></td><td>E2E / axe 접근성 테스트 통과(데스크톱+모바일 합계, 문서 기재)</td><td class="small">docs/TESTING.md &#x27;최종 검증 기준선&#x27;</td></tr><tr><td><b>8</b></td><td>API 엔드포인트</td><td class="small">README &#x27;API&#x27;, src/app/api/**/route.ts</td></tr><tr><td><b>7</b></td><td>설계 결정 기록(ADR)</td><td class="small">docs/DECISIONS.md</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">이승준이 정한 것: 해커톤 주제 선택, &#x27;별점을 없애지 않고 믿게 만든다&#x27;는 방향, 공개 저장소에 게시. 에이전트가 한 것(추정): AGENTS.md와 PLAN.md를 따라 마일스톤별로 구현하고 검증했습니다. 커밋은 모두 이승준 계정으로 올라가 있어 사람과 에이전트의 몫을 커밋으로는 나눌 수 없습니다.</p><p class="small">커밋 세는 법: git log --all --format=&#x27;%an|%ae|%(trailers:key=Co-authored-by)&#x27;. 두 커밋 모두 작성자 junlee122-bot, Co-authored-by 트레일러 없음. 브리프 규칙상 human으로 셉니다. 다만 저장소에 Codex용 지침 파일 AGENTS.md와 PLAN.md가 있어 에이전트가 작성했을 가능성이 높습니다(inferences 참고).</p></div><p class="src">근거: git log 작성자 junlee122-bot 2건, 트레일러 없음. AGENTS.md(Codex 지침 파일 관례), PLAN.md 환경 &#x27;Windows 10.0.26200&#x27;. 카드 role &#x27;문제 정의 · 점수 모델 설계 · MVP 개발&#x27;</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>매장·주문·리뷰는 모두 합성 데이터이며 실제 업체 평가가 아닙니다. 요기요 공식 서비스가 아닙니다.</li><li>Oracle·OpenAI·OCI 실호출은 자격증명이 있을 때만 선택 실행하며, 저장소 기준선은 mock 모드 검증입니다.</li><li>합성 데이터의 분포와 임계값은 실데이터에 맞춰 다시 보정해야 합니다.</li><li>로그인·주문·결제·스크래핑·프로덕션 배포는 범위 밖입니다. 후속 범위로 실데이터 연동, 사용자별 가중치, 운영자 피드백 루프를 적어 두었습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>Codex 사용 추정: 저장소 루트의 AGENTS.md는 OpenAI Codex가 읽는 지침 파일 관례이고, PLAN.md에 체크박스 마일스톤과 &#x27;Windows 10.0.26200, Node v24&#x27; 실행 환경이 적혀 있습니다. 이승준이 Windows에서 Codex 데스크톱을 쓴 흔적이 다른 세션에 있습니다(경로 C:/Users/User/Documents/Codex/...). 그래서 에이전트가 구현했을 가능성이 높다고 봤지만, 커밋 메타데이터로는 확인되지 않습니다.</li><li>06.20 대화의 &#x27;요기요 해커톤&#x27;이 저장소의 &#x27;요기요 × Oracle 해커톤&#x27;과 같은 대회인지는 확인하지 못했습니다(대화에는 7월 마감, 3~4인 팀이라고만 나옴).</li><li>팀 참가 여부: 06.20 대화에는 3~4인 팀이라고 나오지만 저장소에는 다른 팀원의 커밋이나 이름이 없습니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드 stack의 &#x27;Oracle AI Vector Search&#x27;는 SQL·어댑터 구조가 있으나 실제 Oracle 연결은 자격증명이 있을 때만 하는 선택 기능이며, 저장소의 검증 기준선은 mock 모드입니다(docs/TESTING.md). 카드에 &#x27;연결 구조&#x27;임을 밝히는 편이 정확합니다.</li><li>카드에는 대회 팀 구성이나 에이전트 사용 언급이 없습니다.</li></ul></div></div><p class="src">출처: README.md · PLAN.md · AGENTS.md · docs/PRD.md · docs/DECISIONS.md · docs/TESTING.md · data/seed-manifest.json · tests/** · .github/workflows/ci.yml · src/lib/domain/constants.ts · 커밋 f8dcc2a, fd04d5d · claude.ai 대화 &#x27;요기요 AI 해커톤 아이디어 기획&#x27;(2026-06-20) · interactive-portfolio/src/data/projects.ts (yogitrust) · 저장소: github.com/junlee122-bot/junlee122-bot/yogitrust-ai</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

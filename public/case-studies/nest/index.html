@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>둥지 Nest · 제작 과정</title>
+<meta name="description" content="둥지 Nest의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.06.20 – 07.15.">
+<meta name="deck-title" content="둥지 Nest · 제작 과정 (2026.06.20 – 07.15)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/showcase.jpg" alt="둥지 Nest 인터랙티브 쇼케이스 화면">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · AI 제품 · 2026.06.20 – 07.15</div>
+<h1>둥지 Nest</h1>
+<p class="lead">집 문제를 사진 한 장으로 묻고, 응급처치부터 집주인에게 보낼 문구까지 받습니다.</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>집 문제를 사진 한 장으로. 응급처치부터 집주인에게 보낼 한 줄까지.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>55</b><span>단위 테스트 케이스 (파일 3개)</span></div><div class="card"><b>8</b><span>응답 회귀 평가 케이스</span></div><div class="card"><b>5</b><span>쇼케이스 시나리오</span></div><div class="card"><b>55</b><span>커밋, 26일</span></div></div><p class="small"><b>내 역할</b> 기획 · 프롬프트 설계 · 평가 하네스 · 배포<br><b>기술</b> Next.js · TypeScript · Claude API · Tailwind · framer-motion · Vercel<br><b>커밋</b> 55개 (Claude Code 55) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">처음 자취하는 사람은 집에 문제가 생겨도 누구 책임인지, 집주인에게 뭐라고 말해야 하는지 모릅니다. 이 막막함을 바로 다음 행동으로 바꾸는 것이 목표였습니다.</p><ul class="small" style="margin-top:2cqh"><li>사진·글 → 응급처치 → 책임 판단(민법 근거) → 정중/단호 문구, 세 단계 답변</li><li>로그인·회원가입 없이, 사진과 계약서는 저장하지 않음</li><li>2026 K-AI 콘텐츠 공모전 Track B 출품작</li></ul></div><figure><img src="img/home-intro.jpg" alt="첫 화면. 처음 온 사람에게 사진 한 장, 계약서 붙여넣기, 요금 계산 세 가지 입구를 먼저 보여 줍니다." loading="lazy"><figcaption>첫 화면. 처음 온 사람에게 사진 한 장, 계약서 붙여넣기, 요금 계산 세 가지 입구를 먼저 보여 줍니다.</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.06.20 – 07.15, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="둥지 Nest 날짜별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>둥지 Nest 날짜별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="63.6" y="120.0" width="25.6" height="130.0" rx="3" fill="#2f4a86"><title>2026-06-21 · 13개</title></rect><text x="76.4" y="114.0" text-anchor="middle" font-size="12" fill="#23263a">13</text><text x="76.4" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/21</text><text x="142.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/23</text><text x="207.6" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/25</text><text x="273.2" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/27</text><text x="338.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/29</text><text x="404.4" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/01</text><rect x="424.4" y="160.0" width="25.6" height="90.0" rx="3" fill="#2f4a86"><title>2026-07-02 · 9개</title></rect><text x="437.2" y="154.0" text-anchor="middle" font-size="12" fill="#23263a">9</text><text x="437.2" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/02</text><rect x="457.2" y="30.0" width="25.6" height="220.0" rx="3" fill="#2f4a86"><title>2026-07-03 · 22개</title></rect><text x="470.0" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">22</text><text x="470.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/03</text><rect x="490.0" y="200.0" width="25.6" height="50.0" rx="3" fill="#2f4a86"><title>2026-07-04 · 5개</title></rect><text x="502.8" y="194.0" text-anchor="middle" font-size="12" fill="#23263a">5</text><text x="502.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/04</text><text x="535.6" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/05</text><text x="601.2" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/07</text><text x="666.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/09</text><rect x="719.6" y="240.0" width="25.6" height="10.0" rx="3" fill="#2f4a86"><title>2026-07-11 · 1개</title></rect><text x="732.4" y="234.0" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="732.4" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/11</text><text x="798.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/13</text><rect x="818.0" y="230.0" width="25.6" height="20.0" rx="3" fill="#2f4a86"><title>2026-07-14 · 2개</title></rect><text x="830.8" y="224.0" text-anchor="middle" font-size="12" fill="#23263a">2</text><text x="830.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/14</text><rect x="850.8" y="220.0" width="25.6" height="30.0" rx="3" fill="#2f4a86"><title>2026-07-15 · 3개</title></rect><text x="863.6" y="214.0" text-anchor="middle" font-size="12" fill="#23263a">3</text><text x="863.6" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/15</text><text x="50" y="292" font-size="12" fill="#5f6273">날짜별 커밋 수 (기본 브랜치, 한국 시간)</text></svg></figure><div class="steps"><div class="card"><div class="when">06.20</div><p>하루 만에 첫 판과 두 번의 개선</p></div><div class="card"><div class="when">07.02</div><p>v3: 방향 고정과 응답 튜닝</p></div><div class="card"><div class="when">07.02–07.03</div><p>리디자인 세 번</p></div><div class="card"><div class="when">07.03</div><p>리뷰 반영과 심사용 쇼케이스</p></div><div class="card"><div class="when">07.11–07.15</div><p>에어컨 요금 계산기와 제출</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">06.20</div><h3>하루 만에 첫 판과 두 번의 개선</h3><p>집수리 3단 답변, 되묻기, 계약서 독소조항 체커, 혼밥 장보기, 오픈뱅킹 테스트베드 PoC를 하루에 만들었습니다. 커밋 13개입니다.</p><p class="src" style="margin-top:1cqh">근거: c39652f, 888c3c7, 336be52, e1e7029, b60331a</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.02</div><h3>v3: 방향 고정과 응답 튜닝</h3><p>디자인 방향과 불변 원칙을 문서로 먼저 정하고, 마스코트 &#x27;둥이&#x27;, 공공데이터 7종(키가 없으면 폴백), 평가 케이스와 JSON 검증·재시도를 붙였습니다.</p><p class="src" style="margin-top:1cqh">근거: 00ff0ea (DECISIONS.md P0), 251fc94, ade4335</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.02–07.03</div><h3>리디자인 세 번</h3><p>사용자 지시로 팔레트를 바꾸고(v4), 하단 탭바가 있는 실제 앱 구조로 다시 짰습니다(v5). 장보기 코치는 제철·보관법·참고가 DB와 KAMIS 시세로 근거를 보강했습니다(v6).</p><p class="src" style="margin-top:1cqh">근거: 3841a0c, c630903, 7f0f69e, DECISIONS.md v4–v6</p></div></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.03</div><h3>리뷰 반영과 심사용 쇼케이스</h3><p>외부 리뷰를 6단계로 반영해 홈을 단순화하고 접근성·견고성을 손봤습니다. 심사위원용 90초 쇼케이스(/showcase)와 발표자 모드, 보안 헤더·요청 제한 분리를 넣었습니다.</p><p class="src" style="margin-top:1cqh">근거: 32b24ad–229f4d8 (v7 P1–P6), 0d1bc4c, 5b102bd, 2fdd049</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.11–07.15</div><h3>에어컨 요금 계산기와 제출</h3><p>한전 누진제를 순수 함수 엔진으로 계산하는 에어컨 요금 계산기와 라벨 사진 판독을 추가하고, 쇼케이스와 출품 설명서를 마감했습니다.</p><p class="src" style="margin-top:1cqh">근거: e76d118, 228fdd7, c2dc786, d84098a, d950193</p></div></div>
+</section>
+<section class="slide gallery" style="--cols:4;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>휴대폰에서 먼저: 처음 열면 보이는 화면들</h2>
+<div class="body"><figure><img src="img/onboarding.jpg" alt="첫 방문 안내. 마스코트 둥이가 세 가지 기능을 소개합니다." loading="lazy"><figcaption>첫 방문 안내. 마스코트 둥이가 세 가지 기능을 소개합니다.</figcaption></figure><figure><img src="img/home.jpg" alt="v5에서 바꾼 앱 구조. 하단 탭바와 핵심 기능 카드." loading="lazy"><figcaption>v5에서 바꾼 앱 구조. 하단 탭바와 핵심 기능 카드.</figcaption></figure><figure><img src="img/repair-input.jpg" alt="집수리 입력. 사진이나 글 한 줄로 시작합니다." loading="lazy"><figcaption>집수리 입력. 사진이나 글 한 줄로 시작합니다.</figcaption></figure><figure><img src="img/repair-result.jpg" alt="집수리 답변. 응급처치, 책임 판단, 집주인에게 보낼 문구." loading="lazy"><figcaption>집수리 답변. 응급처치, 책임 판단, 집주인에게 보낼 문구.</figcaption></figure></div>
+</section>
+<section class="slide gallery" style="--cols:4;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>입구는 넷, 답변 규칙은 하나</h2>
+<div class="body"><figure><img src="img/contract-input.jpg" alt="계약서 독소조항 체커. 계약서 문장을 붙여 넣습니다." loading="lazy"><figcaption>계약서 독소조항 체커. 계약서 문장을 붙여 넣습니다.</figcaption></figure><figure><img src="img/contract-result.jpg" alt="위험 조항 표시와 고쳐 쓸 문장 제안." loading="lazy"><figcaption>위험 조항 표시와 고쳐 쓸 문장 제안.</figcaption></figure><figure><img src="img/utility.jpg" alt="에어컨 요금 계산(7월 11일 추가). 한전 누진제를 순수 함수로 계산합니다." loading="lazy"><figcaption>에어컨 요금 계산(7월 11일 추가). 한전 누진제를 순수 함수로 계산합니다.</figcaption></figure><figure><img src="img/money.jpg" alt="주거비 분석. 오픈뱅킹 승인 전이라 예시 거래 16건으로 동작합니다." loading="lazy"><figcaption>주거비 분석. 오픈뱅킹 승인 전이라 예시 거래 16건으로 동작합니다.</figcaption></figure></div>
+</section>
+<section class="slide compare">
+<div class="kicker">03 · 화면</div>
+<h2>주거비 분석: 승인이 안 난 기능을 숨기지 않고 보여 주는 법</h2>
+<div class="body"><figure><span class="tag before">불러오기 전</span><img src="img/money-before.jpg" alt="처음 들어오면 &quot;오픈뱅킹 승인 대기&quot; 안내와 예시 데이터 버튼이 먼저 나옵니다." loading="lazy"><figcaption>처음 들어오면 &quot;오픈뱅킹 승인 대기&quot; 안내와 예시 데이터 버튼이 먼저 나옵니다.</figcaption></figure><figure><span class="tag">불러온 뒤</span><img src="img/money.jpg" alt="예시 데이터를 불러온 뒤. 상단에 &quot;예시 데이터 · 실제 연동 아님&quot;을 계속 붙여 둡니다." loading="lazy"><figcaption>예시 데이터를 불러온 뒤. 상단에 &quot;예시 데이터 · 실제 연동 아님&quot;을 계속 붙여 둡니다.</figcaption></figure></div>
+</section>
+<section class="slide split wide-img">
+<div class="kicker">03 · 화면</div>
+<h2>심사위원용 90초 쇼케이스 (/showcase)</h2>
+<div class="body"><div><p class="lead">심사위원이 설명을 읽지 않고 직접 만져 보도록, 시나리오 5개를 순서대로 재생하는 쇼케이스와 발표자 모드를 따로 만들었습니다.</p></div><figure><img src="img/showcase.jpg" alt="쇼케이스 첫 화면 &quot;설명하지 말고, 만지게 보여주세요.&quot;" loading="lazy"><figcaption>쇼케이스 첫 화면 &quot;설명하지 말고, 만지게 보여주세요.&quot;</figcaption></figure></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>엔진 하나, 입구 넷</h3><p>입력·API 호출·결과 렌더는 공통 컴포넌트로 두고 주제별 시스템 프롬프트만 바꿨습니다. 기능이 늘어도 답변 규칙이 흩어지지 않게 하려는 선택입니다.</p><p class="src" style="margin-top:1cqh">근거: README.md &#x27;엔진 1개 + 테마 입구 4개&#x27;, components/AssistWorkspace.tsx</p></div><div class="card"><h3>숫자는 모델에게 맡기지 않는다</h3><p>전기요금은 한전 요금표를 옮긴 순수 함수가 계산합니다. 같은 입력에 같은 결과가 나오고, 계산 중 네트워크 요청이 없습니다.</p><p class="src" style="margin-top:1cqh">근거: DECISIONS.md v15, lib/electricity/, tests/electricity.test.ts</p></div><div class="card"><h3>키가 없어도 깨지지 않게</h3><p>공공데이터·외부 API 키가 없으면 내장 참고가나 예시 데이터로 대신하고, 화면에 그 사실을 표시합니다.</p><p class="src" style="margin-top:1cqh">근거: DECISIONS.md v3 P5, docs/API_FALLBACKS.md</p></div><div class="card"><h3>단정하지 않는 화면</h3><p>라벨 판독 결과는 &#x27;이렇게 읽었어요&#x27;로만 보여주고, 사용자가 직접 &#x27;내 에어컨이 맞아요&#x27;를 눌러야 적용됩니다.</p><p class="src" style="margin-top:1cqh">근거: DECISIONS.md v16, 228fdd7</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>오픈뱅킹 테스트베드 이용 승인이 심사 전까지 나지 않았습니다.</td><td>분류·집계 코드는 그대로 두고 손으로 만든 가상 거래 16건으로 미리보기를 만들었습니다. 화면에 &#x27;예시 데이터 · 실제 연동 아님&#x27;을 붙였습니다.</td><td class="small">d950193, DECISIONS.md v18</td></tr><tr><td>React StrictMode에서 계산기 입력값이 저장소에서 복원되자마자 초기값으로 덮였습니다.</td><td>저장 시점을 ref가 아닌 hydrated 상태로 막아 복원 뒤에만 저장하게 했습니다.</td><td class="small">e76d118, DECISIONS.md v15</td></tr><tr><td>라벨 판독 기능 셀프 리뷰에서 23건이 지적됐고 15건이 실제 결함이었습니다(시리얼 마스킹 우회, 냉방능력을 소비전력으로 오인 등).</td><td>마스킹 정규식과 교차 가드를 다시 짜고 회귀 테스트 5건을 추가했습니다.</td><td class="small">228fdd7, DECISIONS.md v16</td></tr><tr><td>가져온 쇼케이스 코드의 Tailwind 불투명도 값 일부가 CSS로 생성되지 않았습니다.</td><td>값을 5단위 표준 스케일로 맞췄습니다.</td><td class="small">8b577ce, DECISIONS.md v9 P2</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>55</b></td><td>단위 테스트 케이스 (파일 3개)</td><td class="small">grep -cE &quot;^\s*(it|test)\(&quot; tests/*.ts → 15 + 26 + 14</td></tr><tr><td><b>8</b></td><td>응답 회귀 평가 케이스</td><td class="small">evals/cases.json (배열 길이 8)</td></tr><tr><td><b>5</b></td><td>쇼케이스 시나리오</td><td class="small">DECISIONS.md v17, README.md</td></tr><tr><td><b>55</b></td><td>커밋, 26일</td><td class="small">git log 2026-06-20 ~ 2026-07-15</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">이승준이 정한 것: 문제 정의와 공모전 출품, 단계별 업그레이드 지시(v3 프롬프트의 불변 원칙), 팔레트 교체와 &#x27;실제 앱&#x27; 리디자인, AI로 만든 티 제거 같은 방향 전환. 에이전트가 한 것: 55개 커밋 전부의 구현, 설계 결정 기록, 셀프 리뷰와 테스트. 출품 설명서도 &#x27;개발 도구: Claude Code(기획~구현~테스트 전 과정을 대화형 프롬프트로 진행)&#x27;라고 적고 있습니다.</p><p class="small">커밋 세는 법: git log --format=&#x27;%an|%ae|%(trailers:key=Co-authored-by,valueonly,separator=;)&#x27; — 55개 전부 작성자 &#x27;Claude &lt;noreply@anthropic.com&gt;&#x27;. Codex·OpenAI 흔적 없음. 사람 계정으로 작성된 커밋은 0개이며, 이승준의 지시는 DECISIONS.md의 &#x27;사용자 지시&#x27; 항목으로만 남아 있음.</p></div><p class="src">근거: git log 작성자 55/55 Claude, DECISIONS.md v4·v5·v6 &#x27;사용자 지시&#x27;, docs/SUBMISSION.md &#x27;사용 AI툴&#x27;</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>주거비 분석은 오픈뱅킹 테스트베드 승인 전이라 예시 데이터로만 동작합니다.</li><li>책임 판단·계약서 검토는 참고 정보이며 법률 자문이 아니라고 화면에 표시합니다.</li><li>next@14 보안 권고 1건은 메이저 업그레이드가 필요해 마감 전 보류했습니다. CSP도 TODO로 남아 있습니다.</li><li>응답 평가(evals)는 실제 API를 호출하는 수동 실행이며 CI가 없습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>&#x27;외부 리뷰&#x27;(v7)를 누가 했는지는 저장소에 없습니다. 사람인지 다른 AI 세션인지 알 수 없어 &#x27;외부 리뷰&#x27;로만 적었습니다.</li><li>이승준이 지시를 어떤 문장으로 했는지는 DECISIONS.md의 요약(&#x27;사용자 지시&#x27;)으로만 알 수 있습니다. 세션 검색에서는 이 프로젝트의 원래 대화를 찾지 못했습니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드의 &#x27;8 LLM 회귀 평가 케이스&#x27;, &#x27;55 단위 테스트&#x27;는 저장소와 일치합니다.</li><li>카드의 &#x27;4 생활 도우미 입구&#x27;는 README의 &#x27;엔진 1개 + 테마 입구 4개&#x27;에서 온 것으로 보입니다(추정). 현재 라이브 홈은 핵심 기능 4개(집수리·계약서·시세·에어컨 요금) + 생활 도구 3개(장보기·주거비·이사 행정)입니다(라이브 홈, components/home/CoreFeatures.tsx).</li></ul></div></div><p class="src">출처: git log (55 커밋) · README.md · DECISIONS.md (v3–v18) · docs/SUBMISSION.md · evals/README.md, evals/cases.json · tests/*.test.ts · app/ 라우트 · components/AssistWorkspace.tsx, components/ContractChecker.tsx · 라이브 홈 https://nest-jv3h.vercel.app (WebFetch, 2026-12-27) · interactive-portfolio/src/data/projects.ts (nest) · 저장소: github.com/junlee122-bot/junlee122-bot/Nest</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

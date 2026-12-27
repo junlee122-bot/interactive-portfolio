@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>작가시계 · 제작 과정</title>
+<meta name="description" content="작가시계의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.07.13 – 09.25.">
+<meta name="deck-title" content="작가시계 · 제작 과정 (2026.07.13 – 09.25)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/1eebc0a.jpg" alt="작가시계 화면. 오후 10시 50분과 그 시각이 들어간 문장">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 아카이브·리서치 · 2026.07.13 – 09.25</div>
+<h1>작가시계</h1>
+<p class="lead">지금 이 시각이 들어간 문학의 한 문장으로 매분을 읽는 시계입니다.</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>지금 이 시각이 들어간 문학의 한 문장으로, 매분을 읽는 시계.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>1,440</b><span>하루 모든 분의 문장</span></div><div class="card"><b>1,440</b><span>출전을 전수 대조한 번역 문장</span></div><div class="card"><b>26</b><span>테스트 케이스 (파일 3개)</span></div><div class="card"><b>5</b><span>GitHub Actions 워크플로 (CI·Pages·Android·데스크톱·펌웨어)</span></div><div class="card"><b>5</b><span>릴리스 태그 v1.0.0–v1.4.0</span></div></div><p class="small"><b>내 역할</b> 앱 재작성 · 데이터 감사 · Android · 재디자인<br><b>기술</b> Vanilla JS · PWA · Capacitor · Python · GitHub Actions<br><b>커밋</b> 34개 (Claude Code 3, 사람 계정 31) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">하루 1,440분 모두에 출처가 분명한 문장을 붙이고, 인용 권리가 확인된 것만 내보내는 일이었습니다. 원작자의 시계를 이어받아 앱을 다시 쓰고 데이터를 전수 감사했습니다.</p><ul class="small" style="margin-top:2cqh"><li>분 단위 문장, 같은 분의 다른 문장, 시각 탐색·즐겨찾기·공유</li><li>설치형 PWA와 CI에서 서명 빌드되는 Android 앱</li><li>gyuminlee-repo/author-clock에서 출발 — 펌웨어·데스크톱·초기 PWA는 원작자 작업</li></ul></div><figure><img src="img/live.jpg" alt="지금 배포된 화면. 현재 시각이 들어간 문장을 시계 옆에 띄웁니다." loading="lazy"><figcaption>지금 배포된 화면. 현재 시각이 들어간 문장을 시계 옆에 띄웁니다.</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.07.13 – 09.25, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="작가시계 주별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>작가시계 주별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="66.8" y="30.0" width="54.7" height="220.0" rx="3" fill="#2f4a86"><title>2026-07-06 주 · 20개</title></rect><text x="94.2" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">20</text><text x="94.2" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/06</text><rect x="135.2" y="151.0" width="54.7" height="99.0" rx="3" fill="#2f4a86"><title>2026-07-13 주 · 9개</title></rect><text x="162.5" y="145.0" text-anchor="middle" font-size="12" fill="#23263a">9</text><text x="162.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/13</text><rect x="203.5" y="228.0" width="54.7" height="22.0" rx="3" fill="#2f4a86"><title>2026-07-20 주 · 2개</title></rect><text x="230.8" y="222.0" text-anchor="middle" font-size="12" fill="#23263a">2</text><text x="230.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/20</text><text x="299.2" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="299.2" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/27</text><text x="367.5" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="367.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">08/03</text><text x="435.8" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="435.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">08/10</text><text x="504.2" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="504.2" y="268" text-anchor="middle" font-size="11" fill="#5f6273">08/17</text><text x="572.5" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="572.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">08/24</text><text x="640.8" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="640.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">08/31</text><text x="709.2" y="244.0" text-anchor="middle" font-size="12" fill="#23263a">0</text><text x="709.2" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/07</text><rect x="750.2" y="239.0" width="54.7" height="11.0" rx="3" fill="#2f4a86"><title>2026-09-14 주 · 1개</title></rect><text x="777.5" y="233.0" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="777.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/14</text><rect x="818.5" y="228.0" width="54.7" height="22.0" rx="3" fill="#2f4a86"><title>2026-09-21 주 · 2개</title></rect><text x="845.8" y="222.0" text-anchor="middle" font-size="12" fill="#23263a">2</text><text x="845.8" y="268" text-anchor="middle" font-size="11" fill="#5f6273">09/21</text><text x="50" y="292" font-size="12" fill="#5f6273">주별 커밋 수 (주 시작일 기준)</text></svg></figure><div class="steps"><div class="card"><div class="when">07.06–07.08</div><p>출발점: 원작자의 작업</p></div><div class="card"><div class="when">07.13–07.15</div><p>앱 재작성과 데이터 감사</p></div><div class="card"><div class="when">07.15</div><p>Android 앱과 거실 시계 디자인</p></div><div class="card"><div class="when">07.20–07.21</div><p>계기판 UI와 병렬 시안</p></div><div class="card"><div class="when">09.15–09.25</div><p>읽기 화면 v1.4</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.06–07.08</div><h3>출발점: 원작자의 작업</h3><p>원작자가 한국어 작가 시계 웹, 1,440분 문장 채우기, 거치용 PWA, ESP32-S3 펌웨어, Tauri 데스크톱 앱을 만들었습니다. 이 구간은 이승준의 작업이 아닙니다.</p><p class="src" style="margin-top:1cqh">근거: e1759f7, cfe8729, ab42dbc, caeb700, d6893d5 (작성자 gyuminlee-repo 계정)</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.13–07.15</div><h3>앱 재작성과 데이터 감사</h3><p>원작 자산을 보존한 채 앱을 다시 쓰고, 번역 1,440개의 출전을 전수 대조하는 감사와 재현 검사, CI 빌드, 권리 고지를 넣었습니다. v1.0.0을 Vercel에 배포했습니다.</p><p class="src" style="margin-top:1cqh">근거: e7049b2 (57개 파일), af990fe, ad8c1b5 (PR #1), c552897 (v1.0.0)</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.15</div><h3>Android 앱과 거실 시계 디자인</h3><p>Capacitor로 Android 앱을 만들고 CI에서 서명된 APK를 내도록 했습니다. 거실에 세워 두는 시계 화면을 다듬었습니다.</p><p class="src" style="margin-top:1cqh">근거: d418632, 04ed1bd, 34e6347 (v1.1.0), 00fb80f (PR #2, v1.2.0)</p></div></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.20–07.21</div><h3>계기판 UI와 병렬 시안</h3><p>시계 계기판 UI를 다듬어 v1.3.0을 냈습니다. 같은 무렵 Claude가 활판 인쇄물 콘셉트의 전면 개편안을 별도 브랜치에 만들었습니다.</p><p class="src" style="margin-top:1cqh">근거: 3d3b806 (PR #3, v1.3.0), a92ae66 (브랜치)</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">09.15–09.25</div><h3>읽기 화면 v1.4</h3><p>종이·먹 톤의 읽기 화면과 반응형 컨트롤로 v1.4.0을 main에 넣었습니다. 이후 Claude가 이 디자인 위에서 조판·거치 모드·접근성을 보완했고, 이 보완(v1.4.1)은 아직 main에 병합되지 않았습니다.</p><p class="src" style="margin-top:1cqh">근거: 1eebc0a (PR #4, v1.4.0), 0fbd466, ed45157</p></div></div>
+</section>
+<section class="slide compare">
+<div class="kicker">03 · 화면</div>
+<h2>출발점: 원작자의 화면과 7월 13일 재작성</h2>
+<div class="body"><figure><span class="tag before">원작</span><img src="img/8b814e3.jpg" alt="7월 8일 원작자의 마지막 커밋(8b814e3) 화면. 이 구간은 이승준의 작업이 아닙니다." loading="lazy"><figcaption>7월 8일 원작자의 마지막 커밋(8b814e3) 화면. 이 구간은 이승준의 작업이 아닙니다.</figcaption></figure><figure><span class="tag">재작성</span><img src="img/e7049b2.jpg" alt="7월 13일 이승준이 다시 쓴 앱(e7049b2). 시각과 문장을 나누고 아래에 시각 이동 컨트롤을 붙였습니다." loading="lazy"><figcaption>7월 13일 이승준이 다시 쓴 앱(e7049b2). 시각과 문장을 나누고 아래에 시각 이동 컨트롤을 붙였습니다.</figcaption></figure></div>
+</section>
+<section class="slide gallery" style="--cols:3;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>같은 오후 10시 50분, 세 번의 디자인</h2>
+<div class="body"><figure><img src="img/d418632.jpg" alt="7월 15일 거실 시계 디자인(d418632). 큰 숫자와 오전·오후 표기." loading="lazy"><figcaption>7월 15일 거실 시계 디자인(d418632). 큰 숫자와 오전·오후 표기.</figcaption></figure><figure><img src="img/3d3b806.jpg" alt="7월 20일 계기판 UI(3d3b806, v1.3.0). 시계를 카드 안에 담았습니다." loading="lazy"><figcaption>7월 20일 계기판 UI(3d3b806, v1.3.0). 시계를 카드 안에 담았습니다.</figcaption></figure><figure><img src="img/1eebc0a.jpg" alt="9월 15일 읽기 화면(1eebc0a, v1.4.0). 종이·먹 톤, 지금 main의 화면입니다." loading="lazy"><figcaption>9월 15일 읽기 화면(1eebc0a, v1.4.0). 종이·먹 톤, 지금 main의 화면입니다.</figcaption></figure></div><p class="small">각 커밋을 따로 띄워 같은 시각(?time=22:50)으로 찍었습니다.</p>
+</section>
+<section class="slide compare">
+<div class="kicker">03 · 화면</div>
+<h2>병합하지 않은 두 갈래: Claude가 만든 시안</h2>
+<div class="body"><figure><span class="tag before">시안 7/21</span><img src="img/a92ae66.jpg" alt="7월 21일 활판 인쇄물 콘셉트 전면 개편안(a92ae66). 별도 브랜치에만 있습니다." loading="lazy"><figcaption>7월 21일 활판 인쇄물 콘셉트 전면 개편안(a92ae66). 별도 브랜치에만 있습니다.</figcaption></figure><figure><span class="tag">보완 9/25</span><img src="img/ed45157.jpg" alt="9월 25일 v1.4 위에 조판·거치 모드를 보완한 안(ed45157). 아직 main에 없습니다." loading="lazy"><figcaption>9월 25일 v1.4 위에 조판·거치 모드를 보완한 안(ed45157). 아직 main에 없습니다.</figcaption></figure></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>1,440개 키가 맞아야 빌드된다</h3><p>데이터 감사 스크립트가 분 키 1,440개와 정확한 항목 1,440개를 단언합니다. 데이터가 어긋나면 검사에서 멈춥니다.</p><p class="src" style="margin-top:1cqh">근거: scripts/audit_data.mjs (assert minute_keys === 1440), vercel.json buildCommand &#x27;npm run check &amp;&amp; npm run build:static&#x27;</p></div><div class="card"><h3>권리 검토 전에는 배포하지 않는다</h3><p>GitHub Pages 배포는 저장소 변수 PUBLISH_QUOTE_DATA=approved가 있어야만 시작됩니다.</p><p class="src" style="margin-top:1cqh">근거: .github/workflows/pages.yml (if: vars.PUBLISH_QUOTE_DATA == &#x27;approved&#x27;), README.md</p></div><div class="card"><h3>오전·오후가 불분명하면 그렇게 표시</h3><p>오전·오후 단서가 없는 12시간제 원문은 정밀 코퍼스에서 빼고, 남은 모호한 204개는 앱에 &#x27;오전·오후 미확정&#x27;으로 표시합니다.</p><p class="src" style="margin-top:1cqh">근거: CHANGELOG.md 1.0.0, docs/SOURCE_AUDIT.md</p></div><div class="card"><h3>데스크톱은 오프라인 번들로</h3><p>원작의 Tauri 앱은 원격 웹사이트를 띄우는 래퍼였는데, 필요한 웹 파일만 앱에 넣는 방식으로 바꿨습니다.</p><p class="src" style="margin-top:1cqh">근거: CHANGELOG.md 1.0.0, README.md &#x27;데스크톱 앱&#x27;</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>시각 표현을 찾는 과정에서 부분 일치·복합어·근사 시각 같은 오탐이 섞였습니다.</td><td>오탐을 제거하고, 근사 번역 17개를 원문에 정확한 시각이 있는 항목으로 바꿨습니다.</td><td class="small">CHANGELOG.md 1.0.0</td></tr><tr><td>18:44 자리에 원문이 &#x27;오늘 아침&#x27;인 구절이 들어가 있었습니다.</td><td>저자 공식 샘플의 &#x27;6:44 p.m.&#x27; 구절로 교체했습니다.</td><td class="small">docs/SOURCE_AUDIT.md, CHANGELOG.md 미출시</td></tr><tr><td>PR #4와 Claude의 활판 개편안이 같은 기준점에서 따로 진행돼 디자인이 갈라졌습니다.</td><td>먼저 병합된 PR #4 디자인을 기준으로 브랜치를 재정렬하고, 활판안은 이력으로만 남겼습니다.</td><td class="small">0fbd466</td></tr><tr><td>CI에서 Android Gradle 래퍼가 실행되지 않았습니다.</td><td>래퍼에 실행 권한을 주고 서명 빌드를 붙였습니다.</td><td class="small">04ed1bd, 34e6347</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>1,440</b></td><td>하루 모든 분의 문장</td><td class="small">scripts/audit_data.mjs, docs/SOURCE_AUDIT.md</td></tr><tr><td><b>1,440</b></td><td>출전을 전수 대조한 번역 문장</td><td class="small">docs/SOURCE_AUDIT.md (canonical 1,428 + 별도 출전 12)</td></tr><tr><td><b>26</b></td><td>테스트 케이스 (파일 3개)</td><td class="small">grep으로 셈: tests/app.test.cjs 10, tests/curation.test.mjs 10, tests/test_build_ko_quotes.py def test_ 6</td></tr><tr><td><b>5</b></td><td>GitHub Actions 워크플로 (CI·Pages·Android·데스크톱·펌웨어)</td><td class="small">.github/workflows/</td></tr><tr><td><b>5</b></td><td>릴리스 태그 v1.0.0–v1.4.0</td><td class="small">git tag</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">원작자가 한 것: 첫 웹 시계와 1,440분 데이터, PWA, 펌웨어, 데스크톱 래퍼(커밋 20개). 이승준 계정으로 한 것: 앱 재작성, 출전 감사, Android 앱, UI 개편 PR 4개, Vercel 배포(커밋 11개). Claude가 한 것: 활판 개편 시안과 v1.4.1 보완(커밋 3개, 브랜치).</p><p class="small">커밋 세는 법: git log --all --format=&#x27;%an|%ae|%(trailers…)&#x27;. 사람 31개 = 원작자(gyuminlee-repo 계정 3종) 20개 + 이승준 계정(junlee122-bot) 11개. Claude 3개 = a92ae66, 0fbd466, ed45157(모두 main에 병합되지 않은 브랜치). main만 세면 31개(원작자 20, 이승준 11). 이승준 계정 커밋 11개에는 트레일러가 없어 사람이 직접 했는지 에이전트를 썼는지 이 방법으로는 알 수 없음. Codex·OpenAI 흔적 없음.</p></div><p class="src">근거: git log --all 작성자, NOTICE.md·README.md 크레딧, 0fbd466·ed45157 트레일러</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>현대 작품 인용 중 일부는 권리 검토가 진행 중이라 GitHub Pages 배포는 잠가 두었습니다.</li><li>번역 1,440개 중 1,101개는 오전·오후 근거를 따로 판정하지 않았습니다.</li><li>Claude의 v1.4.1 보완은 브랜치에만 있고 main에는 아직 병합되지 않았습니다.</li><li>Google Play 배포용 AAB와 스토어 등록은 별도 설정이 필요합니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>이승준 계정 커밋 11개는 직접 푸시 7개(그중 e7049b2·af990fe는 agent/complete-writer-clock 브랜치)와 PR 병합 4개(#1–#4)입니다. 브랜치 이름으로 보아 에이전트 작업일 가능성이 있지만(추정), 트레일러가 없어 어떤 도구인지(Claude·Codex 등) 확인할 수 없습니다.</li><li>라이브 사이트(writerclock.vercel.app)가 main(v1.4.0)을 배포하는지 브랜치(v1.4.1)를 배포하는지는 확인하지 못했습니다. 화면에 버전 표기가 없습니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드 크레딧 &#x27;펌웨어·데스크톱 앱·초기 PWA는 원작자의 작업&#x27;은 저장소와 맞습니다. 다만 이승준 쪽 e7049b2에서 데스크톱 앱을 오프라인 번들로 바꾸고 펌웨어 재현 빌드·CI를 추가했습니다(CHANGELOG 1.0.0).</li><li>카드 기간 &#x27;2026.07 – 09&#x27;은 이승준 작업(07.13–09.25)과 맞습니다. 저장소 이력은 원작자 커밋으로 07.06에 시작합니다.</li><li>저장소의 assets/og-image.png는 원작자 커밋(e3352d8)이라 이승준의 화면으로 쓰지 않는 것이 맞습니다.</li></ul></div></div><p class="src">출처: git log --all (34 커밋), git tag · README.md, CHANGELOG.md, NOTICE.md · docs/SOURCE_AUDIT.md · scripts/audit_data.mjs · tests/ · github/workflows/pages.yml 외 4개 · assets/app.js (time 파라미터) · 라이브 https://writerclock.vercel.app/ (WebFetch, 2026-12-27) · interactive-portfolio/src/data/projects.ts (writerclock) · 저장소: github.com/junlee122-bot/junlee122-bot/writerclock</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

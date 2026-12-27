@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clockwise · 제작 과정</title>
+<meta name="description" content="Clockwise의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.05.11 – 06.09.">
+<meta name="deck-title" content="Clockwise · 제작 과정 (2026.05.11 – 06.09)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="/work/clockwise.jpg" alt="Clockwise 개발 업데이트 노트 첫 화면">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 데이터·의사결정 · 2026.05.11 – 06.09</div>
+<h1>Clockwise</h1>
+<p class="lead">남은 시간과 인원, 하고 싶은 것을 고르면 검증된 장소로 시간에 맞는 코스를 짭니다.</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>남은 시간만 말하면, 검증된 장소로 동선이 완성됩니다.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>2,275</b><span>교차 검증한 음식점</span></div><div class="card"><b>5,452</b><span>6개 지역 관광 데이터</span></div><div class="card"><b>78,180</b><span>30일 혼잡 예측 행</span></div><div class="card"><b>1,568</b><span>무장애 관광지</span></div><div class="card"><b>19</b><span>노트에 기록한 개발 단계</span></div></div><p class="small"><b>내 역할</b> 기획 · 데이터 파이프라인 설계 · 앱 개발 총괄<br><b>기술</b> React Native · Supabase · Kakao Local API · Google Maps SDK · TourAPI<br><b>커밋</b> 5개 (사람 계정 5) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">&#x27;2시간, 둘이서, 데이트.&#x27; 조건 세 개면 코스가 나와야 한다고 봤습니다. 광고가 아닌 신호로 고른 장소를 주어진 시간 안에 흐르는 코스로 엮는 것이 목표였고, 추천보다 그 근거가 되는 데이터를 먼저 쌓았습니다.</p><ul class="small" style="margin-top:2cqh"><li>시간 슬라이더(30분~24시간)·인원·카테고리·위치를 받아 코스 생성</li><li>통화량·정부 인증·30년 노포 같은 &#x27;광고 아닌 신호&#x27;로 장소 검증</li><li>한국관광공사 2026 관광 프롬프톤 출품</li></ul></div><figure><img src="img/notes-top.jpg" alt="공개 개발 노트 첫 화면 &quot;처음부터 지금까지, 하나도 빠짐없이&quot;. 앱 자체는 비공개입니다." loading="lazy"><figcaption>공개 개발 노트 첫 화면 &quot;처음부터 지금까지, 하나도 빠짐없이&quot;. 앱 자체는 비공개입니다.</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.05.11 – 06.09, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="Clockwise 날짜별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>Clockwise 날짜별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="64.5" y="30.0" width="32.0" height="220.0" rx="3" fill="#2f4a86"><title>2026-05-22 · 3개</title></rect><text x="80.5" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">3</text><text x="80.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">05/22</text><text x="162.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">05/24</text><rect x="228.5" y="176.7" width="32.0" height="73.3" rx="3" fill="#2f4a86"><title>2026-05-26 · 1개</title></rect><text x="244.5" y="170.7" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="244.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">05/26</text><text x="326.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">05/28</text><text x="408.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">05/30</text><text x="490.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/01</text><text x="572.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/03</text><text x="654.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/05</text><text x="736.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/07</text><text x="818.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/09</text><rect x="843.5" y="176.7" width="32.0" height="73.3" rx="3" fill="#2f4a86"><title>2026-06-10 · 1개</title></rect><text x="859.5" y="170.7" text-anchor="middle" font-size="12" fill="#23263a">1</text><text x="859.5" y="268" text-anchor="middle" font-size="11" fill="#5f6273">06/10</text><text x="50" y="292" font-size="12" fill="#5f6273">날짜별 커밋 수 (기본 브랜치, 한국 시간)</text></svg></figure><div class="steps"><div class="card"><div class="when">05.11–05.17</div><p>뼈대와 추천 엔진</p></div><div class="card"><div class="when">05.17–05.22</div><p>진짜 데이터로 채우기</p></div><div class="card"><div class="when">05.23–05.29</div><p>데이터 융합과 6개 지역</p></div><div class="card"><div class="when">05.30–06.06</div><p>포용과 예측</p></div><div class="card"><div class="when">06.09</div><p>프롬프톤 출품</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">05.11–05.17</div><h3>뼈대와 추천 엔진</h3><p>이름을 near90에서 Clockwise로 바꾸고 로그인·테이블·카카오 장소 검색·구글 지도를 붙였습니다. 시간·인원·카테고리·위치로 코스를 짜는 추천 엔진과 결과 타임라인, 보관함을 만들었습니다.</p><p class="src" style="margin-top:1cqh">근거: index.html PHASE 0 ~ 3-6</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">05.17–05.22</div><h3>진짜 데이터로 채우기</h3><p>SK 통화량 음식점 389곳, 관광공사 관광지·맛집 1,533곳, 행정안전부 모범음식점 920곳을 모으고 여행 탭을 단계별로 쌓았습니다.</p><p class="src" style="margin-top:1cqh">근거: index.html PHASE 3-A, 3-B, 3-D, B-2</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">05.23–05.29</div><h3>데이터 융합과 6개 지역</h3><p>세 신호를 하나로 합친 검증 음식점 2,275곳, 분위기 카페 75곳을 만들고, 부산·강원·경주·인천을 더해 관광 데이터 5,452건과 한국 지도 메인 화면을 만들었습니다.</p><p class="src" style="margin-top:1cqh">근거: index.html PHASE B-1, B-3, 6-REGION</p></div></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">05.30–06.06</div><h3>포용과 예측</h3><p>무장애 1,568곳, 반려동물 동반 213곳, 코리아둘레길 261개 코스, 웰니스 175곳, 30일 혼잡 예측 78,180행을 차례로 붙였습니다.</p><p class="src" style="margin-top:1cqh">근거: index.html PHASE BARRIER, PET, DURUNUBI, WELLNESS, CONGEST</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">06.09</div><h3>프롬프톤 출품</h3><p>앱의 데이터와 추천 로직을 ennoia Studio 위의 대화형 AI 에이전트로 옮겨 마감(6/10)에 맞췄습니다.</p><p class="src" style="margin-top:1cqh">근거: index.html CONTEST 1, 1f8be57</p></div></div>
+</section>
+<section class="slide compare">
+<div class="kicker">03 · 화면</div>
+<h2>개발 노트로 남긴 과정</h2>
+<div class="body"><figure><span class="tag before">5월 중순</span><img src="img/notes-early.jpg" alt="앞부분. 앱 이름을 정하고 데이터를 붙인 단계별 기록." loading="lazy"><figcaption>앞부분. 앱 이름을 정하고 데이터를 붙인 단계별 기록.</figcaption></figure><figure><span class="tag">5월 말</span><img src="img/notes-mid.jpg" alt="중간. 여행 탭과 데이터 확장 단계." loading="lazy"><figcaption>중간. 여행 탭과 데이터 확장 단계.</figcaption></figure></div><p class="small">노트는 단계마다 &quot;실제 영향&quot;을 함께 적어 둡니다. 이 노트 한 장이 공개된 유일한 결과물입니다.</p>
+</section>
+<section class="slide cols-2">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>출처가 다른 데이터를 한 풀로</h3><p>통화량·모범음식점·30년 노포를 좌표 50m와 이름으로 묶고, 잡힌 신호를 모두 sources에 남겨 결과 화면의 검증 뱃지로 보여줬습니다.</p><p class="src" style="margin-top:1cqh">근거: index.html PHASE B-1</p></div><div class="card"><h3>사진은 한 번만 받아 우리 저장소에</h3><p>Google Places 사진을 한 번 받아 Supabase Storage에 두고, 앱에는 외부 API 키가 닿지 않게 했습니다.</p><p class="src" style="margin-top:1cqh">근거: index.html PHASE B-3</p></div><div class="card"><h3>지역마다 다른 혼잡 기준</h3><p>서울은 평균 집중률이 57.7로 높아 기준을 40/80으로, 나머지 5개 지역은 30/70으로 따로 잡았습니다.</p><p class="src" style="margin-top:1cqh">근거: index.html PHASE CONGEST</p></div><div class="card"><h3>&#x27;예약&#x27;에서 &#x27;저장&#x27;으로</h3><p>처음 계획한 예약 기능을, 마음에 든 코스를 보관함에 저장하는 기능으로 바꿨습니다.</p><p class="src" style="margin-top:1cqh">근거: index.html PHASE 3-4</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>React Native에는 DOMParser가 없어 둘레길 GPX 파일을 읽을 수 없었습니다.</td><td>정규식으로 좌표를 뽑고 300포인트로 줄여 코스마다 미니 지도를 그렸습니다.</td><td class="small">index.html PHASE DURUNUBI</td></tr><tr><td>30일 집중률 데이터가 관광지와 이름으로 잘 맞지 않았습니다.</td><td>시군구 정확 일치 후 정규화 매칭의 2단계로 1,271건(51.2%)을 연결했습니다.</td><td class="small">index.html PHASE CONGEST</td></tr><tr><td>지도 마커가 깜빡이고 위치가 어긋났습니다.</td><td>빈 지도→마커→바텀시트→경로선 순서로 쌓은 뒤 마커 안정화 단계를 따로 두었습니다.</td><td class="small">index.html PHASE 2 (2-A~2-F)</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>2,275</b></td><td>교차 검증한 음식점</td><td class="small">index.html PHASE B-1</td></tr><tr><td><b>5,452</b></td><td>6개 지역 관광 데이터</td><td class="small">index.html PHASE 6-REGION</td></tr><tr><td><b>78,180</b></td><td>30일 혼잡 예측 행</td><td class="small">index.html PHASE CONGEST</td></tr><tr><td><b>1,568</b></td><td>무장애 관광지</td><td class="small">index.html PHASE BARRIER</td></tr><tr><td><b>19</b></td><td>노트에 기록한 개발 단계</td><td class="small">index.html의 PHASE 표기 수 (grep -c PHASE)</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>앱 저장소는 비공개입니다. 이 자료는 공개된 업데이트 노트에만 근거합니다.</li><li>장소 간 이동 시간은 실제 경로가 아닌 거리(Haversine) 기반 추정입니다.</li><li>반려동물 데이터는 모았지만 노트 기준으로 화면 표시는 &#x27;설계 예정&#x27;입니다.</li><li>공개 노트의 마지막 카드(CONTEST 1)는 HTML이 중간에서 끊겨 있습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>앱을 누가(사람·Claude·Codex) 구현했는지는 비공개 저장소라 알 수 없어 역할 나눔 슬라이드는 뺐습니다. 노트에는 출품 에이전트의 모델이 Claude Sonnet 계열이라고만 적혀 있습니다.</li><li>기간은 노트에 적힌 단계 날짜를 썼습니다. 앱 저장소의 실제 커밋 날짜와는 다를 수 있습니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드 기간 &#x27;2026.05 – 06&#x27;은 노트 날짜(05.11–06.09)와 일치합니다.</li><li>노트 배너의 &#x27;9개월 작업한 정체성&#x27;은 노트의 단계 날짜(약 한 달)와 맞지 않습니다. 자료에는 쓰지 않았습니다.</li><li>카드의 &#x27;출처가 다른 11종 데이터&#x27;는 노트 Chapter 4 제목(&#x27;11종 데이터 융합&#x27;)과 같습니다. 11종의 목록은 노트에 명시돼 있지 않습니다.</li></ul></div></div><p class="src">출처: junlee122-bot/clockwise-updates index.html (현재판 1f8be57) · git log (5 커밋) 및 git show 1f8be57 (단계 상태 &#x27;진행 중&#x27;→&#x27;완료&#x27; 갱신) · interactive-portfolio/src/data/projects.ts (clockwise) · 저장소: github.com/junlee122-bot/junlee122-bot/clockwise-updates</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

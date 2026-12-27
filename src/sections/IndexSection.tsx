@@ -1,15 +1,21 @@
 import IconChevronRightLine from '@karrotmarket/react-monochrome-icon/IconChevronRightLine'
 import { Badge, Icon, Text } from '@seed-design/react'
 import { useState } from 'react'
-import { Chip } from 'seed-design/ui/chip'
 import { SectionHeading } from '../components/SectionHeading'
 import { categoryLabels, projects, type ProjectCategory } from '../data/projects'
+import { TabPill } from '../motion/TabPill'
 
 type Filter = 'all' | ProjectCategory
 
 const filters: Filter[] = ['all', 'ai', 'data', 'game', 'archive']
 
-export function IndexSection({ onOpenProject }: { onOpenProject: (slug: string) => void }) {
+export function IndexSection({
+  onOpenDeck,
+  onOpenProject,
+}: {
+  onOpenDeck: (slug: string) => void
+  onOpenProject: (slug: string) => void
+}) {
   const [filter, setFilter] = useState<Filter>('all')
   const visible = filter === 'all' ? projects : projects.filter((project) => project.category === filter)
 
@@ -23,28 +29,32 @@ export function IndexSection({ onOpenProject }: { onOpenProject: (slug: string) 
           id="index-title"
           eyebrow="All projects"
           title="전체 작업"
-          description="지금까지 만든 것들입니다. 공개 저장소와 공개 배포를 기준으로 정리했고, 비공개 저장소는 공개된 화면으로 확인되는 내용만 담았습니다."
+          description="지금까지 만든 것들입니다. 공개 저장소와 공개 배포를 기준으로 정리했고, 비공개 저장소는 공개된 화면으로 확인되는 내용만 담았습니다. 줄을 누르면 제작 과정 발표 자료가, 요약을 누르면 짧은 소개가 열립니다."
         />
 
-        <Chip.RadioRoot
-          value={filter}
-          onValueChange={(value) => setFilter(value as Filter)}
-          aria-label="분야로 거르기"
-          className="index-filters"
-        >
-          {filters.map((value) => (
-            <Chip.RadioItem key={value} value={value} size="medium" variant="outlineStrong">
-              <Chip.Label>
-                {value === 'all' ? '전체' : categoryLabels[value]} {countFor(value)}
-              </Chip.Label>
-            </Chip.RadioItem>
-          ))}
-        </Chip.RadioRoot>
+        <div className="index-filters">
+          <TabPill
+            label="분야로 거르기"
+            value={filter}
+            onChange={setFilter}
+            options={filters.map((value) => ({
+              value,
+              label: value === 'all' ? '전체' : categoryLabels[value],
+              count: countFor(value),
+            }))}
+          />
+        </div>
 
         <ul className="project-index" aria-live="polite">
           {visible.map((project) => (
-            <li key={project.slug}>
-              <button type="button" className="project-row" onClick={() => onOpenProject(project.slug)}>
+            <li key={project.slug} className="project-row-wrap">
+              <button
+                type="button"
+                className="project-row"
+                onClick={() => (project.deck ? onOpenDeck(project.slug) : onOpenProject(project.slug))}
+                aria-label={`${project.name}: ${project.tagline}. 발표 자료 열기`}
+              >
+                {project.image && <img className="project-row__thumb" src={project.image} alt="" loading="lazy" />}
                 <span className="project-row__period">{project.period}</span>
                 <span className="project-row__main">
                   <Text textStyle="t5Bold">{project.name}</Text>
@@ -60,6 +70,9 @@ export function IndexSection({ onOpenProject }: { onOpenProject: (slug: string) 
                   ))}
                 </span>
                 <Icon svg={<IconChevronRightLine />} size="x5" color="fg.neutralSubtle" />
+              </button>
+              <button type="button" className="project-row__summary" onClick={() => onOpenProject(project.slug)}>
+                요약
               </button>
             </li>
           ))}

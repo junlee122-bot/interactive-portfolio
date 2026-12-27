@@ -1,5 +1,6 @@
 import { Badge, Text } from '@seed-design/react'
 import { useEffect, useState } from 'react'
+import { ActionButton } from 'seed-design/ui/action-button'
 import { Callout } from 'seed-design/ui/callout'
 import { DialogBody, DialogContent, DialogFooter, DialogRoot } from 'seed-design/ui/dialog'
 import { TabsContent, TabsList, TabsRoot, TabsTrigger } from 'seed-design/ui/tabs'
@@ -9,9 +10,10 @@ import { ProjectLinks } from './ProjectLinks'
 interface ProjectDialogProps {
   project: Project | null
   onClose: () => void
+  onOpenDeck: (slug: string) => void
 }
 
-export function ProjectDialog({ project, onClose }: ProjectDialogProps) {
+export function ProjectDialog({ project, onClose, onOpenDeck }: ProjectDialogProps) {
   // Keep the last project rendered while the exit animation runs.
   const [shown, setShown] = useState<Project | null>(project)
   const [tab, setTab] = useState('overview')
@@ -55,6 +57,17 @@ export function ProjectDialog({ project, onClose }: ProjectDialogProps) {
 
             {shown.image && (
               <img className="project-dialog__image" src={shown.image} alt={shown.imageAlt ?? ''} loading="lazy" />
+            )}
+
+            {shown.deck && (
+              <div className="project-dialog__deck">
+                <Text as="p" textStyle="t4Regular" color="fg.neutralMuted">
+                  화면과 단계별 기록을 담은 제작 과정 발표 자료가 있습니다.
+                </Text>
+                <ActionButton variant="brandSolid" size="medium" onClick={() => onOpenDeck(shown.slug)}>
+                  발표 자료로 보기
+                </ActionButton>
+              </div>
             )}
 
             <TabsRoot value={tab} onValueChange={setTab} triggerLayout="fill" size="medium">

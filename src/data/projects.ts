@@ -31,6 +31,8 @@ export interface Project {
   engineering: ProjectDetail[]
   limits: string[]
   credit?: string
+  /** Slide deck of the making-of, under public/case-studies. */
+  deck?: string
   links: ProjectLink[]
 }
 
@@ -196,16 +198,16 @@ export const projects: Project[] = [
     slug: 'joseon-cqb',
     name: 'JOSEON-CQB',
     tagline: '창호지는 엄폐물이 아니다. 조선 목조 건축 속 브라우저 FPS.',
-    period: '2026.07 – 09',
+    period: '2026.07 – 12',
     category: 'game',
     role: '기술 디렉션 · 작업 명세 · 검증 게이트 설계',
-    badges: ['플레이 가능 빌드', '218 커밋'],
+    badges: ['플레이 가능 빌드', '340 커밋'],
     featured: true,
     image: '/work/joseon-cqb.jpg',
     imageAlt: 'JOSEON-CQB 게임 화면. 조선 목조 건물이 늘어선 마당',
     stack: ['three.js', 'Vanilla JS', 'Vite', 'Playwright', 'node:test'],
     numbers: [
-      { value: '11/11', label: '재실행해도 바이트까지 같은 샷' },
+      { value: '24/24', label: '재실행해도 바이트까지 같은 샷(12샷×2회)' },
       { value: '30', label: '고정된 재질×무기 관통 조합' },
       { value: '0', label: '플레이 중 셰이더 컴파일' },
     ],
@@ -213,7 +215,7 @@ export const projects: Project[] = [
       '재질마다 관통이 달라지는 전투는, 한 번 맞춘 손맛이 다음 수정에서 무너지기 쉽습니다. 그래서 게임보다 먼저 “아무것도 깨지지 않았다”를 증명하는 장치를 만들었습니다.',
     built: [
       '그레이박스 맵, 무기 3종, 재질별 관통 탄도, 총구화염·데칼·예광',
-      '텍스처와 메시 전부를 코드로 생성해 외부 에셋 라이선스가 없는 구조',
+      '건축과 재질을 코드로 절차 생성하는 구조(총성 등 일부 소리는 CC0 녹음)',
       'BVH·CCD 기반 강체 물리',
     ],
     engineering: [
@@ -232,7 +234,7 @@ export const projects: Project[] = [
     ],
     limits: [
       '배포 빌드는 플레이 확인용이며, 게이트 검증 대상이 아니라고 화면 상단에 밝혀 두었습니다.',
-      '캐릭터·적 AI·사운드가 들어가기 전인 v0 단계입니다.',
+      '인물과 교전은 12월 룩 시험 빌드에만 있고, 기본 빌드에는 아직 적 AI가 없습니다.',
     ],
     links: [
       { label: '플레이', href: 'https://joseon-cqb.vercel.app/' },
@@ -336,7 +338,7 @@ export const projects: Project[] = [
     slug: 'seokmun',
     name: '석문 Studio',
     tagline: '비석과 탁본을 나란히 펼치고, 근거가 있을 때만 글자를 복원합니다.',
-    period: '2026.07',
+    period: '2026.07 – 09',
     category: 'archive',
     role: '연구 흐름 설계 · 엔진 설계 · 검증',
     badges: ['연구 도구 프로토타입', '가상 데모 데이터'],
@@ -345,8 +347,8 @@ export const projects: Project[] = [
     imageAlt: '석문 Studio에서 고구려·초기 신라 비문을 비교하는 화면',
     stack: ['Next.js', 'React Three Fiber', 'Fastify', 'SQLite', 'Zod', 'Playwright'],
     numbers: [
-      { value: '65+', label: '엔진 테스트' },
-      { value: '38', label: 'API 테스트' },
+      { value: '123', label: '엔진 테스트' },
+      { value: '82', label: 'API 테스트' },
       { value: '3D', label: '사광·돋보기 판독 뷰' },
     ],
     problem:
@@ -387,7 +389,7 @@ export const projects: Project[] = [
     numbers: [
       { value: '8', label: '플레이 가능한 전투' },
       { value: '6', label: '동료 로스터' },
-      { value: '250+', label: '테스트 케이스' },
+      { value: '382', label: '테스트 (마지막 기록 실행)' },
     ],
     problem:
       '긴 세계관을 게임으로 옮기면 장면과 대화와 전투가 따로 놀기 쉽습니다. 하나의 저장 데이터 위에서 이야기의 선택이 전투를 바꾸고, 전투의 결과가 다시 이야기로 돌아오게 설계했습니다.',
@@ -523,7 +525,7 @@ export const projects: Project[] = [
     tagline: '대기열 · 재고 · 집기 배치를 시뮬레이션해, 팝업스토어 운영을 다시 짭니다.',
     period: '2026.07',
     category: 'data',
-    role: '팀 프로젝트 · 시뮬레이션 앱 구현',
+    role: '팀 프로젝트 · 시뮬레이션 앱 구현(Claude Code)',
     badges: ['대학 운영관리 수업 팀 프로젝트'],
     image: '/work/spao.jpg',
     imageAlt: '팝업스토어 혼잡도 히트맵',
@@ -562,7 +564,10 @@ export const projects: Project[] = [
       { title: '과장 표현 스캐너', body: '“원형 복원”처럼 근거를 넘어서는 표현을 금지어로 막았습니다.' },
     ],
     limits: ['칸 간격 · 높이 등 일부 형상은 DEMO 자리표시이며, 엄격 모드는 출처 확인 전까지 의도적으로 실패 상태입니다.'],
-    links: [{ label: '코드', href: gh('archi') }],
+    links: [
+      { label: '뷰어', href: 'https://junlee122-bot.github.io/archi/' },
+      { label: '코드', href: gh('archi') },
+    ],
   },
   {
     slug: 'flim',
@@ -708,8 +713,11 @@ export const projects: Project[] = [
     problem: '서버 비용을 더하지 않고, 이미 쓰는 Notion을 파일 저장소로 바꿨습니다.',
     built: ['업로드 · 분류 · 검색 · 미리보기, HMAC 서명 세션 쿠키'],
     engineering: [],
-    limits: ['개인용으로 설계했고, 멤버 공유는 계획 단계입니다.'],
-    links: [{ label: '코드', href: gh('Zokbo') }],
+    limits: [
+      '개인용으로 설계했고, 멤버 공유는 계획 단계입니다.',
+      '2026년 10월 1일 저장소에서 앱 파일을 지웠습니다. 코드 링크는 지우기 전 마지막 커밋을 가리킵니다.',
+    ],
+    links: [{ label: '코드(삭제 전)', href: `${gh('Zokbo')}/tree/dbc012f` }],
   },
   {
     slug: 'iron-dominion',
@@ -727,5 +735,14 @@ export const projects: Project[] = [
     links: [{ label: '코드', href: gh('fas') }],
   },
 ]
+
+const deckPaths: Record<string, string> = {
+  mayura: '/case-studies/mayura/index.html',
+  beomdew: '/case-studies/beomdew-valley/index.html',
+}
+
+for (const project of projects) {
+  project.deck = deckPaths[project.slug] ?? `/case-studies/${project.slug}/index.html`
+}
 
 export const featuredProjects = projects.filter((project) => project.featured)

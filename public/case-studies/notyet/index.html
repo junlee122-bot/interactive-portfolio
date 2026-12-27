@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOTYET · 제작 과정</title>
+<meta name="description" content="NOTYET의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.07.14 – 07.20.">
+<meta name="deck-title" content="NOTYET · 제작 과정 (2026.07.14 – 07.20)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/home.jpg" alt="NOTYET 화면">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · 아카이브·리서치 · 2026.07.14 – 07.20</div>
+<h1>NOTYET — Department of Possible Things</h1>
+<p class="lead">아직 없는 것들에 설득력 있는 형태를 주는 이중 언어 아카이브입니다.</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>아직 없는 것들에 설득력 있는 형태를. 스페큘러티브 디자인 아카이브.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>5</b><span>가상 제안(케이스 스터디)</span></div><div class="card"><b>30</b><span>챕터</span></div><div class="card"><b>52</b><span>산출물(artifact)</span></div><div class="card"><b>2</b><span>언어(영어·한국어)</span></div><div class="card"><b>963KB</b><span>콘셉트 이미지 5장 합계(1MB 미만)</span></div><div class="card"><b>12</b><span>정리한 디자인 레퍼런스</span></div></div><p class="small"><b>내 역할</b> 콘셉트 · 디자인 · 개발<br><b>기술</b> Next.js · React · Tailwind · Canvas 2D<br><b>커밋</b> 3개 (사람 계정 3) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">가상의 제안 다섯 개를 예쁜 목업이 아니라, 들여다보고 따져 볼 수 있는 시스템으로 보여 주고 싶었습니다. 동시에 실제 작업처럼 오해되지 않도록 모든 곳에 가상임을 밝혔습니다.</p><ul class="small" style="margin-top:2cqh"><li>다섯 제안, 각각 6챕터 케이스 스터디</li><li>영어·한국어 완전 대응</li><li>수치는 &#x27;디자인 목표&#x27;로만 표기</li></ul></div><figure><img src="img/home.jpg" alt="첫 화면(Receiver). 캔버스로 그린 히어로 위에 다섯 개의 제안을 띄웁니다." loading="lazy"><figcaption>첫 화면(Receiver). 캔버스로 그린 히어로 위에 다섯 개의 제안을 띄웁니다.</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.07.14 – 07.20, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto;align-content:start"><div class="steps"><div class="card"><div class="when">07.14</div><h3 style="font-size:2cqh">영어 사이트 첫 빌드</h3><p>9개 화면, 케이스 5개(각 6챕터), 캔버스 히어로, SVG 포스터 랩, 모션 3단계를 만들었습니다. 아트 디렉션 문서와 레퍼런스 12개를 정리한 문서도 함께 넣었습니다.</p><p class="src" style="margin-top:1cqh">근거: a0e06e8 (51개 파일), docs/ART_DIRECTION.md, docs/REFERENCES.md</p></div><div class="card"><div class="when">07.15</div><h3 style="font-size:2cqh">한국어 완전 번역과 케이스 심화</h3><p>UI 문구와 케이스 본문을 한국어로 따로 썼고, 언어 선택을 쿠키에 저장합니다. 케이스마다 &#x27;왜 지금인가·핵심 가정·가장 큰 위험&#x27;과 검증 실험 3개를 더했습니다.</p><p class="src" style="margin-top:1cqh">근거: a7f7c71 → PR #1 26d4f44 (src/content/ui-copy.ts, projects-ko.ts, project-insights.ts, app/api/locale/route.ts)</p></div><div class="card"><div class="when">07.20</div><h3 style="font-size:2cqh">운영 모델과 결정 원장</h3><p>제안마다 4단계 운영 모델과 3항목 결정 원장을 넣고, 실제 산출물 유형으로 계산하는 실천 매트릭스와 챕터 레일을 더했습니다.</p><p class="src" style="margin-top:1cqh">근거: bbb0f2e → PR #2 0e3a596 (project-operating-models.ts, portfolio-matrix.tsx, case-rail.tsx)</p></div></div></div>
+</section>
+<section class="slide gallery" style="--cols:2;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>케이스와 랩</h2>
+<div class="body"><figure><img src="img/case.jpg" alt="케이스 상세 ECHO/SEOUL. 콘셉트 이미지는 AI로 만들었고, 사이트에 그렇게 밝힙니다." loading="lazy"><figcaption>케이스 상세 ECHO/SEOUL. 콘셉트 이미지는 AI로 만들었고, 사이트에 그렇게 밝힙니다.</figcaption></figure><figure><img src="img/lab.jpg" alt="Open lab. SVG로 내보내는 포스터 도구입니다." loading="lazy"><figcaption>Open lab. SVG로 내보내는 포스터 도구입니다.</figcaption></figure></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>모든 곳에 &#x27;가상&#x27;이라고 밝히기</h3><p>클라이언트, 출시, 실제 성과를 암시하는 말을 금지하고 수치는 디자인 목표로만 씁니다. 연도는 출시일이 아니라 디자인 시점입니다.</p><p class="src" style="margin-top:1cqh">근거: README &#x27;Project disclosure&#x27;, docs/ART_DIRECTION.md §2</p></div><div class="card"><h3>외부 모션 라이브러리 없이 Canvas 2D</h3><p>히어로는 Canvas 2D로 만들고 화소 비율을 1.5로 제한합니다. 화면 밖, 백그라운드 탭, 데이터 절약, 모션 줄이기 설정에서는 멈춥니다.</p><p class="src" style="margin-top:1cqh">근거: src/components/hero-field.tsx L120, L348, L406; README &#x27;Performance budget&#x27;</p></div><div class="card"><h3>언어 설정은 쿠키와 일반 링크</h3><p>자바스크립트가 없어도 언어 전환이 되도록 링크로 /api/locale을 거쳐 쿠키를 저장하고, 문서 lang 속성도 바꿉니다.</p><p class="src" style="margin-top:1cqh">근거: src/app/api/locale/route.ts, README &#x27;Accessibility&#x27;</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>AI 생성 이미지가 실제 사진처럼 읽힐 위험</td><td>README·Colophon·대체 텍스트에 생성 이미지임을 밝히고, 이미지 속 글자는 사실로 쓰지 않고 접근 가능한 텍스트로 다시 만들었습니다.</td><td class="small">README &#x27;Image provenance&#x27;, docs/ART_DIRECTION.md §8</td></tr><tr><td>캔버스 연출이 의미를 가리거나 느려질 위험</td><td>모든 내용을 HTML로 먼저 두고 캔버스는 덧붙이는 효과로만 썼습니다. 모션은 전체·줄임·정지 3단계로 고를 수 있습니다.</td><td class="small">README &#x27;Features&#x27;, src/components/motion-toggle.tsx</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>5</b></td><td>가상 제안(케이스 스터디)</td><td class="small">src/content/projects.ts slug 5개</td></tr><tr><td><b>30</b></td><td>챕터</td><td class="small">src/content/projects.ts eyebrow 30개</td></tr><tr><td><b>52</b></td><td>산출물(artifact)</td><td class="small">src/content/projects.ts &#x27;type:&#x27; 52개, README 한국어 안내와 일치</td></tr><tr><td><b>2</b></td><td>언어(영어·한국어)</td><td class="small">src/lib/i18n.ts</td></tr><tr><td><b>963KB</b></td><td>콘셉트 이미지 5장 합계(1MB 미만)</td><td class="small">public/images/*.webp 합계 962,700바이트</td></tr><tr><td><b>12</b></td><td>정리한 디자인 레퍼런스</td><td class="small">docs/REFERENCES.md &#x27;Selected references&#x27;</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">카드 기준 이승준의 역할은 콘셉트·디자인·개발입니다. 커밋은 모두 이승준 계정이지만 PR 브랜치 이름이 agent/로 시작해 에이전트가 브랜치를 만든 것으로 추정합니다. 어떤 도구였는지는 확인하지 못했습니다. 이미지는 OpenAI 내장 이미지 생성으로 만들었다고 저장소에 적혀 있습니다.</p><p class="small">커밋 세는 법: main 브랜치 커밋 3개 기준(git log --first-parent). PR 브랜치(agent/bilingual-portfolio, agent/portfolio-art-direction)의 커밋 2개는 PR #1·#2로 스쿼시 병합되어 내용이 겹치므로 따로 적음. 작성자는 모두 junlee122-bot, 26d4f44의 Co-authored-by도 junlee122-bot 본인. Claude·Codex 트레일러 없음.</p></div><p class="src">근거: git branch -a (origin/agent/bilingual-portfolio, origin/agent/portfolio-art-direction), docs/ART_DIRECTION.md L243</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>모든 케이스 스터디는 자체 제안이며 실제 클라이언트 작업이 아닙니다.</li><li>이미지는 AI로 생성했습니다.</li><li>자동 테스트가 없습니다. 검증은 lint·typecheck·build와 수동 점검 목록입니다.</li><li>Signal 폼은 저장하지 않고 GitHub 이슈 초안만 만듭니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>PR 브랜치가 agent/ 접두어라 AI 에이전트가 작업 브랜치를 만들었다고 추정합니다. Codex인지 다른 도구인지는 저장소·세션 검색으로 확인하지 못했습니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드 내용과 저장소가 다른 점은 찾지 못했습니다.</li></ul></div></div><p class="src">출처: git log --all (a0e06e8, a7f7c71, 26d4f44, bbb0f2e, 0e3a596), git branch -a · README.md, docs/ART_DIRECTION.md, docs/REFERENCES.md · src/content/projects.ts, src/components/hero-field.tsx, poster-lab.tsx, src/app/api/locale/route.ts · 라이브 홈 WebFetch(2026-12-27): 내부 링크 목록 · interactive-portfolio/src/data/projects.ts (notyet) · 과거 세션 검색(search_sessions &#x27;NOTYET something2&#x27;): 제작 세션 없음 · 저장소: github.com/junlee122-bot/junlee122-bot/something2</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>

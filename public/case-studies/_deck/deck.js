@@ -78,6 +78,13 @@
     const dx = e.clientX - sx; sx = null;
     if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1));
   });
+  // 포트폴리오 안의 뷰어(iframe)에서 열리면 '포트폴리오로'와 Esc가 뷰어를 닫는다.
+  if (window.self !== window.top) {
+    document.documentElement.classList.add('embedded');
+    const close = () => window.parent.postMessage('deck:close', window.location.origin);
+    top.querySelector('a')?.addEventListener('click', (e) => { e.preventDefault(); close(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !ov.classList.contains('open')) close(); });
+  }
   window.addEventListener('hashchange', () => go((parseInt(location.hash.slice(1), 10) || 1) - 1, false));
   go((parseInt(location.hash.slice(1), 10) || 1) - 1, false);
 })();

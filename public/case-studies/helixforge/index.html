@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HelixForge AI · 제작 과정</title>
+<meta name="description" content="HelixForge AI의 제작 과정을 화면과 함께 정리한 발표 자료. 2026.07.03 – 07.13.">
+<meta name="deck-title" content="HelixForge AI · 제작 과정 (2026.07.03 – 07.13)">
+<meta name="deck-back" content="/#work">
+<link rel="stylesheet" href="../_deck/deck.css">
+</head>
+<body>
+<main class="deck"><div class="stage">
+
+<section class="slide cover">
+<img class="bg" src="img/cockpit-run.jpg" alt="HelixForge AI 화면">
+<div class="veil"></div>
+<div class="inner">
+<div class="kicker">Case study · AI 제품 · 2026.07.03 – 07.13</div>
+<h1>HelixForge AI</h1>
+<p class="lead">실제 과학 도구를 부르고, 모든 결과에 출처 등급을 다는 신약개발 멀티 에이전트</p>
+</div>
+</section>
+<section class="slide ">
+<div class="kicker">한눈에</div>
+<h2>실제 과학 도구를 부르는 신약개발 멀티 에이전트. 모든 답에 출처 등급이 붙습니다.</h2>
+<div class="body" style="align-content:start"><div class="stats"><div class="card"><b>41</b><span>커밋 (11일)</span></div><div class="card"><b>394</b><span>pytest 테스트 함수 (34개 파일)</span></div><div class="card"><b>13 → 394</b><span>테스트 수 변화</span></div><div class="card"><b>17</b><span>결정론적 에이전트 (오케스트레이터 + 16)</span></div><div class="card"><b>6</b><span>오류 주입 자가 교정 시나리오</span></div><div class="card"><b>39</b><span>프론트엔드 화면(라우트)</span></div></div><p class="small"><b>내 역할</b> 에이전트 구조 설계 · 평가 설계 · 출품<br><b>기술</b> FastAPI · Python · RDKit · PyTDC · React · Docker<br><b>커밋</b> 41개 (Claude Code 40, 사람 계정 1) · 기록 기준</p></div>
+</section>
+<section class="slide split">
+<div class="kicker">01 · 왜 만들었나</div>
+<h2>풀고 싶었던 문제</h2>
+<div class="body"><div><p class="lead">제4회 JUMP AI 경진대회 Field 4(융합) 출품작입니다. 그럴듯한 분자나 표적을 말하는 것보다, 어디까지가 도구의 계산이고 어디부터가 추정인지 드러나는 연구 의사결정 보조를 목표로 했습니다.</p><ul class="small" style="margin-top:2cqh"><li>PubMed · ChEMBL · ClinicalTrials.gov 실시간 조회와 RDKit · PyTDC 로컬 계산</li><li>표적 발굴 → 분자 분석 → 안전성 스크리닝 → 임상·허가 계획 파이프라인</li><li>습식 실험 절차 · 합성 경로 · 용량 · 의료 조언은 만들지 않는다는 안전 원칙(한·영 안전 린트)</li></ul></div><figure><img src="img/home.jpg" alt="첫 화면 Integration Console. 연결된 도구 9개와 각 도구의 상태(사용 가능·설정 필요·의존성 없음)를 먼저 보여 줍니다." loading="lazy"><figcaption>첫 화면 Integration Console. 연결된 도구 9개와 각 도구의 상태(사용 가능·설정 필요·의존성 없음)를 먼저 보여 줍니다.</figcaption></figure></div>
+</section>
+<section class="slide ">
+<div class="kicker">02 · 만든 과정</div>
+<h2>2026.07.03 – 07.13, 단계별로 본 제작 과정</h2>
+<div class="body" style="grid-template-rows:auto auto;align-content:start"><figure><svg viewBox="0 0 900 300" role="img" aria-label="HelixForge AI 날짜별 커밋 수" xmlns="http://www.w3.org/2000/svg"><title>HelixForge AI 날짜별 커밋 수</title><line x1="50" x2="880" y1="250" y2="250" stroke="#dcd6cc"/><rect x="73.0" y="30.0" width="56.0" height="220.0" rx="3" fill="#2f4a86"><title>2026-07-04 · 23개</title></rect><text x="101.0" y="24.0" text-anchor="middle" font-size="12" fill="#23263a">23</text><text x="101.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/04</text><rect x="155.0" y="192.6" width="56.0" height="57.4" rx="3" fill="#2f4a86"><title>2026-07-05 · 6개</title></rect><text x="183.0" y="186.6" text-anchor="middle" font-size="12" fill="#23263a">6</text><text x="183.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/05</text><text x="265.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/06</text><text x="347.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/07</text><text x="429.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/08</text><text x="511.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/09</text><text x="593.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/10</text><rect x="647.0" y="202.2" width="56.0" height="47.8" rx="3" fill="#2f4a86"><title>2026-07-11 · 5개</title></rect><text x="675.0" y="196.2" text-anchor="middle" font-size="12" fill="#23263a">5</text><text x="675.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/11</text><text x="757.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/12</text><rect x="811.0" y="183.0" width="56.0" height="67.0" rx="3" fill="#2f4a86"><title>2026-07-13 · 7개</title></rect><text x="839.0" y="177.0" text-anchor="middle" font-size="12" fill="#23263a">7</text><text x="839.0" y="268" text-anchor="middle" font-size="11" fill="#5f6273">07/13</text><text x="50" y="292" font-size="12" fill="#5f6273">날짜별 커밋 수 (기본 브랜치, 한국 시간)</text></svg></figure><div class="steps"><div class="card"><div class="when">07.03</div><p>화면 목업부터</p></div><div class="card"><div class="when">07.04</div><p>실제 도구에 연결한 모노레포</p></div><div class="card"><div class="when">07.04</div><p>에이전트 런타임 · 자가 교정 · 제출 준비</p></div><div class="card"><div class="when">07.04</div><p>정리와 전문 검토 계층</p></div><div class="card"><div class="when">07.04</div><p>선택형 LLM 하이브리드</p></div><div class="card"><div class="when">07.11–07.13</div><p>연산 계층과 보안 강화</p></div></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-1 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.03</div><h3>화면 목업부터</h3><p>17개 에이전트와 16단계 흐름을 데모 모드로 보여 주는 프론트엔드 전용 SPA를 먼저 만들었습니다. 계산은 모두 가짜 어댑터였습니다.</p><p class="src" style="margin-top:1cqh">근거: 1c35bff</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.04</div><h3>실제 도구에 연결한 모노레포</h3><p>FastAPI 백엔드가 PubMed·ChEMBL·ClinicalTrials.gov와 RDKit·PyTDC를 실제로 부르도록 새로 짰습니다. 엔드포인트 30개, 실 API 대상 스모크 테스트 13개로 시작했습니다.</p><p class="src" style="margin-top:1cqh">근거: 9be0f71</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.04</div><h3>에이전트 런타임 · 자가 교정 · 제출 준비</h3><p>Critic이 오류를 잡아 되돌리는 런타임, 평가 벤치, 오프라인 기록·재생, 제출 센터, CI를 하루 안에 단계별로 쌓았습니다.</p><p class="src" style="margin-top:1cqh">근거: 91a8814 · 71b048f · 9108c7a</p></div></div>
+</section>
+<section class="slide cols-3">
+<div class="kicker">02-2 · 단계별로</div>
+<h2>무엇을, 어떤 순서로</h2>
+<div class="body"><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.04</div><h3>정리와 전문 검토 계층</h3><p>초기 목업을 legacy-demo-spa/로 보관하고, 출처 유형 거버넌스·한국어 제안서 생성·근거 등급·의약화학 검토를 더했습니다. 이 시점 백엔드 테스트는 96개였습니다.</p><p class="src" style="margin-top:1cqh">근거: 55cd593 · a0c0d76 · 683ce3a</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.04</div><h3>선택형 LLM 하이브리드</h3><p>계획·가설·비평 세 곳에만 LLM을 붙이고, 키가 없으면 결정론적 경로로 돌아가게 했습니다. 알려진 약물을 다시 찾는지 보는 후향적 재발견 평가도 이때 실제 지표로 바꿨습니다.</p><p class="src" style="margin-top:1cqh">근거: e8d597c · 68594da · 1a59558 · 5fa9f39(전체 264개 통과)</p></div><div class="card"><div class="when" style="font-size:1.5cqh;font-weight:700;color:var(--accent)">07.11–07.13</div><h3>연산 계층과 보안 강화</h3><p>CPU 우선, 외부 GPU는 승인 후에만 쓰는 연산 계층과 연산 인지 플래너를 넣었습니다. 마지막으로 보안과 실행 격리를 강화했습니다.</p><p class="src" style="margin-top:1cqh">근거: c5c53f4 · cb74684(334개 통과) · 7519f51</p></div></div>
+</section>
+<section class="slide gallery" style="--cols:2;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>에이전트가 일하는 과정을 화면에 드러내기</h2>
+<div class="body"><figure><img src="img/cockpit-run.jpg" alt="Agent Cockpit. 에이전트 17개가 단계별로 실행되고, 각 단계의 계획과 결과가 기록으로 남습니다." loading="lazy"><figcaption>Agent Cockpit. 에이전트 17개가 단계별로 실행되고, 각 단계의 계획과 결과가 기록으로 남습니다.</figcaption></figure><figure><img src="img/demo-lab-run.jpg" alt="Agentic Demo Lab. 잘못된 SMILES를 일부러 넣으면 비평 에이전트가 잡아내고 고친 기록이 남습니다." loading="lazy"><figcaption>Agentic Demo Lab. 잘못된 SMILES를 일부러 넣으면 비평 에이전트가 잡아내고 고친 기록이 남습니다.</figcaption></figure></div><p class="small">2026년 12월 27일 저장소를 로컬에서 실행해 찍었습니다. 로컬 실행에는 API 키를 넣지 않았습니다.</p>
+</section>
+<section class="slide gallery" style="--cols:2;--rows:1">
+<div class="kicker">03 · 화면</div>
+<h2>모든 결과에 출처 꼬리표</h2>
+<div class="body"><figure><img src="img/home-smoke.jpg" alt="도구 점검. RDKit은 실제 계산 결과로, 외부 문헌 API는 오류로 표시됩니다." loading="lazy"><figcaption>도구 점검. RDKit은 실제 계산 결과로, 외부 문헌 API는 오류로 표시됩니다.</figcaption></figure><figure><img src="img/molecules-run.jpg" alt="Molecule Lab. RDKit으로 분자를 검증하고 표마다 출처를 붙입니다." loading="lazy"><figcaption>Molecule Lab. RDKit으로 분자를 검증하고 표마다 출처를 붙입니다.</figcaption></figure></div><p class="small">이 캡처 환경은 PubMed·ChEMBL 같은 외부 API에 접속할 수 없어 해당 도구가 오류로 나옵니다. 앱이 실패를 숨기지 않고 그대로 표시하는 모습입니다.</p>
+</section>
+<section class="slide split wide-img">
+<div class="kicker">03 · 화면</div>
+<h2>평가: 이미 알려진 답을 다시 찾을 수 있나</h2>
+<div class="body"><div><p class="lead">과거에 이미 밝혀진 표적·분자를 다시 찾아내는지로 파이프라인을 평가하는 화면입니다.</p></div><figure><img src="img/evaluation-run.jpg" alt="Evaluation Bench. EGFR/NSCLC 회고 재발견 벤치마크를 돌린 결과." loading="lazy"><figcaption>Evaluation Bench. EGFR/NSCLC 회고 재발견 벤치마크를 돌린 결과.</figcaption></figure></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">04 · 설계 결정</div>
+<h2>이렇게 정한 이유</h2>
+<div class="body"><div class="card"><h3>모든 결과에 출처 유형</h3><p>REAL_TOOL_OUTPUT, RECORDED_REAL_TOOL_OUTPUT, CONFIGURED_BUT_NOT_RUN 등 출처 유형을 결과마다 붙였습니다. 설치되지 않은 도구가 실행된 것처럼 보이지 않게 하기 위해서입니다.</p><p class="src" style="margin-top:1cqh">근거: README.md &#x27;Every scientific result carries an honest source type&#x27;, helixforge/backend/app/models</p></div><div class="card"><h3>결정론적 뼈대 위에 선택형 LLM</h3><p>과학적 사실은 도구에서만 가져오고, LLM은 계획·가설·비평에만 씁니다. 기본값은 키 없이 도는 DETERMINISTIC_ONLY 모드입니다.</p><p class="src" style="margin-top:1cqh">근거: helixforge/docs/HYBRID_FABLE5_AGENTIC_LAYER.md</p></div><div class="card"><h3>시연일 네트워크에 대비한 기록·재생</h3><p>실제 실행을 저장해 두었다가 외부 호출 없이 다시 보여 주고, 결과에 RECORDED_REAL_TOOL_OUTPUT을 답니다.</p><p class="src" style="margin-top:1cqh">근거: 71b048f, helixforge/docs/RECORD_REPLAY_MODE.md</p></div><div class="card"><h3>CI는 가볍게, 무거운 검증은 로컬</h3><p>CI는 RDKit·PyTDC 없이 오프라인 테스트와 API 라우트 80개 이상 등록 여부만 확인합니다. 실 API·무거운 도구 테스트는 로컬에서 돌립니다.</p><p class="src" style="margin-top:1cqh">근거: .github/workflows/ci.yml</p></div></div>
+</section>
+<section class="slide ">
+<div class="kicker">05 · 부딪힌 문제</div>
+<h2>막힌 곳과 푼 방법</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:36%">문제</th><th>해결</th><th style="width:20%">근거</th></tr></thead><tbody><tr><td>초기 목업 SPA가 실제 시스템과 같은 루트에 있어 심사·CI에서 혼동될 수 있었습니다.</td><td>목업을 legacy-demo-spa/로 옮겨 보관하고, 저장소 위생 검사 스크립트를 CI에 넣었습니다.</td><td class="small">55cd593, scripts/check_repo_hygiene.py</td></tr><tr><td>검토 결과, 코드에 LLM이 한 번도 호출되지 않고 플래너는 고정 16단계였으며, &#x27;재발견&#x27; 평가는 파이프라인이 도는지만 확인하고 있었습니다.</td><td>동적 플래너·근거 기반 가설·의미 비평을 선택형 LLM으로 붙이고, 후향적 재발견을 실제 재발견 지표로 다시 만들었습니다.</td><td class="small">claude.ai 대화 &#x27;멀티 에이전트 시스템 개발 사례 및 Fable 5 구현 가능성&#x27;(2026-07-04) → e8d597c · 68594da · 1a59558</td></tr><tr><td>테스트가 실행될 때마다 영구 DB를 오염시켰습니다.</td><td>테스트 세션마다 임시 데이터 디렉터리를 쓰도록 conftest를 고쳤습니다.</td><td class="small">a0c0d76</td></tr><tr><td>에이전트 보고서를 조회하면 json_audit 키가 없어 500 오류가 났습니다.</td><td>저장된 출처 필드로 대체하고 회귀 테스트를 추가했습니다.</td><td class="small">5fa9f39</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">06 · 숫자로 본 결과</div>
+<h2>숫자와 그 출처</h2>
+<div class="body" style="align-content:start"><table><thead><tr><th style="width:18%">값</th><th>무엇</th><th style="width:38%">어디서 셌나</th></tr></thead><tbody><tr><td><b>41</b></td><td>커밋 (11일)</td><td class="small">git log</td></tr><tr><td><b>394</b></td><td>pytest 테스트 함수 (34개 파일)</td><td class="small">grep -rhcE &#x27;^\s*(async\s+)?def test_&#x27; --include=&#x27;test_*.py&#x27; helixforge/backend</td></tr><tr><td><b>13 → 394</b></td><td>테스트 수 변화</td><td class="small">9be0f71(13) · a0c0d76(96) · 5fa9f39(264) · cb74684(334) · 현재 함수 수 394</td></tr><tr><td><b>17</b></td><td>결정론적 에이전트 (오케스트레이터 + 16)</td><td class="small">helixforge/README.md</td></tr><tr><td><b>6</b></td><td>오류 주입 자가 교정 시나리오</td><td class="small">helixforge/README.md</td></tr><tr><td><b>39</b></td><td>프론트엔드 화면(라우트)</td><td class="small">helixforge/frontend/src/App.tsx path= 개수</td></tr><tr><td><b>69</b></td><td>설계·검토 문서</td><td class="small">ls helixforge/docs | wc -l</td></tr></tbody></table></div>
+</section>
+<section class="slide ">
+<div class="kicker">07 · 역할 나눔</div>
+<h2>나와 AI 에이전트가 맡은 일</h2>
+<div class="body" style="align-content:start"><p class="lead" style="font-size:2.2cqh">이승준은 대회와 범위를 정하고, 중간 진행본을 claude.ai 대화에서 검토받은 뒤 다음 방향을 정했습니다. 검토 대화가 지적한 LLM 미연결·재발견 평가 문제가 직후 Phase 7 커밋에서 그대로 고쳐졌습니다(검토 → 지시 흐름은 추정). 코드와 문서는 Claude Code가 40개 커밋으로 작성했고, 이승준 계정 커밋 1개(보안·실행 격리 강화)는 어떤 도구로 작성했는지 기록이 없습니다.</p><p class="small">커밋 세는 법: git log --format=&#x27;%an|%ae|%(trailers:key=Co-authored-by,valueonly)&#x27;. 작성자 Claude 40개, 이승준 계정(junlee122-bot) 1개. Codex/OpenAI 흔적 없음. 커밋 트레일러의 모델 표기는 &#x27;Claude Fable 5&#x27;.</p></div><p class="src">근거: git log 작성자 집계, claude.ai 대화 &#x27;멀티 에이전트 시스템 개발 사례 및 Fable 5 구현 가능성&#x27;(2026-07-04 15:23 UTC 갱신)과 e8d597c(16:46 UTC) 이후 커밋</p>
+</section>
+<section class="slide ">
+<div class="kicker">08 · 한계와 다음</div>
+<h2>아직 남은 것</h2>
+<div class="body" style="align-content:start"><ul><li>AutoDock Vina · REINVENT4는 설치 전까지 &#x27;설정됨, 미실행&#x27;으로 표시됩니다. 도킹은 고정 예제 기반입니다.</li><li>ADMET은 기준선 모델, 임상·허가 체크리스트는 휴리스틱이며 규제 문서 RAG는 계획 단계입니다.</li><li>GPU 경로는 가짜 공급자와 드라이런으로만 검증했습니다.</li><li>공개 배포가 없어 로컬 실행으로만 볼 수 있습니다.</li><li>연구 의사결정 보조 도구이며 임상 판단을 대신하지 않습니다.</li></ul></div>
+</section>
+<section class="slide cols-2">
+<div class="kicker">출처와 추정</div>
+<h2>이 자료를 믿을 수 있는 근거</h2>
+<div class="body"><div class="card"><h3>추정한 것</h3><ul class="small"><li>이승준이 검토 대화 후 Phase 7을 지시했다는 것은 추정입니다. 근거: 대화 갱신 시각(07-04 15:23 UTC) 직후 16:46 UTC부터 대화가 제안한 세 곳(플래너·가설·크리틱)과 재발견 개선이 커밋됐습니다.</li><li>repo_public은 포트폴리오 카드가 저장소를 &#x27;코드&#x27; 링크로 걸고 있어 공개로 보았습니다. 이 환경에서 GitHub 공개 여부를 직접 확인하지 못했습니다.</li><li>이승준 계정 커밋 7519f51(87개 파일 변경)은 규칙상 human으로 셌지만, 실제 작성 도구는 알 수 없습니다.</li><li>날짜는 커밋의 작성자 시간대 기준입니다(Claude 커밋은 UTC). Phase 2~7은 모두 07-04(UTC) 하루에 들어갑니다.</li></ul></div><div class="card"><h3>카드와 다른 점</h3><ul class="small"><li>카드는 선택형 LLM 하이브리드 계층(Phase 7)과 CPU/GPU 연산 계층(Phase 8)을 언급하지 않습니다.</li><li>카드의 &#x27;394 pytest 테스트&#x27;는 현재 def test_ 함수 수와 같습니다. 문서에 기록된 마지막 실행 결과는 334 passed, 1 skipped(PHASE8_CHANGELOG)이며, 이후 7519f51에서 테스트가 늘었습니다.</li></ul></div></div><p class="src">출처: git log (med) · README.md · helixforge/README.md · helixforge/docs/LIMITATIONS_AND_ROADMAP.md · helixforge/docs/HYBRID_FABLE5_AGENTIC_LAYER.md · helixforge/docs/PHASE8_CHANGELOG.md · helixforge/docs/RECORD_REPLAY_MODE.md · .github/workflows/ci.yml · helixforge/frontend/src/App.tsx · 커밋 1c35bff 9be0f71 55cd593 a0c0d76 5fa9f39 e8d597c 68594da 1a59558 c5c53f4 cb74684 7519f51 · claude.ai 대화 &#x27;멀티 에이전트 시스템 개발 사례 및 Fable 5 구현 가능성&#x27; (2026-07-04) · 저장소: github.com/junlee122-bot/junlee122-bot/med</p>
+</section>
+
+</div></main>
+<script src="../_deck/deck.js" defer></script>
+</body>
+</html>
