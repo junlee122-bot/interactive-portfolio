@@ -26,5 +26,6 @@
 | `split` / `split wide-img` | 왼쪽 글, 오른쪽 화면(넓은 화면은 `wide-img`) |
 | `compare` | 전·후 화면 두 장. 각 `figure`에 `<span class="tag before">전</span>` / `<span class="tag">후</span>` |
 | `cols-2` / `cols-3` / `cols-4` | `.card` 여러 개 |
+| `gallery` | 화면 여러 장 격자. `style="--cols:3;--rows:2"`로 열·행 수를 정하고, 전·후는 `compare`처럼 `.tag`를 붙임 |
 
 공통 부품: `.kicker`(작은 머리말), `.lead`, `.body`(내용 칸), `.card`, `.stats`, `.steps`(타임라인 띠), `table`, `.src`(아래쪽 출처 줄).

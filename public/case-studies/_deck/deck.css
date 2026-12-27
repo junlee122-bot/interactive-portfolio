@@ -82,3 +82,7 @@ html,body{margin:0;height:100%;background:var(--deck-bg);color:var(--ink);font-f
  .slide.chapter{background:var(--accent)}
  .deck-bar,.deck-top,.deck-progress,.overview{display:none!important}
 }
+/* gallery: 2~3열 그림 묶음. style="--cols:3;--rows:2"로 열·행 수를 정함 */
+.gallery .body{grid-template-columns:repeat(var(--cols,2),1fr);align-content:start;gap:1.4cqh 1.6cqw}
+.gallery figure img{max-height:calc(62cqh / var(--rows,2) - 4cqh)}
+.gallery figcaption{font-size:1.5cqh;line-height:1.35}

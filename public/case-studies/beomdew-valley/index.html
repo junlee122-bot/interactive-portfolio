@@ -80,6 +80,18 @@
 <p class="small" style="color:#cfd8f2">Codex 37커밋 · 저장소 이름 our-six-island은 이때의 섬에서 왔습니다</p>
 </section>
 
+<section class="slide gallery" style="--cols:4;--rows:1">
+<div class="kicker">03-1 · 9월 17일의 2D 회관</div>
+<h2>처음엔 걸어 다니는 3D가 아니라, 그림 한 장짜리 2D 방이었다</h2>
+<div class="body">
+<figure><img src="img/early-club-room.jpg" alt="2D 회관 방 배경 그림. 사물함과 게시판, 나무 바닥"><figcaption>회관 방 배경</figcaption></figure>
+<figure><img src="img/early-club-casino.jpg" alt="2D 카지노 방 배경 그림. 빈 방에 긴 의자와 선반"><figcaption>카지노 방 배경</figcaption></figure>
+<figure><img src="img/early-club-wardrobe.jpg" alt="2D 옷장 방 배경 그림. 거울, 사물함, 옷걸이"><figcaption>옷장 방 배경</figcaption></figure>
+<figure><img src="img/early-outfits.jpg" alt="같은 기본 캐릭터에 입힌 거리 옷 일곱 벌 그림판"><figcaption>친구 옷 그림판(기본 몸에 옷만 바꿔 입힘)</figcaption></figure>
+</div>
+<p class="small" style="margin-top:2cqh">9월 17일 커밋 "Refresh clubhouse and wardrobe with cohesive 2D art"에 들어간 그림 자산입니다. 게임 화면 캡처가 아니라, 당시 2D 회관을 이루던 배경과 옷 그림을 그대로 보여 줍니다. 일주일 뒤 이 방들은 3D 마을의 건물로 다시 지어집니다.</p>
+</section>
+
 <section class="slide split">
 <div class="kicker">04 · 9월 25일 재점검</div>
 <h2>Claude Code가 합류해 처음 한 일: 플레이·디자인·기술 세 갈래 점검</h2>
@@ -105,6 +117,20 @@
 </div>
 </section>
 
+<section class="slide gallery" style="--cols:3;--rows:2">
+<div class="kicker">05-1 · 같은 날, 다른 실내들</div>
+<h2>은행, 카지노, 주점도 한꺼번에 같은 규격으로</h2>
+<div class="body">
+<figure><span class="tag before">은행 전</span><img src="img/bank-before.jpg" alt="비스듬한 시점의 은행 실내"></figure>
+<figure><span class="tag before">카지노 전</span><img src="img/casino-before.jpg" alt="비스듬한 시점의 카지노 실내"></figure>
+<figure><span class="tag before">주점 전</span><img src="img/tavern-before.jpg" alt="비스듬한 시점의 어두운 주점 실내"></figure>
+<figure><span class="tag">은행 후</span><img src="img/bank-after.jpg" alt="정면 시점의 은행 실내"></figure>
+<figure><span class="tag">카지노 후</span><img src="img/casino-after.jpg" alt="정면 시점의 카지노 실내"></figure>
+<figure><span class="tag">주점 후</span><img src="img/tavern-after.jpg" alt="정면 시점의 주점 실내"></figure>
+</div>
+<p class="small" style="margin-top:1.4cqh">위가 전, 아래가 후. 9월 30일 실내 점검 캡처(1280×720)로, 실내마다 따로 맞추지 않고 카메라 규격 하나를 함께 쓰게 했습니다.</p>
+</section>
+
 <section class="slide chapter">
 <div class="kicker">06 · 9월 29일 ~ 10월 9일</div>
 <h1>열흘 동안 433커밋, 마을이 두 배가 되다</h1>
@@ -123,34 +149,45 @@
 </div>
 </section>
 
-<section class="slide compare">
+<section class="slide gallery" style="--cols:2;--rows:2">
 <div class="kicker">08 · 결정: 카메라</div>
-<h2>"3D 이동이 피곤하다"는 친구 피드백, 마을 전체 카메라를 바꾸다</h2>
-<div class="body">
-<figure><span class="tag before">A · 예전</span><img src="img/hub-before.jpg" alt="오른쪽 위에서 비스듬히 내려다본 마을 중심"><figcaption>회전 33°·각도 35°의 3/4 시점. 길과 밭 줄이 모두 대각선이고, 720p에서는 마을의 4.3%만 보였습니다.</figcaption></figure>
-<figure><span class="tag">B · 채택</span><img src="img/hub-after.jpg" alt="정면에서 내려다본 마을 중심"><figcaption>시장 거리식 정면 52°. 화면 흐름 0.30 → 0.24, 건물 뒤 가림 6.6 → 3.6. 후보 네 개(A~D)를 같은 자리에서 찍어 비교하고 B를 골랐습니다.</figcaption></figure>
+<h2>"3D 이동이 피곤하다"는 친구 피드백, 같은 자리에서 카메라 네 개를 찍어 비교</h2>
+<div class="body" style="grid-template-columns:1fr 1fr 0.9fr">
+<figure><span class="tag before">A · 예전 3/4 시점</span><img src="img/cam-a.jpg" alt="오른쪽 위에서 비스듬히 내려다본 마을 중심"></figure>
+<figure><span class="tag">B · 정면 52° (채택)</span><img src="img/cam-b.jpg" alt="정면에서 내려다본 마을 중심"></figure>
+<table style="grid-row:span 2;align-self:start">
+<tr><th>후보</th><th>720p 캐릭터</th><th>건물 뒤 가림</th><th>화면 흐름</th></tr>
+<tr><td>A 3/4 시점</td><td>70px</td><td>6.6</td><td>0.45</td></tr>
+<tr><td><b>B 정면 52°</b></td><td>63px</td><td>3.6</td><td>0.24</td></tr>
+<tr><td>C 정면 62°</td><td>57px</td><td>2.4</td><td>0.22</td></tr>
+<tr><td>D 정면 42°</td><td>73px</td><td>5.1</td><td>0.27</td></tr>
+</table>
+<figure><span class="tag before">C · 더 위에서 62°</span><img src="img/cam-c.jpg" alt="더 높은 각도에서 본 마을 중심, 720p 화면"></figure>
+<figure><span class="tag before">D · 더 낮고 가깝게 42°</span><img src="img/cam-d.jpg" alt="낮은 각도로 가깝게 본 마을 중심"></figure>
 </div>
+<p class="small" style="margin-top:1.2cqh">A는 720p에서 마을의 4.3%만 보였고 길과 밭이 모두 대각선이었습니다. C는 지붕이 화면을 많이 차지하고, D는 화면이 빨리 흘러 B를 골랐습니다. 화면 흐름은 걷기 속도 ÷ 화면 높이(화면/초), 가림은 유닛. 출처: 카메라 후보 비교 문서(9/30).</p>
 </section>
 
-<section class="slide cols-2">
+<section class="slide gallery" style="--cols:2;--rows:2">
 <div class="kicker">09 · 생활 공간</div>
-<h2>가게마다 걸어 들어가는 실내</h2>
+<h2>가게가 "메뉴 창"이던 시절에서, 걸어 들어가는 실내로</h2>
 <div class="body">
-<figure><img src="img/bakery-after.jpg" alt="빵집 카페 실내. 진열대와 계산대, 테이블에 앉은 캐릭터"><figcaption>빵집 카페(10/1). 손님 친구는 앞쪽 의자에 앉고, 주민이 앉은 의자는 비워 둡니다.</figcaption></figure>
-<figure><img src="img/casino-after.jpg" alt="붉은 카펫의 카지노 실내. 블랙잭·홀덤·체스 테이블"><figcaption>별빛 카지노. 홀덤·블랙잭·체스 판을 서버가 판정하고, 비공개 패는 서버에만 있습니다.</figcaption></figure>
+<figure><span class="tag before">빵집 전</span><img src="img/shop-bakery-before.jpg" alt="마을 화면 위에 뜬 빵집 메뉴 창"></figure>
+<figure><span class="tag">빵집 후</span><img src="img/bakery-after.jpg" alt="빵집 카페 실내. 진열대와 계산대, 테이블에 앉은 캐릭터"></figure>
+<figure><span class="tag before">어시장 전</span><img src="img/shop-fish-before.jpg" alt="항구 화면 위에 뜬 어시장 메뉴 창"></figure>
+<figure><span class="tag">어시장 후</span><img src="img/shop-fish-after.jpg" alt="어시장 실내. 생선 진열대와 계산대 뒤 직원"></figure>
 </div>
+<p class="small" style="margin-top:1.2cqh">10월 1일 빵집·농협·잡화점·어시장을 실내로 바꿨습니다. 계산대, 직원 통로, 손님 의자까지 배치하고, 실내에서 할 수 있는 행동은 서버가 허용 목록으로 판정합니다. 손님 친구는 빈 의자에 앉고, 주민이 앉은 의자는 비워 둡니다.</p>
 </section>
 
-<section class="slide compare">
+<section class="slide gallery" style="--cols:1;--rows:2">
 <div class="kicker">10 · 하루와 계절</div>
 <h2>게임 하루 = 실제 1시간, 계절은 실제 날짜</h2>
-<div class="body" style="grid-template-columns:1fr;align-content:start">
-<figure><img src="img/seasons-winter-hub.jpg" alt="겨울 마을 중심을 바꾸기 전과 후로 나란히 비교한 화면. 오른쪽은 눈이 덮여 있다"><figcaption>10월 7일 계절·날씨 개선 전(왼쪽)과 후(오른쪽), 같은 겨울날 마을 중심. 모든 맵에 계절과 날씨, 무늬 바닥, 효과음을 넣었습니다.</figcaption></figure>
-<div class="cols-2" style="display:grid;grid-template-columns:1fr 1fr;gap:2cqw">
-<div class="card"><h3>게임 시계를 따르는 것</h3><p>조명, 밤 음악, 인사, 물고기·곤충 시간, 주민 일과, 시각 행사</p></div>
-<div class="card"><h3>실제 한국 날짜를 따르는 것</h3><p>하루 횟수, 작물 성장, 날씨, 계절, 요일, 판매 한도</p></div>
+<div class="body">
+<figure><img src="img/seasons-winter-hub.jpg" alt="겨울 마을 중심을 바꾸기 전과 후로 나란히 비교한 화면. 오른쪽은 눈이 덮여 있다"></figure>
+<figure><img src="img/seasons-winter-farm.jpg" alt="겨울 농장 구역을 바꾸기 전과 후로 나란히 비교한 화면. 왼쪽은 풀이 초록색, 오른쪽은 눈이 덮여 있다"><figcaption>10월 7일 계절·날씨 개선 전(왼쪽)과 후(오른쪽), 같은 겨울날의 마을 중심과 농장. 전에는 구역 풀이 겨울에도 초록이었고 눈도 오지 않았습니다.</figcaption></figure>
 </div>
-</div>
+<p class="small" style="margin-top:1cqh">게임 시계를 따르는 것: 조명, 밤 음악, 인사, 물고기·곤충 시간, 주민 일과 · 실제 한국 날짜를 따르는 것: 하루 횟수, 작물 성장, 날씨, 계절, 판매 한도</p>
 </section>
 
 <section class="slide split">
@@ -161,7 +198,7 @@
 <p><b>먼바다 낚싯배</b>(10/2): 게임 시각 05~19시 매시 출항(실제로는 2분 30초마다), 한 배 4자리, 승선료 15,000범·하루 1회, 실제 20분 항해. 바다 어종 51종과 단골 새벽 초대, 멀미약까지. 사람 속도로 20분 항해하면 순익은 항구의 1.5~2.6배가 되게 맞췄습니다.</p>
 
 </div>
-<figure><img src="img/offshore-summary.jpg" alt="오늘 어획 정리 창. 선장의 한마디와 잡은 물고기 네 종, 총 판매가와 승선료"><figcaption>귀항 후 "오늘 어획 정리" 창. 마릿수·판매가·승선료를 한 번에 보여 줍니다.</figcaption></figure>
+<figure><img src="img/harbor-arrive.jpg" alt="항구 큰 선착장에 정박한 낚싯배와 출항 안내판" style="max-height:28cqh"><img src="img/offshore-summary.jpg" style="max-height:28cqh" alt="오늘 어획 정리 창. 선장의 한마디와 잡은 물고기 네 종, 총 판매가와 승선료"><figcaption>위: 항구 큰 선착장의 낚싯배와 출항 안내판. 아래: 귀항 후 "오늘 어획 정리" 창. 마릿수·판매가·승선료를 한 번에 보여 줍니다.</figcaption></figure>
 </div>
 </section>
 
@@ -337,11 +374,25 @@
 </div>
 </section>
 
-<section class="slide chapter">
+<section class="slide cover">
+<img class="bg" src="img/v2-village.jpg" alt="벚꽃과 호수가 있는 3D 마을을 위에서 내려다본 2편 시험 화면">
+<div class="veil"></div>
+<div class="inner">
 <div class="kicker">23 · 다음</div>
 <h1>2편은 고도 엔진으로</h1>
 <p class="lead">12월 25일, 같은 광장을 웹(three.js)과 고도 4.8로 각각 만들어 비교했습니다. 웹은 링크 하나에 약 0.8MB, 고도는 윈도우 47MB·맥 68MB를 받아야 하지만 등불마다 진짜 빛과 그림자를 냅니다. 12월 27일, 1편은 친구들이 계속 하도록 두고 2편을 고도로 새로 짓기로 정했습니다.</p>
 <p class="small" style="color:#cfd8f2">가져갈 것: 서버 판정 엔진과 화폐 불변식, 무료 한도 계산, 문서 → 검사 흐름 · 새로 풀 것: 이야기 줄기와 장기 목표, 음악, 플레이 측정</p>
+</div>
+</section>
+
+<section class="slide gallery" style="--cols:2;--rows:1">
+<div class="kicker">23-1 · 2편 시험 화면</div>
+<h2>같은 친구들, 새로 짓는 마을</h2>
+<div class="body">
+<figure><img src="img/v2-night.jpg" alt="등불이 켜진 저녁 상점가와 돌길"><figcaption>저녁 상점가. 등불마다 빛과 그림자가 납니다.</figcaption></figure>
+<figure><img src="img/v2-friends.jpg" alt="광장 분수 앞에 나란히 선 친구 캐릭터 3D 모델들"><figcaption>친구 캐릭터를 3D 모델로 다시 만든 모습.</figcaption></figure>
+</div>
+<p class="small" style="margin-top:2cqh">12월 27일 작업 중인 브랜치에서 찍은 화면입니다. 아직 main에 합치지 않았고, 모습은 계속 바뀔 수 있습니다.</p>
 </section>
 
 <section class="slide">
