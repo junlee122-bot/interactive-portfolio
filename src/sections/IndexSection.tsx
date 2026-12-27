@@ -4,13 +4,15 @@ import { useState } from 'react'
 import { SectionHeading } from '../components/SectionHeading'
 import { categoryLabels, projects, type ProjectCategory } from '../data/projects'
 import { recentProjects } from '../data/recent'
+import { videoSlides } from '../data/videos'
 import { TabPill } from '../motion/TabPill'
 
-type Filter = 'all' | 'recent' | ProjectCategory
+type Filter = 'all' | 'recent' | 'video' | ProjectCategory
 
-const filters: Filter[] = ['all', 'recent', 'design', 'ai', 'data', 'game', 'archive']
+const filters: Filter[] = ['all', 'recent', 'video', 'design', 'ai', 'data', 'game', 'archive']
 
 function filteredProjects(filter: Filter) {
+  if (filter === 'video') return projects.filter((project) => videoSlides[project.slug])
   if (filter === 'recent') return recentProjects
   if (filter === 'all') return projects
   return projects.filter((project) => project.category === filter)
@@ -20,12 +22,13 @@ export function IndexSection({
   onOpenDeck,
   onOpenProject,
 }: {
-  onOpenDeck: (slug: string) => void
+  onOpenDeck: (slug: string, slide?: number) => void
   onOpenProject: (slug: string) => void
 }) {
-  const [filter, setFilter] = useState<Filter>(() =>
-    new URLSearchParams(window.location.search).get('work') === 'recent' ? 'recent' : 'all',
-  )
+  const [filter, setFilter] = useState<Filter>(() => {
+    const work = new URLSearchParams(window.location.search).get('work')
+    return filters.find((item) => item === work) ?? 'all'
+  })
   const visible = filteredProjects(filter)
 
   return (
@@ -35,7 +38,7 @@ export function IndexSection({
           id="index-title"
           eyebrow="All projects"
           title="전체 작업"
-          description="작업을 누르면 제작 과정과 결과를 볼 수 있습니다. 화면이나 방향이 크게 바뀐 작업은 후속편으로 나눴습니다."
+          description="작품을 눌러 제작 과정을 보거나 PPTX를 내려받을 수 있습니다. 영상이 있는 작품은 ‘영상’에서 모아 볼 수 있습니다."
         />
 
         <div className="index-filters">
@@ -45,13 +48,13 @@ export function IndexSection({
             onChange={(value) => {
               setFilter(value)
               const url = new URL(window.location.href)
-              if (value === 'recent') url.searchParams.set('work', 'recent')
+              if (value !== 'all') url.searchParams.set('work', value)
               else url.searchParams.delete('work')
               window.history.replaceState(window.history.state, '', url)
             }}
             options={filters.map((value) => ({
               value,
-              label: value === 'all' ? '전체' : value === 'recent' ? '최근 추가' : categoryLabels[value],
+              label: value === 'all' ? '전체' : value === 'recent' ? '최근 추가' : value === 'video' ? '영상' : categoryLabels[value],
               count: filteredProjects(value).length,
             }))}
           />
@@ -84,9 +87,15 @@ export function IndexSection({
                 </span>
                 <Icon svg={<IconChevronRightLine />} size="x5" color="fg.neutralSubtle" />
               </button>
-              <button type="button" className="project-row__summary" onClick={() => onOpenProject(project.slug)}>
-                요약
-              </button>
+              <div className="project-row__actions">
+                {videoSlides[project.slug] && (
+                  <button type="button" className="project-row__video" onClick={() => onOpenDeck(project.slug, videoSlides[project.slug])}
+                    aria-label={`${project.name} 영상 보기`}>▶ 영상</button>
+                )}
+                <button type="button" className="project-row__summary" onClick={() => onOpenProject(project.slug)}
+                  aria-label={`${project.name} 요약`}>요약</button>
+                <a href={project.presentation} download aria-label={`${project.name} PPTX 다운로드`}>PPTX ↓</a>
+              </div>
             </li>
           ))}
         </ul>

@@ -81,3 +81,36 @@
   .story { print-color-adjust: exact; }
   .story .slide:last-child { break-after: auto; }
 }
+
+/* Compare design decisions on the same scale and keep captions under each frame. */
+.story .duo, .story .movie { gap: 2.4cqh; }
+.story .duo h2, .story .movie h2 { font-size: 4.55cqh; }
+.story .pair { flex: 1; display: grid; min-height: 0; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.8cqw; grid-template-rows: minmax(0,1fr); }
+.story .pair figure { gap: 1.2cqh; }
+.story .pair a { flex: 1; min-height: 0; background: var(--tint); }
+.story .pair img { width: 100%; height: 100%; max-height: none; object-fit: contain; background: transparent; }
+.story .pair figcaption { min-height: 2.8em; color: #34414b; font-size: 2.1cqh; line-height: 1.4; font-weight: 600; }
+.story .play-jump { color: #fff; background: var(--tone); border-radius: 50px; font-size: 2cqh; font-weight: 700; align-self: flex-start; padding: .75cqh 1.4cqw; text-decoration: none; }
+.story .opening:has(.play-jump) > img { height: 56%; }
+.story .movie figure { flex: 1; min-height: 0; }
+.story .movie video { width: 100%; height: 100%; min-height: 0; object-fit: contain; background: #101218; border-radius: 1cqh; }
+.story .movie video:fullscreen { border-radius: 0; }
+.story .movie video::cue { background-color: #000b; color: white; }
+.story .movie p, .story .duo p { font-size: 2.42cqh; line-height: 1.5; }
+@media screen and (max-aspect-ratio: 6/5), screen and (max-width: 760px) {
+  .story .duo, .story .movie { gap: 16px; }
+  .story .duo h2, .story .movie h2 { font-size: clamp(22px,5vw,32px); }
+  .story .movie p, .story .duo p { font-size: 16px; }
+  .story .duo .overline span:first-child, .story .movie .overline span:first-child { white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+  .story .pair { display: flex; flex-direction: column; gap: 18px; flex: none; }
+  .story .pair a { display: flex; flex: none; }
+  .story .pair img { height: auto; max-height: 37vh; }
+  .story .pair figcaption { font-size: 14px; min-height: 0; }
+  .story .play-jump { font-size: 15px; padding: 9px 16px; }
+  .story .opening:has(.play-jump) > img { height: 42%; }
+  .story .movie figure { flex: none; }
+  .story .movie video { height: auto; min-height: min(55vw, 300px); max-height: 52vh; }
+  .story .movie video:fullscreen { height: 100%; max-height: none; }
+  .story .movie { justify-content: safe center; }
+}
+@media print { .story .play-jump { display: none; } }

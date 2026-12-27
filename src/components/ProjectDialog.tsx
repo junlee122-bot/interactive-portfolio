@@ -62,8 +62,11 @@ export function ProjectDialog({ project, onClose, onOpenDeck }: ProjectDialogPro
             {shown.deck && (
               <div className="project-dialog__deck">
                 <Text as="p" textStyle="t4Regular" color="fg.neutralMuted">
-                  화면과 단계별 기록을 담은 제작 과정 발표 자료가 있습니다.
+                  제작 과정을 웹에서 보거나 PowerPoint 파일로 내려받을 수 있습니다.
                 </Text>
+                <ActionButton asChild variant="neutralWeak" size="medium">
+                  <a href={shown.presentation} download>PPTX 다운로드</a>
+                </ActionButton>
                 <ActionButton variant="brandSolid" size="medium" onClick={() => onOpenDeck(shown.slug)}>
                   발표 자료로 보기
                 </ActionButton>

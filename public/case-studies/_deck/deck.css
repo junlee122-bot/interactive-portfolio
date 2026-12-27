@@ -63,7 +63,22 @@ html,body{margin:0;height:100%;background:var(--deck-bg);color:var(--ink);font-f
 .deck-progress{position:fixed;left:0;top:0;height:4px;background:var(--accent-2);transition:width .2s}
 .deck-top{position:fixed;left:0;right:0;top:4px;height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;color:#dfe3ee;font-size:14px;gap:8px}
 .deck-top .title{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.deck-top .tools{display:flex;gap:8px}
+.deck-top .tools{display:flex;gap:8px;flex-shrink:0;white-space:nowrap}
+.deck-top [data-act=movie]{background:#f5f7fc;color:#151825;font-weight:700}
+.embedded .deck-top .tools a:not(.research) {display:none}
+@media screen and (max-width:580px){
+ .deck-top{padding:0 8px;justify-content:center}
+ .deck-top .tools{gap:5px;font-size:13px}
+ .deck-top .tools>*{padding-inline:9px;min-width:auto;min-height:36px}
+}
+@media screen and (max-width:410px){
+ .deck-top .tools [data-act=print]{display:none}
+ .embedded .deck-top .tools [data-act=print]{display:inline-flex}
+}
+@media screen and (max-width:345px){
+ .deck-top .tools{font-size:12px}
+ .deck-top .tools>*{padding-inline:6px}
+}
 /* 전체 보기 */
 .overview{position:fixed;inset:0;background:#14161ff2;overflow:auto;padding:72px 24px 40px;display:none}
 .overview.open{display:block}

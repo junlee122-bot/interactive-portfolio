@@ -31,12 +31,14 @@ export function App() {
   }, [])
 
   const [deckSlug, setDeckSlug] = useState<string | null>(null)
+  const [startSlide, setStartSlide] = useState(1)
   const deckTriggerRef = useRef<HTMLElement | null>(null)
 
   const openSlugRef = useRef<string | null>(null)
   openSlugRef.current = openSlug
 
-  const openDeck = useCallback((slug: string) => {
+  const openDeck = useCallback((slug: string, slide = 1) => {
+    setStartSlide(slide)
     // Opening a deck from the summary dialog replaces the dialog, and focus later returns to what opened the dialog.
     deckTriggerRef.current = openSlugRef.current === null ? (document.activeElement as HTMLElement | null) : triggerRef.current
     setOpenSlug(null)
@@ -73,7 +75,7 @@ export function App() {
       </main>
       <SiteFooter />
       <ProjectDialog project={project} onClose={closeProject} onOpenDeck={openDeck} />
-      <DeckViewer project={deckProject} onClose={closeDeck} onSummary={summaryFromDeck} />
+      <DeckViewer project={deckProject} startSlide={startSlide} onClose={closeDeck} onSummary={summaryFromDeck} />
     </SnackbarProvider>
   )
 }

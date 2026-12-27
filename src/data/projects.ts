@@ -35,6 +35,7 @@ export interface Project {
   credit?: string
   /** Slide deck of the making-of, under public/case-studies. */
   deck?: string
+  presentation?: string
   links: ProjectLink[]
 }
 
@@ -786,7 +787,7 @@ export const projects: Project[] = [
 ]
 
 const deckPaths: Record<string, string> = {
-  mayura: '/case-studies/mayura/index.html',
+  mayura: '/case-studies/mayura/slides.html',
   beomdew: '/case-studies/beomdew-valley/index.html',
 }
 
@@ -798,6 +799,7 @@ const followUps: Record<string, string> = {
 
 for (const project of projects) {
   project.deck = deckPaths[project.slug] ?? `/case-studies/${project.slug}/index.html`
+  project.presentation = '/pptx/' + project.deck.split('/')[2] + '.pptx'
   const next = recentProjects.find(({ slug }) => slug === followUps[project.slug])
   if (next) project.links.push({ label: '후속 작업 보기', href: `/case-studies/${next.slug}/index.html` })
 }

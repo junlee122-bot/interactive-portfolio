@@ -7,16 +7,19 @@ import type { Project } from '../data/projects'
 /** Full-screen viewer for a project's slide deck (public/case-studies/<slug>/index.html). */
 export function DeckViewer({
   project,
+  startSlide,
   onClose,
   onSummary,
 }: {
   project: Project | null
+  startSlide: number
   onClose: () => void
   onSummary: (slug: string) => void
 }) {
   const dialogRef = useRef<HTMLDialogElement>(null)
   const frameRef = useRef<HTMLIFrameElement>(null)
   const open = Boolean(project?.deck)
+  const src = project?.deck && startSlide > 1 ? `${project.deck}#${startSlide}` : project?.deck
 
   useEffect(() => {
     const dialog = dialogRef.current
@@ -52,11 +55,14 @@ export function DeckViewer({
               <span>제작 과정 · ←/→로 넘기기, G로 전체 보기</span>
             </p>
             <div className="deck-viewer__tools">
+              <ActionButton asChild variant="neutralSolid" size="small">
+                <a href={project.presentation} download aria-label={`${project.name} PPTX 다운로드`}>PPTX ↓</a>
+              </ActionButton>
               <ActionButton variant="neutralWeak" size="small" onClick={() => onSummary(project.slug)}>
                 요약 보기
               </ActionButton>
               <ActionButton asChild variant="neutralWeak" size="small">
-                <a href={project.deck} target="_blank" rel="noreferrer">
+                <a href={src} target="_blank" rel="noreferrer">
                   새 탭
                   <SuffixIcon svg={<IconArrowUpRightLine />} />
                 </a>
@@ -72,7 +78,8 @@ export function DeckViewer({
             ref={frameRef}
             className="deck-viewer__frame"
             key={project.slug}
-            src={project.deck}
+            src={src}
+            allowFullScreen
             title={`${project.name} 제작 과정 발표 자료`}
             onLoad={() => {
               // Hand the keyboard to the deck so ←/→ work right away.
