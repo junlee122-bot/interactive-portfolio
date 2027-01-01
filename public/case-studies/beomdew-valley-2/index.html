@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>범타듀 밸리 2 · 제작 과정</title>
-<meta name="description" content="친구 여덟 명의 마을 게임 범타듀 밸리를 고도 엔진에서 전부 3D로 새로 짓는 2편의 제작 과정. 2026년 12월 25일 엔진 비교부터 12월 28일까지.">
+<meta name="description" content="친구 여덟 명의 마을 게임 범타듀 밸리를 고도 엔진에서 전부 3D로 새로 짓는 2편의 제작 과정. 2026년 12월 25일 엔진 비교부터 2027년 1월 2일까지.">
 <meta name="deck-title" content="범타듀 밸리 2 · 제작 과정 (2026.12.25 – 진행 중)">
 <meta name="deck-back" content="/#work">
 <link rel="stylesheet" href="../_deck/deck.css">
@@ -18,23 +18,23 @@
 <div class="inner">
 <div class="kicker">Case study · 게임·인터랙티브 · 2026.12.25 – 진행 중</div>
 <h1>범타듀 밸리 2<br>같은 친구들의 마을을, 전부 3D로 새로 짓기</h1>
-<p class="lead">1편을 냉정하게 돌아본 뒤 엔진부터 다시 고르고, 이틀 만에 섬과 친구 모델, 설계 25장을 세운 과정</p>
+<p class="lead">1편을 냉정하게 돌아본 뒤 엔진부터 다시 고르고, 섬과 사람을 세우고, 같이 사는 섬으로 키우며 검사로 확인한 아홉 날의 기록</p>
 </div>
 </section>
 
 <section class="slide">
 <div class="kicker">한눈에</div>
-<h2>엔진을 정하고 28시간 동안 54커밋</h2>
+<h2>아홉 날, 225커밋. 섬은 지었고 친구와는 아직 놀아 보지 못했습니다</h2>
 <div class="body">
 <div class="stats">
-<div class="card"><b>56</b><span>커밋 · 12/25 시안 2 + 12/27~28 새 게임 54</span></div>
-<div class="card"><b>13,192</b><span>고도 스크립트(GDScript) 줄 수 · 48개 파일</span></div>
-<div class="card"><b>25장</b><span>설계 문서 · 대사 1,285줄, 편지 169통</span></div>
-<div class="card"><b>7 / 8</b><span>3D 모델로 다시 만든 친구</span></div>
-<div class="card"><b>12곳</b><span>들어가 볼 수 있는 가게 안</span></div>
-<div class="card"><b>85개</b><span>준비·본동작·여운까지 설계한 사람 동작</span></div>
+<div class="card"><b>225</b><span>작업 브랜치 커밋 · 12/25 ~ 1/2 새벽</span></div>
+<div class="card"><b>62,724</b><span>고도 스크립트(GDScript) 줄 수 · 검사 포함 219개 파일</span></div>
+<div class="card"><b>49장</b><span>설계 문서 · 만들면서 24장이 늘어남</span></div>
+<div class="card"><b>9명</b><span>섬에 선 친구. 그중 한 명은 코드로 지은 모습</span></div>
+<div class="card"><b>110 / 112</b><span>통과한 자동 검사. 실패 2개는 12-7에</span></div>
+<div class="card"><b>0번</b><span>친구 둘이 진짜 인터넷에서 함께 놀아 본 횟수</span></div>
 </div>
-<p class="small"><b>내 역할</b> 엔진 결정 · 무엇을 가져가고 버릴지 · 친구와 주민 모습, 화면 방향 판단 · Claude Code에게 맡기고 결과 확인<br><b>기술</b> Godot 4.8 · GDScript · 셰이더 21개 · Node 스크립트로 섬·물건·옷 굽기 · Tripo 이미지→3D · 1편 마을 서버(Cloudflare)를 이어 쓸 계획(연결은 아직)</p>
+<p class="small"><b>내 역할</b> 엔진 결정 · 무엇을 가져가고 버릴지 · 친구와 주민 모습, 화면 방향 판단 · Claude Code에게 맡기고 결과 확인<br><b>기술</b> Godot 4.8 · GDScript · 셰이더 34개 · Node 스크립트로 섬·물건·옷 굽기 · Tripo 이미지→3D · 2편 전용 섬 서버(Cloudflare Workers · Durable Objects · R2)</p>
 </div>
 </section>
 
@@ -56,7 +56,7 @@
 
 <section class="slide">
 <div class="kicker">02 · 타임라인 (한국 시간)</div>
-<h2>사흘, 그중 실제로 지은 건 하루 남짓</h2>
+<h2>첫 사흘, 그중 실제로 지은 건 하루 남짓</h2>
 <div class="body" style="align-content:start">
 <div class="steps">
 <div class="card"><div class="when">12/25 07:32</div><p>웹 three.js로 광장 미니어처 시안</p></div>
@@ -68,7 +68,7 @@
 <div class="card"><div class="when">12/28 01~02시</div><p>가게 안 열두 곳</p></div>
 <div class="card"><div class="when">12/28 02~05시</div><p>새로 지은 주민 셋, 하늘</p></div>
 </div>
-<p class="small">모두 작업 중인 브랜치의 커밋 시각입니다. 1편 웹 게임은 친구들이 계속 하도록 main에 그대로 두고, 2편은 옆에서 짓고 있어 아직 main에 합치지 않았습니다.</p>
+<p class="small">모두 작업 중인 브랜치의 커밋 시각입니다. 1편 웹 게임은 친구들이 계속 하도록 main에 그대로 두고, 2편은 옆에서 짓고 있어 아직 main에 합치지 않았습니다. 12월 28일 아침부터는 12장에 이어집니다.</p>
 </div>
 </section>
 
@@ -79,7 +79,7 @@
 <div class="card"><h3>웹 (three.js)</h3><p>링크 하나로 열리고, 받는 크기는 약 0.8MB. 1편과 같은 기술이라 이어 쓰기 쉽습니다.</p></div>
 <div class="card"><h3>고도 4.8</h3><p>윈도우 47MB, 맥 68MB를 받아야 하지만, 등불마다 진짜 빛과 그림자, 물과 날씨를 낼 수 있습니다.</p></div>
 <div class="card"><h3>결정</h3><p>12월 27일 0시 48분, 고도로 새로 짓기로 했습니다. 1편은 친구들이 계속 하도록 그대로 둡니다.</p></div>
-<div class="card" style="grid-column:1/-1"><h3>그래도 이어 쓰는 것</h3><p>규칙과 저장 기록은 1편의 마을 서버가 계속 맡고, 고도는 명령을 보내고 결과를 그리는 쪽으로 설계했습니다. 1편에서 만든 서버 판정과 화폐 불변식을 버리지 않으려는 구조이고, 서버 연결은 아직 만들기 전입니다. 12월 25일 두 시안은 같은 모형과 같은 조작으로 만들어, 엔진 차이만 보이게 했습니다.</p><p class="small" style="margin-top:1cqh">출처: 2편 고도 프로젝트 안내(README), 12/25 엔진 비교 세션 보고. 받는 크기는 그날 묶어 본 값입니다.</p></div>
+<div class="card" style="grid-column:1/-1"><h3>그래도 이어 쓰는 것</h3><p>규칙과 저장 기록은 1편의 마을 서버가 계속 맡고, 고도는 명령을 보내고 결과를 그리는 쪽으로 설계했습니다. 1편에서 만든 서버 판정과 화폐 불변식을 버리지 않으려는 구조입니다. 실제로는 12월 30일에 2편 전용 서버를 새로 짓고, 혼자 하는 일은 각자의 컴퓨터가 맡게 바꿨습니다(12-2). 12월 25일 두 시안은 같은 모형과 같은 조작으로 만들어, 엔진 차이만 보이게 했습니다.</p><p class="small" style="margin-top:1cqh">출처: 2편 고도 프로젝트 안내(README), 12/25 엔진 비교 세션 보고. 받는 크기는 그날 묶어 본 값입니다.</p></div>
 </div>
 </section>
 
@@ -261,18 +261,139 @@
 </div>
 </section>
 
+<section class="slide chapter">
+<div class="kicker">12 · 그 뒤 닷새 (12/28 – 1/2)</div>
+<h1>혼자 걷는 섬에서, 같이 사는 섬으로</h1>
+<p class="lead">앞 장까지가 12월 28일 새벽의 기록입니다. 그 뒤 169커밋 동안 친구가 접속하는 서버, 저마다의 하루를 사는 이웃, 네 철, 저절로 받는 새 판을 만들었습니다. 그리고 만든 것이 정말 되는지 확인하는 일에 그만큼 공을 들였습니다.</p>
+</section>
+
+<section class="slide">
+<div class="kicker">12-1 · 이어지는 타임라인 (한국 시간)</div>
+<h2>서버부터 놓고, 그 위에 이웃과 계절을 얹기</h2>
+<div class="body" style="align-content:start">
+<div class="steps">
+<div class="card"><div class="when">12/28 아침</div><p>내 집, 자고 깨기, 첫 화면, 등대</p></div>
+<div class="card"><div class="when">12/30</div><p>섬 서버와 같이 걷기, 배를 타고 오는 첫 입도</p></div>
+<div class="card"><div class="when">12/31 낮</div><p>이웃 스물두 명의 집, 섬에 한 번뿐인 이사</p></div>
+<div class="card"><div class="when">12/31 저녁</div><p>이웃의 하루, 저절로 받는 새 판</p></div>
+<div class="card"><div class="when">1/1 새벽</div><p>달력, 네 철의 행사, 서로 불러내는 이웃</p></div>
+<div class="card"><div class="when">1/1 오전</div><p>첫 모습 정하기, 가상 맥에서 시험</p></div>
+<div class="card"><div class="when">1/1 오후</div><p>물드는 나무와 쌓이는 눈, 옷 162점, 작은 밭</p></div>
+<div class="card"><div class="when">1/1 밤~1/2</div><p>봉투와 맞바꾸기, 작은 부탁, 유리 연못</p></div>
+</div>
+<p class="small">작업 브랜치의 커밋 시각입니다. 마지막으로 센 커밋은 1월 2일 03:37입니다.</p>
+</div>
+</section>
+
 <section class="slide split">
-<div class="kicker">12 · 지금 어디까지</div>
-<h2>혼자서는 돌아가는 섬, 같이 하기는 아직</h2>
+<div class="kicker">12-2 · 결정: 서버</div>
+<h2>서버는 심판이 아니라 금고. 두 사람 사이의 일만 한 번씩 적는다</h2>
+<div class="body">
+<div>
+<p>친구 아홉 명만 들어오는 섬이라, 모든 행동을 서버가 판정하게 만들지 않았습니다. 가방과 돈은 각자의 컴퓨터가 정하고, 서버는 그 기록의 사본과 <b>여럿이 얽힌 일</b>만 맡습니다.</p>
+<table style="margin-top:1.8cqh">
+<tr><th>일</th><th>정하는 곳</th></tr>
+<tr><td>사기, 팔기, 심기, 요리</td><td>내 컴퓨터</td></tr>
+<tr><td>박물관 기증, 이웃의 이사, 생일 방명록</td><td>섬 서버가 한 번만</td></tr>
+<tr><td>친구에게 봉투 보내기, 맞바꾸기</td><td>섬 서버의 번호 붙은 줄</td></tr>
+</table>
+<p class="small" style="margin-top:1.4cqh">얻은 것은 인터넷이 끊겨도 혼자 놀 수 있다는 점, 잃은 것은 저장 파일을 손으로 고치는 일을 막지 못한다는 점입니다.</p>
+</div>
+<div class="card"><h3>같은 물건이 둘이 되던 구멍</h3><p>두 번째 컴퓨터에서 소라를 박물관에 기증한 뒤 첫 컴퓨터의 예전 기록을 고르면, 소라가 박물관에도 가방에도 있었습니다. 고치기 전 판에서 그대로 재현하고, 오간 일을 번호 붙은 줄로 남겨 예전 기록도 그 뒤의 줄을 다시 읽게 했습니다.</p><p style="margin-top:1.2cqh">아무렇게나 굴린 섬 400개와, 게임 두세 개를 켠 채 서버를 쓰러뜨리는 검사로 확인했습니다.</p><p class="small" style="margin-top:1.2cqh">봉투와 맞바꾸기는 만들고 검사까지 했지만, 떠 있는 시험 서버에는 아직 올리지 않았습니다.</p></div>
+</div>
+</section>
+
+<section class="slide gallery" style="--cols:3;--rows:2">
+<div class="kicker">12-3 · 사는 이웃</div>
+<h2>가게에 서 있던 주민에게 집과 하루가 생겼습니다</h2>
+<div class="body">
+<figure><img src="img/p2-dock.jpg" alt="아침 부두 길에 나온 이웃들과 나"><figcaption>아침 첫배와 저녁 막배를 타는 이웃들</figcaption></figure>
+<figure><img src="img/p2-forge-room.jpg" alt="벽돌 화로가 있는 대장간 뒷방"><figcaption>대장장이 뚜깡의 수선방</figcaption></figure>
+<figure><img src="img/p2-tea-room.jpg" alt="찻잎 선반이 가득한 둥근 방"><figcaption>찻집 차롱의 찬장방</figcaption></figure>
+<figure><img src="img/p2-dock-room.jpg" alt="칠판에 종이배 경주 순위가 적힌 방"><figcaption>이사 온 나루의 방</figcaption></figure>
+<figure><img src="img/p2-paper-boats.jpg" alt="나무 부두에서 종이배 두 척을 띄우는 두 사람"><figcaption>이사를 정하는 종이배 한 판</figcaption></figure>
+<figure><img src="img/p2-hall.jpg" alt="가운데 화로에 둥근 방석이 놓인 회관 안"><figcaption>다 함께 모이는 회관</figcaption></figure>
+</div>
+<p class="small" style="margin-top:1cqh">이웃은 때마다 길로 걸어 다니고, 서로 불러내고, 거절하고, 거절한 쪽이 다음에 먼저 부릅니다. 주민 일곱 명에게는 다섯 장짜리 이야기가 있고, 친구마다 따로 고르고 따로 기억합니다. 화면은 12/30~31 고도 캡처입니다.</p>
+</section>
+
+<section class="slide split wide-img">
+<div class="kicker">12-4 · 철과 할 일</div>
+<h2>모두에게 같은 계절, 저마다 다른 하루</h2>
+<div class="body">
+<div>
+<table>
+<tr><th>무엇</th><th>지금 게임에 든 것</th></tr>
+<tr><td>계절</td><td>물들고 지는 나무, 쌓였다 천천히 녹는 눈</td></tr>
+<tr><td>행사</td><td>봄 손수건 나비, 여름 불꽃, 가을 긴 채소, 겨울 편지</td></tr>
+<tr><td>옷</td><td>162점, 이웃이 주는 옷 24벌</td></tr>
+<tr><td>밭</td><td>작물 20가지, 꽃 4가지, 저마다 다른 수확 동작</td></tr>
+<tr><td>물과 박물관</td><td>물고기 10가지, 맡길 수 있는 것 29가지</td></tr>
+<tr><td>작은 부탁</td><td>174가지 설계 가운데 먼저 12가지</td></tr>
+</table>
+<p class="small" style="margin-top:1.4cqh">부탁은 거절해도 벌이 없고 기한도 없습니다. "며칠 쉬어도 손해가 없는가"라는 첫 기준을 그대로 지켰습니다.</p>
+</div>
+<figure><img src="img/p2-beam.jpg" alt="밤바다 위로 등대 불빛이 길게 비치는 섬"><figcaption>밤에 켜지는 소라 등대(12/28).</figcaption></figure>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">12-5 · 친구 컴퓨터까지 보내기</div>
+<h2>맥이 없어서, 가상 맥에서 시험했습니다</h2>
 <div class="body">
 <table>
-<tr><th>무엇</th><th>12/27 저녁 상태</th></tr>
-<tr><td>설계</td><td>거의 끝. 만들면서 고칠 것만</td></tr>
-<tr><td>섬</td><td>겉모습 끝. 계절별 모습과 작은 섬 둘이 남음</td></tr>
-<tr><td>친구</td><td>8명 중 7명 모델, 옷 바꿔 입기</td></tr>
-<tr><td>주민</td><td>29명 중 19명이 자리에 서서 말을 걺</td></tr>
-<tr><td>해 볼 수 있는 일</td><td>걷기·앉기·인사·춤·대화·낚시·가방·물고기 팔기·옷 사기·미용실</td></tr>
-<tr><td>함께 하기</td><td>시작 전. 서버·로그인·서로 보이기·자동 패치</td></tr>
+<tr><th>어디서</th><th>확인한 것</th><th>아직</th></tr>
+<tr><td>진짜 윈도우</td><td>새 판을 다 받고도 바뀌지 않던 문제를 찾아 고침. 12/31 판에서 자동 패치 17가지 통과</td><td>그 뒤의 최신 판</td></tr>
+<tr><td>가상 애플 칩 맥</td><td>놀기, 저장, 다시 켜기, 새 판 받기</td><td>실물 맥</td></tr>
+<tr><td>가상 인텔 맥</td><td>창이 뜨기 전에 꺼짐. 빈 프로젝트도 꺼져 가상 장치의 한계로 추정</td><td>실물에서 켜지는지</td></tr>
+<tr><td>시험 서버</td><td>배포와 정상 응답, 백업 사본을 내 컴퓨터에 되살리기 11가지</td><td>실제로 논 기록의 복원</td></tr>
+</table>
+<div class="card"><h3>맥에서 찾아 고친 두 가지</h3><ul><li><b>압축을 풀면 앱이 손상으로 나오던 것</b> 앱 안쪽 파일 이름만 영문으로 바꾸고, 보이는 이름과 기록 자리는 그대로 두었습니다.</li><li><b>그래픽 장치가 못 하는 효과</b> 켤 때 장치에 물어 못 하는 두 가지만 뺍니다. 모든 맥의 화질을 낮추지는 않았습니다.</li></ul><p class="small" style="margin-top:1.4cqh">가상 맥에서 된 것을 실물 맥에서 됐다고 적지 않습니다. 애플 정식 서명과 공증도 아직입니다.</p></div>
+</div>
+</section>
+
+<section class="slide split wide-img">
+<div class="kicker">12-6 · 현황판</div>
+<h2>"됐다"를 네 단계로 나눠 세기</h2>
+<div class="body">
+<div>
+<p>기능이 늘자 어디까지 됐는지 한눈에 보이지 않았습니다. 코드와 이어진 현황판을 만들어 기능 265가지를 적고, 여섯 시간마다 코드를 다시 읽게 했습니다.</p>
+<ul class="small" style="margin-top:1.6cqh">
+<li><b>만듦</b> 205가지</li>
+<li><b>자동 검사 있음</b> 진짜 컴퓨터에서 본 것까지 187가지</li>
+<li><b>진짜 컴퓨터나 진짜 서버에서 봄</b> 6가지</li>
+<li><b>친구 둘이 인터넷에서</b> 0가지</li>
+</ul>
+<p class="small" style="margin-top:1.6cqh">숫자를 나눠 세니 다음에 할 일이 분명해졌습니다. 기능을 더 만드는 것보다 친구와 한 번 만나 보는 일이 먼저입니다.</p>
+</div>
+<figure><img src="img/p2-board.jpg" alt="현황판 첫 화면. 나눈 기능 265, 계획한 만큼 됨 150, 아직 없음 60과 네 단계 확인 막대"><figcaption>직접 쓰는 비공개 현황판의 두 부분(1/2).</figcaption></figure>
+</div>
+</section>
+
+<section class="slide cols-3">
+<div class="kicker">12-7 · 검사가 찾아낸 것</div>
+<h2>자동 검사 112가지. 통과보다 실패가 더 많은 것을 알려 줬습니다</h2>
+<div class="body">
+<div class="card"><h3>무엇을 검사하나</h3><p>모든 길 걸어 보기, 모든 대답 고르기, 이야기 도중에 떠나기, 꽉 찬 가방, 게임 두세 개와 서버를 함께 켜기, 옛 판과 새 판 섞기까지 봅니다.</p></div>
+<div class="card"><h3>실패 2가지</h3><p>1월 2일 검사에서 둘이 실패했습니다. 다시 돌려도 같아서 앞 판과 견주었고, 게임보다 검사가 옛 규칙으로 보는 문제로 판단했습니다. 통과로 고쳐 적지 않고 까닭과 함께 남겼습니다.</p></div>
+<div class="card"><h3>섬을 못 굽는 커밋</h3><p>마지막 두 커밋은 줄 가운데에 넣은 설명이 뒤의 코드를 가려 섬을 새로 만들 수 없었습니다. 처음부터 다시 굽는 검사라서 바로 드러났습니다. 그래서 이 장의 숫자는 그 앞 판의 결과입니다.</p></div>
+<div class="card" style="grid-column:1/-1"><h3>검사로 알 수 없는 것</h3><p>화면 없는 리눅스에서 돌리는 검사라 그림이 예쁜지, 손맛이 좋은지, 부드럽게 움직이는지는 알려 주지 못합니다. 그 몫은 사람이 직접 해 보는 일로 남아 있습니다.</p></div>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">13 · 지금 어디까지</div>
+<h2>같이 하기까지 만들었고, 진짜 친구와 만나는 일이 남았습니다</h2>
+<div class="body">
+<table>
+<tr><th>무엇</th><th>1/2 새벽 상태</th></tr>
+<tr><td>설계</td><td>49장. 만들면서 계속 고침</td></tr>
+<tr><td>섬</td><td>네 철과 날씨까지. 다른 섬은 보류</td></tr>
+<tr><td>친구</td><td>9명 모두 섬에. 옷, 머리, 모자와 가방</td></tr>
+<tr><td>주민</td><td>24명(손님 둘 포함). 집과 하루, 정과 편지</td></tr>
+<tr><td>해 볼 수 있는 일</td><td>낚시·밭·요리·만들기·박물관·윷·허풍 카드·작은 부탁·철마다 행사</td></tr>
+<tr><td>함께 하기</td><td>자동 검사까지. 인터넷의 두 컴퓨터는 아직</td></tr>
+<tr><td>아직 없음</td><td>소리 전부, 연애와 결혼, 함께 짓는 공사</td></tr>
 </table>
 <div>
 <div class="card"><h3>만드는 순서 여섯 단계</h3><p>1 같이 걷기 → 2 줍고 놓기 → 3 모으기 → 4 사는 섬 → 5 저녁 놀이(여기서 정식으로 엶) → 6 패치로 이어 가기</p><p style="margin-top:1.2cqh">설계에 적은 것을 한꺼번에 만들지 않고, 여는 날에는 물고기 50종·곤충 24종·가구 120개로 시작해 철마다 패치로 넣습니다. 주민을 놀이보다 앞에 둔 것은 첫날부터 원래 주민이 모두 살아야 하기 때문입니다.</p></div>
@@ -282,8 +403,8 @@
 </section>
 
 <section class="slide split">
-<div class="kicker">13 · 일하는 방식</div>
-<h2>1편에서 배운 순서를 그대로: 비교 → 결정 → 설계 → 짓기 → 찍어 보기</h2>
+<div class="kicker">14 · 일하는 방식</div>
+<h2>1편에서 배운 순서에 하나를 더해: 비교 → 결정 → 설계 → 짓기 → 찍어 보기 → 따로 검사하기</h2>
 <div class="body">
 <div>
 <ul>
@@ -291,18 +412,19 @@
 <li><b>설계부터</b> 새 게임을 시작한 첫 세 시간 안에 설계 16장을 먼저 쓰고, 그 표를 보며 섬과 사람을 지음</li>
 <li><b>코드로 굽는 자산</b> 섬·물건·옷·동작을 스크립트에 한 줄씩 적고 굽기, 새 옷 한 벌은 여덟 명 모두에게</li>
 <li><b>찍어서 확인</b> 기능마다 고도 화면을 찍어 문서에 붙이고, 모든 길을 걸어 보는 검사로 막힌 곳 찾기</li>
+<li><b>만드는 쪽과 확인하는 쪽 나누기</b> 게임을 만드는 세션과 별도로, 게임 코드를 고치지 않는 세션이 코드를 읽고 검사를 돌려 현황판에 적음</li>
 </ul>
 </div>
-<div class="card"><h3>사람이 정한 것</h3><p>12월 27일 0시 48분 "고도로 새로 만들기", 대화창 뒤에 1편 원화를 크게 세우기(설계에 "운영자가 정함"으로 기록). 새 손님 주민과 게임 쪽 고민 여덟 가지는 제가 정할 몫으로 비워 두었습니다.</p><p style="margin-top:1.4cqh">56커밋은 모두 Claude Code가 썼습니다. 1편에서 부족했던 "왜"와 "보는 재미"를 처음부터 설계 기준에 넣은 것이 가장 큰 차이입니다.</p></div>
+<div class="card"><h3>사람이 정한 것</h3><p>12월 27일 0시 48분 "고도로 새로 만들기", 대화창 뒤에 1편 원화를 크게 세우기(설계에 "운영자가 정함"으로 기록). 서버를 올리고 결제하는 일, 시험 섬의 사본 확인, 맥 화질을 일괄로 낮추지 않기도 제가 정했습니다. 값과 수입의 크기, 소리, 새 이웃은 아직 제가 정할 몫입니다.</p><p style="margin-top:1.4cqh">225커밋은 모두 Claude Code가 썼고, 진짜 윈도우 시험은 GPT도 맡았습니다. 1편에서 부족했던 "왜"와 "보는 재미"를 처음부터 설계 기준에 넣은 것이 가장 큰 차이입니다.</p></div>
 </div>
 </section>
 
 <section class="slide">
-<div class="kicker">14 · 출처와 한계</div>
-<h2>진행 중인 프로젝트라, 이 자료도 12월 28일 새벽까지의 기록입니다</h2>
+<div class="kicker">15 · 출처와 한계</div>
+<h2>진행 중인 프로젝트라, 이 자료도 1월 2일 새벽까지의 기록입니다</h2>
 <div class="body" style="grid-template-columns:1fr 1fr;align-content:start">
-<div class="card"><h3>근거</h3><ul class="small"><li>게임 저장소의 2편 작업 브랜치 커밋 56개(한국 시간으로 다시 셈)와 바뀐 파일</li><li>2편 전체 설계와 장별 문서 25장, 친구 모델·고도 프로젝트 안내</li><li>12/25 엔진 비교와 12/27 결정은 개발 세션 기록</li><li>화면은 모두 브랜치에 들어 있는 고도 캡처와 모델 그림</li></ul></div>
-<div class="card"><h3>추정과 한계</h3><ul class="small"><li>main에 합치지 않은 작업 중 브랜치라, 모습과 숫자는 바뀔 수 있음</li><li>함께 하기(서버·로그인)는 시작 전이고, 친구 컴퓨터에서 초당 장면 수는 아직 재지 않음</li><li>섬 음악은 주문서만 있고 곡은 아직 없음</li><li>설계 분량(대사·편지·가구 수)은 계획이며 다 구현한 것이 아님</li><li>플레이 주소·코드 저장소·친구 이름, 패러디 주민 화면은 싣지 않음</li></ul></div>
+<div class="card"><h3>근거</h3><ul class="small"><li>게임 저장소의 2편 작업 브랜치 커밋 225개(한국 시간으로 다시 셈)와 바뀐 파일</li><li>2편 전체 설계와 장별 문서 49장, 친구 모델·고도 프로젝트 안내</li><li>12/25 엔진 비교와 12/27 결정은 개발 세션 기록</li><li>검사 결과와 현황판은 1/2에 직접 돌린 기록. 검사는 마지막 커밋보다 두 커밋 앞의 판</li><li>화면은 브랜치에 들어 있는 고도 캡처와 모델 그림, 현황판 캡처</li></ul></div>
+<div class="card"><h3>추정과 한계</h3><ul class="small"><li>main에 합치지 않은 작업 중 브랜치라, 모습과 숫자는 바뀔 수 있음</li><li>친구와 인터넷에서 함께 해 본 적이 없고, 친구 컴퓨터에서 초당 장면 수도 재지 않음</li><li>3~11장은 12월 28일까지의 기록이라 그 뒤 바뀐 것이 있음</li><li>섬 음악은 주문서만 있고 곡은 아직 없음</li><li>설계 분량(대사·편지·가구 수)은 계획이며 다 구현한 것이 아님</li><li>플레이 주소·코드 저장소·친구 이름, 패러디 주민 화면은 싣지 않음</li></ul></div>
 <p class="small" style="grid-column:1/-1">3D 변환은 Tripo, 글꼴은 Yeon Sung·Gothic A1(OFL), 효과음 후보는 CC0 자료입니다. 패러디 주민의 원작 권리는 각 권리자에게 있습니다. 1편 제작 과정은 <a href="../beomdew-valley/index.html">범타듀 밸리 1 발표 자료</a>에 있습니다.</p>
 </div>
 </section>
