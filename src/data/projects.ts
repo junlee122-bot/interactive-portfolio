@@ -304,13 +304,13 @@ export const projects: Project[] = [
     period: '2026.12 –',
     category: 'game',
     role: '엔진 결정 · 가져갈 것과 버릴 것 정하기 · AI 에이전트 작업 지시와 검수',
-    badges: ['진행 중 · main 미병합', '225 커밋'],
+    badges: ['진행 중 · main 미병합', '226 커밋'],
     image: '/work/beomdew-2.jpg',
     imageAlt: '벚꽃과 호수, 분수 광장이 있는 3D 섬 마을을 위에서 내려다본 범타듀 밸리 2 화면',
     stack: ['Godot 4.8', 'GDScript', 'Node.js', 'Tripo 이미지→3D'],
     numbers: [
-      { value: '62,724', label: '고도 스크립트 줄 수' },
-      { value: '49장', label: '설계 문서' },
+      { value: '63,921', label: '고도 스크립트 줄 수' },
+      { value: '50장', label: '설계 문서' },
       { value: '110 / 112', label: '통과한 자동 검사' },
     ],
     problem:
@@ -341,7 +341,7 @@ export const projects: Project[] = [
       '1편과 같은 이유로 플레이 주소, 코드 저장소, 친구 이름, 패러디 주민 화면은 싣지 않았습니다.',
     ],
     credit:
-      '이승준이 결정과 검토를 맡고, 구현은 Claude Code(225커밋)가 맡았습니다. 3D 변환은 Tripo, 글꼴은 Yeon Sung·Gothic A1(OFL)입니다.',
+      '이승준이 결정과 검토를 맡고, 구현은 Claude Code(226커밋)가 맡았습니다. 3D 변환은 Tripo, 글꼴은 Yeon Sung·Gothic A1(OFL)입니다.',
     links: [
       { label: '상세 사례', href: '/case-studies/beomdew-valley-2/index.html' },
       { label: '자료 기록', href: `${gh('interactive-portfolio')}/tree/main/docs/beomdew-valley-2` },

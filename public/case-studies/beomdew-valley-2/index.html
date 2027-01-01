@@ -8,12 +8,13 @@
 <meta name="deck-title" content="범타듀 밸리 2 · 제작 과정 (2026.12.25 – 진행 중)">
 <meta name="deck-back" content="/#work">
 <link rel="stylesheet" href="../_deck/deck.css">
+<link rel="stylesheet" href="game.css">
 </head>
 <body>
 <main class="deck"><div class="stage">
 
-<section class="slide cover">
-<img class="bg" src="img/village.jpg" alt="벚꽃과 호수, 분수 광장이 있는 3D 섬 마을을 위에서 내려다본 화면">
+<section data-part="시작" data-sky="dusk" class="slide cover">
+<img class="bg" src="img/p2-title.jpg" alt="노을 진 바다 앞 벤치에 앉은 모습과 범타듀밸리2 제목이 있는 게임 첫 화면">
 <div class="veil"></div>
 <div class="inner">
 <div class="kicker">Case study · 게임·인터랙티브 · 2026.12.25 – 진행 중</div>
@@ -24,14 +25,14 @@
 
 <section class="slide">
 <div class="kicker">한눈에</div>
-<h2>아홉 날, 225커밋. 섬은 지었고 친구와는 아직 놀아 보지 못했습니다</h2>
+<h2>아홉 날, 226커밋. 섬은 지었고 친구와는 아직 놀아 보지 못했습니다</h2>
 <div class="body">
 <div class="stats">
-<div class="card"><b>225</b><span>작업 브랜치 커밋 · 12/25 ~ 1/2 새벽</span></div>
-<div class="card"><b>62,724</b><span>고도 스크립트(GDScript) 줄 수 · 검사 포함 219개 파일</span></div>
-<div class="card"><b>49장</b><span>설계 문서 · 만들면서 24장이 늘어남</span></div>
+<div class="card"><b>226</b><span>작업 브랜치 커밋 · 12/25 ~ 1/2 새벽</span></div>
+<div class="card"><b>63,921</b><span>고도 스크립트(GDScript) 줄 수 · 검사 포함 223개 파일</span></div>
+<div class="card"><b>50장</b><span>설계 문서 · 만들면서 25장이 늘어남</span></div>
 <div class="card"><b>9명</b><span>섬에 선 친구. 그중 한 명은 코드로 지은 모습</span></div>
-<div class="card"><b>110 / 112</b><span>통과한 자동 검사. 실패 2개는 12-7에</span></div>
+<div class="card"><b>110 / 112</b><span>통과한 자동 검사. 실패 2개는 19-2에</span></div>
 <div class="card"><b>0번</b><span>친구 둘이 진짜 인터넷에서 함께 놀아 본 횟수</span></div>
 </div>
 <p class="small"><b>내 역할</b> 엔진 결정 · 무엇을 가져가고 버릴지 · 친구와 주민 모습, 화면 방향 판단 · Claude Code에게 맡기고 결과 확인<br><b>기술</b> Godot 4.8 · GDScript · 셰이더 34개 · Node 스크립트로 섬·물건·옷 굽기 · Tripo 이미지→3D · 2편 전용 섬 서버(Cloudflare Workers · Durable Objects · R2)</p>
@@ -79,11 +80,11 @@
 <div class="card"><h3>웹 (three.js)</h3><p>링크 하나로 열리고, 받는 크기는 약 0.8MB. 1편과 같은 기술이라 이어 쓰기 쉽습니다.</p></div>
 <div class="card"><h3>고도 4.8</h3><p>윈도우 47MB, 맥 68MB를 받아야 하지만, 등불마다 진짜 빛과 그림자, 물과 날씨를 낼 수 있습니다.</p></div>
 <div class="card"><h3>결정</h3><p>12월 27일 0시 48분, 고도로 새로 짓기로 했습니다. 1편은 친구들이 계속 하도록 그대로 둡니다.</p></div>
-<div class="card" style="grid-column:1/-1"><h3>그래도 이어 쓰는 것</h3><p>규칙과 저장 기록은 1편의 마을 서버가 계속 맡고, 고도는 명령을 보내고 결과를 그리는 쪽으로 설계했습니다. 1편에서 만든 서버 판정과 화폐 불변식을 버리지 않으려는 구조입니다. 실제로는 12월 30일에 2편 전용 서버를 새로 짓고, 혼자 하는 일은 각자의 컴퓨터가 맡게 바꿨습니다(12-2). 12월 25일 두 시안은 같은 모형과 같은 조작으로 만들어, 엔진 차이만 보이게 했습니다.</p><p class="small" style="margin-top:1cqh">출처: 2편 고도 프로젝트 안내(README), 12/25 엔진 비교 세션 보고. 받는 크기는 그날 묶어 본 값입니다.</p></div>
+<div class="card" style="grid-column:1/-1"><h3>그래도 이어 쓰는 것</h3><p>규칙과 저장 기록은 1편의 마을 서버가 계속 맡고, 고도는 명령을 보내고 결과를 그리는 쪽으로 설계했습니다. 1편에서 만든 서버 판정과 화폐 불변식을 버리지 않으려는 구조입니다. 실제로는 12월 30일에 2편 전용 서버를 새로 짓고, 혼자 하는 일은 각자의 컴퓨터가 맡게 바꿨습니다(13). 12월 25일 두 시안은 같은 모형과 같은 조작으로 만들어, 엔진 차이만 보이게 했습니다.</p><p class="small" style="margin-top:1cqh">출처: 2편 고도 프로젝트 안내(README), 12/25 엔진 비교 세션 보고. 받는 크기는 그날 묶어 본 값입니다.</p></div>
 </div>
 </section>
 
-<section class="slide split wide-img">
+<section data-part="섬" data-sky="spring" class="slide split wide-img">
 <div class="kicker">04 · 섬</div>
 <h2>문 없이 이어진 섬 하나</h2>
 <div class="body">
@@ -126,9 +127,11 @@
 </section>
 
 <section class="slide chapter">
-<div class="kicker">05 · 친구들</div>
+<img class="bg" src="img/v-tea.jpg" alt="찻집이 있는 동네">
+<div class="talk"><div class="kicker">05 · 친구들</div>
 <h1>그림 한 장에서 옷을 갈아입는 3D 인형까지</h1>
 <p class="lead">1편의 친구는 납작한 판 캐릭터였습니다. 2편은 친구마다 원화 한 장을 그리고, 이미지→3D 변환으로 모델을 뽑은 뒤 부위별로 나눠 같은 뼈대에 맞췄습니다. 새 옷 한 벌을 만들면 여덟 명이 모두 입을 수 있게 하려는 구조입니다.</p>
+</div>
 </section>
 
 <section class="slide split">
@@ -155,7 +158,7 @@
 </div>
 </section>
 
-<section class="slide gallery" style="--cols:1;--rows:3">
+<section class="slide gallery fit" style="--cols:1;--rows:3">
 <div class="kicker">05-2 · 결과</div>
 <h2>일곱 명이 한 식구처럼, 여름옷과 겨울옷까지</h2>
 <div class="body">
@@ -177,7 +180,7 @@
 </div>
 </section>
 
-<section class="slide gallery" style="--cols:2;--rows:2">
+<section class="slide gallery fit" style="--cols:2;--rows:2">
 <div class="kicker">06 · 움직임</div>
 <h2>사람 동작 85개를 다섯 묶음으로</h2>
 <div class="body">
@@ -261,10 +264,12 @@
 </div>
 </section>
 
-<section class="slide chapter">
-<div class="kicker">12 · 그 뒤 닷새 (12/28 – 1/2)</div>
+<section data-part="서버" data-sky="summer" class="slide chapter">
+<img class="bg" src="img/p2-paper-boats.jpg" alt="나무 부두에서 종이배를 띄우는 두 사람">
+<div class="talk"><div class="kicker">12 · 그 뒤 닷새 (12/28 – 1/2)</div>
 <h1>혼자 걷는 섬에서, 같이 사는 섬으로</h1>
-<p class="lead">앞 장까지가 12월 28일 새벽의 기록입니다. 그 뒤 169커밋 동안 친구가 접속하는 서버, 저마다의 하루를 사는 이웃, 네 철, 저절로 받는 새 판을 만들었습니다. 그리고 만든 것이 정말 되는지 확인하는 일에 그만큼 공을 들였습니다.</p>
+<p class="lead">앞 장까지가 12월 28일 새벽의 기록입니다. 그 뒤 170커밋 동안 친구가 접속하는 서버, 저마다의 하루를 사는 이웃, 네 철, 저절로 받는 새 판을 만들었습니다. 무엇을 왜 그렇게 정했는지, 무엇이 틀려서 고쳤는지까지 차례로 적습니다.</p>
+</div>
 </section>
 
 <section class="slide">
@@ -281,12 +286,142 @@
 <div class="card"><div class="when">1/1 오후</div><p>물드는 나무와 쌓이는 눈, 옷 162점, 작은 밭</p></div>
 <div class="card"><div class="when">1/1 밤~1/2</div><p>봉투와 맞바꾸기, 작은 부탁, 유리 연못</p></div>
 </div>
-<p class="small">작업 브랜치의 커밋 시각입니다. 마지막으로 센 커밋은 1월 2일 03:37입니다.</p>
+<p class="small">작업 브랜치의 커밋 시각입니다. 마지막으로 센 커밋은 1월 2일 04:22입니다.</p>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">12-2 · 날짜별로 한 일</div>
+<h2>하루에 무엇을, 얼마나</h2>
+<div class="body" style="align-content:start">
+<table>
+<tr><th>날(한국 시간)</th><th>커밋</th><th>만든 것</th><th>고치거나 확인한 것</th></tr>
+<tr><td>12/28 아침</td><td>4</td><td>내 집과 자고 깨기, 첫 화면, 등대와 안, 허풍 카드</td><td>잠드는 동안의 저장, 카드 자리 기다리기</td></tr>
+<tr><td>12/30</td><td>18</td><td>섬 서버와 같이 걷기, 정과 편지 133통, 낮에만 오는 손님 둘, 새 물, 첫 입도</td><td>못 읽은 기록 위에 덮어쓰지 않기, 거친 줄에서도 친구가 튀지 않기</td></tr>
+<tr><td>12/31</td><td>52</td><td>회관과 놀이집, 이웃의 집, 섬 장부와 이사, 이웃의 하루, 저절로 받는 새 판, 이웃 이야기</td><td>저장과 가방이 새던 곳, 백업 확인표, 진짜 윈도우에서 나온 문제</td></tr>
+<tr><td>1/1</td><td>88</td><td>달력과 생일, 네 철의 행사, 첫 모습 정하기, 선착장, 계절, 옷과 밭, 부엌, 가게 지붕, 봉투와 맞바꾸기</td><td>섬 사본, 물가와 언덕, 맥에서 깨지던 서명</td></tr>
+<tr><td>1/2 새벽</td><td>8</td><td>박물관 연못, 수확 동작, 작은 부탁, 돌아온 친구에게 편지, 회관의 사진과 쪽지</td><td>어긋난 사본은 되살리지 않기, 돌려받은 물고기의 기록</td></tr>
+</table><p class="small">커밋 수는 작업 브랜치에서 한국 날짜로 다시 센 값입니다. 12월 29일에는 커밋이 없습니다.</p>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">12-3 · 늘어난 만큼 늘린 검사</div>
+<h2>코드가 네 배 가까이 늘 때, 검사는 여섯 배</h2>
+<div class="body" style="align-content:start">
+<table>
+<tr><th style="width:16%">그날 끝</th><th style="width:12%">스크립트 줄 수</th><th style="width:42%"></th><th style="width:12%">검사 파일</th><th></th></tr>
+<tr><td>12/28</td><td>17,102</td><td><span class="bar" style="width:26.8%"></span></td><td>15</td><td><span class="bar" style="width:16.9%"></span></td></tr>
+<tr><td>12/30</td><td>25,911</td><td><span class="bar" style="width:40.5%"></span></td><td>26</td><td><span class="bar" style="width:29.2%"></span></td></tr>
+<tr><td>12/31</td><td>38,981</td><td><span class="bar" style="width:61.0%"></span></td><td>42</td><td><span class="bar" style="width:47.2%"></span></td></tr>
+<tr><td>1/2 새벽</td><td>63,921</td><td><span class="bar" style="width:100.0%"></span></td><td>89</td><td><span class="bar" style="width:100.0%"></span></td></tr>
+</table>
+<p class="small">고도 스크립트만 센 값이고 검사 파일도 줄 수에 들어 있습니다(첫 기록 시점인 12/28 04:47에는 새로 만든 파일만 13,192줄). 서버는 따로 TypeScript로 씁니다. 줄 수는 일의 크기를 짐작하는 눈금일 뿐, 잘 만들었다는 뜻은 아닙니다.</p>
+</div>
+</section>
+
+<section class="slide split log">
+<div class="kicker">12-4 · 시간별 기록 1</div>
+<h2>12월 28일 아침과 30일: 혼자 사는 집에서, 친구가 들어오는 섬으로</h2>
+<div class="body" style="grid-template-columns:1fr 1fr;align-content:start;gap:3cqw">
+<table>
+<tr><th>때</th><th>한 일</th></tr>
+<tr><td>12/28 05:59</td><td>내 집, 첫 화면, 아홉 번째 친구, 자고 깨기</td></tr>
+<tr><td>06:34</td><td>소라 등대와 안, 허풍 카드, 설정. 서버와 농사 설계</td></tr>
+<tr><td>06:57</td><td>바다에 비치는 등대 불빛</td></tr>
+<tr><td>10:32</td><td>새로 지은 이웃 셋의 대화 원화</td></tr>
+<tr><td>12/30 17:05</td><td>못 읽은 기록 위에는 덮어쓰지 않기</td></tr>
+<tr><td>17:48</td><td>문이 그려진 자리로 드나들기, 모든 이름이 적힌 지도</td></tr>
+</table>
+<table>
+<tr><th>때</th><th>한 일</th></tr>
+<tr><td>18:27</td><td>섬 서버. 친구와 같이 걷기, 이름 있는 편지</td></tr>
+<tr><td>19:50</td><td>정과 편지. 미리 쓴 대사 567줄과 편지 133통 잇기</td></tr>
+<tr><td>20:29</td><td>낮에 왔다가 밤 배로 돌아가는 첫 손님 둘</td></tr>
+<tr><td>22:06</td><td>몽글의 다섯 장과 이름 있는 양 스무 마리</td></tr>
+<tr><td>23:21</td><td>물을 새로 짜고, 접속과 기록을 튼튼하게</td></tr>
+<tr><td>23:45</td><td>배를 타고 오는 첫 입도</td></tr>
+</table>
+</div>
+</section>
+
+<section class="slide split log">
+<div class="kicker">12-5 · 시간별 기록 2</div>
+<h2>12월 31일: 사는 이웃, 섬 장부, 새 판</h2>
+<div class="body" style="grid-template-columns:1fr 1fr;align-content:start;gap:3cqw">
+<table>
+<tr><th>때</th><th>한 일</th></tr>
+<tr><td>00:42</td><td>시험 섬에 맞추기, 판 만들기, 백업 확인</td></tr>
+<tr><td>02:58</td><td>회관과 놀이집, 윷 한 판. 저장과 가방이 새던 곳 고침</td></tr>
+<tr><td>03:57</td><td>주민 집 본보기 세 채</td></tr>
+<tr><td>04:38</td><td>나머지 열일곱 방과 가게마다 안쪽 문</td></tr>
+<tr><td>05:35</td><td>시험판 전 점검. 밤의 첫 입도와 대화 단추</td></tr>
+<tr><td>06:02</td><td>겪지 않은 일을 말하지 않기</td></tr>
+</table>
+<table>
+<tr><th>때</th><th>한 일</th></tr>
+<tr><td>07:14</td><td>빈 확인표와 겹친 줄을 온전하다고 하지 않기</td></tr>
+<tr><td>12:01</td><td>섬 장부와 나루의 이사</td></tr>
+<tr><td>18:16</td><td>주민의 하루. 문 열고 걸어 나오기, 첫배와 막배</td></tr>
+<tr><td>18:33</td><td>당근 수프 한 그릇, 뚜깡과 차롱의 이사</td></tr>
+<tr><td>19:06~19:52</td><td>저절로 받는 새 판, 다섯 번에 나눠</td></tr>
+<tr><td>23:10~23:47</td><td>윈도우 검토 반영, 집 안에서 두 기기를 잇는 연습 섬</td></tr>
+</table>
+</div>
+</section>
+
+<section class="slide split log">
+<div class="kicker">12-6 · 시간별 기록 3</div>
+<h2>1월 1일 새벽과 오전: 달력, 이웃 사이, 첫 모습, 맥</h2>
+<div class="body" style="grid-template-columns:1fr 1fr;align-content:start;gap:3cqw">
+<table>
+<tr><th>때</th><th>한 일</th></tr>
+<tr><td>00:07</td><td>섬의 하루를 한국 시각 새벽 5시 하나로</td></tr>
+<tr><td>00:21~00:40</td><td>회관 달력, 생일, 천천히 바뀌는 하늘</td></tr>
+<tr><td>01:30</td><td>봄 손수건 나비</td></tr>
+<tr><td>02:00</td><td>여름 불꽃, 한 박자 늦는 바다</td></tr>
+<tr><td>03:58~04:24</td><td>가을 긴 채소, 겨울 편지</td></tr>
+<tr><td>04:52</td><td>주민 스물네 명의 여름옷과 겨울옷, 여섯 얼굴</td></tr>
+</table>
+<table>
+<tr><th>때</th><th>한 일</th></tr>
+<tr><td>05:39</td><td>서로 불러내고 거절하고 기억하는 주민</td></tr>
+<tr><td>06:44~07:08</td><td>부엌과 여럿이 한 접시. 게임 두 개로 확인</td></tr>
+<tr><td>08:31</td><td>우산을 머리에 맞춰 젖혀 들기, 섬에 하나인 박물관</td></tr>
+<tr><td>08:54~09:57</td><td>첫 모습 정하기, 건너편 선착장, 시작 옷 열네 벌</td></tr>
+<tr><td>09:02</td><td>맥에서 앱이 손상으로 나오던 문제</td></tr>
+<tr><td>10:18</td><td>거리 부엌을 집과 빵집 안으로</td></tr>
+</table>
+</div>
+</section>
+
+<section class="slide split log">
+<div class="kicker">12-7 · 시간별 기록 4</div>
+<h2>1월 1일 오후부터 2일 새벽: 계절, 옷과 밭, 거리, 주고받기</h2>
+<div class="body" style="grid-template-columns:1fr 1fr;align-content:start;gap:3cqw">
+<table>
+<tr><th>때</th><th>한 일</th></tr>
+<tr><td>1/1 13:03</td><td>물들고 지는 나무, 쌓였다 천천히 녹는 눈</td></tr>
+<tr><td>13:33</td><td>오해와 화해 두 편</td></tr>
+<tr><td>13:52</td><td>새 물고기 다섯</td></tr>
+<tr><td>14:45</td><td>날아가지 않고 걸어 내리는 첫 하선</td></tr>
+<tr><td>14:59~16:49</td><td>옷 85벌, 이웃 선물, 작은 밭, 자수, 작물 스물과 꽃 넷</td></tr>
+<tr><td>20:12~20:27</td><td>가게 아홉 채의 새 지붕, 새 방 셋</td></tr>
+</table>
+<table>
+<tr><th>때</th><th>한 일</th></tr>
+<tr><td>20:52~21:24</td><td>비탈의 카메라와 물가 규칙</td></tr>
+<tr><td>22:57</td><td>봉투 보내기와 맞바꾸기</td></tr>
+<tr><td>23:17~23:57</td><td>집 바깥 칠하기, 모자와 가방, 바짓단</td></tr>
+<tr><td>1/2 00:37~00:57</td><td>박물관 연못, 수확 동작 스물네 가지</td></tr>
+<tr><td>02:01~02:25</td><td>작은 부탁 열두 가지, 세 줄 편지</td></tr>
+<tr><td>04:22</td><td>회관의 사진과 쪽지</td></tr>
+</table>
 </div>
 </section>
 
 <section class="slide split">
-<div class="kicker">12-2 · 결정: 서버</div>
+<div class="kicker">13 · 결정: 서버</div>
 <h2>서버는 심판이 아니라 금고. 두 사람 사이의 일만 한 번씩 적는다</h2>
 <div class="body">
 <div>
@@ -296,49 +431,316 @@
 <tr><td>사기, 팔기, 심기, 요리</td><td>내 컴퓨터</td></tr>
 <tr><td>박물관 기증, 이웃의 이사, 생일 방명록</td><td>섬 서버가 한 번만</td></tr>
 <tr><td>친구에게 봉투 보내기, 맞바꾸기</td><td>섬 서버의 번호 붙은 줄</td></tr>
-</table>
-<p class="small" style="margin-top:1.4cqh">얻은 것은 인터넷이 끊겨도 혼자 놀 수 있다는 점, 잃은 것은 저장 파일을 손으로 고치는 일을 막지 못한다는 점입니다.</p>
+</table><p class="small" style="margin-top:1.4cqh">얻은 것: 인터넷이 끊겨도 혼자 놀 수 있음. 잃은 것: 저장 파일을 손으로 고치는 일은 막지 못함.</p>
 </div>
-<div class="card"><h3>같은 물건이 둘이 되던 구멍</h3><p>두 번째 컴퓨터에서 소라를 박물관에 기증한 뒤 첫 컴퓨터의 예전 기록을 고르면, 소라가 박물관에도 가방에도 있었습니다. 고치기 전 판에서 그대로 재현하고, 오간 일을 번호 붙은 줄로 남겨 예전 기록도 그 뒤의 줄을 다시 읽게 했습니다.</p><p style="margin-top:1.2cqh">아무렇게나 굴린 섬 400개와, 게임 두세 개를 켠 채 서버를 쓰러뜨리는 검사로 확인했습니다.</p><p class="small" style="margin-top:1.2cqh">봉투와 맞바꾸기는 만들고 검사까지 했지만, 떠 있는 시험 서버에는 아직 올리지 않았습니다.</p></div>
+<div class="card"><h3>검토한 다른 길</h3><p>지갑 전체를 서버로 옮기는 설계도 받아 견주었습니다. 가게와 밭까지 모두 서버가 정해야 해서, 이미 있는 기록을 옮기는 큰 일이 됩니다.</p><p style="margin-top:1.2cqh">친구끼리 경쟁하는 게임이 아니고, 줄이 끊겨도 놀 수 있는 편이 더 중요해서 <b>오가는 것만</b> 서버가 적게 했습니다.</p><p class="small" style="margin-top:1.4cqh">1편은 모든 행동을 서버가 판정했습니다. 2편에서 가장 크게 바꾼 결정입니다.</p></div>
 </div>
 </section>
 
-<section class="slide gallery" style="--cols:3;--rows:2">
-<div class="kicker">12-3 · 사는 이웃</div>
-<h2>가게에 서 있던 주민에게 집과 하루가 생겼습니다</h2>
+<section class="slide cols-3">
+<div class="kicker">13-1 · 무엇이 누구 것인가</div>
+<h2>기록을 셋으로 나누면 이야기가 섞이지 않습니다</h2>
 <div class="body">
-<figure><img src="img/p2-dock.jpg" alt="아침 부두 길에 나온 이웃들과 나"><figcaption>아침 첫배와 저녁 막배를 타는 이웃들</figcaption></figure>
-<figure><img src="img/p2-forge-room.jpg" alt="벽돌 화로가 있는 대장간 뒷방"><figcaption>대장장이 뚜깡의 수선방</figcaption></figure>
-<figure><img src="img/p2-tea-room.jpg" alt="찻잎 선반이 가득한 둥근 방"><figcaption>찻집 차롱의 찬장방</figcaption></figure>
-<figure><img src="img/p2-dock-room.jpg" alt="칠판에 종이배 경주 순위가 적힌 방"><figcaption>이사 온 나루의 방</figcaption></figure>
-<figure><img src="img/p2-paper-boats.jpg" alt="나무 부두에서 종이배 두 척을 띄우는 두 사람"><figcaption>이사를 정하는 종이배 한 판</figcaption></figure>
-<figure><img src="img/p2-hall.jpg" alt="가운데 화로에 둥근 방석이 놓인 회관 안"><figcaption>다 함께 모이는 회관</figcaption></figure>
-</div>
-<p class="small" style="margin-top:1cqh">이웃은 때마다 길로 걸어 다니고, 서로 불러내고, 거절하고, 거절한 쪽이 다음에 먼저 부릅니다. 주민 일곱 명에게는 다섯 장짜리 이야기가 있고, 친구마다 따로 고르고 따로 기억합니다. 화면은 12/30~31 고도 캡처입니다.</p>
-</section>
-
-<section class="slide split wide-img">
-<div class="kicker">12-4 · 철과 할 일</div>
-<h2>모두에게 같은 계절, 저마다 다른 하루</h2>
-<div class="body">
-<div>
-<table>
-<tr><th>무엇</th><th>지금 게임에 든 것</th></tr>
-<tr><td>계절</td><td>물들고 지는 나무, 쌓였다 천천히 녹는 눈</td></tr>
-<tr><td>행사</td><td>봄 손수건 나비, 여름 불꽃, 가을 긴 채소, 겨울 편지</td></tr>
-<tr><td>옷</td><td>162점, 이웃이 주는 옷 24벌</td></tr>
-<tr><td>밭</td><td>작물 20가지, 꽃 4가지, 저마다 다른 수확 동작</td></tr>
-<tr><td>물과 박물관</td><td>물고기 10가지, 맡길 수 있는 것 29가지</td></tr>
-<tr><td>작은 부탁</td><td>174가지 설계 가운데 먼저 12가지</td></tr>
-</table>
-<p class="small" style="margin-top:1.4cqh">부탁은 거절해도 벌이 없고 기한도 없습니다. "며칠 쉬어도 손해가 없는가"라는 첫 기준을 그대로 지켰습니다.</p>
-</div>
-<figure><img src="img/p2-beam.jpg" alt="밤바다 위로 등대 불빛이 길게 비치는 섬"><figcaption>밤에 켜지는 소라 등대(12/28).</figcaption></figure>
+<div class="card"><h3>나 하나의 것</h3><p>첫 입도, 이웃과의 정, 편지, 이야기에서 고른 대답, 옷과 가방.</p><p style="margin-top:1cqh">같은 이웃과 같은 장면을 겪어도 내가 고른 말만 기억합니다. 다른 친구가 먼저 봤어도 내 이야기는 처음부터 끝까지 할 수 있습니다.</p></div><div class="card"><h3>함께한 사람의 것</h3><p>같이 끓인 수프, 생일 방명록, 여름 불꽃, 한 접시.</p><p style="margin-top:1cqh">정말 그 자리에 있던 친구에게만 "함께했다"고 적습니다. 늦게 온 친구에게는 "남겨 둔 수프"로 적고, 함께 있었다고 꾸미지 않습니다.</p></div><div class="card"><h3>섬에 하나인 것</h3><p>박물관, 누가 어느 집에 사는지, 이웃끼리의 사이.</p><p style="margin-top:1cqh">둘이 동시에 같은 것을 맡기면 한 명만 줄고 다른 쪽은 그대로입니다. 뒤늦게 온 친구에게는 제 역할이 있는 다른 장면을 줍니다.</p></div><div class="card" style="grid-column:1/-1"><h3>아무도 없으면 섬의 이야기도 멈춥니다</h3><p>날짜, 계절, 날씨, 심어 둔 작물은 이어지지만 이웃끼리의 새 이야기와 이사는 누가 섬에 있을 때만 일어납니다. 아무도 없는 한 달 동안 서버에 적히는 줄은 0입니다. 돌아온 친구에게 밀린 사건을 몰아서 보여 주지 않습니다.</p></div>
 </div>
 </section>
 
 <section class="slide split">
-<div class="kicker">12-5 · 친구 컴퓨터까지 보내기</div>
+<div class="kicker">13-2 · 봉투와 맞바꾸기</div>
+<h2>같은 물건이 둘이 되지 않게</h2>
+<div class="body">
+<div>
+<ol><li>보낼 것을 가방에서 빼 "보내는 중"으로 옮기고 먼저 저장</li><li>그 저장이 섬에 닿은 것을 확인한 뒤에야 봉투가 됨</li><li>받기, 마음만 받기, 도로 가져오기 가운데 먼저 닿은 하나만 됨</li><li>결과는 번호 붙은 줄로 남고, 같은 줄은 몇 번 와도 한 번만 셈</li><li>맞바꾸기는 무엇이든 바뀌면 둘 다의 동의가 풀림</li></ol><p class="small" style="margin-top:1.4cqh">도중에 끊겨도 물건은 늘 한곳에만 있습니다. 가방에 자리가 없으면 버리지 않고 맡아 둡니다.</p>
+</div>
+<div class="card"><h3>진짜로 있던 구멍</h3><p>두 번째 컴퓨터에서 소라를 기증한 뒤 첫 컴퓨터의 예전 기록을 고르면, 소라가 박물관에도 가방에도 있었습니다. 고치기 전 판에서 그대로 재현하고, 예전 기록도 그 뒤의 줄을 다시 읽게 했습니다.</p><p style="margin-top:1.2cqh">아무렇게나 굴린 섬 400개, 늦고 겹치고 안 오는 대답, 게임 두세 개를 켠 채 서버 쓰러뜨리기로 확인했습니다.</p><p class="small" style="margin-top:1.4cqh">남은 구멍: 여럿이 끓인 접시의 재료는 예전 기록을 고르면 돌아옵니다. 이 기능들은 아직 시험 서버에 올리지 않았습니다.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">13-3 · 백업</div>
+<h2>"백업 파일이 있다"와 "되살릴 수 있다"는 다릅니다</h2>
+<div class="body" style="align-content:start">
+<table>
+<tr><th>검토에서 나온 문제</th><th>왜 위험한가</th><th>고친 방법</th></tr>
+<tr><td>다시 읽다 실패한 사본도 성공으로 셈</td><td>없는 것과 같은 백업을 믿게 됨</td><td>늘 새 이름으로 쓰고, 되읽어 같을 때만 확인표를 붙임</td></tr>
+<tr><td>같은 날 두 번 겹치면 성공한 사본이 사라짐</td><td>좋은 사본을 나쁜 사본이 덮음</td><td>쓸 때마다 다른 이름, 실패하면 제 것만 치움</td></tr>
+<tr><td>확인표가 생기기 전의 온전한 사본이 지워질 수 있음</td><td>60일 뒤 정리 때 함께 사라짐</td><td>확인표가 있는 것만, 그것도 한 번 더 읽은 뒤에 지움</td></tr>
+<tr><td>내용이 달라진 옛 사본을 둘째 밤에 다시 승인</td><td>하루만 의심하고 잊음</td><td>의심한 까닭을 적어 두고 같은 내용으로 돌아올 때만 다시 셈</td></tr>
+<tr><td>봉투의 양과 장부의 줄이 어긋나도 통과</td><td>되살린 뒤 물건 수가 달라짐</td><td>양쪽 줄이 원래 약속과 같아야 되살림</td></tr>
+</table><p class="small">사본을 4,000가지로 망가뜨려, "온전하다"고 한 것은 모두 되살아나 한 글자도 다르지 않은지 봤습니다. 시험 섬의 실제 사본을 윈도우 컴퓨터에서 되살리는 확인은 11가지 모두 통과했습니다. 다만 그때 섬에는 친구의 기록이 없었으므로, 실제로 논 뒤의 복원은 아직 확인하지 못했습니다.</p>
+</div>
+</section>
+
+<section class="slide split wide-img">
+<div class="kicker">14 · 첫 배</div>
+<h2>처음 1분 50초: 선착장에서 분수까지</h2>
+<div class="body">
+<div>
+<ol><li><b>배표 한 장</b> 시작 옷 열네 벌 가운데 고르거나 그대로 출발</li><li><b>출항</b> 먼저 저장하고 도장이 찍힘. 저장이 안 되면 떠나지 않고 까닭을 말함</li><li><b>바다</b> 7초. 수평선의 섬은 그림이 아니라 진짜 섬</li><li><b>부두</b> 우체부 이웃이 하얀 팻말을 들고 기다림. 뒤집어 든 것</li><li><b>걷기</b> 두 걸음 앞에서 걷다 돌아봄. 바다부터 봐도 됨</li><li><b>분수</b> 집, 동네, 먼저 온 친구 가운데 갈 곳 고르기</li></ol><p class="small" style="margin-top:1.4cqh">선착장 20초, 첫 입도 1분 30초쯤. 언제든 건너뛸 수 있고, 건너뛰어도 잃는 것이 없습니다. 밤에는 작은 목소리로, 비 오는 날에는 빗물 이야기로 바뀝니다.</p>
+</div>
+<figure><img src="img/p2-title.jpg" alt="벚나무 아래 벤치에 앉아 노을 진 바다를 보는 첫 화면"><figcaption>첫 화면. 벤치 너머 바다 건너편에서 배를 탑니다.</figcaption></figure>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">14-1 · 첫 배에서 찾은 문제</div>
+<h2>짧은 장면일수록 작은 어긋남이 크게 보입니다</h2>
+<div class="body" style="align-content:start">
+<table>
+<tr><th>무엇이 이상했나</th><th>까닭</th><th>고친 뒤</th></tr>
+<tr><td>밤에 처음 오면 마중 나온 이웃 둘이 3,700m 밖으로 걸어감</td><td>밤에는 가게 안쪽 방에 있어, 그 방의 좌표를 문으로 여김</td><td>가게의 바깥문으로 가고, 끝나면 지금 때에 있을 자리로 감</td></tr>
+<tr><td>부두에서 뭍으로 나올 때 멈춤</td><td>25cm 턱에 걸림</td><td>모든 다리와 부두의 양 끝을 세 줄로 걸어 보는 검사를 더함</td></tr>
+<tr><td>배에서 부두까지 날아감</td><td>6.3m를 0.9초에 건너도록 되어 있었음</td><td>배 옆에 판이 놓인 뒤 걸어서 내림</td></tr>
+<tr><td>손을 흔드는 대목에서 가만히 있음</td><td>동작 이름만 적혀 있고 동작이 없었음</td><td>동작을 넣음. 돛 속에 서 있던 자리도 옮김</td></tr>
+<tr><td>대화 중 날씨가 바뀌면 "또 봐"가 안 눌림</td><td>누를 때 목록을 다시 만들어 번호가 밀림</td><td>눈에 보이는 단추를 그대로 누르게 함</td></tr>
+</table><p class="small">낮, 노을, 밤, 비마다 따라가기, 도중에 끊기, 바로 들어가기, 건너뛰기를 모두 돌려 보는 검사로 지킵니다.</p>
+</div>
+</section>
+
+<section data-part="이웃" data-sky="autumn" class="slide chapter">
+<img class="bg" src="img/p2-nest-tea.jpg" alt="찻집 이웃의 방에서 차를 마시는 두 사람">
+<div class="talk"><div class="kicker">15 · 사는 이웃</div>
+<h1>가게에 서 있던 주민에게 집과 하루가 생겼습니다</h1>
+<p class="lead">목표는 한 문장이었습니다. "어? 쟤네 언제부터 저렇게 친해졌어?" 실시간 인공지능은 쓰지 않습니다. 모두 미리 쓴 말이고, 누가 언제 누구를 만날지를 규칙으로 정합니다.</p>
+</div>
+</section>
+
+<section class="slide gallery" style="--cols:3;--rows:2">
+<div class="kicker">15-1 · 집이 생긴 이웃</div>
+<h2>상점 뒤편에 처음 불이 켜집니다</h2>
+<div class="body">
+<figure><img src="img/p2-dock.jpg" alt="아침 부두 길에 나온 이웃들과 나"><figcaption>아침 첫배와 저녁 막배를 타는 이웃들</figcaption></figure>
+<figure><img src="img/p2-forge-room.jpg" alt="벽돌 화로가 있는 대장간 뒷방"><figcaption>대장장이 뚜깡의 수선방</figcaption></figure>
+<figure><img src="img/p2-nest-tea.jpg" alt="찻잎 채반과 찻잔 선반이 있는 방에서 차를 마시는 두 사람"><figcaption>밤에 놀러 간 찻집 차롱의 방</figcaption></figure>
+<figure><img src="img/p2-dock-room.jpg" alt="칠판에 종이배 경주 순위가 적힌 방"><figcaption>이사 온 나루의 방</figcaption></figure>
+<figure><img src="img/p2-paper-boats.jpg" alt="나무 부두에서 종이배 두 척을 띄우는 두 사람"><figcaption>이사를 정하는 종이배 한 판</figcaption></figure>
+<figure><img src="img/p2-hall.jpg" alt="가운데 화로에 둥근 방석이 놓인 회관 안"><figcaption>다 함께 모이는 회관</figcaption></figure>
+</div>
+<p class="small" style="margin-top:1cqh">이웃은 때마다 길로 걸어 다닙니다. 방은 정이 들어야 초대받고, 초대에는 시간이 있습니다. 화면은 12/30~31 고도 캡처입니다.</p>
+</section>
+
+<section class="slide split">
+<div class="kicker">15-2 · 방마다 생각 하나</div>
+<h2>가구 색만 바꾼 방은 만들지 않기</h2>
+<div class="body" style="grid-template-columns:1fr 1fr">
+<div>
+<p>이웃의 방 스무 곳을 새로 지었습니다. 그 사람이 말로 하지 않는 것 하나를 방이 대신 보여 주는 것이 규칙입니다.</p><table style="margin-top:1.4cqh">
+<tr><th>방</th><th>방이 보여 주는 것</th></tr>
+<tr><td>대장간 뚜깡</td><td>남의 것은 다 고치고 제 것은 내일. 침대 다리가 책 세 권</td></tr>
+<tr><td>찻집 차롱</td><td>잔은 스물셋인데 칸은 스물넷</td></tr>
+<tr><td>나루</td><td>혼자 배 두 척을 띄워 1등도 2등도 나루인 점수판</td></tr>
+<tr><td>목장 몽글</td><td>지붕 대신 하늘로 난 창</td></tr>
+</table><p class="small" style="margin-top:1.4cqh">비워 둔 것의 까닭은 나중에 그 이웃의 이야기에서 나옵니다. 방은 먼저 말하지 않습니다.</p>
+</div>
+<figure><img src="img/p2-cups.jpg" alt="찻잔 두 개와 빈 찻잔 자리를 가까이에서 본 화면"><figcaption>찻집 이야기의 한 장면. 손잡이의 방향이 대답이 됩니다.</figcaption></figure>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">15-3 · 스스로 고르는 여가</div>
+<h2>권하고, 거절하고, 거절한 쪽이 다음에 먼저 부릅니다</h2>
+<div class="body">
+<div>
+<ul><li>낮이 된 지 19분쯤, 한 이웃이 다른 이웃에게 걸어가 함께 놀자고 권함</li><li>어울리는 정도, 같은 취미, 좋았던 기억을 더하고 시끄러움과 피로를 뺀 점수로 대답이 정해짐</li><li>거절은 싫다는 뜻이 아님. 깎이는 것이 없고, 쉰 다음 <b>거절한 쪽이 먼저</b> 부름</li><li>세 번 넘게 어울리면 부르는 말이 달라짐</li><li>모든 컴퓨터가 같은 이웃을 고르게 시간과 이름으로 정함</li></ul><p class="small" style="margin-top:1.4cqh">스물네 명에게 네 마디씩 새로 썼습니다. 걷는 길은 미리 재 둔 773개를 씁니다.</p>
+</div>
+<div class="card"><h3>400번 돌려 본 결과</h3><table>
+<tr><th>무엇</th><th>값</th></tr>
+<tr><td>거절</td><td>97번(넷에 한 번)</td></tr>
+<tr><td>서로 다른 쌍</td><td>80쌍</td></tr>
+<tr><td>나들이에 나선 이웃</td><td>16명 모두 29번 넘게</td></tr>
+<tr><td>만나는 곳</td><td>10군데</td></tr>
+</table><p class="small" style="margin-top:1.4cqh">물건을 파는 이웃은 여가에 나가지 않습니다. 가게 앞에 있어야 친구가 볼일을 볼 수 있습니다.</p></div>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">15-4 · 이야기와 이사</div>
+<h2>못 본 사이에 친해진 것을 나중에 알게 되기</h2>
+<div class="body" style="grid-template-columns:1fr 1fr">
+<div>
+<ul><li>이웃 일곱 명에게 다섯 장짜리 이야기. 친구마다 따로 고르고 따로 기억</li><li>한 사람의 버릇이 가운데 사람을 건너 다른 이웃에게 닿는 이야기 세 편</li><li>오해와 화해 두 편. 곁에 있으면 거들 수 있고, 아니어도 저희끼리 풂</li><li>이사는 섬에 한 번. 새 섬은 여덟 명이 먼저 살고 나머지는 낮에 왔다 막배로 돌아감</li><li>이사를 정하는 것은 종이배 한 판. 짐, 문패, 첫 불까지 이어짐</li></ul><p class="small" style="margin-top:1.4cqh">가까이에서 모든 줄을 끝까지 본 친구만 "봤다"로 적힙니다. 같은 시간에는 모두 같은 막을 보도록 먼저 온 게임 하나가 정하고 섬이 알립니다.</p>
+</div>
+<figure><img src="img/p2-supper.jpg" alt="목장 옆 돗자리에서 이웃과 수프를 나눠 먹는 두 장면"><figcaption>당근을 심고, 끓이고, 몽글과 나눠 먹는 저녁.</figcaption></figure>
+</div>
+</section>
+
+<section class="slide gallery" style="--cols:2;--rows:2">
+<div class="kicker">16 · 네 철</div>
+<h2>같은 광장, 네 번의 계절</h2>
+<div class="body">
+<figure><img src="img/p3-spring.jpg" alt="분홍 벚나무가 핀 봄의 광장"><figcaption>4월 8일. 벚꽃이 가득한 날</figcaption></figure>
+<figure><img src="img/p3-summer.jpg" alt="초록이 짙은 여름의 광장"><figcaption>7월 20일. 꽃이 지고 잎만 남음</figcaption></figure>
+<figure><img src="img/p3-autumn.jpg" alt="나무가 붉고 노랗게 물든 가을의 광장"><figcaption>11월 8일. 물들고 지기 시작함</figcaption></figure>
+<figure><img src="img/p3-winter.jpg" alt="눈이 쌓인 겨울의 광장"><figcaption>1월 20일. 눈이 두껍게 쌓인 날</figcaption></figure>
+</div>
+<p class="small" style="margin-top:1cqh">이 자료를 쓰려고 날짜만 바꿔 같은 자리에서 찍은 고도 화면입니다(1/2 판). 나무마다 물드는 색이 다릅니다.</p>
+</section>
+
+<section class="slide split">
+<div class="kicker">16-1 · 계절</div>
+<h2>하루가 한 시간인 섬에서 눈은 얼마나 천천히 녹아야 할까</h2>
+<div class="body">
+<div>
+<p>처음 제안은 4~7분이면 눈이 쌓이는 것이었습니다. 섬의 하루는 실제 한 시간이라, 그대로 하면 눈이 깜빡이는 것처럼 보입니다.</p><table style="margin-top:1.4cqh">
+<tr><th>무엇</th><th>정한 값</th></tr>
+<tr><td>두껍게 쌓이기까지</td><td>14분쯤</td></tr>
+<tr><td>마지막 얼룩이 녹기까지</td><td>길게는 세 시간(섬의 사흘)</td></tr>
+<tr><td>나무가 물드는 때</td><td>9월 중순부터 11월 초까지 날마다 조금씩</td></tr>
+<tr><td>철이 갈리는 기준</td><td>모두의 컴퓨터가 같은 날짜로 셈함</td></tr>
+</table><p class="small" style="margin-top:1.4cqh">1,500일을 이어 돌려, 어느 날도 전날과 갑자기 달라지지 않는지 확인했습니다. 젖은 머리와 옷깃의 눈은 불 앞에서 마릅니다. 느려지거나 아픈 일은 없습니다.</p>
+</div>
+<div class="card"><h3>이웃의 날씨 한마디</h3><p>스물네 명의 말 168줄. 비를 맞은 채 서 있거나, 옷깃에 눈이 남았거나, 방금 비가 그쳤을 때처럼 <b>눈에 보이는 것만</b> 말합니다.</p><p style="margin-top:1.2cqh">하루에 한 이웃이 한 번. 자꾸 물어봐도 바뀌지 않습니다.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">16-2 · 철마다 행사</div>
+<h2>봄에 접은 나비 한 마리가 겨울까지 이어집니다</h2>
+<div class="body" style="align-content:start">
+<table>
+<tr><th>철</th><th>행사</th><th>무엇을 하나</th></tr>
+<tr><td>봄</td><td>손수건 나비</td><td>손수건 왼쪽에 꽃잎 셋에서 여덟 장을 놓고 접으면 나비가 됨</td></tr>
+<tr><td>여름</td><td>한 박자 늦는 바다</td><td>내가 접은 나비가 불꽃으로 피고, 0.35초 뒤에 바다가 대답함</td></tr>
+<tr><td>가을</td><td>이름이 긴 채소</td><td>그림을 하나씩 걸고 친구가 단어를 이어 긴 이름을 만듦</td></tr>
+<tr><td>겨울</td><td>모서리를 열어 봐</td><td>편지를 네모난 종이에 싸고 어느 귀퉁이를 맨 나중에 열지 정함. 내년의 나에게도 보냄</td></tr>
+<tr><td>겨울</td><td>화롯가 수프</td><td>회관 냄비에 재료를 모아 끓이고, 늦게 온 친구의 한 그릇을 남김</td></tr>
+</table><p class="small">받은 안에는 한 해 행사가 19개였습니다. 달력을 보고 왔는데 아무것도 없으면 약속을 어긴 셈이라, 실제로 할 수 있는 것만 달력에 적습니다. 같은 시각에 모이지 않아도 되고, 혼자서도 끝까지 할 수 있습니다. 방명록과 채소 이름은 정해진 말에서 고릅니다.</p>
+</div>
+</section>
+
+<section class="slide cols-3">
+<div class="kicker">16-3 · 섬의 시계</div>
+<h2>하루가 네 군데에서 저마다 바뀌던 문제</h2>
+<div class="body">
+<div class="card"><h3>문제</h3><p>서버와 이웃의 하루는 한국 시각이었지만 정, 작물, 옷집, 달력은 저마다 컴퓨터의 시계를 봤습니다.</p></div><div class="card"><h3>고침</h3><p>한국 시각 새벽 5시 하나로 모았습니다. 다른 나라에서 켜도, 시계가 틀려도 선물이나 정을 두 번 받지 않습니다.</p></div><div class="card"><h3>낮과 밤</h3><p>60분에 한 바퀴. 노을, 밤, 새벽빛이 천천히 바뀌고 창문이 하나씩 켜집니다. 행사는 진짜 시각에 합니다.</p></div><div class="card" style="grid-column:1/-1"><h3>이 행사에서 찾은 문제</h3><p>두 친구가 같은 순간에 나비를 보내면, 먼저 보낸 친구의 화면에서 다른 친구의 것이 사라졌습니다. 서버의 소식마다 차례 번호를 붙여 고쳤고, 수프와 방명록과 이사도 함께 나아졌습니다.</p></div>
+</div>
+</section>
+
+<section class="slide chapter">
+<img class="bg" src="img/p3-street-top.jpg" alt="지붕이 저마다 다른 가게 거리">
+<div class="talk"><div class="kicker">17 · 하는 일</div>
+<h1>며칠 쉬어도 손해가 없는 일만 고르기</h1>
+<p class="lead">처음 세운 네 가지 기준을 그대로 썼습니다. 섬에서 몸으로 하는 일인가, 눈에 남는 것이 있는가, 함께하면 더 좋은가, 며칠 쉬어도 손해가 없는가.</p>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">17-1 · 작은 밭</div>
+<h2>여섯 칸에서 열두 칸까지. 잊어도 시들지 않는 밭</h2>
+<div class="body">
+<div>
+<table>
+<tr><th>무엇</th><th>정한 것</th></tr>
+<tr><td>크기</td><td>2×3칸에서 3×4칸까지. 한 번에 최대 16포기</td></tr>
+<tr><td>작물</td><td>20가지와 꽃 4가지. 철마다 파는 씨앗이 바뀜</td></tr>
+<tr><td>물</td><td>주면 하나 더 열림. 안 줘도 시들지 않음</td></tr>
+<tr><td>거름</td><td>같은 자리에서 이따금 특이한 품종이 나옴</td></tr>
+<tr><td>철이 지나면</td><td>심어 둔 것은 끝까지 자람. 씨앗만 안 팖</td></tr>
+</table><p class="small" style="margin-top:1.4cqh">큰 농장이 되지 않게 칸 수를 먼저 정했습니다. 섬에서 하는 일이 밭일 하나로 쏠리지 않게 하려는 것입니다.</p>
+</div>
+<div class="card"><h3>거두는 동작이 저마다 다릅니다</h3><p>뿌리는 두 손으로 뽑고, 열매는 따고, 줄기는 벱니다. 작물마다 손이 닿아야 할 곳을 적고 팔이 얼마나 돌지는 계산합니다.</p><p style="margin-top:1.2cqh">망치질에서 배운 방법입니다. 대장간 망치가 모루에서 93.8도 비껴나 있던 것을 98번 재어 가장 클 때 1.5도까지 줄였습니다.</p><p class="small" style="margin-top:1.4cqh">씨앗 철이 바뀌는 새벽 5시에 돈을 내면 어느 쪽 값인지까지 검사합니다.</p></div>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">17-2 · 옷집</div>
+<h2>옷을 늘리다 만난 "값 0원"의 두 가지 뜻</h2>
+<div class="body">
+<div>
+<p>옷 162점, 코디 136벌, 이웃이 주는 옷 24벌을 모두 게임에 넣었습니다. 옷집에는 상설 8, 신발 2, 제철 4점만 걸립니다.</p><ul><li>값 0은 원래 "이미 내 것"이라는 뜻이었음</li><li>선물 옷을 그대로 넣자 공짜 옷이 되거나 친구 옷 값으로 팔림</li><li>어디서 온 옷인지를 따로 묻고, 선물은 어느 가게에서도 살 수 없게 함</li><li>돈을 내는 순간 오늘 걸린 옷인지 다시 확인</li></ul><p class="small" style="margin-top:1.4cqh">거름을 준 밭에서 특이한 작물을 찾으면 그 무늬를 옷에 수놓을 수 있습니다. 무늬는 24가지입니다.</p>
+</div>
+<div class="card"><h3>바짓단과 신발</h3><p>신발 윗단이 바지를 뚫고 나오는 짝이 셋 있다고 적혀 있었습니다. 재 보니 훨씬 많았습니다.</p><p style="margin-top:1.2cqh">짝을 하나씩 적는 대신 <b>바짓단을 재서</b> 그 자리만 다듬게 바꿨습니다. 바지와 신발 1,656짝을 모두 확인했고 그중 1,173짝이 조금이라도 다듬어집니다.</p><p class="small" style="margin-top:1.4cqh">모자도 같은 방법입니다. 머리를 줄이지 않고 모자 안에 드는 만큼만 재서 눕히고, 벗으면 원래 모양으로 돌아옵니다.</p></div>
+</div>
+</section>
+
+<section class="slide split wide-img">
+<div class="kicker">17-3 · 물고기와 박물관</div>
+<h2>물고기를 열 가지로 늘리고, 맡긴 물고기가 헤엄치게</h2>
+<div class="body">
+<div>
+<p>메기, 금붕어, 둑중개, 연어, 광어를 더했습니다. 사는 물과 때가 달라 섬을 돌아다닐 까닭이 됩니다. 메기는 여름밤 강, 둑중개는 폭포 위, 연어는 가을 하구입니다.</p><ul><li>무엇이 물지는 <b>던지는 순간</b> 정해짐. 다시 켜도 바뀌지 않음</li><li>마리마다 길이를 적고, 팔 때는 작은 것부터</li><li>놓아주기도 기록. 마지막 한 마리는 한 번 더 물음</li><li>박물관은 섬에 하나. 29가지를 받음</li></ul><p class="small" style="margin-top:1.4cqh">유리 바닥 아래 연못에는 한 번에 세 마리까지 나오고 12초마다 바뀝니다. 친구마다 따로이던 박물관은 재현해 보고 섬에 하나로 고쳤습니다.</p>
+</div>
+<figure><img src="img/p3-museum.jpg" alt="둥근 유리 연못 둘레로 빈 받침이 늘어선 박물관 안"><figcaption>유리 바닥 아래가 연못인 박물관(1/2 판에서 찍음).</figcaption></figure>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">17-4 · 부엌</div>
+<h2>한 명은 고등어를 낚고, 한 명은 무를 뽑아 한 접시</h2>
+<div class="body">
+<div>
+<ol><li>재료를 냄비 앞에 올려 둠. 그 순간 가방에서 빠지고 섬이 맡음</li><li>친구가 모자란 재료를 보탬</li><li>썰고 저으며 함께 끓임. 혼자서도 끝까지 할 수 있음</li><li>둥근 상에서 먹은 사람이 먹은 만큼만 기억</li><li>도중에 그만두면 올린 재료가 돌아옴</li></ol><p class="small" style="margin-top:1.4cqh">부엌은 거리에서 집과 빵집 안으로 옮겼습니다. 길을 막던 보이지 않는 벽이 사라졌고, 비가 와도 끓인 곳에서 바로 먹을 수 있습니다.</p>
+</div>
+<div class="card"><h3>고친 것</h3><ul><li>국물 요리가 말없이 물고기를 골라 쓰던 것. 박물관에 아직 없는 마지막 한 마리는 한 번 더 눌러야 들어감</li><li>냄비에서 돌려받은 친구의 고등어가 내 최고 기록이 되던 것. 기록 20cm가 40cm로 바뀌는 것을 재현하고 고침</li><li>야외 부엌의 보이지 않는 벽</li></ul></div>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">17-5 · 작은 부탁</div>
+<h2>받은 부탁 174건 가운데 먼저 열두 건</h2>
+<div class="body">
+<div>
+<table>
+<tr><th>갈래</th><th>몇 건</th><th>까닭</th></tr>
+<tr><td>넣음</td><td>12</td><td>가게, 밭, 물가, 이웃 사이가 고루 들어 있음</td></tr>
+<tr><td>보류</td><td>47</td><td>아직 섬에 없는 주민이 부탁하거나 받음</td></tr>
+<tr><td>보류</td><td>115</td><td>열두 건을 사람이 해 본 뒤에 고름</td></tr>
+</table><ul class="small" style="margin-top:1.4cqh"><li>기한 없음. "오늘은 쉬자"를 고르면 그날은 아무도 더 묻지 않음</li><li>도중에 떠나면 적히는 것도 쓰이는 것도 없음</li><li>다음 날 그 이웃이 어제 일을 먼저 꺼냄. 이레가 지나면 꺼내지 않음</li></ul>
+</div>
+<div class="card"><h3>돌아온 친구에게 세 줄</h3><p>이레 넘게 쉰 친구에게는 편지 한 장이 놓입니다. 반가움 한 줄, <b>정말 있었던 일</b> 한 줄, 지금 할 수 있는 일 한 줄.</p><p style="margin-top:1.2cqh">며칠 만인지, 무엇을 놓쳤는지는 적지 않습니다. 적을 일이 없으면 "큰 소식은 없습니다"라고 씁니다.</p></div>
+</div>
+</section>
+
+<section class="slide split wide-img">
+<div class="kicker">17-6 · 거리와 집</div>
+<h2>간판을 읽기 전에 지붕으로 알아보기</h2>
+<div class="body">
+<div>
+<p>이미 걷기 좋은 거리라 자리, 문, 길은 하나도 옮기지 않고 가게 아홉 곳의 지붕과 생김새만 바꿨습니다. 봉투 모양은 우체국, 화덕은 빵집입니다.</p><ul><li>새로 들어가는 방 셋. 점을 치지 않는 운세 천막, 정말 올 날씨를 알려 주는 바람 관측소, 강물 과수원</li><li>둑 330곳을 세 번씩 드나들어 나오지 못하는 곳이 없는지 확인</li><li>내 집은 지붕, 문, 벽을 9색씩. 처음 색으로 되돌리기는 공짜</li></ul><p class="small" style="margin-top:1.4cqh">집 색은 색마다 모델을 새로 굽지 않고 꼭짓점의 색만 다시 씁니다. 집 아홉 채의 모든 색을 검사합니다.</p>
+</div>
+<figure><img src="img/p3-street.jpg" alt="지붕 모양이 서로 다른 가게 거리"><figcaption>봉투 지붕 우체국과 가게 거리(1/2 판에서 찍음).</figcaption></figure>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">17-7 · 회관의 사진과 쪽지</div>
+<h2>같이 찍을래? 회관에 걸까? 두 번 묻습니다</h2>
+<div class="body">
+<div>
+<ul><li>회관에 함께 있는 친구에게 묻고, 좋다고 한 친구만 찍힘</li><li>찍힌 친구가 <b>모두</b> 좋다고 해야 벽에 걸림</li><li>걸린 뒤에도 누구든 혼자, 까닭을 말하지 않고 내릴 수 있음</li><li>누가 싫다고 했는지는 아무에게도 알리지 않음</li></ul><p class="small" style="margin-top:1.4cqh">"나도 갈래", "읽었어" 단추는 넣지 않았습니다. 누가 안 눌렀는지가 보이기 때문입니다.</p>
+</div>
+<div class="card"><h3>사진은 파일이 아닙니다</h3><p>누가 어디에 무슨 옷과 얼굴로 섰는지만 섬에 적고, 게임이 저마다 다시 그립니다. 서버에 그림이 한 장도 없어서 사진을 빼면 정말 없어집니다.</p><p style="margin-top:1.2cqh">혼자부터 아홉까지 서는 법이 다릅니다. 삼발이가 얼굴을 가려서 사진 속에서만 치웁니다.</p><p class="small" style="margin-top:1.4cqh">1월 2일 04시 22분, 이 기록의 마지막 커밋입니다.</p></div>
+</div>
+</section>
+
+<section data-part="확인" data-sky="winter" class="slide split">
+<div class="kicker">18 · 저절로 받는 새 판</div>
+<h2>켜기만 하면 새 내용이 들어오게</h2>
+<div class="body">
+<div>
+<ol><li>켤 때 새 소식을 물음. 줄이 없으면 5초 안에 그대로 들어감</li><li>놀고 있을 때는 말없이 미리 받음</li><li>손이 비었을 때만 "저장하고 다시 열기" 카드가 뜸</li><li>침대에 눕고, 내 컴퓨터와 섬에 같은 기록이 적힌 것을 확인한 뒤 다시 열림</li><li>새 판이 두 번 쓰러지면 바로 전 판으로 돌아감</li></ol><p class="small" style="margin-top:1.4cqh">낚시, 이야기, 카드, 꾸미기처럼 바쁠 때 열두 가지에서는 카드가 뜨지 않습니다. 첫 시험 꾸러미는 116KB였습니다.</p>
+</div>
+<div class="card"><h3>받은 것을 믿기까지</h3><ul><li>서명을 확인한 <b>다음에야</b> 목록을 읽음</li><li>예전 번호로는 되돌아가지 않음</li><li>첫 화면, 열쇠, 주소를 바꾸려는 꾸러미는 거절</li><li>켤 때마다 지문을 다시 확인</li></ul><p class="small" style="margin-top:1.4cqh">꾸러미에 게임 코드도 들어갑니다. 그래서 서명 열쇠는 저장소, 게임, 서버 어디에도 두지 않습니다.</p><p class="small" style="margin-top:1.4cqh">아직 실제로 공개한 적은 없습니다. 연습용 열쇠와 가짜 창고로만 돌렸습니다.</p></div>
+</div>
+</section>
+
+<section class="slide">
+<div class="kicker">18-1 · 진짜 윈도우에서 나온 문제</div>
+<h2>리눅스 검사를 다 통과한 판이 윈도우에서는 안 바뀌었습니다</h2>
+<div class="body" style="align-content:start">
+<table>
+<tr><th>문제</th><th>까닭</th><th>고친 방법</th></tr>
+<tr><td>새 판을 다 받고도 다음에 옛 판으로 켜짐</td><td>읽던 파일을 놓기 전에 이름을 바꿈. 윈도우에서만 막힘</td><td>닫은 다음 이름을 바꾸고, 백신이 붙잡으면 5초쯤 다시 해 봄</td></tr>
+<tr><td>침대로 가다 일어나면 안내가 멈춤</td><td>그만둔 부탁의 약속이 남음</td><td>부탁마다 번호를 붙여 늦게 온 답을 무시</td></tr>
+<tr><td>저장을 기다리는 동안 돌아다니다 갑자기 다시 켜짐</td><td>눕자마자 일어난 것으로 침</td><td>적힐 때까지 누워 있고, 움직이면 다시 열기만 취소</td></tr>
+<tr><td>43번을 예고하면 막혔던 41번이 다시 들어옴</td><td>막는 시각이 하나뿐이었음</td><td>판마다 제 시각을 적음. 시각 3,024가지에서 확인. 옛 코드는 380가지가 틀림</td></tr>
+<tr><td>한글 이름 폴더에서 만드는 도구가 죽음</td><td>도구가 쓰던 폴더 복사 기능의 문제</td><td>그 기능을 쓰지 않게 바꿈</td></tr>
+</table><p class="small">고친 판은 진짜 윈도우에서 꾸러미 검사 89가지, 완성된 게임으로 하는 연습 17가지, 끄기 6가지를 통과했습니다(12/31 판). 그 뒤에 바뀐 최신 판은 아직 윈도우에서 확인하지 못했습니다.</p>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">18-2 · 친구 컴퓨터까지 보내기</div>
 <h2>맥이 없어서, 가상 맥에서 시험했습니다</h2>
 <div class="body">
 <table>
@@ -352,8 +754,16 @@
 </div>
 </section>
 
+<section class="slide chapter">
+<img class="bg" src="img/p2-lighthouse.jpg" alt="벚나무 위로 솟은 소라 모양 등대">
+<div class="talk"><div class="kicker">19 · 확인하기</div>
+<h1>만든 것과 확인한 것을 따로 셉니다</h1>
+<p class="lead">만드는 속도가 빨라질수록 "됐다"는 말이 흐려졌습니다. 그래서 됐다를 단계로 나누고, 코드를 고치지 않는 별도의 작업으로 검사와 현황판을 맡겼습니다.</p>
+</div>
+</section>
+
 <section class="slide split wide-img">
-<div class="kicker">12-6 · 현황판</div>
+<div class="kicker">19-1 · 현황판</div>
 <h2>"됐다"를 네 단계로 나눠 세기</h2>
 <div class="body">
 <div>
@@ -371,27 +781,61 @@
 </section>
 
 <section class="slide cols-3">
-<div class="kicker">12-7 · 검사가 찾아낸 것</div>
+<div class="kicker">19-2 · 검사가 찾아낸 것</div>
 <h2>자동 검사 112가지. 통과보다 실패가 더 많은 것을 알려 줬습니다</h2>
 <div class="body">
 <div class="card"><h3>무엇을 검사하나</h3><p>모든 길 걸어 보기, 모든 대답 고르기, 이야기 도중에 떠나기, 꽉 찬 가방, 게임 두세 개와 서버를 함께 켜기, 옛 판과 새 판 섞기까지 봅니다.</p></div>
 <div class="card"><h3>실패 2가지</h3><p>1월 2일 검사에서 둘이 실패했습니다. 다시 돌려도 같아서 앞 판과 견주었고, 게임보다 검사가 옛 규칙으로 보는 문제로 판단했습니다. 통과로 고쳐 적지 않고 까닭과 함께 남겼습니다.</p></div>
-<div class="card"><h3>섬을 못 굽는 커밋</h3><p>마지막 두 커밋은 줄 가운데에 넣은 설명이 뒤의 코드를 가려 섬을 새로 만들 수 없었습니다. 처음부터 다시 굽는 검사라서 바로 드러났습니다. 그래서 이 장의 숫자는 그 앞 판의 결과입니다.</p></div>
+<div class="card"><h3>섬을 못 굽는 커밋</h3><p>마지막 세 커밋은 한 줄 가운데에 넣은 설명이 뒤의 코드를 가려 섬을 새로 만들 수 없었습니다. 처음부터 다시 굽는 검사라서 바로 드러났습니다. 그래서 이 장의 숫자는 그 앞 판의 결과입니다.</p></div>
 <div class="card" style="grid-column:1/-1"><h3>검사로 알 수 없는 것</h3><p>화면 없는 리눅스에서 돌리는 검사라 그림이 예쁜지, 손맛이 좋은지, 부드럽게 움직이는지는 알려 주지 못합니다. 그 몫은 사람이 직접 해 보는 일로 남아 있습니다.</p></div>
 </div>
 </section>
 
+<section class="slide">
+<div class="kicker">19-3 · 검토 받은 문제</div>
+<h2>"진짜였다, 이미 고쳤다, 생기지 않는다"로 나누기</h2>
+<div class="body" style="align-content:start">
+<table>
+<tr><th>받은 문제</th><th>직접 확인한 결과</th></tr>
+<tr><td>창고의 백 번째 가구가 사라짐</td><td>진짜였다. 99개가 넘으면 돈을 받기 전에 멈추게 함</td></tr>
+<tr><td>가방이 모자란데 다 받은 것으로 됨</td><td>진짜였다. 다만 넘친 것은 따로 남아 있었음. 다 들어갈 때만 받게 함</td></tr>
+<tr><td>초대 열쇠를 못 적어도 알려 주지 않음</td><td>진짜였다. 적힐 때까지 다시 적고 끄지 말라고 알림</td></tr>
+<tr><td>피아노에서 기타 소리가 남</td><td>진짜였다. 피아노 앞에 서서 치는 동작을 새로 만듦</td></tr>
+<tr><td>실패해도 성공으로 끝나는 검사</td><td>진짜였다. 아홉 개를 고치자마자 길을 막은 건물 모퉁이를 잡아냄</td></tr>
+<tr><td>새 방을 넣으면 친구가 엉뚱한 집에 있는 것으로 보임</td><td>생기지 않는다. 처음부터 맨 뒤에 붙였고, 검사로 못 박음</td></tr>
+</table><p class="small">다른 AI(GPT)가 윈도우에서 돌려 보거나 코드를 읽고 보낸 검토입니다. 받은 그대로 믿지 않고, 같은 문제가 일어나는 것을 먼저 본 다음 고쳤습니다. 표는 그 가운데 여섯 가지입니다.</p>
+</div>
+</section>
+
 <section class="slide split">
-<div class="kicker">13 · 지금 어디까지</div>
+<div class="kicker">19-4 · 대사도 검사합니다</div>
+<h2>겪지 않은 일을 말하지 않기</h2>
+<div class="body">
+<div>
+<table>
+<tr><th>이상한 말</th><th>고친 규칙</th></tr>
+<tr><td>이레 만인데 "열이틀 만이네요"</td><td>꼭 열이틀일 때만</td></tr>
+<tr><td>날마다 노는 친구에게 "돌아왔구나"</td><td>섬을 이레 넘게 비웠을 때만</td></tr>
+<tr><td>띄운 적 없는 종이배 이야기</td><td>그 놀이가 생길 때까지 다른 말</td></tr>
+<tr><td>눈 오는 밤에 봄 이야기</td><td>눈이 오면 꺼내지 않음</td></tr>
+<tr><td>간 적 없는데 하품을 들켰다는 말</td><td>가 본 친구에게만</td></tr>
+</table>
+</div>
+<div class="card"><h3>왜 중요한가</h3><p>이웃이 기억해 준다는 느낌이 2편의 중심입니다. 한 번이라도 틀린 기억을 말하면 나머지 말도 믿기 어려워집니다.</p><p style="margin-top:1.2cqh">그래서 게임이 <b>정말 아는 일만</b> 말하게 하고, 이웃의 모든 대답을 눌러 보는 검사를 만들었습니다.</p></div>
+</div>
+</section>
+
+<section data-part="지금" data-sky="night" class="slide split">
+<div class="kicker">20 · 지금 어디까지</div>
 <h2>같이 하기까지 만들었고, 진짜 친구와 만나는 일이 남았습니다</h2>
 <div class="body">
 <table>
 <tr><th>무엇</th><th>1/2 새벽 상태</th></tr>
-<tr><td>설계</td><td>49장. 만들면서 계속 고침</td></tr>
+<tr><td>설계</td><td>50장. 만들면서 계속 고침</td></tr>
 <tr><td>섬</td><td>네 철과 날씨까지. 다른 섬은 보류</td></tr>
 <tr><td>친구</td><td>9명 모두 섬에. 옷, 머리, 모자와 가방</td></tr>
 <tr><td>주민</td><td>24명(손님 둘 포함). 집과 하루, 정과 편지</td></tr>
-<tr><td>해 볼 수 있는 일</td><td>낚시·밭·요리·만들기·박물관·윷·허풍 카드·작은 부탁·철마다 행사</td></tr>
+<tr><td>해 볼 수 있는 일</td><td>낚시·밭·요리·만들기·박물관·윷·허풍 카드·작은 부탁·철마다 행사·회관 사진</td></tr>
 <tr><td>함께 하기</td><td>자동 검사까지. 인터넷의 두 컴퓨터는 아직</td></tr>
 <tr><td>아직 없음</td><td>소리 전부, 연애와 결혼, 함께 짓는 공사</td></tr>
 </table>
@@ -402,8 +846,24 @@
 </div>
 </section>
 
+<section class="slide">
+<div class="kicker">20-1 · 다음 차례</div>
+<h2>기능보다 먼저, 친구와 한 번 만나기</h2>
+<div class="body" style="align-content:start">
+<table>
+<tr><th>차례</th><th>할 일</th><th>왜 먼저인가</th></tr>
+<tr><td>1</td><td>섬을 못 굽는 한 줄 고치고 전체 검사 다시</td><td>최신 판이 확인되지 않은 채로 있음</td></tr>
+<tr><td>2</td><td>모아 둔 서버 변경을 시험 서버에 한 번에 올리기</td><td>봉투, 친구 집 색, 새 물고기 맡기기가 여기에 걸려 있음</td></tr>
+<tr><td>3</td><td>집 윈도우에서 켜 보기</td><td>마지막 확인이 12월 31일 판</td></tr>
+<tr><td>4</td><td>두 컴퓨터가 인터넷에서 함께 걷고, 끊겼다 돌아오기</td><td>2편의 핵심인데 한 번도 안 해 봄</td></tr>
+<tr><td>5</td><td>실제로 논 기록을 사본으로 되살려 보기</td><td>정식으로 열기 전 마지막 확인</td></tr>
+<tr><td>6</td><td>소리</td><td>지금은 완전히 조용한 섬</td></tr>
+</table><p class="small">서버를 올리고 새 판을 나눠 주는 날은 제가 정합니다. 연애와 결혼, 함께 짓는 공사는 설계만 있고 만들지 않았습니다.</p>
+</div>
+</section>
+
 <section class="slide split">
-<div class="kicker">14 · 일하는 방식</div>
+<div class="kicker">21 · 일하는 방식</div>
 <h2>1편에서 배운 순서에 하나를 더해: 비교 → 결정 → 설계 → 짓기 → 찍어 보기 → 따로 검사하기</h2>
 <div class="body">
 <div>
@@ -415,15 +875,34 @@
 <li><b>만드는 쪽과 확인하는 쪽 나누기</b> 게임을 만드는 세션과 별도로, 게임 코드를 고치지 않는 세션이 코드를 읽고 검사를 돌려 현황판에 적음</li>
 </ul>
 </div>
-<div class="card"><h3>사람이 정한 것</h3><p>12월 27일 0시 48분 "고도로 새로 만들기", 대화창 뒤에 1편 원화를 크게 세우기(설계에 "운영자가 정함"으로 기록). 서버를 올리고 결제하는 일, 시험 섬의 사본 확인, 맥 화질을 일괄로 낮추지 않기도 제가 정했습니다. 값과 수입의 크기, 소리, 새 이웃은 아직 제가 정할 몫입니다.</p><p style="margin-top:1.4cqh">225커밋은 모두 Claude Code가 썼고, 진짜 윈도우 시험은 GPT도 맡았습니다. 1편에서 부족했던 "왜"와 "보는 재미"를 처음부터 설계 기준에 넣은 것이 가장 큰 차이입니다.</p></div>
+<div class="card"><h3>사람이 정한 것</h3><p>12월 27일 0시 48분 "고도로 새로 만들기", 대화창 뒤에 1편 원화를 크게 세우기(설계에 "운영자가 정함"으로 기록). 서버를 올리고 결제하는 일, 시험 섬의 사본 확인, 맥 화질을 일괄로 낮추지 않기도 제가 정했습니다. 값과 수입의 크기, 소리, 새 이웃은 아직 제가 정할 몫입니다.</p><p style="margin-top:1.4cqh">226커밋은 모두 Claude Code가 썼고, 진짜 윈도우 시험은 GPT도 맡았습니다. 1편에서 부족했던 "왜"와 "보는 재미"를 처음부터 설계 기준에 넣은 것이 가장 큰 차이입니다.</p></div>
+</div>
+</section>
+
+<section class="slide split">
+<div class="kicker">21-1 · 제안을 고르는 법</div>
+<h2>받은 설계를 그대로 만들지 않기</h2>
+<div class="body">
+<div>
+<p>기획과 검토를 여러 AI에게 받다 보니 제안이 만드는 속도보다 빨리 쌓였습니다. 제안마다 여섯 갈래 가운데 하나를 붙이고 까닭을 적었습니다.</p><table style="margin-top:1.4cqh">
+<tr><th>갈래</th><th>예</th></tr>
+<tr><td>그대로</td><td>거절해도 정이 깎이지 않음</td></tr>
+<tr><td>고쳐서</td><td>눈이 쌓이는 때를 4~7분에서 14분으로</td></tr>
+<tr><td>있는 것과 합침</td><td>어제 일을 말하기는 이미 있는 기록으로</td></tr>
+<tr><td>보류</td><td>부탁 162건, 공용 탈것, 다른 섬</td></tr>
+<tr><td>빼자고 제안</td><td>비운 동안의 사건 요약</td></tr>
+<tr><td>운영자가 정할 것</td><td>새 주민, 값의 크기, 소리</td></tr>
+</table>
+</div>
+<div class="card"><h3>고를 때 지킨 것</h3><ul><li>제가 직접 정한 것이 가장 먼저, 그다음이 지금 돌아가는 화면, 옛 문서는 맨 뒤</li><li>둘의 생각이 다르면 근거와 실제로 해 본 것으로 정함</li><li>보류와 영영 빼는 것을 구분</li><li>표에 적혀 있다고 만든 것으로 세지 않음</li></ul></div>
 </div>
 </section>
 
 <section class="slide">
-<div class="kicker">15 · 출처와 한계</div>
+<div class="kicker">22 · 출처와 한계</div>
 <h2>진행 중인 프로젝트라, 이 자료도 1월 2일 새벽까지의 기록입니다</h2>
 <div class="body" style="grid-template-columns:1fr 1fr;align-content:start">
-<div class="card"><h3>근거</h3><ul class="small"><li>게임 저장소의 2편 작업 브랜치 커밋 225개(한국 시간으로 다시 셈)와 바뀐 파일</li><li>2편 전체 설계와 장별 문서 49장, 친구 모델·고도 프로젝트 안내</li><li>12/25 엔진 비교와 12/27 결정은 개발 세션 기록</li><li>검사 결과와 현황판은 1/2에 직접 돌린 기록. 검사는 마지막 커밋보다 두 커밋 앞의 판</li><li>화면은 브랜치에 들어 있는 고도 캡처와 모델 그림, 현황판 캡처</li></ul></div>
+<div class="card"><h3>근거</h3><ul class="small"><li>게임 저장소의 2편 작업 브랜치 커밋 226개(한국 시간으로 다시 셈)와 바뀐 파일</li><li>2편 전체 설계와 장별 문서 50장, 친구 모델·고도 프로젝트 안내</li><li>12/25 엔진 비교와 12/27 결정은 개발 세션 기록</li><li>검사 결과와 현황판은 1/2에 직접 돌린 기록. 검사는 마지막 커밋보다 세 커밋 앞의 판</li><li>화면은 브랜치에 들어 있는 고도 캡처와 모델 그림, 현황판 캡처</li></ul></div>
 <div class="card"><h3>추정과 한계</h3><ul class="small"><li>main에 합치지 않은 작업 중 브랜치라, 모습과 숫자는 바뀔 수 있음</li><li>친구와 인터넷에서 함께 해 본 적이 없고, 친구 컴퓨터에서 초당 장면 수도 재지 않음</li><li>3~11장은 12월 28일까지의 기록이라 그 뒤 바뀐 것이 있음</li><li>섬 음악은 주문서만 있고 곡은 아직 없음</li><li>설계 분량(대사·편지·가구 수)은 계획이며 다 구현한 것이 아님</li><li>플레이 주소·코드 저장소·친구 이름, 패러디 주민 화면은 싣지 않음</li></ul></div>
 <p class="small" style="grid-column:1/-1">3D 변환은 Tripo, 글꼴은 Yeon Sung·Gothic A1(OFL), 효과음 후보는 CC0 자료입니다. 패러디 주민의 원작 권리는 각 권리자에게 있습니다. 1편 제작 과정은 <a href="../beomdew-valley/index.html">범타듀 밸리 1 발표 자료</a>에 있습니다.</p>
 </div>
@@ -431,5 +910,6 @@
 
 </div></main>
 <script src="../_deck/deck.js" defer></script>
+<script src="game.js" defer></script>
 </body>
 </html>

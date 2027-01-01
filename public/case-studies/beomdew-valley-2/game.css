@@ -1,0 +1,100 @@
+/* 범타듀 밸리 2 자료 전용 옷. 게임 안의 종이 수첩(book.gd)과 대화창(hud.gd)의 색, 글꼴, 모양을 그대로 씁니다. */
+@font-face{font-family:"Yeon Sung";src:url(fonts/yeonsung.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Gothic A1";src:url(fonts/gothica1-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Gothic A1";src:url(fonts/gothica1-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--page:#fbf4e4;--cell:#f0e6cb;--ink-b:#3a322b;--soft:#6c6054;--teal:#27696f;--teal-d:#1f5c57;--persimmon:#e2703a;--tag:#c4521f;--rule:#dccfae;
+ --deck-bg:#31524f;--paper:var(--page);--ink:var(--ink-b);--muted:var(--soft);--accent:var(--teal);--accent-2:var(--persimmon);--line:var(--rule);--card:var(--cell)}
+html,body{font-family:"Gothic A1","Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+/* 수첩 뒤로 흐리게 보이는 섬. 부분마다 철이 바뀐다 */
+.world{position:fixed;inset:0;overflow:hidden;background:var(--deck-bg)}
+.world i{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .7s ease-out}
+.world i.on{opacity:1}
+.world::after{content:"";position:absolute;inset:0;background:#2b2a2240}
+.stage{overflow:visible;border-radius:18px;box-shadow:0 18px 50px #2a1d1266}
+.slide{border-radius:18px;overflow:hidden;background:var(--page);padding:6cqh 6cqw 6cqh;gap:2.6cqh;font-size:2.5cqh}
+.slide .kicker{font-size:1.9cqh;letter-spacing:0;text-transform:none;color:var(--teal)}
+.slide h1,.slide h2{font-family:"Yeon Sung","Gothic A1",sans-serif;font-weight:400;text-wrap:balance}
+.slide h1{font-size:7cqh;line-height:1.15}
+.slide h2{font-size:5.2cqh;line-height:1.2}
+.slide h3{font-size:2.65cqh;color:var(--ink)}
+.slide .lead{font-size:2.7cqh}
+.slide .small,.slide .src{font-size:2cqh}
+.slide figcaption{font-size:1.75cqh}
+.slide li::marker{color:var(--persimmon)}
+.slide a{color:var(--teal)}
+.slide figure img,.slide figure svg{border:0;border-radius:1.4cqh;background:var(--cell)}
+.card{border:0;border-radius:1.6cqh}
+.card p,.card li{font-size:2.35cqh}
+.card .small,.small li,.card .small li{font-size:1.95cqh}
+.stats .card{padding:2.4cqh 2cqw}
+.stats .card b{font-family:"Yeon Sung","Gothic A1",sans-serif;font-weight:400;font-size:6cqh;color:var(--teal)}
+.stats .card span{font-size:1.9cqh}
+/* 표는 도감의 사실 줄처럼: 칸을 그리지 않고 줄만 긋는다 */
+.slide table{background:none;font-size:2.1cqh}
+.slide th{background:none;color:var(--soft);font-weight:400;font-size:1.8cqh}
+.slide th,.slide td{border:0;border-bottom:1px solid var(--rule);padding:1.05cqh 1.4cqw 1.05cqh 0}
+.slide tr:nth-child(even) td{background:none}
+.slide td:first-child{font-weight:700}
+.slide tr:last-child td{border-bottom:0}
+.slide .tag{border-radius:1cqh;background:var(--tag);font-size:1.7cqh}
+.slide .tag.before{background:#7d7164}
+.steps .card{border-top:0;padding:1.8cqh 1cqw}
+.steps .card.gap{background:#e9dfc6}
+.steps .when{font-size:1.75cqh;color:var(--tag)}
+.steps p{font-size:1.9cqh}
+.bar{display:block;height:2cqh;border-radius:2cqh;background:var(--teal)}
+/* 펼친 두 쪽: 왼쪽에 제목과 글, 오른쪽에 그다음 것. 가운데는 수첩의 접힌 자리 */
+.split:not(.wide-img).is-current{display:grid}
+.split:not(.wide-img){grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:7cqw;padding:7cqh 5cqw 6cqh;
+ background:linear-gradient(90deg,#0000 46.6%,#a98f5c0d 48.4%,#a98f5c38 49.85%,#8f774a59 50%,#a98f5c38 50.15%,#a98f5c0d 51.6%,#0000 53.4%),var(--page)}
+.split:not(.wide-img)>.body{display:contents}
+.split:not(.wide-img)>.kicker,.split:not(.wide-img)>h2{grid-column:1}
+.split:not(.wide-img)>.body>*{min-height:0}
+.split:not(.wide-img)>.body>:first-child{grid-column:1;grid-row:3;align-self:start}
+.split:not(.wide-img)>.body>:nth-child(2){grid-column:2;grid-row:1/-1;align-self:center}
+.split:not(.wide-img)>.body>.card{background:none;padding:0}
+.split:not(.wide-img)>.body>.card>h3{font-family:"Yeon Sung","Gothic A1",sans-serif;font-weight:400;font-size:3.5cqh;line-height:1.25;margin-bottom:1.4cqh}
+.slide:not(.split)>.body>table{font-size:2.45cqh}
+.slide:not(.split)>.body>table th,.slide:not(.split)>.body>table td{padding-block:1.5cqh}
+.split:not(.wide-img)>.body>.card p,.split:not(.wide-img)>.body>.card li{font-size:2.55cqh}
+.split:not(.wide-img)>.body>.card .small,.split:not(.wide-img) ul.small li{font-size:2cqh}
+.split:not(.wide-img) table{font-size:2.35cqh}
+.log.split:not(.wide-img)>.body>:nth-child(2){grid-row:3;align-self:start}
+.log.split:not(.wide-img) table{font-size:2.5cqh}
+.log td,.log th{padding-block:1.7cqh}
+.log table td:first-child{white-space:nowrap}
+.split.wide-img .body{grid-template-columns:1fr 1.45fr;gap:4cqw}
+.gallery figure img{object-fit:cover;max-height:none;height:calc(70cqh / var(--rows,2) - 5cqh)}
+.gallery.fit figure img{height:auto;object-fit:contain;max-height:calc(70cqh / var(--rows,2) - 5cqh)}
+.gallery figcaption{font-size:1.7cqh}
+.cols-3 .body,.cols-2 .body,.cols-4 .body{gap:1.6cqw}
+/* 표지와 장 표지: 섬 풍경 위의 대화창 */
+.slide.cover,.slide.chapter{padding:0;background:var(--teal-d);color:var(--ink);justify-content:flex-end}
+.slide .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide.cover .veil{display:none}
+.slide.cover .inner,.talk{position:relative;margin:0 7cqw 6cqh;background:var(--page);border-radius:2cqh;padding:5cqh 3.4cqw 4cqh;display:flex;flex-direction:column;gap:1.4cqh;box-shadow:0 1cqh 3cqh #2a1d1240}
+.slide.cover .kicker,.slide.chapter .kicker{position:absolute;left:2.6cqw;top:-2.2cqh;background:var(--tag);color:#fff;border-radius:1cqh;padding:.7cqh 1.6cqw;font-size:2cqh}
+.slide.cover .lead,.slide.chapter .lead{color:var(--ink);font-size:2.4cqh;max-width:none}
+.slide.cover h1,.slide.chapter h1{font-size:5.6cqh}
+.talk::after,.slide.cover .inner::after{content:"";position:absolute;right:2cqw;bottom:2cqh;border:1.1cqh solid #0000;border-top-color:var(--persimmon);border-bottom:0}
+/* 수첩 옆 갈피 */
+.tabs{position:absolute;left:100%;top:9%;display:flex;flex-direction:column;gap:6px;z-index:-1}
+.tabs button{font:inherit;font-weight:700;font-size:14px;color:var(--soft);background:var(--cell);border:0;border-radius:0 12px 12px 0;min-height:44px;padding:0 12px 0 14px;cursor:pointer;text-align:left}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-current=true]{background:var(--teal);color:#fff;padding-left:20px}
+.tabs[hidden]{display:none}
+/* 단추들 */
+.deck-bar,.deck-top{color:#fff;text-shadow:0 1px 3px #2a1d1299}
+.deck-bar button,.deck-top a,.deck-top button{color:var(--ink);background:var(--page);border:0;border-radius:99px;text-shadow:none}
+.deck-bar button:hover,.deck-top a:hover,.deck-top button:hover{background:#fffdf6}
+.deck-bar button:focus-visible,.deck-top a:focus-visible,.deck-top button:focus-visible,.tabs button:focus-visible,.overview button:focus-visible{outline:3px solid var(--persimmon);outline-offset:2px}
+.overview{background:#2c4a47f5}
+.overview button{color:var(--ink);background:var(--page);border:3px solid transparent;border-radius:14px}
+.overview button span{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.world i{transition:none}}
+@media print{
+ .world,.tabs{display:none!important}
+ .slide{border-radius:0}
+ .split:not(.wide-img){display:grid!important}
+ .slide.cover,.slide.chapter{background:var(--teal-d)}
+}
